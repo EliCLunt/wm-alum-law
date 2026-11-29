@@ -1,0 +1,39 @@
+name: Directory correction or addition
+description: Share a source-backed correction, new listing, or lateral move.
+title: "Directory update — "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Share details from public professional sources.
+  - type: dropdown
+    id: request
+    attributes:
+      label: Type of update
+      options:
+        - Add an alumnus or alumna
+        - Correct an existing listing
+        - Report a firm move
+        - Report a departed or inactive profile
+        - Correct firm coverage
+    validations:
+      required: true
+  - type: input
+    id: profile
+    attributes:
+      label: Name and firm
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public firm bio or firm announcement
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+      description: Include the old and new firm names for a move. Include the degree if you are proposing a new listing.
+    validations:
+      required: true

@@ -1,0 +1,6891 @@
+{
+  "people": {
+    "2c8061354f81b099": {
+      "name": "Adina D. Bingham",
+      "firm": "morganlewis.com",
+      "bio": "https://www.morganlewis.com/bios/abingham",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2002,
+          "evidence": "College of William & Mary, Marshall-Wythe School of Law, 2002, J.D., Order of the Coif"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "30f2cf72ef0ba00c": {
+      "name": "David W. Garland",
+      "firm": "ebglaw.com",
+      "bio": "https://www.ebglaw.com/people/david-w-garland",
+      "title": "Board of Directors / Member of the Firm",
+      "seniority": "Partner",
+      "offices": [
+        "New York",
+        "Newark"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Intellectual Property",
+        "Labor & Employment"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1980,
+          "evidence": "College of William and Mary (B.A., 1980)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "d496e95b88761cc9": {
+      "name": "Adriana Dunn",
+      "firm": "kslaw.com",
+      "bio": "https://www.kslaw.com/People/Adriana-Dunn",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School, Magna Cum Laude B.A. Political Science, George Washington University"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "85758f6ffc861aae": {
+      "name": "Aakshita Bansal",
+      "firm": "dwt.com",
+      "bio": "https://www.dwt.com/people/b/bansal-aakshita",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "LL.M.",
+          "year": 2015,
+          "evidence": "LL.M., Business Law and Intellectual Property Law, William & Mary Law School, 2015"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "74679db8486aac42": {
+      "name": "Andrea Cheek",
+      "firm": "knobbe.com",
+      "bio": "https://www.knobbe.com/professionals/andrea-cheek/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 2007,
+          "evidence": "College of William and Mary (B.S. Chemistry, 2007), magna cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "48edf59af416ea5b": {
+      "name": "Elmira Adili",
+      "firm": "gibsondunn.com",
+      "bio": "https://www.gibsondunn.com/lawyer/adili-elmira/",
+      "title": "Associate Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 2021,
+          "evidence": "Elmira graduated in 2021 from William & Mary with a Bachelor of Science magna cum laude, completing a double major in Neuroscience and Philosophy."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a20c95db87402c55": {
+      "name": "Natsumi Antweiler",
+      "firm": "gibsondunn.com",
+      "bio": "https://www.gibsondunn.com/lawyer/antweiler-natsumi/",
+      "title": "Associate Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Dallas"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "Natsumi received her Juris Doctor summa cum laude from William & Mary Law School in 2019, where she served as Online Editor of the William & Mary Law Review ."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "767760cb5c4cb6ab": {
+      "name": "Alexandra J. Jones, PhD",
+      "firm": "mccarter.com",
+      "bio": "https://www.mccarter.com/people/alexandra-j-jones-phd/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Boston",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Corporate & Governance",
+        "Government Contracts",
+        "Government Relations & Public Policy",
+        "Healthcare & Life Sciences",
+        "Immigration",
+        "Intellectual Property",
+        "International Trade & Sanctions",
+        "Labor & Employment",
+        "Products Liability & Mass Torts",
+        "Real Estate",
+        "White Collar & Investigations",
+        "eDiscovery & Litigation Support"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": null,
+          "evidence": "Suffolk University Law School JD Tufts University School of Medicine PhD Cell and Molecular Biology College of William & Mary BS"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0dea3fbfbc1d3db4": {
+      "name": "Abigail M. Swift",
+      "firm": "reedsmith.com",
+      "bio": "https://www.reedsmith.com/our-people/abigail-m-swift/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "William & Mary School of Law, 2016, J.D., cum laude, Executive Editor, William & Mary Bill of Rights Journal"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e8ce034b6f48c0c5": {
+      "name": "Andrew Huntsinger",
+      "firm": "bsfllp.com",
+      "bio": "https://www.bsfllp.com/people/andrew-huntsinger.html",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School , J.D. ; Business Law Review ; Phi Delta Phi Honor Society"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ef142d6a6d52108e": {
+      "name": "Amanda E. Koman",
+      "firm": "wc.com",
+      "bio": "https://www.wc.com/attorney/amanda-e-koman/",
+      "title": "Discovery Attorney",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1998,
+          "evidence": "The College of William and Mary, Marshall-Wythe School of Law , J.D. , 1998"
+        },
+        {
+          "degree": "B.A.",
+          "year": 1993,
+          "evidence": "The College of William and Mary , B.A. , cum laude , 1993"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b06b8745687f5b8d": {
+      "name": "Andrew Trask",
+      "firm": "wc.com",
+      "bio": "https://www.wc.com/attorney/andrew-trask/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [],
+      "practices": [
+        "Appellate & Supreme Court",
+        "Commercial Litigation",
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 1999,
+          "evidence": "College of William and Mary , B.S. , 1999"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3eecfdaa6a87e185": {
+      "name": "Aaron Shepard",
+      "firm": "swlaw.com",
+      "bio": "https://www.swlaw.com/people/aaron-shepard/",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "William & Mary (B.A., Government)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "6d0aac57dadccbec": {
+      "name": "Carter Rosekrans",
+      "firm": "hugheshubbard.com",
+      "bio": "https://www.hugheshubbard.com/people/carter-rosekrans",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Securities Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "Harvard Law School, J.D., Harvard Business Law Review, Harvard Negotiation Law Review College of William and Mary, B.A., cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "9d2183ae11c043bc": {
+      "name": "Alyssa Riggins",
+      "firm": "nelsonmullins.com",
+      "bio": "https://www.nelsonmullins.com/professionals/alyssa-riggins",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Raleigh"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Healthcare & Life Sciences"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School, JD (2017)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3242b8cbb512f52e": {
+      "name": "Dennis J. Callahan",
+      "firm": "rjo.com",
+      "bio": "https://www.rjo.com/attorneys/dennis-j-callahan/",
+      "title": "Shareholder",
+      "seniority": "Partner",
+      "offices": [
+        "New York",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Construction",
+        "Government Contracts"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        },
+        {
+          "degree": "M.B.A.",
+          "year": null,
+          "evidence": "M.B.A., William & Mary Graduate School of Business"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "c23dac245b7a8117": {
+      "name": "Nadia Abramson",
+      "firm": "kirkland",
+      "bio": "https://www.kirkland.com/lawyers/a/abramson-nadia",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "William & Mary Law School J.D. magna cum laude 2015 Lead Articles Editor, William & Mary Law Review"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "268ec6c719f1dbe0": {
+      "name": "Will Burchett",
+      "firm": "kirkland",
+      "bio": "https://www.kirkland.com/lawyers/b/burchett-will",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Salt Lake City"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Securities Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "William & Mary Law School J.D. summa cum laude 2024 Order of the Coif William & Mary Bill of Rights Journal"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ce93c3580814e995": {
+      "name": "Ryan Feeney",
+      "firm": "herrick.com",
+      "bio": "https://www.herrick.com/ryan-feeney/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2014,
+          "evidence": "College of William & Mary ( B.A. , magna cum laude , 2014 )"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "86cf863dbf3ac1ab": {
+      "name": "Alexandra Michalak",
+      "firm": "squirepattonboggs.com",
+      "bio": "https://www.squirepattonboggs.com/our-people/alexandra-michalak/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "William and Mary Law School, J.D., magna cum laude , 2024"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "030d5459a8ec0b60": {
+      "name": "Andrew H. King",
+      "firm": "squirepattonboggs.com",
+      "bio": "https://www.squirepattonboggs.com/our-people/andrew-king/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Columbus"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2014,
+          "evidence": "The College of William & Mary, J.D., cum laude, William & Mary Law Review , 2014"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "d8ee30b7b1bb6dd4": {
+      "name": "Daniel Stephen",
+      "firm": "squirepattonboggs.com",
+      "bio": "https://www.squirepattonboggs.com/our-people/daniel-stephen/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "William and Mary Law School, J.D., summa cum laude , Order of the Coif, 2024"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "9c0f648bb95f339e": {
+      "name": "Ann C. Westover",
+      "firm": "axinn.com",
+      "bio": "https://www.axinn.com/en/people/Annie_Westover",
+      "title": "Chief Operating Officer",
+      "seniority": "Support",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2000,
+          "evidence": "BA, English – College of William & Mary (2000)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "250c127bc92ed5f8": {
+      "name": "Bradley Justus",
+      "firm": "axinn.com",
+      "bio": "https://www.axinn.com/en/people/Bradley_Justus",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Antitrust & Competition"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2007,
+          "evidence": "BA, Economics and Government, magna cum laude – College of William and Mary (2007)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ba1a895e215fd776": {
+      "name": "Andrew E. Bigart",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/b/andrew-e-bigart",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Antitrust & Competition",
+        "Banking & Finance",
+        "Government Relations & Public Policy",
+        "International Trade & Sanctions",
+        "Privacy & Cybersecurity"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2003,
+          "evidence": "B.A. cum laude College of William & Mary 2003"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b953ba633d9d3fdf": {
+      "name": "Jacob L. Blevins",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/b/jacob-l-blevins",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Government Relations & Public Policy"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "J.D. cum laude William & Mary School of Law 2024"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "7440a0d1e07d1f23": {
+      "name": "Wallace E. Christner",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/c/wallace-e-christner",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Government Contracts",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1985,
+          "evidence": "J.D. College of William & Mary, Marshall-Wythe School of Law 1985"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "287c74a78d1d3490": {
+      "name": "Walter R. Calvert",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/c/walter-r-calvert",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Baltimore"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Corporate & Governance",
+        "Healthcare & Life Sciences",
+        "Mergers & Acquisitions",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1983,
+          "evidence": "J.D. William & Mary Marshall-Wythe School of Law 1983"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3d0c0ed9b78669b7": {
+      "name": "Douglas B. McDonald",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/m/douglas-b-mcdonald",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Corporate & Governance",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1981,
+          "evidence": "B.A. College of William & Mary 1981"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a6edcb15f8a09b0e": {
+      "name": "Brandis L. Zehr",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-BrandiZehr",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Government Relations & Public Policy"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., College of William & Mary"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b706521087551a0c": {
+      "name": "Peter Rechter",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-PeterRechter",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Government Relations & Public Policy",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., magna cum laude, William & Mary Law School ; Order of the Coif"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0640bc528c619afe": {
+      "name": "Sarah E. Simonetti",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-SarahSimonetti",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "db8bb04e35cda37f": {
+      "name": "Adrienne J. Kosak",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-AdrienneKosak",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "666bd677767c1102": {
+      "name": "Anna Pulliam Cathcart",
+      "firm": "phelps.com",
+      "bio": "https://www.phelps.com/professionals/anna-pulliam-cathcart.html",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Raleigh"
+      ],
+      "practices": [
+        "Insurance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "William & Mary Law School, J.D., summa cum laude , Order of the Coif, 2013"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "5675eb077e5b5a99": {
+      "name": "Ashley J. Heilprin",
+      "firm": "phelps.com",
+      "bio": "https://www.phelps.com/professionals/ashley-j-heilprin.html",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New Orleans"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Government Relations & Public Policy",
+        "Intellectual Property",
+        "Media, Entertainment & Sports"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "William & Mary Law School, J.D., 2013"
+        },
+        {
+          "degree": "M.P.P.",
+          "year": 2013,
+          "evidence": "College of William and Mary, M.P.P., 2013"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ee1c5410ae13329d": {
+      "name": "C. Matthew Harrell",
+      "firm": "phelps.com",
+      "bio": "https://www.phelps.com/professionals/c-matthew-harrell.html",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New Orleans"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "William & Mary Law School, J.D., magna cum laude , Order of the Coif, 2019"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "20eefed0c90dffc4": {
+      "name": "Erin M. Turner",
+      "firm": "phelps.com",
+      "bio": "https://www.phelps.com/professionals/erin-m-turner.html",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Southlake"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Insurance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2002,
+          "evidence": "William & Mary Law School, J.D., Order of the Coif, 2002"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3a6c6151284d498e": {
+      "name": "Andrew Lustig",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/andrew-lustig/in-depth",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Reston"
+      ],
+      "practices": [
+        "International Trade & Sanctions",
+        "Mergers & Acquisitions",
+        "Privacy & Cybersecurity",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1998,
+          "evidence": "William & Mary Law School JD, 1998"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "f64fd2fcaeec95b8": {
+      "name": "Angelina Paul",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/angelina-paul/in-depth",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [
+        "Capital Markets & Securities",
+        "Investment Funds & Asset Management",
+        "Mergers & Acquisitions",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2022,
+          "evidence": "William & Mary BA, Economics and Government, summa cum laude, 2022"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "6ee81eb8d6c4136d": {
+      "name": "Anna Anderson",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/anna-anderson/in-depth",
+      "title": "Paralegal Specialist",
+      "seniority": "Support",
+      "offices": [
+        "London"
+      ],
+      "practices": [
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "M.A.",
+          "year": 2002,
+          "evidence": "College of William & Mary MA, Historical Archaeology, 2002"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "d4c04840db98f2b8": {
+      "name": "Christina T. Roupas",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/christina-roupas/in-depth",
+      "title": "Partner in Charge – Chicago",
+      "seniority": "Partner",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Healthcare & Life Sciences",
+        "Mergers & Acquisitions",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2008,
+          "evidence": "William & Mary Law School JD, articles editor for the William and Mary Law Review, 2008"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "7723cd2612b26ca1": {
+      "name": "Cullen Drescher Speckhart",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/cullen-drescher-speckhart/in-depth",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [
+        "Private Equity"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School JD"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "cc50125d04a10483": {
+      "name": "Heather McShea",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/heather-mcshea/in-depth",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Capital Markets & Securities",
+        "Government Contracts",
+        "Mergers & Acquisitions",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2018,
+          "evidence": "William & Mary BBA, Finance, summa cum laude, 2018"
+        },
+        {
+          "degree": "B.A.",
+          "year": 2018,
+          "evidence": "William & Mary BA, Psychology, summa cum laude, 2018"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "57f5dcd3d7ca122d": {
+      "name": "Naomi May",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/naomi-may/in-depth",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "San Diego"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School JD"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "aac32e43607d63aa": {
+      "name": "Alex Chumbley",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/alex-chumbley",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Energy & Natural Resources"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2022,
+          "evidence": "JD, William & Mary Law School, magna cum laude, 2022"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ab424928904c9d1f": {
+      "name": "Allison M. Stelter",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/allison-stelter",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Mergers & Acquisitions",
+        "Real Estate",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2007,
+          "evidence": "JD, William & Mary Law School, William & Mary Law Review , 2007"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "05c6f87719ad876a": {
+      "name": "Arthur E. Schmalz",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/arthur-schmalz",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Energy & Natural Resources",
+        "Environmental & Land Use",
+        "International Arbitration",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1988,
+          "evidence": "BA, English and Economics, The College of William & Mary, 1988"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "142e70cc51c7ccc7": {
+      "name": "Brit Mohler Dufilho",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/brit-mohler-dufilho",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2011,
+          "evidence": "JD, William & Mary Law School, Editor-in-Chief, Business Law Review ; Moot Court, 2011"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b93bcac8d01c9546": {
+      "name": "E. Carter Chandler Clements",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/carter-clements",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Energy & Natural Resources",
+        "Environmental & Land Use",
+        "Financial Regulation & Enforcement"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2004,
+          "evidence": "JD, William & Mary Law School, Senior Articles Editor, William & Mary Environmental Law and Policy Review , 2004"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "19f9b9cd1370e78b": {
+      "name": "Charles L. Brewer",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/charles-brewer",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Mergers & Acquisitions"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "JD, William & Mary Law School, summa cum laude, Order of the Coif, Lead Articles Editor, William & Mary Law Review , 2015"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3adc23c83aaeea54": {
+      "name": "Charles M. Matthews",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/charles-matthews",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "JD, William & Mary Law School, 2016"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "8712dfe44a55121e": {
+      "name": "Dan J. Jordanger",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/dan-jordanger",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1984,
+          "evidence": "BA, The College of William & Mary, 1984"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "490870b72164e4fb": {
+      "name": "Douglas S. Granger",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/douglas-granger",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Corporate & Governance",
+        "Energy & Natural Resources",
+        "Government Relations & Public Policy",
+        "Mergers & Acquisitions",
+        "Private Equity"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1982,
+          "evidence": "BBA, Business Management, The College of William & Mary, Beta Gamma Sigma, 1982"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3124558f462f5c7a": {
+      "name": "Laurence E. Skinner",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/laurence-skinner",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Construction",
+        "Energy & Natural Resources",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Project Finance & Infrastructure"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1977,
+          "evidence": "BBA, The College of William & Mary, 1977"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "103da75f94fef538": {
+      "name": "Maya Ravindran",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/maya-ravindran",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Appellate & Supreme Court",
+        "Commercial Litigation",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2018,
+          "evidence": "BA, Government, The College of William & Mary, cum laude, 2018"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0cc9610bf6c4ae72": {
+      "name": "Alexander Perkowski",
+      "firm": "latham",
+      "bio": "https://www.lw.com/en/people/alexander-perkowski",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "International Trade & Sanctions",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "JD, William & Mary Law School, 2025 cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "24d766caa268b11f": {
+      "name": "Darcee L. Case",
+      "firm": "latham",
+      "bio": "https://www.lw.com/en/people/darcee-case",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "JD, William & Mary Law School, 2018 Order of the Coif"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "aeed0c093c1b744b": {
+      "name": "Anne Hampton Andrews",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/a/anne-hampton-andrews/",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Energy & Natural Resources"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2011,
+          "evidence": "William & Mary Law School JD Order of the Coif, Senior Notes Editor, William & Mary Bill of Rights Journal 2011"
+        },
+        {
+          "degree": "B.A.",
+          "year": 2006,
+          "evidence": "The College of William & Mary BA Government and Art History cum laude 2006"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "00faf61ecf0a2a5b": {
+      "name": "Kate C. Ashley",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/a/kate-c-ashley/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Commercial Litigation",
+        "Securities Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "William & Mary Law School JD magna cum laude, Managing Editor, William & Mary Law Review 2021"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "15f76979f9d06b9a": {
+      "name": "Colin F. Brady",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/b/colin-f-brady/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences",
+        "Privacy & Cybersecurity",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School JD cum laude 2023"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "95df37afe6a6c9f0": {
+      "name": "Craig D. Bell",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/b/craig-d-bell/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "LL.M.",
+          "year": 1986,
+          "evidence": "William & Mary Law School LLM Taxation 1986"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "308a48539cebfd9f": {
+      "name": "Kirsten M. Bahnson",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/b/kirsten-m-bahnson/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Products Liability & Mass Torts"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "William & Mary Law School JD magna cum laude, Order of the Coif, Assistant Articles Editor, Environmental Law and Policy Review 2024"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "5fc707022b375e4f": {
+      "name": "Matthew T. Butler",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/b/matthew-t-butler/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Securities Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "William & Mary Law School JD summa cum laude, Order of the Coif, William & Mary Law Review 2019"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "6beab677e3273819": {
+      "name": "Richard J. Batzler",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/b/richard-j-batzler/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Intellectual Property",
+        "Labor & Employment"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "William & Mary Law School JD summa cum laude, Order of the Coif, member, William & Mary Law Review 2020"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "1d35313625fe9e9f": {
+      "name": "Sarah E. Beaube",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/b/sarah-e-beaube/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Charlotte"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2026,
+          "evidence": "William & Mary Law School JD magna cum laude, Articles Editor, William & Mary Law Review 2026"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3c0ed32e6ef4f108": {
+      "name": "Abigail E. Cross",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/abigail-e-cross/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "William & Mary Law School JD magna cum laude, Member, William & Mary Law Review 2021"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "35e972a7eae593c9": {
+      "name": "Laura J. Cooley",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/laura-j-cooley/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Intellectual Property",
+        "Labor & Employment",
+        "Privacy & Cybersecurity"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 2015,
+          "evidence": "The College of William & Mary BS Government cum laude 2015"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "69785506b097b556": {
+      "name": "Hannah R. Gourdie",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/g/hannah-r-gourdie/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Labor & Employment"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "William & Mary Law School JD summa cum laude, Order of the Coif, Notes Editor, William & Mary Law Review 2021"
+        },
+        {
+          "degree": "B.A.",
+          "year": 2018,
+          "evidence": "The College of William & Mary BA Government and French/Francophone Studies summa cum laude, Honors in Government, Phi Beta Kappa 2018"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "9fd75594acbec13c": {
+      "name": "Rosanna A. Koppelmann",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/k/rosanna-a-koppelmann/",
+      "title": "Senior Director of Talent Development and Diversity Initiatives",
+      "seniority": "Support",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Ph.D.",
+          "year": null,
+          "evidence": "The College of William & Mary PhD Education"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "22ffddb2eee60aee": {
+      "name": "Alejandra P. Perez",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/p/alejandra-p-perez/",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 2004,
+          "evidence": "The College of William & Mary BS 2004"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "4850ef625d371525": {
+      "name": "Brent E. Baxter",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/brent-e-baxter",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Private Client & Trusts"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1988,
+          "evidence": "College of William & Mary (B.A.), 1988"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a7f748d29bd09f69": {
+      "name": "Charles B. Alvis",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/charles-b-alvis",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Charlottesville"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Environmental & Land Use",
+        "Private Client & Trusts",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.) cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "42ec7c9118abad8e": {
+      "name": "Chenxi Lu",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/chenxi-lu",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "College of William & Mary School of Law (J.D.), 2020"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "1041ce672c17bc10": {
+      "name": "Dana D. Joss",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/dana-d-joss",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "College of William & Mary School of Law (J.D.), 2024"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "dc7186feae881caf": {
+      "name": "Darrell J. Getman",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/darrell-j-getman",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "College of William & Mary School of Law (J.D.), 2020 magna cum laude Order of the Barristers"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "644ec4e39039e663": {
+      "name": "Emily A. Baker",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/emily-baker",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "College of William & Mary School of Law (J.D.), 2024 cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "c5cad6ff632b1caa": {
+      "name": "Gary D. LeClair",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/gary-d-leclair",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1977,
+          "evidence": "College of William & Mary (B.B.A.), 1977"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "90594fb8ab102938": {
+      "name": "Grayson T. Orsini",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/grayson-t-orsini",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Energy & Natural Resources",
+        "Project Finance & Infrastructure",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2012,
+          "evidence": "College of William & Mary (B.A.), 2012"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "2b50c245b63838c1": {
+      "name": "Heather R. Black",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/heather-r-black",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "College of William & Mary School of Law (J.D.), 2021 Moot Court"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "42ee8fbe7732fb92": {
+      "name": "Jamie Watkins Bruno",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/jamie-watkins-bruno",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2008,
+          "evidence": "College of William & Mary School of Law (J.D.), 2008 The Journal of Women and the Law – Articles Editor Honors in Legal Skills I and II"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "c49cea87e09d856f": {
+      "name": "John F. Faber, Jr.",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/john-f-faber-jr",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1989,
+          "evidence": "College of William & Mary School of Law (J.D.), 1989 William & Mary Law Review - Board of Editors"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0081b22c25fb2a2e": {
+      "name": "Kathy A. Lawrence",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/kathy-lawrence",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "4e5be6bb8a03bfd1": {
+      "name": "Lauren E. Walker",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/lauren-e-walker",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Healthcare & Life Sciences",
+        "Mergers & Acquisitions"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "College of William & Mary School of Law (J.D.), 2021"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "5fb912c18ff29bf0": {
+      "name": "Anna M. Bailey",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/anna-m-bailey",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "College of William & Mary School of Law (J.D.), 2023 cum laude"
+        },
+        {
+          "degree": "B.A.",
+          "year": 2018,
+          "evidence": "College of William & Mary (B.A.), 2018 summa cum laude Pi Sigma Alpha Virginia Gamma Chapter of Mortar Board National Senior Honor Society"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "68b4343d0d183c6d": {
+      "name": "Anne E. Domozick",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/anne-e-domozick",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.) Order of the Coif William & Mary Law Review"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "700f5800544ba196": {
+      "name": "Arnie B. Mason",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/arnie-b-mason",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Construction",
+        "Government Contracts",
+        "Project Finance & Infrastructure"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2000,
+          "evidence": "College of William & Mary School of Law (J.D.), 2000 Kenneth G. Cumming Scholarship William & Mary Law Review , Managing Editor"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "368383a1316ab210": {
+      "name": "Douglas L. Sbertoli",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/douglas-l-sbertoli",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Healthcare & Life Sciences",
+        "Mergers & Acquisitions",
+        "Project Finance & Infrastructure"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1987,
+          "evidence": "College of William & Mary School of Law (J.D.), 1987"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "54d71f85776026eb": {
+      "name": "Marc Purintun",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/marc-purintun",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Employee Benefits & Executive Compensation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2000,
+          "evidence": "College of William & Mary School of Law (J.D.), 2000"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "3626837d6667c9af": {
+      "name": "Savannah G. Kingery",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/savannah-g-kingery",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "College of William & Mary School of Law (J.D.), 2025"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "aff6eab2e5c1de5c": {
+      "name": "Scott C. Miller",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/scott-c-miller",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Government Contracts",
+        "Intellectual Property",
+        "Private Equity",
+        "Products Liability & Mass Torts",
+        "Real Estate",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2008,
+          "evidence": "College of William & Mary School of Law (J.D.), 2008 Honors in Legal Skills I; II; III and IV"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "6d279febcdadbcb5": {
+      "name": "Stephanie P. Karn",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/stephanie-p-karn",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1991,
+          "evidence": "College of William & Mary (B.A.), 1991"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "9b8d2be9137d8fe1": {
+      "name": "Thomas R. \"Rhys\" James",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/thomas-r-rhys-james",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2007,
+          "evidence": "College of William & Mary School of Law (J.D.), 2007"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "f1e58a3e44d68d92": {
+      "name": "Turner A. Broughton",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/turner-broughton",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Healthcare & Life Sciences",
+        "Products Liability & Mass Torts"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1995,
+          "evidence": "College of William & Mary (B.A.), 1995 Varsity Baseball"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "7c88b4282ba5474e": {
+      "name": "Tyler J. Rosá",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/tyler-j-rosa",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Energy & Natural Resources",
+        "Environmental & Land Use",
+        "Project Finance & Infrastructure",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.) William & Mary Law Review – Member"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "2b22de285715a6db": {
+      "name": "Anthony Pappas",
+      "firm": "troutman.com",
+      "bio": "https://www.troutman.com/professionals/anthony-pappas/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "Tony is an associate in the firm’s Regulatory Investigations, Strategy + Enforcement practice. He received his J.D. from the William & Mary Law School, where he served as a staff member for the William & Mary Bill of Rights Journal ."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "642bc8f02332bc43": {
+      "name": "Henry D.W. Burt",
+      "firm": "troutman.com",
+      "bio": "https://www.troutman.com/professionals/henry-dw-burt/",
+      "title": "Chief Administrative Officer",
+      "seniority": "Support",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "Henry received his J.D. from William & Mary Law School and his B.A. from the University of the South (Sewanee). He is an active member of the Virginia State Bar and has served on multiple nonprofit boards in Virginia, including for Trinity Episcopal School, St. Michael’s Episcopal School, and Stuart Hall and its foundation."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "04cd0bb33b6468bb": {
+      "name": "Matthew J. Griffin",
+      "firm": "troutman.com",
+      "bio": "https://www.troutman.com/professionals/matthew-j-griffin/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "Matthew is an associate in the firm’s Insurance + Reinsurance Practice Group. He received his J.D. from William & Mary Law School, summa cum laude , where he was a member of the editorial board of the William & Mary Law Review and also a member of the Order of the Coif at William & Mary Law School."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "92a8e5bb04219366": {
+      "name": "Nam Kim",
+      "firm": "troutman.com",
+      "bio": "https://www.troutman.com/professionals/nam-kim/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "She received her J.D. from the William & Mary Law School and her B.A. from Wellesley College."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "169e2a83b1a3e1c0": {
+      "name": "Yuhan \"Summer\" Xia",
+      "firm": "troutman.com",
+      "bio": "https://www.troutman.com/professionals/yuhan-summer-xia/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "She received her J.D. from William & Mary Law School where she served as executive editor of the William & Mary Law Review and as co-president of the Asian Pacific American Law Student Association."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e1272cee51351bf0": {
+      "name": "Allison X. Esquen-Roca",
+      "firm": "latham",
+      "bio": "https://www.lw.com/en/people/allison-esquen-roca",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2017,
+          "evidence": "BA in Government, William & Mary, 2017"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ab47bb9b7219486f": {
+      "name": "Nick Carey",
+      "firm": "gibsondunn.com",
+      "bio": "https://www.gibsondunn.com/lawyer/carey-nick/",
+      "title": "Associate Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Antitrust & Competition",
+        "Labor & Employment"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "Nick received his Bachelor of Arts in Economics, cum laude , from the College of William and Mary."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "68559a6d712aace7": {
+      "name": "Brian Focarino",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/brian-focarino/in-depth",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Boston"
+      ],
+      "practices": [
+        "Intellectual Property",
+        "Media, Entertainment & Sports"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "William & Mary Law School JD, with honors, 2015"
+        },
+        {
+          "degree": "B.A.",
+          "year": 2011,
+          "evidence": "College of William & Mary BA, Linguistics and Government, with honors, 2011"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "6af8b22eb8419b62": {
+      "name": "Carly Robinson",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/carly-robinson/in-depth",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Reston"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "William & Mary Law School JD, magna cum laude , Order of the Coif, 2019"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "bbfad678eb44ae22": {
+      "name": "Claire Tourkin",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/claire-tourkin/in-depth",
+      "title": "Patent Agent",
+      "seniority": "Support",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 2019,
+          "evidence": "William & Mary BS, Applied Biochemistry, 2019"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "7f0267520ba2099e": {
+      "name": "Cole A. Poppell",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/cole-poppell/in-depth",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Media, Entertainment & Sports"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School JD, cum laude, 2023"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "090ab63e811e84a6": {
+      "name": "Cristina DeBiase",
+      "firm": "cooley.com",
+      "bio": "https://www.cooley.com/people/cristina-debiase/in-depth",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Boston"
+      ],
+      "practices": [
+        "Intellectual Property",
+        "Media, Entertainment & Sports",
+        "Technology Transactions"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "William & Mary Law School JD, cum laude , 2018"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "29f337bb6f7873a3": {
+      "name": "Yuan Max Chu",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/yuan-max-chu/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Energy & Natural Resources"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2022,
+          "evidence": "William & Mary Law School JD magna cum laude, Articles Editor, William & Mary Law Review 2022"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ebf374e5df34773a": {
+      "name": "Tom S. Chen",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/tom-s-chen/",
+      "title": "Discovery Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "William & Mary Law School JD 2021"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "137fbb7bd0edac34": {
+      "name": "M. Ann Neil Cosby",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/m-ann-neil-cosby/",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Energy & Natural Resources",
+        "Environmental & Land Use",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School JD"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b7742b2d3c048ad0": {
+      "name": "Travis C. Gunn",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/g/travis-c-gunn/",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Products Liability & Mass Torts"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "William & Mary Law School JD summa cum laude, Order of the Coif 2013"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "280cfaef360f7642": {
+      "name": "Charles J. Dickenson",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/d/charles-j-dickenson/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Energy & Natural Resources"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School JD 2017"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "bf7696bb0f1b5eea": {
+      "name": "Benjamin S. Candland",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/benjamin-s-candland/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Private Client & Trusts",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2004,
+          "evidence": "William & Mary Law School JD 2004"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e211f669591c0df7": {
+      "name": "Richard J. Cromwell",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/richard-j-cromwell/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Norfolk"
+      ],
+      "practices": [
+        "Construction",
+        "Energy & Natural Resources",
+        "Privacy & Cybersecurity",
+        "Products Liability & Mass Torts",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1985,
+          "evidence": "The College of William & Mary BA 1985"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a9174ab24e81ede7": {
+      "name": "Amanda L. DeFord",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/d/amanda-l-deford/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2007,
+          "evidence": "The College of William & Mary BA History magna cum laude 2007"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "92b4ade32b3ffe19": {
+      "name": "Michael S. Dingman",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/d/michael-s-dingman/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Construction",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1986,
+          "evidence": "The College of William & Mary BA 1986"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "1b402d223895240f": {
+      "name": "V. Kathleen Dougherty",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/d/v-kathleen-dougherty/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Norfolk"
+      ],
+      "practices": [
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": null,
+          "evidence": "The College of William & Mary BS magna cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "1d18edce113e1fb0": {
+      "name": "Claire M. Gardner",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/g/claire-m-gardner/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2022,
+          "evidence": "William & Mary Law School JD Editor-in-Chief, William & Mary Environmental Law and Policy Review 2022"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "7dde3c4d5e1eebe2": {
+      "name": "Bryan A. Fratkin",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/f/bryan-a-fratkin/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1995,
+          "evidence": "William & Mary Law School JD 1995"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "2ce27a59bbba8d0a": {
+      "name": "Joy C. Fuhr",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/f/joy-c-fuhr/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Products Liability & Mass Torts"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School JD Order of the Coif"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "4d150feab4325f66": {
+      "name": "Andrew A. Chan",
+      "firm": "mcguirewoods",
+      "bio": "https://www.mcguirewoods.com/people/c/andrew-a-chan/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [
+        "Investment Funds & Asset Management",
+        "Mergers & Acquisitions",
+        "Private Equity"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2012,
+          "evidence": "William & Mary Law School JD Member, William & Mary Law Review 2012"
+        },
+        {
+          "degree": "B.B.A.",
+          "year": 2009,
+          "evidence": "The College of William & Mary BBA Finance magna cum laude 2009"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "27c51ea0597d7bb0": {
+      "name": "Nicholas M. DePalma",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/d/nicholas-m-depalma",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Commercial Litigation",
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2006,
+          "evidence": "J.D. William & Mary School of Law 2006"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "c30252129f18eac9": {
+      "name": "Berit G. Fitzsimmons",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/f/berit-g-fitzsimmons",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2010,
+          "evidence": "B.A. Government and Economics The College of William & Mary 2010"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "8bcb746628119e4b": {
+      "name": "Matthew Field",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/f/matthew-field",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Privacy & Cybersecurity",
+        "Project Finance & Infrastructure"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1999,
+          "evidence": "B.A. magna cum laude College of William & Mary 1999"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ed31b264742fbe23": {
+      "name": "Max Fabricant",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/f/max-fabricant",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "J.D. William & Mary School of Law 2020"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "44ae19c09cb431f2": {
+      "name": "Sarah E. Fisher",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/f/sarah-e-fisher",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "J.D. summa cum laude William & Mary School of Law 2023"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ac4acfc7123ad031": {
+      "name": "Thomas J. Galvin",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/g/thomas-j-galvin",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Baltimore"
+      ],
+      "practices": [
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "J.D. magna cum laude William & Mary School of Law 2023"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "7db6f1e539911af9": {
+      "name": "Edmund J. Haughey",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/h/edmund-j-haughey",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1998,
+          "evidence": "J.D. William & Mary School of Law 1998"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "47d0a509b4bbdb27": {
+      "name": "John M. Harras",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/h/john-m-harras",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York"
+      ],
+      "practices": [
+        "Employee Benefits & Executive Compensation"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2010,
+          "evidence": "B.A. cum laude College of William & Mary 2010"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "385bcc714b2e915f": {
+      "name": "Kelly E. Handzo",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/h/kelly-e-handzo",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Baltimore"
+      ],
+      "practices": [
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "J.D. William & Mary School of Law 2016"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "cef14867d6de5cae": {
+      "name": "Robin Heimann",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/h/robin-heimann",
+      "title": "Staff Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1989,
+          "evidence": "J.D. William & Mary School of Law 1989"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "d0ef0ca3f6d02475": {
+      "name": "Todd J. Horn",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/h/todd-j-horn",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Baltimore",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Healthcare & Life Sciences",
+        "Labor & Employment",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1987,
+          "evidence": "J.D. William & Mary Marshall-Wythe School of Law 1987"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0cb4fe638a20289a": {
+      "name": "Nathaniel N. Kresh",
+      "firm": "venable.com",
+      "bio": "https://www.venable.com/professionals/k/nathaniel-n-kresh",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Tysons"
+      ],
+      "practices": [
+        "Commercial Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2014,
+          "evidence": "B.B.A. Marketing The College of William & Mary 2014"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "8a1ae3d6370dc2fa": {
+      "name": "Alicia Raines Barrs",
+      "firm": "btlaw.com",
+      "bio": "https://btlaw.com/en/people/alicia-barrs",
+      "title": "[{\"name\":\"Partner\"}]",
+      "seniority": "Partner",
+      "offices": [
+        "Dallas",
+        "Indianapolis",
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "The College of William & Mary, Marshall-Wythe School of Law, J.D., member of the Journal of Women and the Law, on the executive boards of the William & Mary National Trial Team"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "f0b9a5ad835026c3": {
+      "name": "Andrew Almand",
+      "firm": "btlaw.com",
+      "bio": "https://btlaw.com/en/people/andrew-almand",
+      "title": "[{\"name\":\"Partner\"}]",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2011,
+          "evidence": "William & Mary Law School, J.D., 2011"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "794d13e473deefc2": {
+      "name": "Janet Sadler McCrae",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/janet-mccrae",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Capital Markets & Securities",
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2007,
+          "evidence": "JD, William & Mary Law School, Notes Editor, Environmental Law & Policy Review , 2007"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "20c7ee7821a58d3b": {
+      "name": "James A. Kennedy, II",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/james-kennedy",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2007,
+          "evidence": "BBA, The College of William & Mary, 2007"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0b6d452888a4470a": {
+      "name": "Heather Archer Eastep",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/heather-eastep",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Tysons",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Mergers & Acquisitions"
+      ],
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 1996,
+          "evidence": "BS, The College of William & Mary, 1996"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "97d12e5306c168ad": {
+      "name": "Jeffrey L. Harvey",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/jeffrey-harvey",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Intellectual Property",
+        "Mergers & Acquisitions",
+        "Technology Transactions"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1995,
+          "evidence": "BA, Government, The College of William & Mary, 1995"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "89e6b6e0f3e357da": {
+      "name": "Johanna Orleski",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/johanna-orleski",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Construction",
+        "Healthcare & Life Sciences",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2011,
+          "evidence": "JD, William & Mary Law School, Order of the Coif, William & Mary Law Review , 2011"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "d5f2805203c3e75f": {
+      "name": "Jessica N. Vara",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/jessica-vara",
+      "title": "Senior Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Tysons",
+        "Washington, DC"
+      ],
+      "practices": [
+        "Environmental & Land Use",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "JD, William & Mary Law School, William & Mary Journal of Women and the Law , 2015"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b804d54718ca733e": {
+      "name": "Elizabeth A. Breen",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/elizabeth-breen",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Healthcare & Life Sciences"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2000,
+          "evidence": "JD, William & Mary Law School, Articles Editor, William & Mary Law Review , 2000"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e215b36971cb8d92": {
+      "name": "Jason W. Harbour",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/jason-harbour",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Bankruptcy & Restructuring",
+        "Commercial Litigation",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2001,
+          "evidence": "JD, William & Mary Law School, Order of the Coif, 2001"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e74c14186e9f2a87": {
+      "name": "Clay Bennett",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/clay-bennett",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Real Estate",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "JD, William & Mary Law School, cum laude, William & Mary Law Review , 2017"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "235d6655fe95e300": {
+      "name": "Holly A. Brady",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/holly-brady",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Technology Transactions"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2009,
+          "evidence": "JD, William & Mary Law School, Order of the Coif, 2009"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "bf39469e5d8f9d06": {
+      "name": "Eileen Henderson",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/eileen-henderson",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Boston"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences",
+        "Labor & Employment"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "BA, The College of William & Mary, 2013"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "8c63966822432776": {
+      "name": "Elizabeth Rafferty",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/elizabeth-rafferty",
+      "title": "Director of Government Affairs",
+      "seniority": "Support",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Government Relations & Public Policy"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2002,
+          "evidence": "BA, Psychology, The College of William & Mary, 2002"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a7b2c34d0ba070e4": {
+      "name": "Elizabeth K. Brightwell",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/elizabeth-brightwell",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Mergers & Acquisitions",
+        "Securities Litigation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "JD, William & Mary Law School, summa cum laude, Order of the Coif, Managing Editor, William & Mary Law Review , 2020"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "665871781cd4e27d": {
+      "name": "Jane G. Legris",
+      "firm": "hunton",
+      "bio": "https://www.hunton.com/people/jane-legris",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Products Liability & Mass Torts"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2021,
+          "evidence": "BA, William & Mary, 2021"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "5a0817a551cbef10": {
+      "name": "Sarah M. Hall",
+      "firm": "ebglaw.com",
+      "bio": "https://www.ebglaw.com/people/sarah-m-hall",
+      "title": "Member of the Firm",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Healthcare & Life Sciences",
+        "Securities Litigation",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1997,
+          "evidence": "College of William and Mary (B.A., 1997)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "597d921379e53d61": {
+      "name": "William Walters",
+      "firm": "ebglaw.com",
+      "bio": "https://www.ebglaw.com/people/william-will-walters",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "The College of William and Mary (B.A., cum laude , 2013)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "aa8a92ce889023cb": {
+      "name": "Justus W. Young",
+      "firm": "phelps.com",
+      "bio": "https://www.phelps.com/professionals/justus-young.html",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Southlake"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2022,
+          "evidence": "William & Mary Law School, J.D., 2022"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "afb722cb1ca45ae8": {
+      "name": "Megan L. Brown",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-MeganBrown",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Financial Regulation & Enforcement",
+        "International Trade & Sanctions"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "A.B., cum laude , College of William & Mary"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "cbac344e331ea76d": {
+      "name": "Gabby Vance",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-Gabby-Vance",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Insurance",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e69c47d86389806c": {
+      "name": "Scott Nuzum",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-ScottNuzum",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., The College of William and Mary"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "dfe26f151247713d": {
+      "name": "Sophia Brodnax",
+      "firm": "wiley.law",
+      "bio": "https://www.wiley.law/people-SophiaBrodnax",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Insurance"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., College of William & Mary"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "e4d2e03ccd0e3e74": {
+      "name": "Sara E. Southward",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/sara-e-southward",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "College of William & Mary School of Law (J.D.), 2023"
+        },
+        {
+          "degree": "M.S.",
+          "year": 2018,
+          "evidence": "College of William & Mary (M.S.), 2018"
+        },
+        {
+          "degree": "B.S.",
+          "year": 2017,
+          "evidence": "College of William & Mary (B.S.), 2017 cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "597d3993fb71f4cd": {
+      "name": "Xiang \"Cathy\" Zhang",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/xiang-cathy-zhang",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Project Finance & Infrastructure",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary (J.D.) cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "274165a4f021fa7d": {
+      "name": "Philip J. Delano, CPA",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/philip-j-delano",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Employee Benefits & Executive Compensation"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.)"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William & Mary (B.A.) magna cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b8ac161a5599cf22": {
+      "name": "Nathan A. Kottkamp",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/nathan-kottkamp",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences",
+        "Privacy & Cybersecurity"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1996,
+          "evidence": "College of William & Mary (A.B.), 1996 With high honors"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "0d7c6fc2839ab6f3": {
+      "name": "Thomas R. Frantz",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/thomas-r-frantz",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Government Relations & Public Policy",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Real Estate",
+        "Tax",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "LL.M.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (LLM)"
+        },
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.)"
+        },
+        {
+          "degree": "B.B.A.",
+          "year": null,
+          "evidence": "College of William & Mary (B.B.A.)"
+        },
+        {
+          "degree": "Master’s",
+          "year": null,
+          "evidence": "Tom graduated from the College of William & Mary with an accounting degree in 1970 and from the Marshall-Wythe School of Law in 1973. He obtained his license as a Certified Public Accountant in 1973 and received his Masters in law and taxation from William & Mary in 1981. He is a former Captain in the U.S. Army."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "21a22fd1e23678a9": {
+      "name": "Samuel M. Kroll",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/samuel-m-kroll",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Healthcare & Life Sciences",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1985,
+          "evidence": "College of William & Mary School of Law (J.D.), 1985"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "2347c7bc0e1b44b2": {
+      "name": "R. Joseph Noble",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/r-joseph-noble",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Energy & Natural Resources",
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.) William & Mary Bill of Rights Journal – Editor Benjamin Rush Health Scholar Award"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ae895715f914ef90": {
+      "name": "Scott H. Richter",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/scott-h-richter",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Banking & Finance",
+        "Corporate & Governance",
+        "Financial Regulation & Enforcement",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1986,
+          "evidence": "College of William & Mary (B.B.A.), 1986"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "Scott earned his Juris Doctor degree from the University of Wisconsin, and a B.B.A. degree in management from the College of William & Mary."
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "bc09c2742915725a": {
+      "name": "Ryan C. Kenrick",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/ryan-c-kenrick",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "c3677ec0a256efe6": {
+      "name": "Samuel Y. Lee",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/samuel-y-lee",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "College of William & Mary School of Law (J.D.), 2018"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "ff75b4fb462fc80b": {
+      "name": "Tyler S. Johnson",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/tyler-s-johnson",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Mergers & Acquisitions",
+        "Private Equity",
+        "Venture Capital & Emerging Companies"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William & Mary (B.A.)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "05d2f28566922931": {
+      "name": "Matthew B. Kirsner",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/matthew-b-kirsner",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Commercial Litigation",
+        "Products Liability & Mass Torts",
+        "Real Estate",
+        "White Collar & Investigations"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1992,
+          "evidence": "College of William & Mary (B.A.), 1992"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "dd4d547d9c7b1c4b": {
+      "name": "Michael K. Wilgus",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/michael-k-wilgus",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2015,
+          "evidence": "College of William & Mary (B.A.), 2015"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "b42b74bd25f14232": {
+      "name": "Preston W. Ball",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/preston-w-ball",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "College of William & Mary School of Law (J.D.), 2023"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a0bc3ceba3f89d1d": {
+      "name": "Shianne R. Watson",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/shianne-r-watson",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Energy & Natural Resources"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "College of William & Mary School of Law (J.D.)"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William & Mary (B.A.)"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "a39c84e8fc17a9c2": {
+      "name": "Stephanie A. Hoke",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/stephanie-hoke",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Virginia Beach"
+      ],
+      "practices": [
+        "Corporate & Governance"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2026,
+          "evidence": "College of William & Mary School of Law (J.D.), 2026 magna cum laude"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "5b96f30d19d6fdf4": {
+      "name": "Virginia Elam",
+      "firm": "williamsmullen.com",
+      "bio": "https://www.williamsmullen.com/people/virginia-elam",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [
+        "Real Estate"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2020,
+          "evidence": "College of William & Mary (B.A.), 2020"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    },
+    "4a95f308042b41ac": {
+      "name": "Adam G. Christian",
+      "firm": "ogletree.com",
+      "bio": "https://ogletree.com/people/adam-g-christian/",
+      "title": "Counsel | St. Thomas",
+      "seniority": "Counsel",
+      "offices": [
+        "St. Thomas"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1990,
+          "evidence": "J.D., College of William and Mary, Marshall-Wythe School of Law, 1990"
+        }
+      ],
+      "verified": "2026-11-29",
+      "added": "2026-11-29",
+      "changed": "2026-11-29"
+    }
+  },
+  "retired": [],
+  "missing": {},
+  "coverage": {
+    "herrick.com": {
+      "coverage": "Partial access",
+      "discovered": 209,
+      "parsed": 7,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "squirepattonboggs.com": {
+      "coverage": "Discovery active",
+      "discovered": 1468,
+      "parsed": 394,
+      "checked": 0,
+      "issues": []
+    },
+    "kirkland": {
+      "coverage": "Discovery active",
+      "discovered": 4251,
+      "parsed": 163,
+      "checked": 0,
+      "issues": []
+    },
+    "hunton": {
+      "coverage": "Discovery active",
+      "discovered": 817,
+      "parsed": 391,
+      "checked": 0,
+      "issues": []
+    },
+    "mcguirewoods": {
+      "coverage": "Discovery active",
+      "discovered": 1099,
+      "parsed": 377,
+      "checked": 0,
+      "issues": []
+    },
+    "latham": {
+      "coverage": "Discovery active",
+      "discovered": 4171,
+      "parsed": 238,
+      "checked": 0,
+      "issues": []
+    },
+    "mwe.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "whitecase.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "sidley.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429",
+        "origin throttled"
+      ]
+    },
+    "dlapiper.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "ropesgray.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "paulweiss.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "stblaw.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "bakermckenzie.com": {
+      "coverage": "Discovery active",
+      "discovered": 3335,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "paulhastings.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "nortonrosefulbright.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "response exceeded size limit"
+      ]
+    },
+    "skadden.com": {
+      "coverage": "Discovery active",
+      "discovered": 2119,
+      "parsed": 162,
+      "checked": 0,
+      "issues": []
+    },
+    "quinnemanuel.com": {
+      "coverage": "Discovery active",
+      "discovered": 50,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "dentons.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "goodwinlaw.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429",
+        "origin throttled"
+      ]
+    },
+    "gtlaw.com": {
+      "coverage": "Partial access",
+      "discovered": 3194,
+      "parsed": 364,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 500"
+      ]
+    },
+    "sullcrom.com": {
+      "coverage": "Partial access",
+      "discovered": 1056,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 500",
+        "off-site redirect"
+      ]
+    },
+    "jonesday.com": {
+      "coverage": "Discovery active",
+      "discovered": 2511,
+      "parsed": 37,
+      "checked": 0,
+      "issues": []
+    },
+    "debevoise.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "cov.com": {
+      "coverage": "Discovery active",
+      "discovered": 1571,
+      "parsed": 162,
+      "checked": 0,
+      "issues": []
+    },
+    "willkie.com": {
+      "coverage": "Discovery active",
+      "discovered": 1589,
+      "parsed": 164,
+      "checked": 0,
+      "issues": []
+    },
+    "orrick.com": {
+      "coverage": "Partial access",
+      "discovered": 2,
+      "parsed": 2,
+      "checked": 0,
+      "issues": [
+        "disallowed by robots.txt"
+      ]
+    },
+    "mayerbrown.com": {
+      "coverage": "Discovery active",
+      "discovered": 1983,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "weil.com": {
+      "coverage": "Discovery active",
+      "discovered": 1272,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "akingump.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "hklaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 2269,
+      "parsed": 395,
+      "checked": 0,
+      "issues": []
+    },
+    "wilmerhale.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "clearygottlieb.com": {
+      "coverage": "Discovery active",
+      "discovered": 1109,
+      "parsed": 40,
+      "checked": 0,
+      "issues": []
+    },
+    "milbank.com": {
+      "coverage": "Partial access",
+      "discovered": 1012,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "wsgr.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "dechert.com": {
+      "coverage": "Discovery active",
+      "discovered": 975,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "sheppard.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "mofo.com": {
+      "coverage": "Discovery active",
+      "discovered": 1076,
+      "parsed": 165,
+      "checked": 0,
+      "issues": []
+    },
+    "proskauer.com": {
+      "coverage": "Discovery active",
+      "discovered": 2443,
+      "parsed": 19,
+      "checked": 0,
+      "issues": []
+    },
+    "foley.com": {
+      "coverage": "Discovery active",
+      "discovered": 1488,
+      "parsed": 37,
+      "checked": 0,
+      "issues": []
+    },
+    "wlrk.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "alston.com": {
+      "coverage": "Discovery active",
+      "discovered": 1172,
+      "parsed": 377,
+      "checked": 0,
+      "issues": []
+    },
+    "friedfrank.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "perkinscoie.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "winston.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "polsinelli.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "klgates.com": {
+      "coverage": "Discovery active",
+      "discovered": 1610,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "omm.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "faegredrinker.com": {
+      "coverage": "Discovery active",
+      "discovered": 1274,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "velaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 711,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "cravath.com": {
+      "coverage": "Partial access",
+      "discovered": 226,
+      "parsed": 35,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "arnoldporter.com": {
+      "coverage": "Discovery active",
+      "discovered": 1070,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "bakerlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 1107,
+      "parsed": 4,
+      "checked": 0,
+      "issues": []
+    },
+    "taftlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 1589,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "littler.com": {
+      "coverage": "Discovery active",
+      "discovered": 1921,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "bclplaw.com": {
+      "coverage": "Partial access",
+      "discovered": 1116,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "seyfarth.com": {
+      "coverage": "Discovery active",
+      "discovered": 1088,
+      "parsed": 8,
+      "checked": 0,
+      "issues": []
+    },
+    "fenwick.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "katten.com": {
+      "coverage": "Discovery active",
+      "discovered": 639,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "lewisbrisbois.com": {
+      "coverage": "Discovery active",
+      "discovered": 1567,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "pillsburylaw.com": {
+      "coverage": "Partial access",
+      "discovered": 874,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "off-site redirect"
+      ]
+    },
+    "foxrothschild.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "blankrome.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429"
+      ]
+    },
+    "grsm.com": {
+      "coverage": "Discovery active",
+      "discovered": 216,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "btlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 1271,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "jacksonlewis.com": {
+      "coverage": "Discovery active",
+      "discovered": 1428,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "cozen.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "ReadTimeout"
+      ]
+    },
+    "jenner.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "huschblackwell.com": {
+      "coverage": "Discovery active",
+      "discovered": 1397,
+      "parsed": 40,
+      "checked": 0,
+      "issues": []
+    },
+    "ogletree.com": {
+      "coverage": "Partial access",
+      "discovered": 1242,
+      "parsed": 52,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403",
+        "origin throttled"
+      ]
+    },
+    "duanemorris.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "off-site redirect"
+      ]
+    },
+    "haynesboone.com": {
+      "coverage": "Discovery active",
+      "discovered": 813,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "womblebonddickinson.com": {
+      "coverage": "Discovery active",
+      "discovered": 771,
+      "parsed": 38,
+      "checked": 0,
+      "issues": []
+    },
+    "bakerbotts.com": {
+      "coverage": "Discovery active",
+      "discovered": 677,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "fragomen.com": {
+      "coverage": "Partial access",
+      "discovered": 950,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "ballardspahr.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429",
+        "origin throttled"
+      ]
+    },
+    "crowell.com": {
+      "coverage": "Discovery active",
+      "discovered": 774,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "mintz.com": {
+      "coverage": "Discovery active",
+      "discovered": 677,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "afslaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 679,
+      "parsed": 39,
+      "checked": 0,
+      "issues": []
+    },
+    "nixonpeabody.com": {
+      "coverage": "Discovery active",
+      "discovered": 831,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "susmangodfrey.com": {
+      "coverage": "Discovery active",
+      "discovered": 244,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "wilsonelser.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "shb.com": {
+      "coverage": "Discovery active",
+      "discovered": 594,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "cadwalader.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "steptoe.com": {
+      "coverage": "Partial access",
+      "discovered": 520,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "ktslaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 795,
+      "parsed": 47,
+      "checked": 0,
+      "issues": []
+    },
+    "bradley.com": {
+      "coverage": "Partial access",
+      "discovered": 866,
+      "parsed": 51,
+      "checked": 0,
+      "issues": [
+        "HTTP 429"
+      ]
+    },
+    "dorsey.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "bakerdonelson.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "fr.com": {
+      "coverage": "Discovery active",
+      "discovered": 495,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "akerman.com": {
+      "coverage": "Partial access",
+      "discovered": 677,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "gunder.com": {
+      "coverage": "Discovery active",
+      "discovered": 391,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "hoganlovells.com": {
+      "coverage": "Source needs review",
+      "discovered": 4,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "lowenstein.com": {
+      "coverage": "Partial access",
+      "discovered": 4,
+      "parsed": 1,
+      "checked": 0,
+      "issues": [
+        "disallowed by robots.txt"
+      ]
+    },
+    "manatt.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "loeb.com": {
+      "coverage": "Discovery active",
+      "discovered": 536,
+      "parsed": 40,
+      "checked": 0,
+      "issues": []
+    },
+    "jw.com": {
+      "coverage": "Partial access",
+      "discovered": 393,
+      "parsed": 1,
+      "checked": 0,
+      "issues": [
+        "off-site redirect"
+      ]
+    },
+    "cahill.com": {
+      "coverage": "Discovery active",
+      "discovered": 346,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "fisherphillips.com": {
+      "coverage": "Discovery active",
+      "discovered": 961,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "dinsmore.com": {
+      "coverage": "Discovery active",
+      "discovered": 855,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "honigman.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "clarkhill.com": {
+      "coverage": "Discovery active",
+      "discovered": 1018,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "hollandhart.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "beneschlaw.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "spencerfane.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "frostbrowntodd.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "quarles.com": {
+      "coverage": "Discovery active",
+      "discovered": 659,
+      "parsed": 39,
+      "checked": 0,
+      "issues": []
+    },
+    "buchalter.com": {
+      "coverage": "Discovery active",
+      "discovered": 644,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "maynardnexsen.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "dickinson-wright.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "choate.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "vedder.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429"
+      ]
+    },
+    "vorys.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "finnegan.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "response exceeded size limit",
+        "HTTP 404"
+      ]
+    },
+    "chapman.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "mto.com": {
+      "coverage": "Discovery active",
+      "discovered": 206,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "stinson.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "kutakrock.com": {
+      "coverage": "Discovery active",
+      "discovered": 627,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "bipc.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403",
+        "origin throttled"
+      ]
+    },
+    "bracewell.com": {
+      "coverage": "Discovery active",
+      "discovered": 383,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "winstead.com": {
+      "coverage": "Discovery active",
+      "discovered": 1,
+      "parsed": 1,
+      "checked": 0,
+      "issues": []
+    },
+    "mvalaw.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "saul.com": {
+      "coverage": "Discovery active",
+      "discovered": 495,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "foleyhoag.com": {
+      "coverage": "Discovery active",
+      "discovered": 354,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "thompsonhine.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429"
+      ]
+    },
+    "csklegal.com": {
+      "coverage": "Discovery active",
+      "discovered": 646,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "stoel.com": {
+      "coverage": "Discovery active",
+      "discovered": 408,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "brownrudnick.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "disallowed by robots.txt"
+      ]
+    },
+    "bhfs.com": {
+      "coverage": "Discovery active",
+      "discovered": 25,
+      "parsed": 25,
+      "checked": 0,
+      "issues": []
+    },
+    "marshalldennehey.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "thompsoncoburn.com": {
+      "coverage": "Discovery active",
+      "discovered": 539,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "fredlaw.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "kelleydrye.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "ReadTimeout"
+      ]
+    },
+    "icemiller.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "burr.com": {
+      "coverage": "Discovery active",
+      "discovered": 438,
+      "parsed": 39,
+      "checked": 0,
+      "issues": []
+    },
+    "allenmatkins.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "hinshawlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 654,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "dykema.com": {
+      "coverage": "Partial access",
+      "discovered": 431,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "morganlewis.com": {
+      "coverage": "Partial access",
+      "discovered": 2081,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 500"
+      ]
+    },
+    "ebglaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 330,
+      "parsed": 325,
+      "checked": 0,
+      "issues": []
+    },
+    "lathropgpm.com": {
+      "coverage": "Partial access",
+      "discovered": 431,
+      "parsed": 39,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "kslaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 1510,
+      "parsed": 38,
+      "checked": 0,
+      "issues": []
+    },
+    "dwt.com": {
+      "coverage": "Discovery active",
+      "discovered": 825,
+      "parsed": 61,
+      "checked": 0,
+      "issues": []
+    },
+    "carltonfields.com": {
+      "coverage": "Discovery active",
+      "discovered": 392,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "butlersnow.com": {
+      "coverage": "Discovery active",
+      "discovered": 430,
+      "parsed": 39,
+      "checked": 0,
+      "issues": []
+    },
+    "pbwt.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "knobbe.com": {
+      "coverage": "Discovery active",
+      "discovered": 223,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "gibsondunn.com": {
+      "coverage": "Discovery active",
+      "discovered": 2321,
+      "parsed": 395,
+      "checked": 0,
+      "issues": []
+    },
+    "daypitney.com": {
+      "coverage": "Discovery active",
+      "discovered": 265,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "michaelbest.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 429"
+      ]
+    },
+    "goulstonstorrs.com": {
+      "coverage": "Discovery active",
+      "discovered": 287,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "sgrlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 379,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "kobrekim.com": {
+      "coverage": "Discovery active",
+      "discovered": 211,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "coleschotz.com": {
+      "coverage": "Discovery active",
+      "discovered": 397,
+      "parsed": 28,
+      "checked": 0,
+      "issues": []
+    },
+    "goldbergsegalla.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "kasowitz.com": {
+      "coverage": "Profile parsing needs review",
+      "discovered": 1,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "shutts.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "pryorcashman.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "fennemorelaw.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "stradley.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "fmglaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 638,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "rc.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "shumaker.com": {
+      "coverage": "Profiles queued",
+      "discovered": 424,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "firm time budget reached"
+      ]
+    },
+    "adamsandreese.com": {
+      "coverage": "Discovery active",
+      "discovered": 383,
+      "parsed": 40,
+      "checked": 0,
+      "issues": []
+    },
+    "sewkis.com": {
+      "coverage": "Discovery active",
+      "discovered": 188,
+      "parsed": 52,
+      "checked": 0,
+      "issues": []
+    },
+    "gmlaw.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "offitkurman.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "armstrongteasdale.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "aalrr.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "gray-robinson.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "agg.com": {
+      "coverage": "Discovery active",
+      "discovered": 240,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "hodgsonruss.com": {
+      "coverage": "Discovery active",
+      "discovered": 286,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "milesstockbridge.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "stevenslee.com": {
+      "coverage": "Discovery active",
+      "discovered": 258,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "bsk.com": {
+      "coverage": "Discovery active",
+      "discovered": 383,
+      "parsed": 164,
+      "checked": 0,
+      "issues": []
+    },
+    "hansonbridgett.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "coxcastle.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "robinskaplan.com": {
+      "coverage": "Discovery active",
+      "discovered": 213,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "porterwright.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "eckertseamans.com": {
+      "coverage": "Discovery active",
+      "discovered": 311,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "tuckerellis.com": {
+      "coverage": "Discovery active",
+      "discovered": 248,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "sullivanlaw.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "mccarter.com": {
+      "coverage": "Discovery active",
+      "discovered": 461,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "ubglaw.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "rutan.com": {
+      "coverage": "Discovery active",
+      "discovered": 170,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "procopio.com": {
+      "coverage": "Discovery active",
+      "discovered": 171,
+      "parsed": 37,
+      "checked": 0,
+      "issues": []
+    },
+    "hinckleyallen.com": {
+      "coverage": "Partial access",
+      "discovered": 226,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "reedsmith.com": {
+      "coverage": "Discovery active",
+      "discovered": 1552,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "bartlit-beck.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "birdmarella.com": {
+      "coverage": "Discovery active",
+      "discovered": 61,
+      "parsed": 40,
+      "checked": 0,
+      "issues": []
+    },
+    "bomcip.com": {
+      "coverage": "Partial access",
+      "discovered": 44,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "caplindrysdale.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "groom.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "desmaraisllp.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "dovel.com": {
+      "coverage": "Partial access",
+      "discovered": 34,
+      "parsed": 34,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "ebmlaw.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "gibbsbruns.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "hueston.com": {
+      "coverage": "Discovery active",
+      "discovered": 102,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "irell.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "kellogghansen.com": {
+      "coverage": "Partial access",
+      "discovered": 151,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "keker.com": {
+      "coverage": "Discovery active",
+      "discovered": 133,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "heckerfink.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "lewisandllewellyn.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "robots.txt unavailable"
+      ]
+    },
+    "mckoolsmith.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "mololamken.com": {
+      "coverage": "Discovery needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": []
+    },
+    "reidcollins.com": {
+      "coverage": "Partial access",
+      "discovered": 41,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "selendy.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "sternekessler.com": {
+      "coverage": "Source needs review",
+      "discovered": 0,
+      "parsed": 0,
+      "checked": 0,
+      "issues": [
+        "sitemap HTTP 403"
+      ]
+    },
+    "bsfllp.com": {
+      "coverage": "Partial access",
+      "discovered": 280,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "wilkinsonstekloff.com": {
+      "coverage": "Partial access",
+      "discovered": 49,
+      "parsed": 42,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "wtotrial.com": {
+      "coverage": "Discovery active",
+      "discovered": 139,
+      "parsed": 19,
+      "checked": 0,
+      "issues": []
+    },
+    "zuckerman.com": {
+      "coverage": "Discovery active",
+      "discovered": 95,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "wc.com": {
+      "coverage": "Partial access",
+      "discovered": 463,
+      "parsed": 41,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "swlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 591,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "hugheshubbard.com": {
+      "coverage": "Discovery active",
+      "discovered": 167,
+      "parsed": 42,
+      "checked": 0,
+      "issues": []
+    },
+    "nelsonmullins.com": {
+      "coverage": "Discovery active",
+      "discovered": 1116,
+      "parsed": 30,
+      "checked": 0,
+      "issues": []
+    },
+    "rjo.com": {
+      "coverage": "Discovery active",
+      "discovered": 38,
+      "parsed": 37,
+      "checked": 0,
+      "issues": []
+    },
+    "davispolk.com": {
+      "coverage": "Partial access",
+      "discovered": 1338,
+      "parsed": 386,
+      "checked": 0,
+      "issues": [
+        "disallowed by robots.txt"
+      ]
+    },
+    "axinn.com": {
+      "coverage": "Discovery active",
+      "discovered": 112,
+      "parsed": 41,
+      "checked": 0,
+      "issues": []
+    },
+    "venable.com": {
+      "coverage": "Discovery active",
+      "discovered": 849,
+      "parsed": 412,
+      "checked": 0,
+      "issues": []
+    },
+    "wiley.law": {
+      "coverage": "Discovery active",
+      "discovered": 229,
+      "parsed": 229,
+      "checked": 0,
+      "issues": []
+    },
+    "phelps.com": {
+      "coverage": "Partial access",
+      "discovered": 499,
+      "parsed": 387,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    },
+    "cooley.com": {
+      "coverage": "Discovery active",
+      "discovered": 1688,
+      "parsed": 342,
+      "checked": 0,
+      "issues": []
+    },
+    "williamsmullen.com": {
+      "coverage": "Partial access",
+      "discovered": 287,
+      "parsed": 272,
+      "checked": 0,
+      "issues": [
+        "disallowed by robots.txt"
+      ]
+    },
+    "troutman.com": {
+      "coverage": "Partial access",
+      "discovered": 2157,
+      "parsed": 26,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ]
+    }
+  },
+  "applied": [],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "id": "6d0aac57dadccbec",
+      "bio": "https://www.hugheshubbard.com/people/carter-rosekrans",
+      "fields": {
+        "offices": {
+          "before": [
+            "District of Columbia New York",
+            "Washington, DC"
+          ],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e1272cee51351bf0",
+      "bio": "https://www.lw.com/en/people/allison-esquen-roca",
+      "fields": {
+        "listing": {
+          "after": "https://www.lw.com/en/people/allison-esquen-roca"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ab47bb9b7219486f",
+      "bio": "https://www.gibsondunn.com/lawyer/carey-nick/",
+      "fields": {
+        "listing": {
+          "after": "https://www.gibsondunn.com/lawyer/carey-nick/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "68559a6d712aace7",
+      "bio": "https://www.cooley.com/people/brian-focarino/in-depth",
+      "fields": {
+        "listing": {
+          "after": "https://www.cooley.com/people/brian-focarino/in-depth"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "6af8b22eb8419b62",
+      "bio": "https://www.cooley.com/people/carly-robinson/in-depth",
+      "fields": {
+        "listing": {
+          "after": "https://www.cooley.com/people/carly-robinson/in-depth"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "bbfad678eb44ae22",
+      "bio": "https://www.cooley.com/people/claire-tourkin/in-depth",
+      "fields": {
+        "listing": {
+          "after": "https://www.cooley.com/people/claire-tourkin/in-depth"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "7f0267520ba2099e",
+      "bio": "https://www.cooley.com/people/cole-poppell/in-depth",
+      "fields": {
+        "listing": {
+          "after": "https://www.cooley.com/people/cole-poppell/in-depth"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "090ab63e811e84a6",
+      "bio": "https://www.cooley.com/people/cristina-debiase/in-depth",
+      "fields": {
+        "listing": {
+          "after": "https://www.cooley.com/people/cristina-debiase/in-depth"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "29f337bb6f7873a3",
+      "bio": "https://www.mcguirewoods.com/people/c/yuan-max-chu/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/c/yuan-max-chu/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ebf374e5df34773a",
+      "bio": "https://www.mcguirewoods.com/people/c/tom-s-chen/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/c/tom-s-chen/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "137fbb7bd0edac34",
+      "bio": "https://www.mcguirewoods.com/people/c/m-ann-neil-cosby/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/c/m-ann-neil-cosby/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "b7742b2d3c048ad0",
+      "bio": "https://www.mcguirewoods.com/people/g/travis-c-gunn/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/g/travis-c-gunn/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "280cfaef360f7642",
+      "bio": "https://www.mcguirewoods.com/people/d/charles-j-dickenson/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/d/charles-j-dickenson/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "bf7696bb0f1b5eea",
+      "bio": "https://www.mcguirewoods.com/people/c/benjamin-s-candland/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/c/benjamin-s-candland/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e211f669591c0df7",
+      "bio": "https://www.mcguirewoods.com/people/c/richard-j-cromwell/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/c/richard-j-cromwell/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "a9174ab24e81ede7",
+      "bio": "https://www.mcguirewoods.com/people/d/amanda-l-deford/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/d/amanda-l-deford/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "92b4ade32b3ffe19",
+      "bio": "https://www.mcguirewoods.com/people/d/michael-s-dingman/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/d/michael-s-dingman/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "1b402d223895240f",
+      "bio": "https://www.mcguirewoods.com/people/d/v-kathleen-dougherty/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/d/v-kathleen-dougherty/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "1d18edce113e1fb0",
+      "bio": "https://www.mcguirewoods.com/people/g/claire-m-gardner/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/g/claire-m-gardner/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "7dde3c4d5e1eebe2",
+      "bio": "https://www.mcguirewoods.com/people/f/bryan-a-fratkin/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/f/bryan-a-fratkin/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "2ce27a59bbba8d0a",
+      "bio": "https://www.mcguirewoods.com/people/f/joy-c-fuhr/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/f/joy-c-fuhr/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "4d150feab4325f66",
+      "bio": "https://www.mcguirewoods.com/people/c/andrew-a-chan/",
+      "fields": {
+        "listing": {
+          "after": "https://www.mcguirewoods.com/people/c/andrew-a-chan/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "27c51ea0597d7bb0",
+      "bio": "https://www.venable.com/professionals/d/nicholas-m-depalma",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/d/nicholas-m-depalma"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "c30252129f18eac9",
+      "bio": "https://www.venable.com/professionals/f/berit-g-fitzsimmons",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/f/berit-g-fitzsimmons"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "8bcb746628119e4b",
+      "bio": "https://www.venable.com/professionals/f/matthew-field",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/f/matthew-field"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ed31b264742fbe23",
+      "bio": "https://www.venable.com/professionals/f/max-fabricant",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/f/max-fabricant"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "44ae19c09cb431f2",
+      "bio": "https://www.venable.com/professionals/f/sarah-e-fisher",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/f/sarah-e-fisher"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ac4acfc7123ad031",
+      "bio": "https://www.venable.com/professionals/g/thomas-j-galvin",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/g/thomas-j-galvin"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "7db6f1e539911af9",
+      "bio": "https://www.venable.com/professionals/h/edmund-j-haughey",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/h/edmund-j-haughey"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "47d0a509b4bbdb27",
+      "bio": "https://www.venable.com/professionals/h/john-m-harras",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/h/john-m-harras"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "385bcc714b2e915f",
+      "bio": "https://www.venable.com/professionals/h/kelly-e-handzo",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/h/kelly-e-handzo"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "cef14867d6de5cae",
+      "bio": "https://www.venable.com/professionals/h/robin-heimann",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/h/robin-heimann"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "d0ef0ca3f6d02475",
+      "bio": "https://www.venable.com/professionals/h/todd-j-horn",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/h/todd-j-horn"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "0cb4fe638a20289a",
+      "bio": "https://www.venable.com/professionals/k/nathaniel-n-kresh",
+      "fields": {
+        "listing": {
+          "after": "https://www.venable.com/professionals/k/nathaniel-n-kresh"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "8a1ae3d6370dc2fa",
+      "bio": "https://btlaw.com/en/people/alicia-barrs",
+      "fields": {
+        "listing": {
+          "after": "https://btlaw.com/en/people/alicia-barrs"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "f0b9a5ad835026c3",
+      "bio": "https://btlaw.com/en/people/andrew-almand",
+      "fields": {
+        "listing": {
+          "after": "https://btlaw.com/en/people/andrew-almand"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "794d13e473deefc2",
+      "bio": "https://www.hunton.com/people/janet-mccrae",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/janet-mccrae"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "20c7ee7821a58d3b",
+      "bio": "https://www.hunton.com/people/james-kennedy",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/james-kennedy"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "0b6d452888a4470a",
+      "bio": "https://www.hunton.com/people/heather-eastep",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/heather-eastep"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "97d12e5306c168ad",
+      "bio": "https://www.hunton.com/people/jeffrey-harvey",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/jeffrey-harvey"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "89e6b6e0f3e357da",
+      "bio": "https://www.hunton.com/people/johanna-orleski",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/johanna-orleski"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "d5f2805203c3e75f",
+      "bio": "https://www.hunton.com/people/jessica-vara",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/jessica-vara"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "b804d54718ca733e",
+      "bio": "https://www.hunton.com/people/elizabeth-breen",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/elizabeth-breen"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e215b36971cb8d92",
+      "bio": "https://www.hunton.com/people/jason-harbour",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/jason-harbour"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e74c14186e9f2a87",
+      "bio": "https://www.hunton.com/people/clay-bennett",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/clay-bennett"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "235d6655fe95e300",
+      "bio": "https://www.hunton.com/people/holly-brady",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/holly-brady"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "bf39469e5d8f9d06",
+      "bio": "https://www.hunton.com/people/eileen-henderson",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/eileen-henderson"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "8c63966822432776",
+      "bio": "https://www.hunton.com/people/elizabeth-rafferty",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/elizabeth-rafferty"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "a7b2c34d0ba070e4",
+      "bio": "https://www.hunton.com/people/elizabeth-brightwell",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/elizabeth-brightwell"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "665871781cd4e27d",
+      "bio": "https://www.hunton.com/people/jane-legris",
+      "fields": {
+        "listing": {
+          "after": "https://www.hunton.com/people/jane-legris"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "5a0817a551cbef10",
+      "bio": "https://www.ebglaw.com/people/sarah-m-hall",
+      "fields": {
+        "listing": {
+          "after": "https://www.ebglaw.com/people/sarah-m-hall"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "597d921379e53d61",
+      "bio": "https://www.ebglaw.com/people/william-will-walters",
+      "fields": {
+        "listing": {
+          "after": "https://www.ebglaw.com/people/william-will-walters"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "aa8a92ce889023cb",
+      "bio": "https://www.phelps.com/professionals/justus-young.html",
+      "fields": {
+        "listing": {
+          "after": "https://www.phelps.com/professionals/justus-young.html"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "afb722cb1ca45ae8",
+      "bio": "https://www.wiley.law/people-MeganBrown",
+      "fields": {
+        "listing": {
+          "after": "https://www.wiley.law/people-MeganBrown"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "cbac344e331ea76d",
+      "bio": "https://www.wiley.law/people-Gabby-Vance",
+      "fields": {
+        "listing": {
+          "after": "https://www.wiley.law/people-Gabby-Vance"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e69c47d86389806c",
+      "bio": "https://www.wiley.law/people-ScottNuzum",
+      "fields": {
+        "listing": {
+          "after": "https://www.wiley.law/people-ScottNuzum"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "dfe26f151247713d",
+      "bio": "https://www.wiley.law/people-SophiaBrodnax",
+      "fields": {
+        "listing": {
+          "after": "https://www.wiley.law/people-SophiaBrodnax"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e4d2e03ccd0e3e74",
+      "bio": "https://www.williamsmullen.com/people/sara-e-southward",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/sara-e-southward"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "597d3993fb71f4cd",
+      "bio": "https://www.williamsmullen.com/people/xiang-cathy-zhang",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/xiang-cathy-zhang"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "274165a4f021fa7d",
+      "bio": "https://www.williamsmullen.com/people/philip-j-delano",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/philip-j-delano"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "b8ac161a5599cf22",
+      "bio": "https://www.williamsmullen.com/people/nathan-kottkamp",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/nathan-kottkamp"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "0d7c6fc2839ab6f3",
+      "bio": "https://www.williamsmullen.com/people/thomas-r-frantz",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/thomas-r-frantz"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "21a22fd1e23678a9",
+      "bio": "https://www.williamsmullen.com/people/samuel-m-kroll",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/samuel-m-kroll"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "2347c7bc0e1b44b2",
+      "bio": "https://www.williamsmullen.com/people/r-joseph-noble",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/r-joseph-noble"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ae895715f914ef90",
+      "bio": "https://www.williamsmullen.com/people/scott-h-richter",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/scott-h-richter"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "bc09c2742915725a",
+      "bio": "https://www.williamsmullen.com/people/ryan-c-kenrick",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/ryan-c-kenrick"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "c3677ec0a256efe6",
+      "bio": "https://www.williamsmullen.com/people/samuel-y-lee",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/samuel-y-lee"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ff75b4fb462fc80b",
+      "bio": "https://www.williamsmullen.com/people/tyler-s-johnson",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/tyler-s-johnson"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "05d2f28566922931",
+      "bio": "https://www.williamsmullen.com/people/matthew-b-kirsner",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/matthew-b-kirsner"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "dd4d547d9c7b1c4b",
+      "bio": "https://www.williamsmullen.com/people/michael-k-wilgus",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/michael-k-wilgus"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "b42b74bd25f14232",
+      "bio": "https://www.williamsmullen.com/people/preston-w-ball",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/preston-w-ball"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "a0bc3ceba3f89d1d",
+      "bio": "https://www.williamsmullen.com/people/shianne-r-watson",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/shianne-r-watson"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "a39c84e8fc17a9c2",
+      "bio": "https://www.williamsmullen.com/people/stephanie-hoke",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/stephanie-hoke"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "5b96f30d19d6fdf4",
+      "bio": "https://www.williamsmullen.com/people/virginia-elam",
+      "fields": {
+        "listing": {
+          "after": "https://www.williamsmullen.com/people/virginia-elam"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "a6edcb15f8a09b0e",
+      "bio": "https://www.wiley.law/people-BrandiZehr",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "b706521087551a0c",
+      "bio": "https://www.wiley.law/people-PeterRechter",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "0640bc528c619afe",
+      "bio": "https://www.wiley.law/people-SarahSimonetti",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "db8bb04e35cda37f",
+      "bio": "https://www.wiley.law/people-AdrienneKosak",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ed31b264742fbe23",
+      "bio": "https://www.venable.com/professionals/f/max-fabricant",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Los Angeles"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "afb722cb1ca45ae8",
+      "bio": "https://www.wiley.law/people-MeganBrown",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "cbac344e331ea76d",
+      "bio": "https://www.wiley.law/people-Gabby-Vance",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e69c47d86389806c",
+      "bio": "https://www.wiley.law/people-ScottNuzum",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "dfe26f151247713d",
+      "bio": "https://www.wiley.law/people-SophiaBrodnax",
+      "fields": {
+        "offices": {
+          "before": [],
+          "after": [
+            "Washington, DC"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "4a95f308042b41ac",
+      "bio": "https://ogletree.com/people/adam-g-christian/",
+      "fields": {
+        "listing": {
+          "after": "https://ogletree.com/people/adam-g-christian/"
+        }
+      }
+    }
+  ]
+}

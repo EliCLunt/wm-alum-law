@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112b25">
+  <meta name="description" content="Explore William & Mary alumni at Am Law firms and selected boutiques. Search public firm-bio listings by firm, office, practice, and seniority.">
+  <title>William & Mary BigLaw Directory</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="directory.js"></script>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="William & Mary BigLaw Directory home">
+        <span class="brand-mark" aria-hidden="true">W<span>&amp;</span>M</span>
+        <span class="brand-name">William &amp; Mary <b>BigLaw Directory</b></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#directory">Directory</a>
+        <a href="#methodology">Methodology</a>
+        <button class="outline correction" type="button" data-report>Suggest a correction</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> AN INDEPENDENT ALUMNI DIRECTORY</p>
+          <h1 id="hero-title">William &amp; Mary<br><em>in BigLaw</em></h1>
+          <p class="hero-description">Find W&amp;M alumni working at Am Law firms and leading boutiques, from associates and partners to the professionals who support their work.</p>
+          <a class="hero-link" href="#directory">Explore the directory</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/wren.webp" width="1400" height="933" alt="The brick west façade of the Wren Building at William & Mary">
+          <figcaption><span></span> THE WREN BUILDING <i></i> WILLIAMSBURG, VA</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="metrics" aria-label="Directory at a glance">
+      <div class="shell metrics-inner">
+        <div><strong id="stat-people">—</strong><span>Verified alumni</span></div>
+        <div><strong id="stat-firms">—</strong><span>Firms represented</span></div>
+        <div><strong id="stat-offices">—</strong><span>Office markets</span></div>
+        <div class="metric-coverage"><a href="#coverage"><strong id="stat-target">225</strong><span>Firms in scope</span></a></div>
+      </div>
+    </section>
+    <section id="directory" class="shell directory" aria-labelledby="directory-title">
+      <div class="section-head">
+        <div><p class="eyebrow"><span></span> EXPLORE THE NETWORK</p><h2 id="directory-title">Alumni directory</h2></div>
+        <p id="freshness" class="freshness">Loading directory…</p>
+      </div>
+      <form id="filters" class="filters" role="search" aria-label="Filter the directory">
+        <label class="search-label" for="search">Search
+          <span class="search-control">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="m15 15 4.5 4.5"></path></svg>
+            <input id="search" name="q" type="search" placeholder="Name, firm, or keyword" autocomplete="off">
+          </span>
+        </label>
+        <label for="firm">Firm<select id="firm" name="firm"><option value="">All firms</option></select></label>
+        <label for="practice">Practice area<select id="practice" name="practice"><option value="">All practices</option></select></label>
+        <label for="office">Office<select id="office" name="office"><option value="">All offices</option></select></label>
+        <label for="seniority">Seniority<select id="seniority" name="seniority"><option value="">All seniority levels</option></select></label>
+      </form>
+      <div class="results-toolbar">
+        <div><p id="result-count" role="status">Loading profiles…</p><button class="link-button" id="reset" type="button" hidden>Clear filters</button></div>
+        <label for="sort">Sort by <select id="sort"><option value="name">Name A–Z</option><option value="firm">Firm A–Z</option><option value="changed">Recently changed</option><option value="updated">Recently verified</option></select></label>
+      </div>
+      <div class="table-frame">
+        <table id="profiles" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Name &amp; degree</th><th scope="col" role="columnheader">Firm &amp; role</th><th scope="col" role="columnheader">Office</th><th scope="col" role="columnheader">Practice areas</th><th scope="col" role="columnheader"><span class="sr-only">Source</span></th></tr></thead>
+          <tbody id="profile-rows" role="rowgroup"></tbody>
+        </table>
+        <p id="directory-message" class="directory-message" hidden></p>
+      </div>
+      <nav id="pagination" class="pagination" aria-label="Directory pages" hidden>
+        <button id="previous" type="button">Previous</button>
+        <span id="page-count" aria-live="polite"></span>
+        <button id="next" type="button">Next</button>
+      </nav>
+      <noscript><p>Enable JavaScript to search the directory, or <a href="data/directory.json">view directory data</a>.</p></noscript>
+    </section>
+    <section id="methodology" class="methodology">
+      <div class="shell methodology-inner">
+        <div><p class="eyebrow"><span></span> ABOUT THE DATA</p><h2>How the directory works</h2></div>
+        <div class="methodology-copy">
+          <p>Listings require a conferred William &amp; Mary degree and a public bio at a firm in scope. The directory includes all degree types and publicly listed firm professionals.</p>
+          <p>Scheduled checks look for new profiles and changes to the source bios. Clear matches can publish automatically. Uncertain degrees, possible duplicate people, and unexplained missing bios go to review.</p>
+          <p>Practice areas and office names use a shared taxonomy. Seniority follows the firm’s published title and is grouped into Partner, Counsel, Associate, and Support.</p>
+          <button class="link-button" type="button" data-report>Suggest a correction or addition</button>
+        </div>
+      </div>
+      <div class="shell coverage" id="coverage">
+        <details>
+          <summary>Firm coverage <span id="coverage-summary"></span></summary>
+          <p>The target is the Am Law 200 and 25 selected boutiques. A firm with no published matches may have profiles still being checked or a source that needs review.</p>
+          <label for="coverage-search">Find a firm <input id="coverage-search" type="search" placeholder="Search the firm roster"></label>
+          <div id="coverage-list" aria-live="polite"></div>
+          <button class="link-button" id="coverage-more" type="button" hidden>Show more firms</button>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <span>William &amp; Mary BigLaw Directory <small>Independent alumni project</small></span>
+      <span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Wren_Building_West_Exposure.jpg" target="_blank" rel="noopener">Wren Building photo</a> by Smash the Iron Cage · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
+    </div>
+  </footer>
+  <dialog id="report-dialog" aria-labelledby="dialog-title">
+    <form class="dialog-inner" method="dialog">
+      <button class="close" aria-label="Close" value="cancel">×</button>
+      <h2 id="dialog-title">Suggest a correction</h2>
+      <p>Share the name, the update, and a link to a public firm bio. Submissions go to the project’s public GitHub issue tracker.</p>
+      <a class="primary" id="report-link" href="#" hidden>Open correction form</a>
+      <p id="report-status" hidden>The public correction form will be available when the GitHub repository is connected.</p>
+    </form>
+  </dialog>
+</body>
+</html>

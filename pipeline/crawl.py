@@ -1,0 +1,157 @@
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .common import CACHE, read_json, write_json
+from .discover import FirmClient, discover, profile_key, unique_profiles
+from .extract import extract, is_profile
+
+DAY = 86_400
+CACHE_VERSION = 2
+
+
+def crawl_firm(firm, existing, seed_urls, options, model, search_key):
+    now = int(time.time())
+    day = datetime.now(timezone.utc).date().isoformat()
+    path = Path(options.cache) / (firm["id"] + ".json")
+    state = read_json(path, {})
+    if state.get("version") != CACHE_VERSION:
+        state = {"version": CACHE_VERSION, "pages": {}}
+    pages = state["pages"]
+    client = FirmClient(firm)
+    originals = unique_profiles((record["bio"] for record in existing), firm)
+    seeds = unique_profiles(seed_urls, firm)
+    tracked = set(originals)
+    for key, url in {**seeds, **originals}.items():
+        pages.setdefault(key, {"url": url, "seen": now})
+    if not options.known_only and (options.discover or now - state.get("indexed_at", 0) >= DAY):
+        run_search = search_key and now - state.get("searched_at", 0) >= 7 * DAY
+        found, prioritized, errors = discover(client, search_key, bool(run_search))
+        for key, url in {**found, **prioritized}.items():
+            page = pages.setdefault(key, {"url": url, "first_seen": now})
+            if state.get("indexed_at") and page.get("first_seen") == now:
+                page["new_since_index"] = now
+            page["seen"] = now
+            if key in prioritized:
+                page["search"] = now
+        state["indexed_at"] = now
+        state["discovery_errors"] = errors
+        state["indexed_profiles"] = len(found)
+        if run_search:
+            state["searched_at"] = now
+
+    for key, page in list(pages.items()):
+        if key not in tracked and key not in seeds and now - page.get("seen", now) > 120 * DAY:
+            del pages[key]
+
+    ready = []
+    for key, page in pages.items():
+        if options.known_only and key not in tracked and key not in seeds and not page.get("candidate"):
+            continue
+        chosen = (
+            key in tracked or key in seeds or page.get("candidate") or page.get("search")
+            or now - page.get("new_since_index", 0) < 7 * DAY
+        )
+        interval = 3 * DAY if chosen else 28 * DAY
+        if page.get("status") in {"error", "gone", "unclear_degree", "unclear_title", "no_profile"}:
+            interval = DAY
+        if options.force or now - page.get("checked", 0) >= interval:
+            priority = 0 if key in tracked else 1 if chosen else 2
+            ready.append((priority, page.get("checked", 0), key))
+    ready.sort()
+
+    observations = {}
+    transient = 0
+    for _, _, key in ready[:options.per_firm]:
+        if client.throttled or time.monotonic() >= client.deadline or transient >= 3:
+            break
+        page = pages[key]
+        if page.get("status") == "verified" and not page.get("candidate"):
+            page.pop("etag", None)
+            page.pop("modified", None)
+        outcome = client.get(page["url"], None if options.force else page)
+        transient = transient + 1 if outcome.status in {0, 500, 502, 503, 504} else 0
+        if outcome.status == 304:
+            page["checked"] = now
+            if page.get("candidate"):
+                page["verified_on"] = day
+                if model.version and page.get("taxonomy_by") != model.version and model.enrich(page["candidate"]):
+                    page["taxonomy_by"] = model.version
+                observations[key] = {"status": "verified", "candidate": page["candidate"], "date": day}
+            continue
+        if outcome.status in {404, 410}:
+            status = "gone"
+        elif outcome.status != 200:
+            status = "error"
+        elif not is_profile(outcome.url, firm):
+            status = "redirected"
+        else:
+            result, status = extract(outcome.body, outcome.url, firm)
+            if result:
+                prior = page.get("candidate") or {}
+                if prior.get("practice_labels") == result["practice_labels"]:
+                    result["practices"] = sorted(set(result["practices"]) | set(prior["practices"]))
+                else:
+                    page.pop("taxonomy_by", None)
+                if model.version and page.get("taxonomy_by") != model.version and model.enrich(result):
+                    page["taxonomy_by"] = model.version
+                result.update({"firm": firm["id"], "bio": outcome.url})
+                page["candidate"] = result
+                page["verified_on"] = day
+        page["checked"] = now
+        page["status"] = status
+        page["checked_on"] = day
+        page["http"] = outcome.status
+        if outcome.status == 200 and status != "redirected":
+            page["etag"], page["modified"] = outcome.etag, outcome.modified
+        else:
+            page.pop("etag", None)
+            page.pop("modified", None)
+        if status not in {"verified", "error"}:
+            page.pop("candidate", None)
+        observations[key] = {"status": status, "date": day, "http": outcome.status,
+                             "redirect": outcome.url if outcome.url != page["url"] else "",
+                             "reason": outcome.issue}
+        if status == "verified":
+            observations[key]["candidate"] = page["candidate"]
+
+    held = []
+    for key, page in pages.items():
+        if page.get("status") == "verified" and key not in observations and page.get("candidate"):
+            observations[key] = {"status": "verified", "candidate": page["candidate"], "date": page["verified_on"]}
+        if key in tracked and key not in observations and page.get("status") in {
+            "gone", "redirected", "inactive_title", "no_profile", "no_school", "other_affiliation",
+            "unclear_degree", "unclear_title",
+        }:
+            observations[key] = {
+                "status": page["status"], "date": page["checked_on"], "http": page.get("http", 0),
+            }
+        if page.get("status") in {"unclear_degree", "unclear_title"}:
+            held.append({"firm": firm["id"], "bio": page["url"], "reason": page["status"]})
+
+    errors = state.get("discovery_errors", [])
+    if transient >= 3:
+        errors = [*errors, "repeated request errors"]
+    if time.monotonic() >= client.deadline:
+        errors = [*errors, "firm time budget reached"]
+    indexed = state.get("indexed_profiles", 0)
+    statuses = [page.get("status") for page in pages.values()]
+    parsed = sum(status in {"verified", "no_school", "other_affiliation", "unclear_degree", "unclear_title"}
+                 for status in statuses)
+    if parsed and not errors and not client.throttled:
+        status = "Discovery active"
+    elif parsed:
+        status = "Partial access"
+    elif indexed and not client.throttled:
+        status = "Profile parsing needs review" if any(statuses) else "Profiles queued"
+    elif errors or client.throttled:
+        status = "Source needs review"
+    else:
+        status = "Discovery needs review"
+    state["summary"] = {
+        "coverage": status, "discovered": len(pages), "parsed": parsed,
+        "checked": sum(page.get("checked") == now for page in pages.values()),
+        "issues": errors,
+    }
+    write_json(path, state, compact=True)
+    return observations, held, state["summary"]

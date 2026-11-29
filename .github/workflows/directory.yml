@@ -1,0 +1,133 @@
+name: Refresh and publish the directory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/directory.yml'
+      - 'config/**'
+      - 'data/**'
+      - 'pipeline/**'
+      - 'site/**'
+      - 'tests/**'
+      - 'requirements.txt'
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+    inputs:
+      firm:
+        description: Optional firm ID or hostname for a focused refresh
+        type: string
+      discover:
+        description: Rescan discovery sources and recheck bios now
+        type: boolean
+        default: false
+      per_firm:
+        description: Maximum bio requests per selected firm
+        type: number
+        default: 60
+
+permissions:
+  contents: read
+
+concurrency:
+  group: directory-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    if: github.ref_name == github.event.repository.default_branch
+    timeout-minutes: 75
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+      - name: Install dependencies and verify the pipeline
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests
+          node --check site/directory.js
+      - name: Restore crawl state
+        if: github.event_name != 'push'
+        uses: actions/cache/restore@v6
+        with:
+          path: .wm-cache
+          key: wm-crawl-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wm-crawl-v2-
+      - name: Refresh directory
+        if: github.event_name != 'push'
+        env:
+          CRAWLER_CONTACT: ${{ github.server_url }}/${{ github.repository }}
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_MAX_CALLS: ${{ vars.LLM_MAX_CALLS || '60' }}
+          FIRM: ${{ inputs.firm }}
+          FORCE_REFRESH: ${{ inputs.discover }}
+          BIO_LIMIT: ${{ inputs.per_firm }}
+        run: |
+          args=(--per-firm "${BIO_LIMIT:-60}" --model-calls "$LLM_MAX_CALLS")
+          if [[ -n "$FIRM" ]]; then args+=(--firm "$FIRM"); fi
+          if [[ "$FORCE_REFRESH" == "true" ]]; then args+=(--discover --force); fi
+          python -m pipeline.refresh "${args[@]}"
+      - name: Apply reviewed corrections
+        if: github.event_name == 'push'
+        run: python -m pipeline.refresh --publish-only
+      - name: Save crawl state
+        if: github.event_name != 'push' && !cancelled()
+        uses: actions/cache/save@v6
+        with:
+          path: .wm-cache
+          key: wm-crawl-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Upload review report
+        if: github.event_name != 'push' && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: directory-review
+          path: data/latest-review.json
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Save verified changes to the repository
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/catalog.json site/data/directory.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh verified directory data'
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          else
+            git fetch origin "$DEFAULT_BRANCH"
+            git diff --quiet HEAD FETCH_HEAD
+          fi
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

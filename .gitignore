@@ -1,0 +1,10 @@
+.venv/
+.wm-cache/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+data/latest-review.json
+
+.playwright-mcp/

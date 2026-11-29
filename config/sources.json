@@ -1,0 +1,208 @@
+{
+  "hunton": {
+    "sitemaps": [
+      "/sitemap.xml"
+    ],
+    "profile_paths": [
+      "/people"
+    ],
+    "title": [
+      "#bioTitle"
+    ],
+    "office": [
+      "#bioOffice a"
+    ]
+  },
+  "latham": {
+    "sitemaps": [
+      "/sitemap_index.xml"
+    ],
+    "profile_paths": [
+      "/en/people"
+    ],
+    "title": [
+      ".hero-people-detail__title",
+      ".hero-people-detail__position"
+    ],
+    "office": [
+      ".hero-people-detail a[href*='/offices/']"
+    ]
+  },
+  "kirkland": {
+    "profile_paths": [
+      "/lawyers"
+    ],
+    "title": [
+      ".profile-heading__position"
+    ],
+    "office": [
+      ".profile-heading__location a"
+    ]
+  },
+  "mcguirewoods": {
+    "sitemaps": [
+      "/wp-sitemap-posts-people-1.xml"
+    ],
+    "profile_paths": [
+      "/people"
+    ]
+  },
+  "cooley.com": {
+    "profile_paths": [
+      "/people"
+    ],
+    "bio_suffix": "in-depth",
+    "title": [
+      ".hero-person .eyebrow:not(a)"
+    ],
+    "office": [
+      ".hero-person-footer a[href*=\"/offices\"]",
+      ".hero-person a[href*=\"/offices/\"]",
+      ".person-contact a[href*=\"/offices/\"]"
+    ]
+  },
+  "mofo.com": {
+    "title": [
+      ".profile-hero__details--title-location span:first-child"
+    ],
+    "office": [
+      ".profile-hero__details--title-location span:last-child"
+    ]
+  },
+  "herrick.com": {
+    "profile_patterns": [
+      "/[a-z]{2,}(?:-[a-z0-9]+){1,5}"
+    ],
+    "directories": [
+      "/people",
+      "/attorneys"
+    ],
+    "title": [
+      ".person-position-title"
+    ],
+    "office": [
+      ".person-location a",
+      ".person-offices a",
+      ".primary-location"
+    ],
+    "region": "body"
+  },
+  "wiley.law": {
+    "office": [
+      "#bioOffice a",
+      "#bioOffices a"
+    ],
+    "single_office": {
+      "name": "Washington, DC",
+      "source": "https://www.wiley.law/about"
+    }
+  },
+  "dwt.com": {
+    "title": [
+      ".bio-hero__level"
+    ]
+  },
+  "hugheshubbard.com": {
+    "office": [
+      ".info-block h2:-soup-contains(\"Locations\") + .inline-items p"
+    ]
+  },
+  "williamsmullen.com": {
+    "title": [
+      ".people__hero__position"
+    ],
+    "office": [
+      ".people__hero__offices__office > div:first-child"
+    ]
+  },
+  "squirepattonboggs.com": {
+    "title": [
+      ".person-role",
+      ".profile__title"
+    ]
+  },
+  "bakerbotts.com": {
+    "heading": [
+      ".bio-card-name"
+    ],
+    "title": [
+      ".bio-card-title"
+    ]
+  },
+  "btlaw.com": {
+    "heading": [
+      "h2.line-space"
+    ]
+  },
+  "fmglaw.com": {
+    "heading": [
+      "h2.name"
+    ],
+    "title": [
+      ".name-wrapper .designation",
+      "h4.designation"
+    ]
+  },
+  "fr.com": {
+    "heading": [
+      ".bio-title h2"
+    ],
+    "title": [
+      ".bio-title dl dt:first-of-type"
+    ],
+    "office": [
+      ".bio-title dl dt:nth-of-type(2)"
+    ]
+  },
+  "goulstonstorrs.com": {
+    "title": [
+      "h1 ~ [data-slot=\"position\"]",
+      "[data-slot=\"position\"]"
+    ],
+    "office": [
+      "[data-slot=\"location\"]"
+    ]
+  },
+  "ktslaw.com": {
+    "heading": [
+      ".bio-heading"
+    ],
+    "title": [
+      ".bio-profile-title"
+    ]
+  },
+  "proskauer.com": {
+    "heading": [
+      ".professional-details__name"
+    ],
+    "title": [
+      ".professional-details__role"
+    ]
+  },
+  "sewkis.com": {
+    "heading": [
+      ".person-hero__name"
+    ],
+    "title": [
+      ".person-hero__role"
+    ]
+  },
+  "thompsoncoburn.com": {
+    "heading": [
+      "h1 + p.fw-bold"
+    ],
+    "title": [
+      ".entry-meta.positions .position"
+    ]
+  },
+  "winstead.com": {
+    "heading": [
+      ".breadcrumb_last"
+    ]
+  },
+  "venable.com": {
+    "office": [
+      ".hero__contact a[href*=\"/offices/\"]"
+    ]
+  }
+}
