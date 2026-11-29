@@ -1113,6 +1113,7 @@
       ],
       "practices": [
         "Banking & Finance",
+        "Capital Markets & Securities",
         "Mergers & Acquisitions",
         "Real Estate",
         "Tax"
@@ -1195,7 +1196,8 @@
       "practices": [
         "Energy & Natural Resources",
         "Environmental & Land Use",
-        "Financial Regulation & Enforcement"
+        "Financial Regulation & Enforcement",
+        "Products Liability & Mass Torts"
       ],
       "degrees": [
         {
@@ -3467,6 +3469,7 @@
       "practices": [
         "Banking & Finance",
         "Corporate & Governance",
+        "Investment Funds & Asset Management",
         "Mergers & Acquisitions",
         "Private Equity",
         "Real Estate",
@@ -4279,8 +4282,8 @@
     "hunton": {
       "coverage": "Discovery active",
       "discovered": 817,
-      "parsed": 391,
-      "checked": 0,
+      "parsed": 12,
+      "checked": 12,
       "issues": []
     },
     "mcguirewoods": {
@@ -6884,6 +6887,74 @@
       "fields": {
         "listing": {
           "after": "https://ogletree.com/people/adam-g-christian/"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "ab424928904c9d1f",
+      "bio": "https://www.hunton.com/people/allison-stelter",
+      "fields": {
+        "practices": {
+          "before": [
+            "Banking & Finance",
+            "Mergers & Acquisitions",
+            "Real Estate",
+            "Tax"
+          ],
+          "after": [
+            "Banking & Finance",
+            "Capital Markets & Securities",
+            "Mergers & Acquisitions",
+            "Real Estate",
+            "Tax"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "b93bcac8d01c9546",
+      "bio": "https://www.hunton.com/people/carter-clements",
+      "fields": {
+        "practices": {
+          "before": [
+            "Energy & Natural Resources",
+            "Environmental & Land Use",
+            "Financial Regulation & Enforcement"
+          ],
+          "after": [
+            "Energy & Natural Resources",
+            "Environmental & Land Use",
+            "Financial Regulation & Enforcement",
+            "Products Liability & Mass Torts"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "id": "e74c14186e9f2a87",
+      "bio": "https://www.hunton.com/people/clay-bennett",
+      "fields": {
+        "practices": {
+          "before": [
+            "Banking & Finance",
+            "Corporate & Governance",
+            "Mergers & Acquisitions",
+            "Private Equity",
+            "Real Estate",
+            "Venture Capital & Emerging Companies"
+          ],
+          "after": [
+            "Banking & Finance",
+            "Corporate & Governance",
+            "Investment Funds & Asset Management",
+            "Mergers & Acquisitions",
+            "Private Equity",
+            "Real Estate",
+            "Venture Capital & Emerging Companies"
+          ]
         }
       }
     }
