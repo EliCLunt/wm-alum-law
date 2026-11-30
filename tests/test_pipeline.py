@@ -10,6 +10,7 @@ from pipeline.common import load_firms
 from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
 from pipeline.extract import extract, get_title, is_profile, school_degrees
 from pipeline.model import PracticeNormalizer
+from pipeline.reports import ledger_entries
 from pipeline.tidy import tidy_name, tidy_offices, tidy_title
 
 
@@ -821,6 +822,44 @@ class TidyTests(unittest.TestCase):
 
     def test_offices(self):
         self.assertEqual(tidy_offices(["Baker Botts - Dallas", "Virtual", "Dallas"]), ["Dallas"])
+
+
+class LedgerTests(unittest.TestCase):
+    def person(self, firm="alpha", title="Associate", seniority="Associate", bio="https://example.com/people/avery"):
+        return {"name": "Avery J. Harper", "firm": firm, "bio": bio, "title": title, "seniority": seniority,
+                "offices": ["Richmond"], "practices": [], "verified": "2026-12-01",
+                "degrees": [{"degree": "J.D.", "year": 2018, "evidence": "J.D., William & Mary Law School, 2018"}]}
+
+    def entries(self, changes, before, after, decisions=(), applied=()):
+        firms = {"alpha": {"name": "Alpha LLP"}, "beta": {"name": "Beta LLP"}}
+        return ledger_entries(changes, before, after, firms, list(decisions), set(applied), "crawl", "2026-12-01 09:30 UTC")
+
+    def test_added_cites_degree_evidence(self):
+        new = self.person()
+        [entry] = self.entries([{"id": "a", "fields": {"listing": {"after": new["bio"]}}}], {}, {"a": new})
+        self.assertEqual(entry["type"], "Added")
+        self.assertIn("JD 2018", entry["details"])
+        self.assertIn("J.D., William & Mary Law School, 2018", entry["why"])
+
+    def test_promotion_from_bio(self):
+        old, new = self.person(), self.person(title="Partner", seniority="Partner")
+        changes = [{"id": "a", "fields": {"seniority": {"before": "Associate", "after": "Partner"},
+                                          "title": {"before": "Associate", "after": "Partner"}}}]
+        [entry] = self.entries(changes, {"a": old}, {"a": new})
+        self.assertEqual(entry["type"], "Promotion")
+        self.assertIn("Associate → Partner", entry["details"])
+        self.assertIn("re-read on 2026-12-01", entry["why"])
+
+    def test_move_and_removal_reasons(self):
+        old, new = self.person(), self.person(firm="beta", bio="https://beta.example/people/avery")
+        changes = [{"id": "a", "fields": {"firm": {"before": "alpha", "after": "beta"}, "bio": {"before": old["bio"], "after": new["bio"]}}}]
+        [moved] = self.entries(changes, {"a": old}, {"a": new})
+        self.assertEqual((moved["type"], moved["details"]), ("Moved firms", "Alpha LLP → Beta LLP"))
+        hide = {"id": "hide-1", "action": "hide", "bio": old["bio"], "reason": "Bio is an In Memoriam page."}
+        [removed] = self.entries([{"id": "a", "fields": {"listing": {"before": old["bio"]}}}], {"a": old}, {},
+                                 [hide], {"hide-1"})
+        self.assertEqual(removed["type"], "Removed")
+        self.assertEqual(removed["why"], "Manual decision: Bio is an In Memoriam page.")
 
 
 class FetchBioTests(unittest.TestCase):

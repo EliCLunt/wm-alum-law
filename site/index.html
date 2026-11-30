@@ -3,16 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#004e38">
-  <meta name="description" content="Explore William & Mary alumni at Am Law firms and selected boutiques. Search public firm-bio listings by firm, office, practice, and seniority.">
-  <title>William & Mary BigLaw Directory</title>
+  <title>William &amp; Mary BigLaw Directory</title>
+  <meta name="description" content="Find William &amp; Mary alumni at the 200 largest U.S. law firms and leading boutiques. Search by firm, practice area, location, seniority, and graduation year.">
+  <link rel="canonical" href="https://wmbiglaw.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="William &amp; Mary BigLaw Directory">
+  <meta property="og:title" content="William &amp; Mary BigLaw Directory">
+  <meta property="og:description" content="Find William &amp; Mary alumni at the 200 largest U.S. law firms and leading boutiques. Search by firm, practice area, location, seniority, and graduation year.">
+  <meta property="og:url" content="https://wmbiglaw.com/">
+  <meta property="og:image" content="https://wmbiglaw.com/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="William &amp; Mary Law School">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/wm-griffin-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="analytics.js"></script>
+  <script src="site.js" defer></script>
   <script type="module" src="directory.js"></script>
 </head>
 <body>
-  <a class="skip" href="#directory">Skip to directory</a>
+  <a class="skip" href="#directory" data-scroll="directory">Skip to directory</a>
   <header class="masthead">
     <div class="shell masthead-inner">
       <a class="brand" href="./" aria-label="William & Mary BigLaw Directory home">
@@ -20,8 +36,8 @@
         <span class="brand-name">William &amp; Mary <b>BigLaw Directory</b></span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#rankings">Firm rankings</a>
-        <a href="about.html">About</a>
+        <a href="./" data-scroll="rankings">Firm rankings</a>
+        <a href="about/">About</a>
       </nav>
     </div>
   </header>
@@ -41,7 +57,7 @@
         <button class="ranking-toggle" id="firm-toggle" type="button" aria-expanded="false" aria-controls="other-firms" hidden></button>
       </div>
     </section>
-    <section id="directory" class="shell directory" aria-labelledby="directory-title">
+    <section id="directory" tabindex="-1" class="shell directory" aria-labelledby="directory-title">
       <div class="section-head">
         <h2 id="directory-title">Alumni directory</h2>
         <p id="freshness" class="freshness">Loading directory…</p>

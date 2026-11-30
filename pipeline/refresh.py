@@ -11,6 +11,7 @@ from .crawl import crawl_firm
 from .discover import profile_key
 from .extract import CONTACT_DETAIL
 from .model import PracticeNormalizer
+from . import reports, sources_report
 
 
 def get_args():
@@ -113,6 +114,9 @@ def main():
         and not (item["bio"] in active_sources and item["reason"] in {"unclear_title", "unclear_degree"})
     }
     changes = record_changes(catalog, before, day)
+    mode = "editorial" if options.publish_only else "crawl"
+    ledger = reports.ledger_entries(changes, before, catalog["people"], firms, decisions,
+                                    set(catalog["applied"]) - previous, mode)
     report = {
         "date": day, "mode": "editorial" if options.publish_only else "crawl",
         "items": sorted(unique.values(), key=lambda item: (item["firm"], item["bio"], item["reason"])),
@@ -130,6 +134,15 @@ def main():
         repository = os.getenv("GITHUB_REPOSITORY") or old_directory.get("repository", "")
         payload = publish(catalog, firms, repository, updated)
         print(f"Published {len(payload['people'])} profiles across {sum(bool(f['profiles']) for f in payload['firms'])} firms.")
+        # Back-end reports (never on the website): the change ledger, the audit, and firm sources.
+        reports.append_ledger(ledger)
+        reports.write_ledger_doc()
+        # The audit and firm-sources pages use crawl numbers from the crawl cache, which
+        # push-triggered runs do not restore; leave those pages as they are then.
+        if any(Path(options.cache).glob("*.json")):
+            reports.write_audit()
+            sources_report.main()
+        print(f"Ledger: {len(ledger)} new entries.")
     print(f"Review items: {len(unique)}. Crawl exceptions: {len(failures)}. Changes: {dict(events)}.")
 
 

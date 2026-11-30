@@ -43,21 +43,38 @@ function setOptions(id, options) {
   for (const option of sorted) byId(id).add(new Option(option, option));
 }
 
-function restoreFilters() {
-  const params = new URLSearchParams(location.search);
-  for (const control of controls) control.value = params.get(control.name) || "";
-  sort.value = ["firm", "newest", "oldest"].includes(params.get("sort")) ? params.get("sort") : "name";
-  const requestedPage = Number(params.get("page"));
+// Filters live in the browser history, not the address bar, so the URL stays the
+// plain site address while Back and Reload still restore what was on screen.
+function filterState() {
+  const state = {};
+  for (const { name, value } of controls) if (value.trim()) state[name] = value.trim();
+  if (sort.value !== "name") state.sort = sort.value;
+  if (page > 1) state.page = page;
+  return state;
+}
+
+function restoreFilters(state = {}) {
+  for (const control of controls) control.value = state[control.name] || "";
+  sort.value = ["firm", "newest", "oldest"].includes(state.sort) ? state.sort : "name";
+  const requestedPage = Number(state.page);
   page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
 }
 
 function saveFilters() {
-  const params = new URLSearchParams();
-  for (const { name, value } of controls) if (value.trim()) params.set(name, value.trim());
-  if (sort.value !== "name") params.set("sort", sort.value);
-  if (page > 1) params.set("page", page);
-  const query = params.size ? "?" + params : "";
-  history.replaceState(null, "", location.pathname + query + location.hash);
+  history.replaceState(filterState(), "", location.pathname);
+}
+
+// Older links carried filters as "?firm=…" and a "#directory" target.
+function initialState() {
+  const fromLink = Object.fromEntries(new URLSearchParams(location.search));
+  const target = location.hash.slice(1) || sessionStorage.getItem("scrollTo") || "";
+  sessionStorage.removeItem("scrollTo");
+  const state = history.state && !location.search ? history.state : fromLink;
+  return { state, target };
+}
+
+function track(name, params = {}) {
+  window.gtag?.("event", name, params);
 }
 
 function profileRow(person) {
@@ -73,6 +90,7 @@ function profileRow(person) {
     link.rel = "noopener";
     link.title = "Open firm bio";
     link.setAttribute("aria-label", person.name + ", firm bio (opens in a new tab)");
+    link.addEventListener("click", () => track("view_bio", { firm_name: person.firmName }));
     name.append(link);
     tr.classList.add("linked");
     tr.addEventListener("click", (event) => {
@@ -162,6 +180,7 @@ function renderRankings() {
     position.setAttribute("aria-label", "Rank " + rank);
     const name = element("a", firm.name, "ranking-name");
     name.href = "?" + new URLSearchParams({ firm: firm.name }) + "#directory";
+    name.addEventListener("click", (event) => showFirm(event, firm.name));
     const count = element("span", number.format(firm.profiles), "ranking-count");
     count.setAttribute("aria-label", number.format(firm.profiles) + (firm.profiles === 1 ? " verified alumnus" : " verified alumni"));
     row.append(position, name, count);
@@ -181,6 +200,26 @@ function renderRankings() {
     toggle.textContent = other.hidden ? showAll : "Show fewer firms";
     if (other.hidden) toggle.scrollIntoView({ block: "nearest" });
   });
+}
+
+// Show one firm's alumni without reloading the page, so the scroll to the
+// directory is smooth every time. Modified clicks still open a new tab.
+function showFirm(event, firmName) {
+  if (!directory || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.pushState(null, "", location.pathname);
+  for (const control of controls) control.value = "";
+  filters.elements.firm.value = firmName;
+  page = 1;
+  render();
+  scrollToDirectory("smooth");
+  track("select_firm", { firm_name: firmName, source: "rankings" });
+}
+
+function scrollToDirectory(behavior) {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Land with the search filters at the top, just below a little padding.
+  byId("filters").scrollIntoView({ behavior: reduce ? "auto" : behavior, block: "start" });
 }
 
 async function load() {
@@ -205,7 +244,7 @@ async function load() {
     });
     const offices = rows.flatMap((person) => person.areas);
     const date = formatDate(directory.updated);
-    byId("freshness").textContent = date ? "Directory refreshed " + date : "Initial coverage in progress";
+    byId("freshness").textContent = date ? "Refreshed " + date : "Initial coverage in progress";
 
     renderRankings();
     setOptions("firm", directory.firms.filter(({ profiles }) => profiles > 0).map((firm) => firm.name));
@@ -213,8 +252,12 @@ async function load() {
     setOptions("office", offices);
     for (const level of directory.seniorities) byId("seniority").add(new Option(level, level));
 
-    restoreFilters();
+    const { state, target } = initialState();
+    restoreFilters(state);
     render();
+    // Jump to a requested section once the list has its final height.
+    if (target === "directory") scrollToDirectory("auto");
+    else if (byId(target)) byId(target).scrollIntoView({ block: "start" });
   } catch (error) {
     console.error(error);
     byId("freshness").textContent = "Directory unavailable";
@@ -236,6 +279,17 @@ function updateFilters() {
 filters.addEventListener("submit", (event) => event.preventDefault());
 filters.addEventListener("input", updateFilters);
 sort.addEventListener("change", updateFilters);
+filters.addEventListener("change", (event) => {
+  if (event.target.tagName === "SELECT") {
+    track("filter_directory", { filter_name: event.target.name, filter_value: event.target.value || "all" });
+  }
+});
+sort.addEventListener("change", () => track("sort_directory", { sort_order: sort.value }));
+let searchTimer;
+byId("search").addEventListener("input", () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => { if (byId("search").value.trim()) track("search_directory"); }, 1500);
+});
 byId("reset").addEventListener("click", () => {
   filters.reset();
   updateFilters();
@@ -250,9 +304,9 @@ function turnPage(delta) {
 }
 byId("previous").addEventListener("click", () => turnPage(-1));
 byId("next").addEventListener("click", () => turnPage(1));
-window.addEventListener("popstate", () => {
+window.addEventListener("popstate", (event) => {
   if (!directory) return;
-  restoreFilters();
+  restoreFilters(event.state || {});
   render();
 });
 load();

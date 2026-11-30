@@ -4202,7 +4202,7 @@
     "id": "degree-check-2026-11-30-akingump.com-en-lawyers-advisors-spencer-s-daus-haberle",
     "action": "correct",
     "bio": "https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4217,7 +4217,7 @@
     "id": "degree-check-2026-11-30-akingump.com-en-lawyers-advisors-eugene-e-elder",
     "action": "correct",
     "bio": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4232,7 +4232,7 @@
     "id": "degree-check-2026-11-30-akingump.com-en-lawyers-advisors-francine-e-friedman",
     "action": "correct",
     "bio": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4247,7 +4247,7 @@
     "id": "degree-check-2026-11-30-akingump.com-en-lawyers-advisors-talia-l-helfrick",
     "action": "correct",
     "bio": "https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4262,7 +4262,7 @@
     "id": "degree-check-2026-11-30-akingump.com-en-lawyers-advisors-anna-rhoads",
     "action": "correct",
     "bio": "https://www.akingump.com/en/lawyers-advisors/anna-rhoads",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4277,7 +4277,7 @@
     "id": "degree-check-2026-11-30-akingump.com-en-lawyers-advisors-hannah-h-sherman",
     "action": "correct",
     "bio": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4292,7 +4292,7 @@
     "id": "degree-check-2026-11-30-jenner.com-en-people-samuel-l-feder",
     "action": "correct",
     "bio": "https://www.jenner.com/en/people/samuel-l-feder",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA, cum laude, 1992\".",
     "fields": {
       "degrees": [
         {
@@ -4307,7 +4307,7 @@
     "id": "degree-check-2026-11-30-jenner.com-en-people-jon-skladany",
     "action": "correct",
     "bio": "https://www.jenner.com/en/people/jon-skladany",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA, 2001\".",
     "fields": {
       "degrees": [
         {
@@ -4322,7 +4322,7 @@
     "id": "degree-check-2026-11-30-jenner.com-en-people-colleen-marie-reddan",
     "action": "correct",
     "bio": "https://www.jenner.com/en/people/colleen-marie-reddan",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA, High honors, 1996\".",
     "fields": {
       "degrees": [
         {
@@ -4337,7 +4337,7 @@
     "id": "degree-check-2026-11-30-jenner.com-en-people-michele-l-slachetka",
     "action": "correct",
     "bio": "https://www.jenner.com/en/people/michele-l-slachetka",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4352,7 +4352,7 @@
     "id": "degree-check-2026-11-30-jenner.com-en-people-megan-bodenhamer",
     "action": "correct",
     "bio": "https://www.jenner.com/en/people/megan-bodenhamer",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4367,7 +4367,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-b-megan-bisk",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/b/megan-bisk",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"JD, William & Mary Law School\".",
     "fields": {
       "degrees": [
         {
@@ -4382,7 +4382,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-k-justin-kliger",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/k/justin-kliger",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"MS (Computer Science), William & Mary; BA (Government and Psychology), summa cum laude, William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4402,7 +4402,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-l-ani-rae-lovell",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/l/ani-rae-lovell",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA (Government), summa cum laude, William & Mary, 2013\".",
     "fields": {
       "degrees": [
         {
@@ -4417,7 +4417,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-a-eli-avila",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/a/eli-avila",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"JD, William & Mary Law School, 2025\".",
     "fields": {
       "degrees": [
         {
@@ -4432,7 +4432,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-b-vanessa-bateau-smyth",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/b/vanessa-bateau-smyth",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"JD, William & Mary Law School, 2020\".",
     "fields": {
       "degrees": [
         {
@@ -4447,7 +4447,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-b-john-burns",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/b/john-burns",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"MS (Business Analytics), College of William and Mary, 2021; BBA (Finance), cum laude, College of William and Mary, 2020\".",
     "fields": {
       "degrees": [
         {
@@ -4467,7 +4467,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-h-elise-heaton",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/h/elise-heaton",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, magna cum laude, William & Mary, 2015\".",
     "fields": {
       "degrees": [
         {
@@ -4482,7 +4482,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-r-katherine-rogers",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/r/katherine-rogers",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA (Public Policy), William & Mary, 2012\".",
     "fields": {
       "degrees": [
         {
@@ -4497,7 +4497,7 @@
     "id": "degree-check-2026-11-30-ropesgray.com-en-people-o-anthony-onuoha",
     "action": "correct",
     "bio": "https://www.ropesgray.com/en/people/o/anthony-onuoha",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"J.D., William & Mary Law School, 2019; M.B.A., The College of William & Mary, Raymond A. Mason School of Business\".",
     "fields": {
       "degrees": [
         {
@@ -4517,7 +4517,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-thomas-macwright",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/thomas-macwright",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BS, College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4532,7 +4532,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-gregory-starner",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/gregory-starner",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4547,7 +4547,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-kenneth-barr",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/kenneth-barr",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BS, College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4562,7 +4562,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-arianna-talaie",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/arianna-talaie",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4577,7 +4577,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-david-johansen",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/david-johansen",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"Marshall-Wythe School of Law, College of William & Mary\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4592,7 +4592,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-jacqueline-chung",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/jacqueline-chung",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4607,7 +4607,7 @@
     "id": "degree-check-2026-11-30-whitecase.com-people-lubna-alamri",
     "action": "correct",
     "bio": "https://www.whitecase.com/people/lubna-alamri",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4622,7 +4622,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-brucedepaola",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/brucedepaola",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., 1988\".",
     "fields": {
       "degrees": [
         {
@@ -4637,7 +4637,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-davidbrigleb",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/davidbrigleb",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.B.A.\".",
     "fields": {
       "degrees": [
         {
@@ -4652,7 +4652,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-emilyfruchterman",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/emilyfruchterman",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.S., 2015\".",
     "fields": {
       "degrees": [
         {
@@ -4667,7 +4667,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-noralogsdon",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/noralogsdon",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., 2019\".",
     "fields": {
       "degrees": [
         {
@@ -4682,7 +4682,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-brennanmccray",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/brennanmccray",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., 2020\".",
     "fields": {
       "degrees": [
         {
@@ -4697,7 +4697,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-melissaschwartz",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/melissaschwartz",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., 1992\".",
     "fields": {
       "degrees": [
         {
@@ -4712,7 +4712,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-sarahspencer",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/sarahspencer",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William & Mary, Marshall-Wythe School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4727,7 +4727,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-lynnmehler",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/lynnmehler",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4742,7 +4742,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-christophersickles",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/christophersickles",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4757,7 +4757,7 @@
     "id": "degree-check-2026-11-30-paulhastings.com-professionals-clarencehawkes",
     "action": "correct",
     "bio": "https://www.paulhastings.com/professionals/clarencehawkes",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4772,7 +4772,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-jeffery-bowling",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/jeffery-bowling",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.B.A., College of William and Mary, 2012, magna cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -4787,7 +4787,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-maria-laura-coltre",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/maria-laura-coltre",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., College of William and Mary, 2014\".",
     "fields": {
       "degrees": [
         {
@@ -4802,7 +4802,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-patrick-diaz",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/patrick-diaz",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., College of William & Mary, 2013\".",
     "fields": {
       "degrees": [
         {
@@ -4817,7 +4817,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-meredith-lerner",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/meredith-lerner",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A. (International Honours), College of William & Mary and University of St Andrews, 2016\".",
     "fields": {
       "degrees": [
         {
@@ -4832,7 +4832,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-imad-matini",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/imad-matini",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., College of William and Mary, 2011\".",
     "fields": {
       "degrees": [
         {
@@ -4847,7 +4847,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-ashley-wheelock",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/ashley-wheelock",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., Psychology and American Studies, The College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4862,7 +4862,7 @@
     "id": "degree-check-2026-11-30-sheppard.com-people-reid-whitten",
     "action": "correct",
     "bio": "https://www.sheppard.com/people/reid-whitten",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., The College of William & Mary, 2002, cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -4877,7 +4877,7 @@
     "id": "degree-check-2026-11-30-fenwick.com-people-carrie-schroll",
     "action": "correct",
     "bio": "https://www.fenwick.com/people/carrie-schroll",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4892,7 +4892,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-monica-k-thurmond",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/monica-k-thurmond",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William and Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4907,7 +4907,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-natalia-caruso",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/natalia-caruso",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William and Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4922,7 +4922,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-isaac-cohen",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/isaac-cohen",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William and Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4937,7 +4937,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-renuka-santhanagopalan",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/renuka-santhanagopalan",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William and Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -4952,7 +4952,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-josh-la-grange",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/josh-la-grange",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"AB, College of William and Mary, magna cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -4967,7 +4967,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-bella-guan",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/bella-guan",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4982,7 +4982,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-conor-j-rooney",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/conor-j-rooney",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -4997,7 +4997,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-tristan-schmidt",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/tristan-schmidt",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -5012,7 +5012,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-aamina-shaikh",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/aamina-shaikh",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BBA, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -5027,7 +5027,7 @@
     "id": "degree-check-2026-11-30-friedfrank.com-our-people-andrew-penman",
     "action": "correct",
     "bio": "https://www.friedfrank.com/our-people/andrew-penman",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"BA, The College of William & Mary, cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5042,7 +5042,7 @@
     "id": "degree-check-2026-11-30-wlrk.com-attorney-asmackler",
     "action": "correct",
     "bio": "https://www.wlrk.com/attorney/asmackler/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5057,7 +5057,7 @@
     "id": "degree-check-2026-11-30-wlrk.com-attorney-mbabbar",
     "action": "correct",
     "bio": "https://www.wlrk.com/attorney/mbabbar/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A. 2018, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5072,7 +5072,7 @@
     "id": "degree-check-2026-11-30-wlrk.com-attorney-gwdecker",
     "action": "correct",
     "bio": "https://www.wlrk.com/attorney/gwdecker/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A. 2016, cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5087,7 +5087,7 @@
     "id": "degree-check-2026-11-30-wlrk.com-attorney-mamiroff",
     "action": "correct",
     "bio": "https://www.wlrk.com/attorney/mamiroff/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.S. 2016, magna cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5102,7 +5102,7 @@
     "id": "degree-check-2026-11-30-wlrk.com-attorney-mjschobel",
     "action": "correct",
     "bio": "https://www.wlrk.com/attorney/mjschobel/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A. 2006, cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5117,7 +5117,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-alyssa-n-glass",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/alyssa-n-glass/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, BBA, magna cum laude; William & Mary School of Law, JD\".",
     "fields": {
       "degrees": [
         {
@@ -5137,7 +5137,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-shannon-e-mcclure",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/shannon-e-mcclure/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA; William & Mary School of Law, JD\".",
     "fields": {
       "degrees": [
         {
@@ -5157,7 +5157,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-megan-a-wotherspoon",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/megan-a-wotherspoon/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5172,7 +5172,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-keith-b-letourneau",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/keith-b-letourneau/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, Marshall-Wythe School of Law, JD, Order of the Coif\".",
     "fields": {
       "degrees": [
         {
@@ -5187,7 +5187,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-anthony-a-mingione",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/anthony-a-mingione/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, Marshall-Wythe School of Law, JD\".",
     "fields": {
       "degrees": [
         {
@@ -5202,7 +5202,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-gregory-p-ranzini",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/gregory-p-ranzini/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5217,7 +5217,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-jeremy-a-rist",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/jeremy-a-rist/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5232,7 +5232,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-omid-safa",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/omid-safa/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, Marshall-Wythe School of Law, JD\".",
     "fields": {
       "degrees": [
         {
@@ -5247,7 +5247,7 @@
     "id": "degree-check-2026-11-30-blankrome.com-people-steven-a-shoumer",
     "action": "correct",
     "bio": "https://www.blankrome.com/people/steven-a-shoumer/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, BA\".",
     "fields": {
       "degrees": [
         {
@@ -5262,7 +5262,7 @@
     "id": "degree-check-2026-11-30-vedder.com-people-matthew-r-keehn",
     "action": "correct",
     "bio": "https://www.vedder.com/people/matthew-r-keehn/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5277,7 +5277,7 @@
     "id": "degree-check-2026-11-30-vedder.com-people-heidemarie-gregoriev",
     "action": "correct",
     "bio": "https://www.vedder.com/people/heidemarie-gregoriev/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., 1992\".",
     "fields": {
       "degrees": [
         {
@@ -5292,7 +5292,7 @@
     "id": "degree-check-2026-11-30-vedder.com-people-allison-h-howell",
     "action": "correct",
     "bio": "https://www.vedder.com/people/allison-h-howell/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., magna cum laude, 2010\".",
     "fields": {
       "degrees": [
         {
@@ -5307,7 +5307,7 @@
     "id": "degree-check-2026-11-30-vedder.com-people-cathy-gonzales-okelly",
     "action": "correct",
     "bio": "https://www.vedder.com/people/cathy-gonzales-okelly/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, A.B., 1975\".",
     "fields": {
       "degrees": [
         {
@@ -5322,7 +5322,7 @@
     "id": "degree-check-2026-11-30-michaelbest.com-people-daniel-borchert",
     "action": "correct",
     "bio": "https://www.michaelbest.com/people/daniel-borchert/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5337,7 +5337,7 @@
     "id": "degree-check-2026-11-30-michaelbest.com-people-richard-ensor",
     "action": "correct",
     "bio": "https://www.michaelbest.com/people/richard-ensor/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5352,7 +5352,7 @@
     "id": "degree-check-2026-11-30-michaelbest.com-people-evan-lonergan",
     "action": "correct",
     "bio": "https://www.michaelbest.com/people/evan-lonergan/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5367,7 +5367,7 @@
     "id": "degree-check-2026-11-30-michaelbest.com-people-amanda-wait",
     "action": "correct",
     "bio": "https://www.michaelbest.com/people/amanda-wait/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5382,7 +5382,7 @@
     "id": "degree-check-2026-11-30-thompsonhine.com-professionals-nancy-barnes",
     "action": "correct",
     "bio": "https://www.thompsonhine.com/professionals/nancy-barnes/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., 1991, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5397,7 +5397,7 @@
     "id": "degree-check-2026-11-30-thompsonhine.com-professionals-robert-p-johnson",
     "action": "correct",
     "bio": "https://www.thompsonhine.com/professionals/robert-p-johnson/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., 1985\".",
     "fields": {
       "degrees": [
         {
@@ -5412,7 +5412,7 @@
     "id": "degree-check-2026-11-30-thompsonhine.com-professionals-katherine-b-kohn",
     "action": "correct",
     "bio": "https://www.thompsonhine.com/professionals/katherine-b-kohn/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., 2006, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5427,7 +5427,7 @@
     "id": "degree-check-2026-11-30-thompsonhine.com-professionals-elizabeth-b-wright",
     "action": "correct",
     "bio": "https://www.thompsonhine.com/professionals/elizabeth-b-wright/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., 1981\".",
     "fields": {
       "degrees": [
         {
@@ -5448,7 +5448,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-0-5-7-hillary-dang",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/0/5/7/Hillary-Dang",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5463,7 +5463,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-3-3-8-olivia-davis",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/3/3/8/Olivia-Davis",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5478,7 +5478,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-7-b-c-alison-harmes",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/7/B/C/Alison-Harmes",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"William & Mary Law School, J.D., 2018, magna cum laude; College of William & Mary, B.A., Sociology, 2011\".",
     "fields": {
       "degrees": [
         {
@@ -5498,7 +5498,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-d-f-5-andrew-r-livingston",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/D/F/5/Andrew-R-Livingston",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5513,7 +5513,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-a-5-7-allison-lofgren",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/A/5/7/Allison-Lofgren",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5528,7 +5528,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-6-c-b-joshua-mackinnon",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/6/C/B/Joshua-Mackinnon",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5543,7 +5543,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-4-c-0-ken-wiggins",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/4/C/0/Ken-Wiggins",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5558,7 +5558,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-9-1-5-gregory-beaman",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/9/1/5/Gregory-Beaman",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., English, 2006\".",
     "fields": {
       "degrees": [
         {
@@ -5573,7 +5573,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-c-4-0-james-burke",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/C/4/0/James-Burke",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., Economics, 2005, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5588,7 +5588,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-c-1-d-craig-falls",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/C/1/D/Craig-Falls",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., 1995\".",
     "fields": {
       "degrees": [
         {
@@ -5603,7 +5603,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-5-2-0-brenna-ferris-neustater",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/5/2/0/Brenna-Ferris-Neustater",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5618,7 +5618,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-0-f-2-matthew-labrie",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.A., Government and English, 2011, summa cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -5633,7 +5633,7 @@
     "id": "degree-check-2026-11-30-orrick.com-en-people-a-4-c-eric-newman",
     "action": "correct",
     "bio": "https://www.orrick.com/en/People/A/4/C/Eric-Newman",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.S., Geology\".",
     "fields": {
       "degrees": [
         {
@@ -5648,7 +5648,7 @@
     "id": "degree-check-2026-11-30-cozen.com-people-bios-kilgore-jerry",
     "action": "correct",
     "bio": "https://www.cozen.com/people/bios/kilgore-jerry",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5663,7 +5663,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-betty-c-rowe-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/betty-c-rowe.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William & Mary, Marshall-Wythe School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5678,7 +5678,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-reese-waters-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/reese-waters.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A. (International Honors), Classical Studies, College of William & Mary and the University of St. Andrews (Joint Degree Program), 2022\".",
     "fields": {
       "degrees": [
         {
@@ -5693,7 +5693,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-mark-a-hayden-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/mark-a-hayden.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.B.A., Finance, The College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -5708,7 +5708,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-cassie-l-black-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/cassie-l-black.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., Government and Psychology, The College of William and Mary, 2014\".",
     "fields": {
       "degrees": [
         {
@@ -5723,7 +5723,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-adam-enochs-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/adam-enochs.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., The College of William and Mary, 2015\".",
     "fields": {
       "degrees": [
         {
@@ -5738,7 +5738,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-jacob-daniels-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/jacob-daniels.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.S., Double Major in Chemistry and Neuroscience, The College of William and Mary, 2015\".",
     "fields": {
       "degrees": [
         {
@@ -5753,7 +5753,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-dana-j-hall-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/dana-j-hall.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5768,7 +5768,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-tim-broas-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/tim-broas.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5783,7 +5783,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-brian-currie-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/brian-currie.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5798,7 +5798,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-nicholas-r-miller-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/nicholas-r-miller.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5813,7 +5813,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-mitchell-andersen-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/mitchell-andersen.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5828,7 +5828,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-hayden-w-smith-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/hayden-w-smith.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5843,7 +5843,7 @@
     "id": "degree-check-2026-11-30-wsgr.com-en-people-allie-zunski-html",
     "action": "correct",
     "bio": "https://www.wsgr.com/en/people/allie-zunski.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5858,7 +5858,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-geoffreymgoodale-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/geoffreymgoodale.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, M.A., 1992; College of William & Mary, B.A., 1988\".",
     "fields": {
       "degrees": [
         {
@@ -5878,7 +5878,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-amandakita-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/amandakita.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William and Mary, B.A., 2010\".",
     "fields": {
       "degrees": [
         {
@@ -5893,7 +5893,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-ngordonknox-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/ngordonknox.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, A.B., 1990\".",
     "fields": {
       "degrees": [
         {
@@ -5908,7 +5908,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-jscottkramer-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/jscottkramer.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, B.S., Psychology\".",
     "fields": {
       "degrees": [
         {
@@ -5923,7 +5923,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-patrickcmuldoon-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/patrickcmuldoon.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William and Mary, Marshall-Wythe School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5938,7 +5938,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-jmanlyparks-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/jmanlyparks.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William and Mary, Marshall-Wythe School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5953,7 +5953,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-gabriellepelura-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/gabriellepelura.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William and Mary, Marshall-Wythe School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5968,7 +5968,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-elissasanford-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/elissasanford.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"College of William and Mary, Marshall-Wythe School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5983,7 +5983,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-elizabethmincer-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/elizabethmincer.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William and Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -5998,7 +5998,7 @@
     "id": "degree-check-2026-11-30-duanemorris.com-attorneys-zekevankeuren-html",
     "action": "correct",
     "bio": "https://www.duanemorris.com/attorneys/zekevankeuren.html",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William and Mary School of Law\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -6013,7 +6013,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-paul-ainsworth",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/paul-ainsworth/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"J.D., William & Mary Law School\".",
     "fields": {
       "degrees": [
         {
@@ -6028,7 +6028,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-nirav-n-desai",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/nirav-n-desai/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"J.D., William & Mary Law School\".",
     "fields": {
       "degrees": [
         {
@@ -6043,7 +6043,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-paige-e-cloud",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/paige-e-cloud/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"J.D., William & Mary Law School, cum laude\".",
     "fields": {
       "degrees": [
         {
@@ -6058,7 +6058,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-cristen-a-corry",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/cristen-a-corry/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.S., Chemistry, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -6073,7 +6073,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-michael-f-guzzano",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/michael-f-guzzano/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.S., The College of William & Mary\".",
     "fields": {
       "degrees": [
         {
@@ -6088,7 +6088,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-shane-d-grzegorczyk",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/shane-d-grzegorczyk/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., Government & Religious Studies, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -6103,7 +6103,7 @@
     "id": "degree-check-2026-11-30-sternekessler.com-professionals-julia-seeley-hall",
     "action": "correct",
     "bio": "https://www.sternekessler.com/professionals/julia-seeley-hall/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., Russian and Post-Soviet Studies, College of William and Mary\".",
     "fields": {
       "degrees": [
         {
@@ -6118,7 +6118,7 @@
     "id": "degree-check-2026-11-30-spencerfane.com-professionals-terry-cipoletti",
     "action": "correct",
     "bio": "https://www.spencerfane.com/professionals/terry-cipoletti/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary (B.A.)\".",
     "fields": {
       "degrees": [
         {
@@ -6133,7 +6133,7 @@
     "id": "degree-check-2026-11-30-spencerfane.com-professionals-john-cunningham",
     "action": "correct",
     "bio": "https://www.spencerfane.com/professionals/john-cunningham/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary (B.A.)\".",
     "fields": {
       "degrees": [
         {
@@ -6148,7 +6148,7 @@
     "id": "degree-check-2026-11-30-spencerfane.com-professionals-chris-ralston",
     "action": "correct",
     "bio": "https://www.spencerfane.com/professionals/chris-ralston/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"College of William & Mary, 1992 (B.A.)\".",
     "fields": {
       "degrees": [
         {
@@ -6163,7 +6163,7 @@
     "id": "degree-check-2026-11-30-spencerfane.com-professionals-troy-rackham",
     "action": "correct",
     "bio": "https://www.spencerfane.com/professionals/troy-rackham/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -6178,7 +6178,7 @@
     "id": "degree-check-2026-11-30-spencerfane.com-professionals-valentine-uduebor",
     "action": "correct",
     "bio": "https://www.spencerfane.com/professionals/valentine-uduebor/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -6193,7 +6193,7 @@
     "id": "degree-check-2026-11-30-hansonbridgett.com-our-attorneys-ryan-cunningham",
     "action": "correct",
     "bio": "https://www.hansonbridgett.com/Our-Attorneys/ryan-cunningham",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Degree read from the firm bio on 2026-11-30: \"B.A., The College of William and Mary, 2007\".",
     "fields": {
       "degrees": [
         {
@@ -6208,7 +6208,7 @@
     "id": "degree-check-2026-11-30-brownrudnick.com-people-peter-farrell",
     "action": "correct",
     "bio": "https://brownrudnick.com/people/peter-farrell/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -6223,7 +6223,7 @@
     "id": "degree-check-2026-11-30-brownrudnick.com-people-tammy-hopkins",
     "action": "correct",
     "bio": "https://brownrudnick.com/people/tammy-hopkins/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {
@@ -6238,7 +6238,7 @@
     "id": "degree-check-2026-11-30-brownrudnick.com-people-susan-sieger-grimm",
     "action": "correct",
     "bio": "https://brownrudnick.com/people/susan-sieger-grimm/",
-    "reason": "Degree confirmed on 2026-11-30 from the firm bio, or inferred as J.D. from a law-school-only school filter.",
+    "reason": "Inferred as J.D.: the firm's school filter lists this person under \"William & Mary Law School\" (law-school listings spot-checked on 2026-11-30 were all J.D.s).",
     "fields": {
       "degrees": [
         {

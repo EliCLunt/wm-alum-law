@@ -1,6 +1,6 @@
 # William & Mary in BigLaw
 
-**Live site: [eliclunt.github.io/wm-alum-law](https://eliclunt.github.io/wm-alum-law/)**
+**Live site: [wmbiglaw.com](https://wmbiglaw.com/)**
 
 A searchable directory of William & Mary graduates working at the largest U.S. law firms. It ranks firms by their number of W&M alumni and lets you search and filter the people by firm, practice area, location, seniority, and graduation year. Each listing links to the person's bio on the firm's website.
 
@@ -16,6 +16,7 @@ A searchable directory of William & Mary graduates working at the largest U.S. l
 - **Hand-verified firms.** Some firms block automated requests. Their alumni are checked by hand from the firm's own people search or bio and recorded in [`config/manual-alumni.json`](config/manual-alumni.json), with the evidence for each person.
 - **A documented route for every firm.** [`docs/FIRM_SOURCES.md`](docs/FIRM_SOURCES.md) explains how each firm's alumni are found and, where the firm's site allows, gives the exact search link that reproduces the count, so any number on the site can be rechecked.
 - **Standardized fields.** Degrees use standard abbreviations, practice areas map to 36 shared categories, seniority is grouped into Partner, Counsel, Associate, and Support, and suburban offices are grouped with their metro area in the location filter.
+- **A change ledger and an audit.** [`docs/CHANGE_LEDGER.md`](docs/CHANGE_LEDGER.md) records every addition, removal, move, promotion, and correction with the reason for it. [`docs/AUDIT.md`](docs/AUDIT.md) lists where the directory may be incomplete or wrong: firms with gaps, people not re-checked automatically, inferred details, manual overrides, and the standing assumptions. Both are rebuilt after every refresh.
 - **Review before publishing.** Unclear degrees, possible duplicates, and bios that disappear go to a review list instead of publishing automatically. Every manual correction is recorded with its reason in [`data/decisions.json`](data/decisions.json).
 
 ## Updates
@@ -34,6 +35,8 @@ Spot an error or a missing alum? Email [elunt@wm.edu](mailto:elunt@wm.edu).
 | `pipeline/` | The Python crawler, parser, and publisher |
 | `config/` | Firm roster, per-firm source settings, hand-verified alumni, practice areas, and location groups |
 | `data/` | The full catalog of verified records and the log of manual decisions |
+| `docs/CHANGE_LEDGER.md` | Every change to the directory, with the reason (data in `data/ledger.jsonl`) |
+| `docs/AUDIT.md` | Where the data may be incomplete or uncertain, and the assumptions behind it |
 | `docs/FIRM_SOURCES.md` | How each firm's alumni are collected and how to verify them |
 | `tests/` | Pipeline tests |
 
@@ -56,6 +59,7 @@ python3 -m venv .venv
 .venv/bin/python -m pipeline.manual                     # turn hand-verified entries into decisions
 .venv/bin/python -m pipeline.refresh --publish-only     # apply decisions with no network requests
 .venv/bin/python -m pipeline.sources_report             # regenerate docs/FIRM_SOURCES.md
+.venv/bin/python -m pipeline.reports                    # regenerate docs/CHANGE_LEDGER.md and docs/AUDIT.md
 ```
 
 To fix a record, append an entry with a unique `id` and a `reason` to `data/decisions.json`, then publish:
@@ -78,6 +82,14 @@ To fix a record, append an entry with a unique `id` and a `reason` to `data/deci
 ```
 
 Optional repository secrets add extra features: `BRAVE_SEARCH_API_KEY` adds web search for bios a firm's site doesn't link, and `DEEPSEEK_API_KEY` or `ANTHROPIC_API_KEY` enables AI-assisted matching of firm practice labels to the 36 categories. Everything else works without them.
+
+## Analytics
+
+Google Analytics 4 is wired in through `site/analytics.js`; it stays off until the property's Measurement ID (`G-…`) is pasted into that file, and visits from `localhost` are never sent. Besides page views, the site sends these events: `select_firm` (a firm clicked in the rankings), `filter_directory` and `sort_directory` (filter or sort changes), `search_directory` (a search was made; the text typed is never sent), and `view_bio` (a firm bio opened). The About page tells visitors that the site uses Google Analytics.
+
+## Domain
+
+The site is served by GitHub Pages at **wmbiglaw.com** (set under the repository's **Settings → Pages**). The domain is registered with Cloudflare, which also runs its DNS. GitHub issues the HTTPS certificate itself, so the Cloudflare DNS records for the domain must be **DNS only** (grey cloud), not proxied. Page headers (`site/index.html`, `site/about/index.html`, `site/about.html`), `site/sitemap.xml`, and `site/robots.txt` use the full address; update them if the domain ever changes.
 
 ## Credits
 
