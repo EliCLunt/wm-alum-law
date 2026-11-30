@@ -54,6 +54,7 @@ html { scroll-behavior:smooth; }
 h1, h2 { font-family:var(--serif); font-weight:400; }
 h1 { font-size:clamp(3.2rem,5.6vw,5.4rem); line-height:1.02; letter-spacing:0; }
 h1 em { display:block; margin-top:.08em; color:var(--gold); }
+.hero-inner picture { display:block; min-width:0; }
 .hero-photo { display:block; width:100%; height:auto; aspect-ratio:1400/773; object-fit:cover; border:1px solid var(--gold); }
 
 .ranking-section { background:var(--linen); border-bottom:1px solid var(--sand); }
@@ -144,6 +145,9 @@ footer { background:linear-gradient(var(--footer-top) 0%, var(--footer-bottom) 1
   .section-head { align-items:start; flex-direction:column; gap:.55rem; }
   .freshness { align-self:start; }
   .filters { grid-template-columns:repeat(2,minmax(0,1fr)); padding:.75rem; gap:.75rem; }
+  .results-toolbar { flex-wrap:wrap; gap:.5rem 1rem; padding-block:.75rem; }
+  .results-toolbar > div { flex:1 1 100%; justify-content:space-between; }
+  .results-toolbar p { white-space:nowrap; }
   select, input[type=search] { font-size:1rem; }
   table, tbody { display:block; }
   thead { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }

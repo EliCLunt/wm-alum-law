@@ -45,7 +45,10 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell hero-inner">
         <h1 id="hero-title">William &amp; Mary <em>in BigLaw</em></h1>
-        <img class="hero-photo" src="assets/law-school.webp" width="1400" height="773" alt="William &amp; Mary Law School, with the flag flying outside">
+        <picture>
+          <source media="(max-width: 667px)" srcset="assets/law-school-900.webp">
+          <img class="hero-photo" src="assets/law-school.webp" srcset="assets/law-school-900.webp 900w, assets/law-school.webp 1400w" sizes="(max-width: 970px) 21rem, 27rem" width="1400" height="773" alt="William &amp; Mary Law School, with the flag flying outside">
+        </picture>
       </div>
     </section>
     <section id="rankings" class="ranking-section" aria-labelledby="ranking-title">

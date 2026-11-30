@@ -37,7 +37,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    if: github.ref_name == github.event.repository.default_branch
+    if: github.ref_name == 'main'
     timeout-minutes: 75
     permissions:
       contents: write
@@ -45,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: ${{ github.event.repository.default_branch }}
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
@@ -99,7 +99,7 @@ jobs:
           retention-days: 30
       - name: Save verified changes to the repository
         env:
-          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          DEFAULT_BRANCH: main
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
