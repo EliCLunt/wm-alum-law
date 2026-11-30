@@ -1,104 +1,84 @@
-# William & Mary BigLaw Directory
+# William & Mary in BigLaw
 
-A searchable directory of William & Mary graduates at Am Law firms and selected boutiques. The firm ranking uses published profile counts. Expand it to view the full tracked roster. The static site lives in `site/`. The Python pipeline discovers public bios, verifies degree evidence, normalizes practice areas and office names, and republishes the verified data.
+**Live site: [eliclunt.github.io/wm-alum-law](https://eliclunt.github.io/wm-alum-law/)**
 
-## Run locally
+A searchable directory of William & Mary graduates working at the largest U.S. law firms. It ranks firms by their number of W&M alumni and lets you search and filter the people by firm, practice area, location, seniority, and graduation year. Each listing links to the person's bio on the firm's website.
 
-Python 3.13 or newer is supported. The website has no JavaScript dependencies or build step.
+## What it covers
+
+- **Firms:** the 200 largest U.S. law firms by revenue in the 2026 Am Law 200, plus 25 boutique firms selected using the Vault and Benchmark Litigation rankings. The roster is in [`config/firms.tsv`](config/firms.tsv).
+- **People:** anyone whose firm bio lists a William & Mary degree. That includes every degree (JD, BA, BS, BBA, MBA, LLM, and others) and every role the firm publishes, not only attorneys.
+- **Source:** all data comes from the bios on each firm's website.
+
+## How the data is collected and checked
+
+- **Crawling.** A Python pipeline finds each firm's public bios through its sitemaps and people pages, reads the education section, and keeps people with a W&M degree. It follows each site's robots.txt rules and crawl delays.
+- **Hand-verified firms.** Some firms block automated requests. Their alumni are checked by hand from the firm's own people search or bio and recorded in [`config/manual-alumni.json`](config/manual-alumni.json), with the evidence for each person.
+- **A documented route for every firm.** [`docs/FIRM_SOURCES.md`](docs/FIRM_SOURCES.md) explains how each firm's alumni are found and, where the firm's site allows, gives the exact search link that reproduces the count, so any number on the site can be rechecked.
+- **Standardized fields.** Degrees use standard abbreviations, practice areas map to 36 shared categories, seniority is grouped into Partner, Counsel, Associate, and Support, and suburban offices are grouped with their metro area in the location filter.
+- **Review before publishing.** Unclear degrees, possible duplicates, and bios that disappear go to a review list instead of publishing automatically. Every manual correction is recorded with its reason in [`data/decisions.json`](data/decisions.json).
+
+## Updates
+
+A GitHub Actions workflow refreshes the directory every day at 09:23 UTC: it rechecks bios, picks up new hires, promotions, and office moves, and redeploys the site.
+
+## Suggestions
+
+Spot an error or a missing alum? Email [elunt@wm.edu](mailto:elunt@wm.edu).
+
+## Project layout
+
+| Path | Contents |
+| --- | --- |
+| `site/` | The static website (HTML, CSS, and JavaScript, with no build step) and its published data in `site/data/directory.json` |
+| `pipeline/` | The Python crawler, parser, and publisher |
+| `config/` | Firm roster, per-firm source settings, hand-verified alumni, practice areas, and location groups |
+| `data/` | The full catalog of verified records and the log of manual decisions |
+| `docs/FIRM_SOURCES.md` | How each firm's alumni are collected and how to verify them |
+| `tests/` | Pipeline tests |
+
+## Running it locally
+
+Requires Python 3.13 or newer.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m http.server 8767 --directory site
+.venv/bin/python -m http.server 8767 --directory site   # then open http://localhost:8767/
+.venv/bin/python -m unittest discover -s tests           # run the tests
 ```
 
-Open [the local directory](http://localhost:8767/).
+## Maintaining the data
 
 ```sh
-.venv/bin/python -m unittest discover -s tests
-node --check site/directory.js
+.venv/bin/python -m pipeline.refresh                    # crawl and publish (what the daily workflow runs)
+.venv/bin/python -m pipeline.refresh --firm latham --dry-run   # try one firm without publishing
+.venv/bin/python -m pipeline.manual                     # turn hand-verified entries into decisions
+.venv/bin/python -m pipeline.refresh --publish-only     # apply decisions with no network requests
+.venv/bin/python -m pipeline.sources_report             # regenerate docs/FIRM_SOURCES.md
 ```
 
-## Host on GitHub Pages
+To fix a record, append an entry with a unique `id` and a `reason` to `data/decisions.json`, then publish:
 
-1. Push the project to your GitHub repository with `main` as its default branch.
-2. In **Settings → Pages → Build and deployment**, choose **GitHub Actions**. Run **Refresh and publish the directory** from the **Actions** tab for the first refresh and deployment. [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
-3. The workflow runs daily at 09:23 UTC, saves verified data to `main`, and deploys `site/` from that run. The repository must allow the workflow token to push generated data to `main`. If branch rules block the bot, give the automation an appropriate route to write generated data before relying on unattended refreshes. GitHub can disable scheduled workflows in public repositories after 60 days without repository activity. [GitHub Actions schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
-
-Suggestions come by email; the address is in the site footer.
-
-## Refresh and coverage
-
-The 2026 roster in `config/firms.tsv` contains ranks 1–200 and 25 selected boutiques. The Am Law rank column comes from the complete public 2026 9Sail table, cross-checked against ALM's published Top 100 chart. The boutiques are an editorial selection informed by Vault and Benchmark Litigation, with additional IP, tax, benefits, and government contracts firms. Existing firm bios establish individual listings. [2026 Am Law 200 data table](https://9sail.com/resources/press-publication/2026-digital-visibility-index-release/) · [ALM 2026 Am Law 100 chart](https://assets.alm.com/91/74/b00003054f078e59d89205239a82/nylj041626a.pdf) · [Vault boutique rankings](https://legacy.vault.com/best-companies-to-work-for/law/best-law-firms-in-each-practice-area/litigation-specialty) · [Benchmark Litigation](https://benchmarklitigation.com/countries/united-states/us)
-
-The crawler uses public sitemaps, linked people pages, and profile URLs in public page data. It checks robots rules, respects crawl delays, and stops an origin's batch on rate limiting. The default daily run inspects up to 60 bios per firm, so large rosters fill over multiple runs. Known alumni, manually supplied source URLs, and newly discovered URLs get priority. Previously checked members of the broader roster rotate through the queue. Coverage statuses distinguish reachable directories from sources that need discovery or parsing work.
-
-```sh
-.venv/bin/python -m pipeline.refresh
-.venv/bin/python -m pipeline.refresh --firm hunton --discover --force --per-firm 100
-.venv/bin/python -m pipeline.refresh --firm latham --dry-run
-# Full sweep of every discovered bio (hours; per-firm time budget in seconds)
-.venv/bin/python -m pipeline.refresh --dry-run --per-firm 100000 --budget 36000 --workers 120
-# After a parser change, re-read only the bios whose result could change
-.venv/bin/python -m pipeline.refresh --known-only --recheck other_affiliation,unclear_degree,unclear_title,no_profile,verified
-```
-
-- `config/firms.tsv` defines the annual roster and the usual people-directory path. Use `config/sources.json` to specify a firm's additional public sitemap or directory paths, permitted host aliases, profile URL patterns, and template selectors. Other source options:
-  - `url` and `hosts` follow a firm to a new domain (for example a merger) while keeping its firm ID.
-  - `profile_paths` lists bio URL prefixes; the longest matching prefix wins.
-  - `root_profiles` accepts short, name-like root slugs (`/jane-doe`) on sites that publish bios beside articles.
-  - `people_sitemaps` lists sitemaps that contain only bios; every URL in them is a bio candidate.
-  - `school_search` queries the firm's own people search for each W&M school name and prioritizes the bios it returns.
-  - `api` reads bios from a firm's JSON API (currently Great Jakes sites) and renders them for the usual extractor.
-  - `delay` slows requests for a firm that rate-limits the crawler.
-- `docs/FIRM_SOURCES.md` lists, for every firm, how its alumni are collected, the crawl numbers, and the exact links or steps to check the count on the firm's own site. Regenerate it with `python -m pipeline.sources_report` after each refresh. The verification routes come from the `check` entries in `config/sources.json`.
-- To update firms checked by hand: open each link under the firm in `docs/FIRM_SOURCES.md`, compare the names with `config/manual-alumni.json`, add or remove entries, then run `python -m pipeline.manual` and `python -m pipeline.refresh --publish-only`. An entry may set `seniority` when a firm's title is unusual (Sterne Kessler's "Director" is a partner).
-- `config/manual-alumni.json` records alumni verified by hand at firms whose sites block automated requests or forbid crawling in robots.txt. Each entry cites the public bio text or the firm's school filter. `python -m pipeline.manual` converts the entries to approve decisions in `data/decisions.json`.
-- `config/seed-bios.txt` accepts leads from human research and correction reports. A URL enters through the usual source verification before publication.
-- `.wm-cache/` keeps crawl queues, request validators, the most recent observations, and bounded enrichment state. GitHub Actions restores this cache before refreshes. Losing the cache restarts discovery and preserves published records in `data/catalog.json`.
-- `config/practices.json` defines 36 standardized practice areas. The four seniority values are Partner, Counsel, Associate, and Support. International office markets are in scope.
-
-### Optional API access
-
-The crawler and rules-based normalization work without credentials. Add any desired secrets under **Settings → Secrets and variables → Actions**.
-
-| Setting | Purpose |
+| Action | Effect |
 | --- | --- |
-| `BRAVE_SEARCH_API_KEY` | Adds weekly public web search for firm bios, especially useful when a firm exposes only part of its roster. Search results are leads and must pass the same live firm-bio verification. |
-| `ANTHROPIC_API_KEY` | Enables Claude practice-label normalization. The default model is `claude-haiku-5-5`. |
-| `DEEPSEEK_API_KEY` | Enables DeepSeek practice-label normalization. The default model is `deepseek-flash`. |
-
-Repository variables `LLM_PROVIDER` and `LLM_MODEL` select the provider and model. `LLM_MAX_CALLS` sets a per-run cap and defaults to 60. Claude Pro and Claude API billing are separate. DeepSeek uses an API key from its platform. The model receives firm practice labels and allowed categories. Degree eligibility, identity, source URLs, roles, and offices are determined from source evidence and editorial decisions. [Claude API access](https://support.claude.com/en/articles/8114521-how-can-i-access-the-claude-api) · [DeepSeek API setup](https://api-docs.deepseek.com/) · [Brave Search API setup](https://api-dashboard.search.brave.com/app/documentation/web-search/get-started)
-
-## Review and corrections
-
-Listings require a conferred W&M degree. Any published firm professional can qualify. A bio that is inaccessible, has unclear education, or appears to name an existing alum at a second firm can produce a review item. The refresh workflow uploads these items, source links, and field-level changes as the `directory-review` Actions artifact. Locally they are in `data/latest-review.json`, or in `.wm-cache/review.json` after a dry run.
-
-A new qualifying bio publishes automatically when its identity is unambiguous. Clear changes on an existing bio, such as promotions and office moves, also publish automatically. When a second firm's bio appears, the pipeline can preserve the person's existing record ID and transfer it after an exact normalized name and degree-year match plus confirmed unavailability of the old profile. Confirmed unavailability means HTTP 410, two separate dates with HTTP 404, or a clear inactive title. A missing profile without confirming evidence about a move stays in review. Because the directory records when it observes changes, a new listing can be a newly found profile or a new hire. Use **Recently changed** to sort by the date of the latest recorded change.
-
-To resolve a public issue or a review item, check the source and append a unique decision to `data/decisions.json`. The table shows the supported actions.
-
-| Action | Fields and effect |
-| --- | --- |
-| `approve` | Add a verified record with `name`, `firm` (configured firm ID), `title`, `seniority`, `offices`, `practices`, and `degrees` in `fields`. Each degree needs `degree`, `year` (or null), and a short `evidence` excerpt. An optional `replace` URL records a verified move using the previous person's ID. |
-| `correct` | Set one or more verified profile fields in `fields` on an existing record. Corrected fields stay pinned on the same source until unlocked. |
-| `unlock` | Return the existing profile to automatic field updates. |
-| `hide` | Remove an inactive or erroneous record and suppress rediscovery of that URL until an explicit new approval. |
-
-Here is an example of an office correction.
+| `approve` | Add a verified person (name, firm, title, seniority, offices, practices, and degrees with evidence). |
+| `correct` | Override one or more fields on an existing person; the override stays until unlocked. |
+| `unlock` | Return a person to automatic updates from their bio. |
+| `hide` | Remove a person and keep that bio URL from being re-added. |
 
 ```json
 {
-  "id": "issue-12",
+  "id": "fix-office-example",
   "action": "correct",
-  "bio": "https://www.lw.com/en/people/example-person",
-  "reason": "Issue #12 and the firm bio confirm the current office.",
+  "bio": "https://www.example.com/people/jane-doe",
+  "reason": "The firm bio lists New York as her office.",
   "fields": { "offices": ["New York"] }
 }
 ```
 
-The default-branch push runs the editorial publisher and deploys the corrected directory. Preview the same command locally with `.venv/bin/python -m pipeline.refresh --publish-only`. For an annual roster revision, keep firm IDs stable where possible, update the ranks and sources, and clear or replace affected listings before removing firms from scope.
+Optional repository secrets add extra features: `BRAVE_SEARCH_API_KEY` adds web search for bios a firm's site doesn't link, and `DEEPSEEK_API_KEY` or `ANTHROPIC_API_KEY` enables AI-assisted matching of firm practice labels to the 36 categories. Everything else works without them.
 
 ## Credits
 
-The directory is an independent alumni project. The page displays the William & Mary Law School photo by Passpeas, edited with Adobe Firefly to remove its watermark, then cropped and served as a resized WebP under CC BY-SA 4.0. The credit appears on the About page. The locally hosted Instrument Serif and Public Sans fonts are distributed with their SIL Open Font Licenses in `site/assets/`. [William & Mary Law School photo](https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg) · [Photo license](https://creativecommons.org/licenses/by-sa/4.0/)
+An independent alumni project, not affiliated with William & Mary. The header photo of William & Mary Law School is by [Passpeas](https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg), edited with Adobe Firefly and cropped, used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Instrument Serif and Public Sans fonts are included under their SIL Open Font Licenses in `site/assets/`.

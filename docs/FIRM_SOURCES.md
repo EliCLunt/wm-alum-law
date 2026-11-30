@@ -29,7 +29,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 - **How to verify:**
   - No school filter (Advanced Filters: Country, Capability, Offices). https://www.dlapiper.com/en/people?q=%22William%20%26%20Mary%22&t=All returns name matches only (Mary, William, Williams). Site blocks crawlers. Not covered.
 
-## 4. Gibson Dunn — 16 published
+## 4. Gibson Dunn — 15 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
 - **Crawl:** 2321 bios found, 2321 read, 0 not yet read, 0 held (Discovery active)
