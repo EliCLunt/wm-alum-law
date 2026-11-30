@@ -18,11 +18,13 @@ def get_args():
     parser.add_argument("--firm", action="append", help="Firm ID or hostname, repeatable.")
     parser.add_argument("--workers", type=int, default=18, help="Number of firms scanned at once.")
     parser.add_argument("--per-firm", type=int, default=60, help="Maximum bio requests per firm.")
+    parser.add_argument("--budget", type=int, default=240, help="Seconds of crawling allowed per firm.")
     parser.add_argument("--model-calls", type=int, default=60, help="Maximum optional model requests per run.")
     parser.add_argument("--cache", default=str(CACHE), help="Directory for resumable crawl data.")
     parser.add_argument("--discover", action="store_true", help="Rescan firm discovery sources.")
     parser.add_argument("--known-only", action="store_true", help="Skip discovery and revisit published, cached, and manually seeded candidates.")
     parser.add_argument("--force", action="store_true", help="Recheck profiles before their cache expires.")
+    parser.add_argument("--recheck", default="", help="Comma-separated statuses to recheck now, e.g. after a parser fix.")
     parser.add_argument("--publish-only", action="store_true", help="Apply editorial decisions with no network traffic.")
     parser.add_argument("--dry-run", action="store_true", help="Update the crawl cache and report only.")
     args = parser.parse_args()
@@ -34,7 +36,7 @@ def get_args():
 def main():
     options = get_args()
     firms = load_firms()
-    selected = list(firms)
+    selected = [firm_id for firm_id, firm in firms.items() if not firm.get("merged_into")]
     if options.firm:
         hosts = {site_host(firm["url"]): key for key, firm in firms.items()}
         selected = list(dict.fromkeys(hosts.get(key.removeprefix("www."), key) for key in options.firm))
@@ -52,7 +54,8 @@ def main():
     apply_decisions(catalog, decisions, firms, day)
     by_firm = defaultdict(list)
     seeds = defaultdict(list)
-    firm_lookup = {site_host(firm["url"]): key for key, firm in firms.items()}
+    firm_lookup = {host: key for key, firm in firms.items()
+                   for host in [site_host(firm["url"]), *firm.get("hosts", [])]}
     for person in catalog["people"].values():
         by_firm[person["firm"]].append(person)
     for line in (CONFIG / "seed-bios.txt").read_text(encoding="utf-8").splitlines():

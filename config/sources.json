@@ -11,6 +11,9 @@
     ],
     "office": [
       "#bioOffice a"
+    ],
+    "check": [
+      "https://www.hunton.com/people \u2192 school/education filter \u2192 select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
     ]
   },
   "latham": {
@@ -26,6 +29,10 @@
     ],
     "office": [
       ".hero-people-detail a[href*='/offices/']"
+    ],
+    "check": [
+      "https://www.lw.com/en/people#f-peopleschools=William%20%26%20Mary,William%20%26%20Mary%20Law%20School&sortCriteria=%40peoplelastname%20ascending",
+      "School filter (People > School) with both W&M options. 2026-11-30: 22 results = 21 current + Michael G. Egge (Retired Partner, excluded). The filter misses Laura C. Whitworth, whose bio lists 'BS in Chemistry, College of William & Mary'; the site lists 22 current alumni."
     ]
   },
   "kirkland": {
@@ -37,6 +44,9 @@
     ],
     "office": [
       ".profile-heading__location a"
+    ],
+    "check": [
+      "https://www.kirkland.com/lawyers \u2192 School filter \u2192 'William & Mary Law School' (the only W&M entry; undergraduate schools are not listed)."
     ]
   },
   "mcguirewoods": {
@@ -59,6 +69,10 @@
       ".hero-person-footer a[href*=\"/offices\"]",
       ".hero-person a[href*=\"/offices/\"]",
       ".person-contact a[href*=\"/offices/\"]"
+    ],
+    "check": [
+      "https://www.cooley.com/people#t=cooley-coveo-tab-people-listing&sort=%40personsortname%20ascending&numberOfResults=50&f:cooley-schools-facet=[William%20%26%20Mary,William%20%26%20Mary%20Law%20School,College%20of%20William%20%26%20Mary]",
+      "School facet: type 'William' (gives 'William & Mary' and 'William & Mary Law School') and 'College of W' (gives 'College of William & Mary'); the facet search matches from the start of the name. 2026-11-30: 23 results = every published alumnus. Two were added after this check: MaryBeth Shreiner, and Charles King, whose /in-depth page is missing (the crawler now falls back to the plain bio)."
     ]
   },
   "mofo.com": {
@@ -67,6 +81,9 @@
     ],
     "office": [
       ".profile-hero__details--title-location span:last-child"
+    ],
+    "check": [
+      "https://www.mofo.com/people > More Search Options > Education: 'College of William & Mary', then 'William & Mary School of Law' (the URL does not change). 2026-11-30: 3 + 2 = 5 (Fitz Collings, Jeff Jaeckel, Scott Lesmes, Daniel Farraye, Sam Habein). Three were missing from the site because a temporary connection failure marked their bios as errors; they are re-read before publishing."
     ]
   },
   "herrick.com": {
@@ -95,11 +112,17 @@
     "single_office": {
       "name": "Washington, DC",
       "source": "https://www.wiley.law/about"
-    }
+    },
+    "check": [
+      "https://www.wiley.law/people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
   },
   "dwt.com": {
     "title": [
       ".bio-hero__level"
+    ],
+    "check": [
+      "https://www.dwt.com/people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'. Compare the combined list with the published names."
     ]
   },
   "hugheshubbard.com": {
@@ -113,12 +136,20 @@
     ],
     "office": [
       ".people__hero__offices__office > div:first-child"
+    ],
+    "check": [
+      "https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary",
+      "https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law",
+      "https://www.williamsmullen.com/people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'College of William & Mary School of Law'. Compare the combined list with the published names."
     ]
   },
   "squirepattonboggs.com": {
     "title": [
       ".person-role",
       ".profile__title"
+    ],
+    "check": [
+      "No school filter on https://www.squirepattonboggs.com/our-people/ (Services, Industries, Hot topics, Locations); the search matches names (for example everyone named William or Mary). All 1,468 bios are read in the full crawl."
     ]
   },
   "bakerbotts.com": {
@@ -177,6 +208,10 @@
     ],
     "title": [
       ".professional-details__role"
+    ],
+    "check": [
+      "https://www.proskauer.com/professionals?general=no&schools=190,246,699,819",
+      "Filter by > Schools (open it, type 'William'): 'College of William and Mary', '... Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School'. 2026-11-30: 5 results = 5 published, same people. (Proskauer's sitemap still lists many departed lawyers; those bios return 404 and are skipped.)"
     ]
   },
   "sewkis.com": {
@@ -198,6 +233,9 @@
   "winstead.com": {
     "heading": [
       ".breadcrumb_last"
+    ],
+    "check": [
+      "https://www.winstead.com/People \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'; 'College of William and Mary'. Compare the combined list with the published names."
     ]
   },
   "venable.com": {
@@ -206,9 +244,12 @@
     ]
   },
   "sidley.com": {
-    "skip_sitemaps": true,
-    "directories": [
+    "delay": 6,
+    "profile_paths": [
       "/en/people"
+    ],
+    "check": [
+      "https://www.sidley.com/en/people \u2192 'Search Education' field \u2192 type 'Mary' and pick each W&M entry."
     ]
   },
   "nortonrosefulbright.com": {
@@ -216,6 +257,10 @@
     "directories": [
       "/en-us/people",
       "/en-gb/people"
+    ],
+    "check": [
+      "https://www.nortonrosefulbright.com/en-us/people#q=william%20and%20mary&numberOfResults=50",
+      "Keyword search (matches names like William too). Hits are listed in config/seed-bios.txt and verified by the crawler; only bios with a W&M degree publish."
     ]
   },
   "stblaw.com": {
@@ -230,41 +275,81 @@
     ],
     "education": [
       "h2.wp-block-title--xxxs"
+    ],
+    "delay": 6,
+    "check": [
+      "https://www.stblaw.com/our-team/?school=8258%2C8699",
+      "Schools filter with 'College of William and Mary' and 'William and Mary School of Law' (type 'William' in the Schools box). 2026-11-30: 11 results = 11 published, same people."
     ]
   },
   "paulweiss.com": {
     "profile_patterns": [
       "/professionals/(?:associates|partners-and-counsel|professionals)/[a-z0-9.\\-]+"
+    ],
+    "check": [
+      "https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18124",
+      "https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18316",
+      "https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18677",
+      "Schools filter: 'College of William & Mary', 'College of William and Mary', 'William & Mary Law School'. 2026-11-30: 7 + 1 + 2 = 10 = 10 published, same people."
     ]
   },
   "cozen.com": {
-    "profile_patterns": [
-      "/people/bios/[a-z0-9.\\-]+"
+    "skip_sitemaps": true,
+    "directories": [],
+    "profile_paths": [
+      "/people/bios"
+    ],
+    "note": "People listing loads from /data, which robots.txt disallows; alumni come from the site's search page.",
+    "check": [
+      "https://www.cozen.com/people \u2192 Law School filter \u2192 'College of William and Mary', then 'William & Mary Law School' (the filter does not change the URL)."
     ]
   },
   "orrick.com": {
     "profile_patterns": [
       "(?:/en)?/people/[a-z0-9]/[a-z0-9]/[a-z0-9]/[a-z0-9.\\-]+"
+    ],
+    "check": [
+      "https://www.orrick.com/People?s=William%2B%2526%2BMary%2BLaw%2BSchool&t=personnel",
+      "https://www.orrick.com/People?s=William%2B%2526%2BMary&t=personnel",
+      "https://www.orrick.com/People?s=College%2Bof%2BWilliam%2B%2526%2BMary&t=personnel"
     ]
   },
   "ballardspahr.com": {
     "profile_patterns": [
       "/people/(?:attorneys|professionals)/[a-z]/[a-z0-9.\\-]+"
+    ],
+    "delay": 6,
+    "check": [
+      "https://www.ballardspahr.com/people \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
     ]
   },
   "debevoise.com": {
     "profile_patterns": [
       "/carllasker"
+    ],
+    "people_sitemaps": [
+      "/sitemap/professionals"
+    ],
+    "skip_sitemaps": true,
+    "check": [
+      "No school filter on https://www.debevoise.com/professionals (Capabilities, Title, Office); the keyword search does not return education matches. All 1,136 bios in the firm's people sitemap are read in the full crawl."
     ]
   },
   "mvalaw.com": {
     "profile_patterns": [
       "/people-[a-z0-9.\\-]+"
+    ],
+    "check": [
+      "https://www.mvalaw.com/people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'. Compare the combined list with the published names."
     ]
   },
   "cov.com": {
     "education": [
       "table.info-list tr:has(> :is(th,td):first-child:-soup-contains(\"Education\")) td > ul > li"
+    ],
+    "check": [
+      "https://www.cov.com/en/professionals#sort=%40titlesort%20descending&numberOfResults=60&f:Schools=[College%20of%20William%20and%20Mary,College%20of%20William%20and%20Mary%2C%20Marshall-Wythe%20School%20of%20Law,William%20%26%20Mary%20Law%20School]",
+      "Schools facet with 'College of William and Mary' (19), 'College of William and Mary, Marshall-Wythe School of Law' (14), 'William & Mary Law School' (2). 2026-11-30: 34 unique = 34 published."
     ]
   },
   "finnegan.com": {
@@ -280,6 +365,815 @@
   "jacksonlewis.com": {
     "office": [
       ".position-office .office"
+    ],
+    "check": [
+      "https://www.jacksonlewis.com/people?school=College+of+William+%26+Mary",
+      "https://www.jacksonlewis.com/people?school=College+of+William+%26+Mary+Law+School",
+      "https://www.jacksonlewis.com/people?school=William+%26+Mary+Law+School",
+      "Cross-checked 2026-11-30: the firm's filter lists 10 people, the same 10 the crawler verified."
     ]
+  },
+  "dickinson-wright.com": {
+    "url": "https://www.dwlaw.com",
+    "people_path": "/our-people",
+    "hosts": [
+      "dickinson-wright.com",
+      "dwlaw.com"
+    ]
+  },
+  "frostbrowntodd.com": {
+    "url": "https://fbtgibbons.com",
+    "people_path": "/people",
+    "hosts": [
+      "fbtgibbons.com",
+      "frostbrowntodd.com"
+    ]
+  },
+  "mwe.com": {
+    "url": "https://www.mcdermottlaw.com",
+    "people_path": "/people",
+    "hosts": [
+      "mcdermottlaw.com",
+      "mwe.com"
+    ],
+    "check": [
+      "https://www.mcdermottlaw.com/people/?sch=William+%26+Mary+Law+School",
+      "Filter > Law school only (no undergraduate filter). 2026-11-30: 6 results = the 6 published W&M J.D.s (ignore the promo cards above the results). The other 8 published alumni hold W&M undergraduate or master's degrees, which the site cannot filter; their bios were read in the full crawl."
+    ]
+  },
+  "perkinscoie.com": {
+    "url": "https://www.ashurstperkinscoie.com",
+    "people_path": "/en/people",
+    "hosts": [
+      "ashurstperkinscoie.com",
+      "perkinscoie.com"
+    ]
+  },
+  "winston.com": {
+    "url": "https://www.winstontaylor.com",
+    "people_path": "/people",
+    "hosts": [
+      "winston.com",
+      "winstontaylor.com"
+    ],
+    "check": [
+      "No school filter on https://www.winstontaylor.com/people (Practice Area, Role, Location, Sector); the search matches names. All 1,502 bios are read in the full crawl."
+    ]
+  },
+  "lewisandllewellyn.com": {
+    "url": "https://lewisllewellyn.com",
+    "people_path": "/people",
+    "hosts": [
+      "lewisandllewellyn.com",
+      "lewisllewellyn.com"
+    ]
+  },
+  "wsgr.com": {
+    "heading": [
+      "[class*='bio-header-info__name']"
+    ],
+    "title": [
+      "[class*='bio-header-info__position']"
+    ],
+    "office": [
+      "[class*='bio-header-info__mainOffice']"
+    ],
+    "delay": 6,
+    "check": [
+      "https://www.wsgr.com/en/people/?sc=3590",
+      "https://www.wsgr.com/en/people/?sc=49077254",
+      "https://www.wsgr.com/en/people/?sc=3589",
+      "https://www.wsgr.com/en/people/?sc=170417",
+      "https://www.wsgr.com/en/people/?sc=172993",
+      "https://www.wsgr.com/en/people/?sc=3828",
+      "Search School has six W&M spellings; each link is one of them. Exclude Partner Emeritus."
+    ]
+  },
+  "pbwt.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "pbwt2_production"
+    }
+  },
+  "stradley.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "stradley_production"
+    },
+    "check": [
+      "https://www.stradley.com/people?search%5Bpost_type%5D=person&search%5Beducation_fieldset%5D=365",
+      "Also 'The College of William and Mary School of Law' in the school filter. Automated through the site's data feed (Great Jakes)."
+    ]
+  },
+  "rc.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "robinson_production"
+    }
+  },
+  "offitkurman.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "offit_production",
+      "listing": "/people"
+    }
+  },
+  "ubglaw.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "ulmer_production"
+    }
+  },
+  "wilsonelser.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "wilson_production"
+    }
+  },
+  "icemiller.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "icemiller_production"
+    }
+  },
+  "sullivanlaw.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "sullivan_production",
+      "listing": "/people"
+    }
+  },
+  "pryorcashman.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "pryor_production",
+      "listing": "/people"
+    }
+  },
+  "polsinelli.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "polsinelli_production"
+    }
+  },
+  "dorsey.com": {
+    "root_profiles": true
+  },
+  "marshalldennehey.com": {
+    "root_profiles": true
+  },
+  "porterwright.com": {
+    "root_profiles": true
+  },
+  "armstrongteasdale.com": {
+    "root_profiles": true
+  },
+  "vorys.com": {
+    "root_profiles": true,
+    "check": [
+      "https://www.vorys.com/professionals \u2192 school/education filter \u2192 select each of: 'College of William and Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "manatt.com": {
+    "root_profiles": true
+  },
+  "hollandhart.com": {
+    "root_profiles": true,
+    "check": [
+      "https://www.hollandhart.com/people \u2192 school/education filter \u2192 select each of: 'College of William and Mary'; 'William & Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "bakerdonelson.com": {
+    "root_profiles": true
+  },
+  "choate.com": {
+    "people_sitemaps": [
+      "/team_member-sitemap.xml"
+    ],
+    "skip_sitemaps": true
+  },
+  "groom.com": {
+    "people_sitemaps": [
+      "/poa_person-sitemap.xml"
+    ],
+    "skip_sitemaps": true
+  },
+  "fennemorelaw.com": {
+    "people_sitemaps": [
+      "/crb_attorney-sitemap.xml"
+    ],
+    "skip_sitemaps": true,
+    "check": [
+      "https://www.fennemorelaw.com/people/ \u2192 school/education filter \u2192 select each of: 'The College of William and Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "lowenstein.com": {
+    "profile_paths": [
+      "/people/attorneys",
+      "/people/lawyers-advisors"
+    ],
+    "sitemaps": [
+      "/sitemap.xml"
+    ]
+  },
+  "kasowitz.com": {
+    "profile_paths": [
+      "/people/all"
+    ],
+    "sitemaps": [
+      "/sitemap.xml"
+    ],
+    "check": [
+      "https://www.kasowitz.com/people \u2192 school/education filter \u2192 select each of: 'William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "shumaker.com": {
+    "people_sitemaps": [
+      "/professional-sitemap1.xml",
+      "/professional-sitemap2.xml",
+      "/professional-sitemap3.xml"
+    ],
+    "skip_sitemaps": true
+  },
+  "heckerfink.com": {
+    "profile_paths": [
+      "/our-talent"
+    ],
+    "people_path": "/our-talent"
+  },
+  "goodwinlaw.com": {
+    "delay": 6,
+    "check": [
+      "https://www.goodwinlaw.com/en/search#tab=people&q=%22William%20%26%20Mary%22",
+      "https://www.goodwinlaw.com/en/search#tab=people&q=%22William%20and%20Mary%22",
+      "No school filter; the keyword search matches the full bio, so results include people who only mention W&M (e.g. law review, moot court). Open each result and check its Credentials > Education. 2026-11-30: 13 + 7 results, 19 unique people, 19 with a W&M degree."
+    ]
+  },
+  "hoganlovells.com": {
+    "url": "https://www.hlc.com",
+    "hosts": [
+      "hlc.com",
+      "hoganlovells.com"
+    ],
+    "people_path": "/en/people",
+    "profile_paths": [
+      "/en/professionals"
+    ],
+    "skip_sitemaps": true,
+    "directories": [],
+    "school_search": {
+      "url": "/api/sitecore/People/GetFilterAndSearchResults",
+      "method": "POST",
+      "params": {
+        "sortby": "relevance",
+        "language": "en",
+        "personschool": "{school}",
+        "pagenum": "{page}"
+      },
+      "schools": [
+        "College of William & Mary",
+        "William & Mary Law School"
+      ],
+      "json_field": "searchResultsPartialView"
+    },
+    "delay": 6,
+    "check": [
+      "https://www.hlc.com/en/people \u2192 Expand search options \u2192 Education \u2192 'College of William & Mary' and 'William & Mary Law School'. Automated through the same search's API."
+    ]
+  },
+  "selendy.com": {
+    "url": "https://www.selendygay.com",
+    "hosts": [
+      "selendygay.com",
+      "selendy.com"
+    ],
+    "people_path": "/people"
+  },
+  "brownrudnick.com": {
+    "skip_sitemaps": true,
+    "directories": [
+      "/all-people/"
+    ],
+    "root_profiles": true,
+    "check": [
+      "https://brownrudnick.com/all-people/?education_query=WILLIAM-MARY-LAW-SCHOOL",
+      "School \u2192 'William & Mary Law School' (the only W&M entry). robots.txt forbids crawlers, so this firm is checked by hand."
+    ]
+  },
+  "gray-robinson.com": {
+    "skip_sitemaps": true,
+    "directories": [
+      "/biographies"
+    ],
+    "profile_paths": [
+      "/attorneys-professionals"
+    ]
+  },
+  "gibbsbruns.com": {
+    "people_path": "/people",
+    "directories": [
+      "/people/"
+    ]
+  },
+  "lewisbrisbois.com": {
+    "title": [
+      ".bio-info--header .title"
+    ]
+  },
+  "cadwalader.com": {
+    "merged_into": "hoganlovells.com",
+    "note": "Merged with Hogan Lovells as Hogan Lovells Cadwalader (hlc.com); its people are listed under hoganlovells.com."
+  },
+  "foxrothschild.com": {
+    "api": {
+      "type": "greatjakes",
+      "index": "fox2_production",
+      "listing": "/people"
+    },
+    "check": [
+      "https://www.foxrothschild.com/people?search%5Bpost_type%5D=person&search%5Beducation_fieldset%5D=821",
+      "Advanced Search \u2192 Select a school \u2192 also 'The College of William and Mary' and 'William & Mary Law School'. Automated through the site's data feed (Great Jakes)."
+    ]
+  },
+  "akingump.com": {
+    "check": [
+      "https://www.akingump.com/en/lawyers-advisors?sc=1001296",
+      "https://www.akingump.com/en/lawyers-advisors?sc=1001399",
+      "https://www.akingump.com/en/lawyers-advisors?sc=1118211",
+      "Advanced Search \u2192 School. Exclude Partner Emeritus."
+    ]
+  },
+  "jenner.com": {
+    "check": [
+      "https://www.jenner.com/en/people?sc=34924",
+      "https://www.jenner.com/en/people?sc=35703"
+    ]
+  },
+  "ropesgray.com": {
+    "check": [
+      "https://www.ropesgray.com/en/people?schools=6b6840d9-f6d9-43f1-b6fd-6d8b7cd7e2e3&schools=c35e9b36-2528-47ca-bda6-ff2b0cdab0ad&schools=3330decd-3eef-435c-b7fc-baae4a094bae&schools=23c25290-e4d0-475e-b047-404da063298a&page=0",
+      "Advanced Search \u2192 Law School; the link selects all four W&M spellings."
+    ]
+  },
+  "omm.com": {
+    "check": [
+      "https://www.omm.com/professionals?page=1&query=William%20%26%20Mary&engine=elastic&filter=relevance",
+      "Keyword search with 'Search by Name Only' unchecked. Open each hit: keep only bios listing a W&M degree."
+    ]
+  },
+  "whitecase.com": {
+    "check": [
+      "https://www.whitecase.com/people/all/all/all/all/all/2481/search_api_relevance/DESC",
+      "https://www.whitecase.com/people/all/all/all/all/all/11211/search_api_relevance/DESC",
+      "https://www.whitecase.com/people/all/all/all/all/all/12781/search_api_relevance/DESC"
+    ]
+  },
+  "paulhastings.com": {
+    "check": [
+      "https://www.paulhastings.com/professionals?facets=ph_education%3DCollege%2Bof%2BWilliam%2B%2526%2BMary",
+      "https://www.paulhastings.com/professionals?facets=ph_education%3DCollege%2Bof%2BWilliam%2B%2526%2BMary%252C%2BMarshall-Wythe%2BSchool%2Bof%2BLaw",
+      "https://www.paulhastings.com/professionals?facets=ph_education%3DWilliam%2B%2526%2BMary%2BLaw%2BSchool"
+    ]
+  },
+  "sheppard.com": {
+    "check": [
+      "https://www.sheppard.com/people?law_school=College%2520of%2520William%2520and%2520Mary",
+      "https://www.sheppard.com/people?undergrad=The%2520College%2520of%2520William%2520and%2520Mary",
+      "Ignore the featured leadership cards below the results."
+    ]
+  },
+  "fenwick.com": {
+    "check": [
+      "https://www.fenwick.com/people?education%5B80611%5D=80611&query="
+    ]
+  },
+  "friedfrank.com": {
+    "check": [
+      "https://www.friedfrank.com/our-people?law_school=College+of+William+and+Mary",
+      "https://www.friedfrank.com/our-people?law_school=William+and+Mary+School+of+Law",
+      "https://www.friedfrank.com/our-people?college=College+of+William+and+Mary",
+      "https://www.friedfrank.com/our-people?college=The+College+of+William+%26+Mary"
+    ]
+  },
+  "wlrk.com": {
+    "check": [
+      "https://www.wlrk.com/attorneys/?asf_ls=570",
+      "https://www.wlrk.com/attorneys/?asf_ugs=306"
+    ]
+  },
+  "blankrome.com": {
+    "check": [
+      "https://www.blankrome.com/people/?school=William+%26+Mary+School+of+Law",
+      "https://www.blankrome.com/people/?school=College+of+William+%26+Mary",
+      "https://www.blankrome.com/people/?school=College+of+William+and+Mary"
+    ]
+  },
+  "vedder.com": {
+    "check": [
+      "https://www.vedder.com/people/?school=William+%26+Mary+Law+School",
+      "https://www.vedder.com/people/?school=College+of+William+and+Mary"
+    ]
+  },
+  "michaelbest.com": {
+    "check": [
+      "https://www.michaelbest.com/people/?school=William+%26+Mary+Law+School"
+    ]
+  },
+  "thompsonhine.com": {
+    "check": [
+      "https://www.thompsonhine.com/professionals/?school=College+of+William+and+Mary"
+    ]
+  },
+  "bipc.com": {
+    "check": [
+      "https://www.bipc.com/people \u2192 Filter \u2192 Schools \u2192 each W&M spelling (8 variants; the filter does not change the URL). Owner confirmed 1 result."
+    ]
+  },
+  "wilmerhale.com": {
+    "check": [
+      "No school filter on wilmerhale.com/en/people (filters: Name, Solution, Position, Location, Experience). Found by web search for site:wilmerhale.com/en/people \"William & Mary\"; each bio opened and confirmed. Partial."
+    ]
+  },
+  "dentons.com": {
+    "check": [
+      "https://www.dentons.com/en/our-professionals?Filters=%26sectorid%3D%26practiceid%3D%26positionid%3D%26languageid%3D%26inpid%3D%26countryid%3D%26Keywords%3D__DQ__william%20__AMP__%20mary__DQ__%26page%3D1",
+      "https://www.dentons.com/en/our-professionals?Filters=%26sectorid%3D%26practiceid%3D%26positionid%3D%26languageid%3D%26inpid%3D%26countryid%3D%26Keywords%3D__DQ__william%20and%20mary__DQ__%26page%3D1",
+      "Keyword search, run with both quoted spellings. Open each hit: keep only bios listing a W&M degree."
+    ]
+  },
+  "duanemorris.com": {
+    "check": [
+      "https://www.duanemorris.com/site/listings/peoplesearch.html \u2192 Attorneys tab \u2192 type 'Mary' in Educational Institutions \u2192 pick 'College of William & Mary', submit; repeat with 'College of William and Mary, Marshall-Wythe School of Law' and 'William and Mary School of Law' (the filter does not change the URL)."
+    ]
+  },
+  "sternekessler.com": {
+    "check": [
+      "https://www.sternekessler.com/professionals/#/?university=college-of-william-and-mary,william-mary-law-school&page=1",
+      "Advanced Filters \u2192 University \u2192 'College of William and Mary' and 'William & Mary Law School' \u2192 Apply. 'Director' is the firm's partner title."
+    ]
+  },
+  "spencerfane.com": {
+    "check": [
+      "https://www.spencerfane.com/professionals/?school_id=1277",
+      "https://www.spencerfane.com/professionals/?school_id=454",
+      "Filter By \u2192 School \u2192 'College of William & Mary' (1277) and 'William & Mary Law School' (454)."
+    ]
+  },
+  "hansonbridgett.com": {
+    "check": [
+      "https://www.hansonbridgett.com/people-search?f%5B0%5D=education%3A8665",
+      "People \u2192 Filters \u2192 Education \u2192 'The College of William and Mary' (the only W&M entry)."
+    ]
+  },
+  "milesstockbridge.com": {
+    "url": "https://www.mslaw.com",
+    "hosts": [
+      "mslaw.com",
+      "milesstockbridge.com"
+    ],
+    "people_path": "/people",
+    "api": {
+      "type": "greatjakes",
+      "index": "miles_production",
+      "listing": "/people"
+    },
+    "check": [
+      "https://www.mslaw.com/people \u2014 no school filter (Position, Service, Industry, Location, Bar admission); the keyword box searches names. Automated through the site's data feed (Great Jakes), which reads every bio."
+    ],
+    "note": "Domain moved from milesstockbridge.com to mslaw.com."
+  },
+  "dlapiper.com": {
+    "check": [
+      "No school filter (Advanced Filters: Country, Capability, Offices). https://www.dlapiper.com/en/people?q=%22William%20%26%20Mary%22&t=All returns name matches only (Mary, William, Williams). Site blocks crawlers. Not covered."
+    ]
+  },
+  "goldbergsegalla.com": {
+    "check": [
+      "No school filter (Advanced Filters: Title, Offices, Practice, Industry, Admissions by State); both search boxes match names. Site blocks crawlers. Not covered."
+    ]
+  },
+  "desmaraisllp.com": {
+    "check": [
+      "https://www.desmaraisllp.com/professionals \u2014 filters are professional type and office only; 103 people. Site blocks crawlers. Not covered."
+    ]
+  },
+  "quinnemanuel.com": {
+    "sitemaps": [
+      "/sitemap"
+    ],
+    "check": [
+      "No school filter on https://www.quinnemanuel.com/attorneys (filters are country, office, practice area, profile type; the search box matches names only).",
+      "Full roster: all 1,200 bios are listed in https://www.quinnemanuel.com/sitemap and every one is read. Spot-check by opening the bios listed on the site; a browser scan of all 1,200 bios on 2026-11-30 found the same 4 alumni."
+    ]
+  },
+  "ebmlaw.com": {
+    "url": "https://www.elsberglaw.com",
+    "hosts": [
+      "elsberglaw.com",
+      "ebmlaw.com"
+    ],
+    "people_path": "/trial-lawyers",
+    "note": "Domain moved from ebmlaw.com to elsberglaw.com.",
+    "check": [
+      "https://www.elsberglaw.com/trial-lawyers \u2014 no school filter; the crawler reads every bio listed in the site's sitemap."
+    ],
+    "heading": [
+      "div.attorney-name-wrapper:not(.w-embed)"
+    ]
+  },
+  "gibsondunn.com": {
+    "check": [
+      "https://www.gibsondunn.com/people/ \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "klgates.com": {
+    "check": [
+      "https://www.klgates.com/People \u2192 school/education filter \u2192 select each of: 'College of William and Mary'; 'William and Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "velaw.com": {
+    "check": [
+      "https://www.velaw.com/people/ \u2192 school/education filter \u2192 select each of: 'William and Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "nelsonmullins.com": {
+    "check": [
+      "https://www.nelsonmullins.com/professionals \u2192 school/education filter \u2192 select each of: 'College of William and Mary'; 'College of William and Mary School of Law'; 'Marshall-Wythe School of Law, College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "katten.com": {
+    "check": [
+      "https://katten.com/professionals \u2192 school/education filter \u2192 select each of: 'College of William and Mary'; 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "huschblackwell.com": {
+    "check": [
+      "https://www.huschblackwell.com/people \u2192 school/education filter \u2192 select each of: 'College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "cahill.com": {
+    "check": [
+      "https://www.cahill.com/professionals \u2192 school/education filter \u2192 select each of: 'The College of William & Mary'; 'The College of William and Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "swlaw.com": {
+    "check": [
+      "https://www.swlaw.com/people/ \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "honigman.com": {
+    "check": [
+      "https://www.honigman.com/professionals \u2192 school/education filter \u2192 select each of: 'The College of William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "quarles.com": {
+    "check": [
+      "https://www.quarles.com/people \u2192 school/education filter \u2192 select each of: 'William & Mary'; 'William & Mary Law School'; 'William & Mary Raymond A. Mason School of Business'. Compare the combined list with the published names."
+    ]
+  },
+  "maynardnexsen.com": {
+    "check": [
+      "https://www.maynardnexsen.com/professionals \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'College of William & Mary Law School'; 'College of William and Mary'; 'The College of William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "chapman.com": {
+    "check": [
+      "https://www.chapman.com/people \u2192 school/education filter \u2192 select each of: 'College of William and Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "kutakrock.com": {
+    "check": [
+      "https://www.kutakrock.com/people \u2192 school/education filter \u2192 select each of: 'College of William and Mary School of Law'; 'William and Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "stinson.com": {
+    "check": [
+      "https://www.stinson.com/people \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "mccarter.com": {
+    "check": [
+      "https://www.mccarter.com/people/ \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "foleyhoag.com": {
+    "check": [
+      "https://foleyhoag.com/people/ \u2192 school/education filter \u2192 select each of: 'College of William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "stoel.com": {
+    "check": [
+      "https://www.stoel.com/people \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "fredlaw.com": {
+    "check": [
+      "https://www.fredlaw.com/professionals \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "burr.com": {
+    "check": [
+      "https://www.burr.com/people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "ebglaw.com": {
+    "check": [
+      "https://www.ebglaw.com/people \u2192 school/education filter \u2192 select each of: 'College of William and Mary'; 'The College of William and Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "carltonfields.com": {
+    "check": [
+      "https://www.carltonfields.com/people \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "daypitney.com": {
+    "check": [
+      "https://www.daypitney.com/attorneys \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'William & Mary Law School'; 'William and Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "sgrlaw.com": {
+    "check": [
+      "https://www.sgrlaw.com/attorneys \u2192 school/education filter \u2192 select each of: 'College of William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "shutts.com": {
+    "check": [
+      "https://www.shutts.com/professionals \u2192 school/education filter \u2192 select each of: 'College of William & Mary School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "agg.com": {
+    "check": [
+      "https://www.agg.com/professionals \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "hodgsonruss.com": {
+    "check": [
+      "https://www.hodgsonruss.com/professionals \u2192 school/education filter \u2192 select each of: 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "bsk.com": {
+    "check": [
+      "https://www.bsk.com/people \u2192 school/education filter \u2192 select each of: 'College of William and Mary School of Law'; 'William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "eckertseamans.com": {
+    "check": [
+      "https://www.eckertseamans.com/our-people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'. Compare the combined list with the published names."
+    ]
+  },
+  "rutan.com": {
+    "check": [
+      "https://www.rutan.com/attorneys/ \u2192 school/education filter \u2192 select each of: 'College of William and Mary, Marshall-Wythe School of Law'. Compare the combined list with the published names."
+    ]
+  },
+  "caplindrysdale.com": {
+    "check": [
+      "https://www.caplindrysdale.com/professionals \u2192 school/education filter \u2192 select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+    ]
+  },
+  "skadden.com": {
+    "check": [
+      "https://www.skadden.com/professionals \u2192 education field ('Start Typing...') \u2192 type 'Mary' and pick each W&M entry."
+    ]
+  },
+  "bakermckenzie.com": {
+    "check": [
+      "https://www.bakermckenzie.com/en/people/?keyword=William%20%26%20Mary&sort=2",
+      "https://www.bakermckenzie.com/en/people/?keyword=William%20and%20Mary&sort=2",
+      "Keyword search (no school filter); both spellings return the same 5 people, all with a W&M degree on their bios (2026-11-30: 5 = 5 published)."
+    ]
+  },
+  "morganlewis.com": {
+    "check": [
+      "https://www.morganlewis.com/our-people > More Search Options > School: type 'William' and pick each W&M entry in turn, then Search (the URL does not change): 'College of William & Mary', 'College of William & Mary, Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School', 'William and Mary School of Law'.",
+      "2026-11-30: the five searches return 17, 7, 17, 12 and 12 results (the spelling pairs are merged by the site) - 22 unique people = 22 published, same people."
+    ]
+  },
+  "davispolk.com": {
+    "check": [
+      "https://www.davispolk.com/lawyers?lawyer_search_en%5BrefinementList%5D%5Bschool%5D%5B0%5D=College%20of%20William%20%26%20Mary&lawyer_search_en%5BrefinementList%5D%5Bschool%5D%5B1%5D=William%20%26%20Mary%20Law%20School",
+      "School filter with 'College of William & Mary' and 'William & Mary Law School'. 2026-11-30: 13 lawyers (6 + 7) = 13 published. Daniel P. Stipano's bio title ('Head of AML/CFT') has no seniority; the Title filter lists him under Partner, so he is entered in config/manual-alumni.json."
+    ]
+  },
+  "jonesday.com": {
+    "check": [
+      "https://www.jonesday.com/en/lawyers#sort=relevancy&f:@facetz95xschool=[William%20and%20Mary%20(College%20of)]",
+      "Advanced Search > Schools: type 'William' and tick 'William and Mary (College of)' (the only W&M entry; the filter matches from the start of the name, so 'Mary' alone does not find it). 2026-11-30: 13 results = 13 published, same people. Ignore the 'Lawyer Spotlight' carousel links."
+    ]
+  },
+  "gtlaw.com": {
+    "check": [
+      "https://www.gtlaw.com/en/professionals?schools=097b5620-f28a-46ec-aa94-11438f83f3a1",
+      "https://www.gtlaw.com/en/professionals?schools=7810c645-53d3-4f4d-b11c-d47517a0e61c",
+      "https://www.gtlaw.com/en/professionals?schools=3459a27d-f734-4602-980f-e7d6cfb5408a",
+      "https://www.gtlaw.com/en/professionals?schools=9fbe7ede-be66-464c-ad97-cba33f10aa72",
+      "https://www.gtlaw.com/en/professionals?schools=efb94519-cd8d-4ff9-96ec-586152d5e5a6",
+      "Education filter (one school at a time): 'College of William and Mary', 'College of William and Mary, Marshall-Wythe School of Law', 'The College of William & Mary', 'William & Mary Law School', 'William & Mary Mason School of Business'. 2026-11-30: 4 + 3 + 2 + 8 + 1 = 17 unique people (John D. Owens appears twice). Two were missed because a footnote mark (\u2021) after the name failed the name check; fixed."
+    ]
+  },
+  "kslaw.com": {
+    "check": [
+      "https://www.kslaw.com/people?pageSize=48&filter_LawSchool=William+%26+Mary+Law+School",
+      "Law School filter only (no undergraduate filter). 2026-11-30: 4 results = the 4 published W&M J.D.s. The other 6 published alumni hold W&M undergraduate degrees, which the site cannot filter; their bios were read in the full crawl."
+    ]
+  },
+  "sullcrom.com": {
+    "check": [
+      "https://www.sullcrom.com/LawyerListing?custom_is_school=%281817016%29+%2832868%29",
+      "Lawyers > Show All Filters > School: 'William & Mary' and 'William & Mary Law School', then Find Lawyers. (The plain text search matches first names, so do not use it.) 2026-11-30: 12 results = 12 published."
+    ]
+  },
+  "hklaw.com": {
+    "check": [
+      "https://www.hklaw.com/en/professionals?school=eb52e697-6149-4793-a9e4-f359f5a7d9d5",
+      "https://www.hklaw.com/en/professionals?school=f1ba360f-4f29-469a-8cd8-b2ffc2c10404",
+      "Advanced Search > School: 'College of William & Mary', then 'William & Mary Law School' (one at a time). 2026-11-30: 12 + 19 results, 2 in both = 29 unique = 29 published, same people. Ignore the featured-lawyer cards (Sterling, Weinmann, Sullivan, Stone) shown under every result list."
+    ]
+  },
+  "mayerbrown.com": {
+    "check": [
+      "https://www.mayerbrown.com/en/people?q=William%20%26%20Mary&numberOfResults=32",
+      "No school filter (Services, Industries, Positions, Offices, Regions). The people search reads bio text but matches the words loosely: 2026-11-30 it returned 23 results - 16 published alumni plus 7 people whose bios never mention W&M (name matches such as William Maddison). It misses A. Joseph Jay III, whose bio lists 'William and Mary School of Law, JD' and 'College of William & Mary, BA'. 17 published; every bio was read in the full crawl."
+    ]
+  },
+  "milbank.com": {
+    "check": [
+      "https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=20404&20404_name=William%20%26%20Mary",
+      "https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=95939&95939_name=College%20of%20William%20%26%20Mary",
+      "https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=20616&20616_name=William%20%26%20Mary%20Law%20School",
+      "People > search > School category: type 'William' and pick each W&M entry. 2026-11-30: 1 + 1 + 1 = 3 (Chloe Wang, Gurbir S. Grewal, Zois Manaris). The filter misses Barrett Mills, whose bio lists 'College of William & Mary, B.A.'; 4 alumni in total."
+    ]
+  },
+  "weil.com": {
+    "check": [
+      "No school filter (Practice, Sector, Office, Title); the search box matches names only. All 1,272 bios on the site are read in the full crawl."
+    ]
+  },
+  "willkie.com": {
+    "check": [
+      "https://www.willkie.com/professionals?school=0d5906f7-49c4-43d9-8d86-cc4fe8d3a7c3",
+      "https://www.willkie.com/professionals?school=2da3c08c-12cb-4617-bd20-7dc17bb43331",
+      "https://www.willkie.com/professionals?school=b478d85f-3abd-41c0-bd58-d7e694fe834f",
+      "School filter (the site drops the '&': 'College of William Mary', 'The College of William Mary', 'William Mary'). 2026-11-30: 1 + 2 + 1 = 4 = 4 published, same people."
+    ]
+  },
+  "clearygottlieb.com": {
+    "check": [
+      "https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=College+of+William+and+Mary",
+      "https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=College+of+William+%26+Mary",
+      "https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=William+%26+Mary+Law+School",
+      "Search Professionals > Law School field (despite the name it lists colleges too); type 'William'. 2026-11-30: 5 + 1 + 0 = 6. The filter misses Jessica Lynn Mattavi and Natalia Rezai, whose bios list 'William & Mary School of Law J.D.'; 8 alumni in total."
+    ]
+  },
+  "troutman.com": {
+    "check": [
+      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400",
+      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666",
+      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617",
+      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179",
+      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748",
+      "Our People > More Filters > School, one W&M spelling at a time (click 'Load more' for the full list). 2026-11-30 counts: 30 + 3 + 2 + 4 + 45 = 84 listings; people with two W&M degrees appear under both, so the unique total is lower. 78 published. The keyword search (?_bio_keyword=) is not a school filter: it matches any bio that mentions W&M (132 results)."
+    ]
+  },
+  "dechert.com": {
+    "check": [
+      "https://www.dechert.com/people-search.html#school=William+%26+Mary+Law+School",
+      "https://www.dechert.com/people-search.html#school=College+of+William+%26+Mary",
+      "https://www.dechert.com/people-search.html#school=The+College+of+William+%26+Mary",
+      "Find a Lawyer > Advanced Search > School: type 'William' for the law school and 'College of W' / 'The College' for the others. 2026-11-30: 7 + 4 + 4 listings, William Kearney in two = 14 unique = 14 published (Kearney added after a parser fix)."
+    ]
+  },
+  "reedsmith.com": {
+    "check": [
+      "No school filter on https://www.reedsmith.com/our-people/ (Practices, Industries, Solutions, Title, Offices); the search box matches names only. All 1,552 bios are read in the full crawl."
+    ]
+  },
+  "foley.com": {
+    "check": [
+      "No school filter on https://www.foley.com/people/ (Title, Sector, Practice Area, Location). The 'name or keyword' search matches the words loosely (for example everyone named William), so it cannot check alumni. All 1,488 bios are read in the full crawl."
+    ]
+  },
+  "alston.com": {
+    "check": [
+      "https://www.alston.com/en/professionals/?school=bdf4cd76-ba72-47f6-a904-e307b6fdf8d6",
+      "Advanced Search > School: 'William & Mary' (the only W&M entry). 2026-11-30: 7 results = 7 published, same people."
+    ]
+  },
+  "cravath.com": {
+    "check": [
+      "https://www.cravath.com/people/index.html?sc=35011",
+      "People > Search All Schools: type 'William', pick 'College of William & Mary' (the only W&M entry). 2026-11-30: 4 lawyers (Michael Patrick Daly, Thomas E. Dunn, Jennifer S. Leete, John F. Kendrick). Dunn was in the crawl queue but not yet read; the crawl only reached 226 Cravath bios and is being completed."
+    ],
+    "school_search": {
+      "url": "/_site/search",
+      "params": {
+        "v": "attorney",
+        "sc": "{school}"
+      },
+      "schools": [
+        "35011"
+      ]
+    },
+    "note": "The sitemap lists only part of the roster (226 people); the firm's own search endpoint, filtered to the College of William & Mary (school id 35011), supplies the W&M alumni. robots.txt disallows only /people/index.html? URLs."
   }
 }

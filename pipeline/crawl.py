@@ -10,6 +10,22 @@ DAY = 86_400
 CACHE_VERSION = 2
 
 
+def fetch_bio(client, url, firm, conditional=None):
+    """Fetch a bio; when the firm's detail suffix page is missing, read the plain bio.
+
+    Cooley serves the full bio at /people/<name>/in-depth, but for some people
+    only /people/<name> exists and it carries the education section.
+    """
+    outcome = client.get(url, conditional)
+    suffix = firm.get("bio_suffix")
+    if outcome.status == 404 and suffix and url.rstrip("/").lower().endswith("/" + suffix):
+        plain = url.rstrip("/")[: -len(suffix) - 1]
+        fallback = client.get(plain, None)
+        if fallback.status == 200:
+            return fallback
+    return outcome
+
+
 def crawl_firm(firm, existing, seed_urls, options, model, search_key):
     now = int(time.time())
     day = datetime.now(timezone.utc).date().isoformat()
@@ -18,7 +34,7 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
     if state.get("version") != CACHE_VERSION:
         state = {"version": CACHE_VERSION, "pages": {}}
     pages = state["pages"]
-    client = FirmClient(firm)
+    client = FirmClient(firm, getattr(options, "budget", 240))
     originals = unique_profiles((record["bio"] for record in existing), firm)
     seeds = unique_profiles(seed_urls, firm)
     tracked = set(originals)
@@ -45,7 +61,12 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
             del pages[key]
 
     ready = []
+    recheck = {item for item in getattr(options, "recheck", "").split(",") if item}
     for key, page in pages.items():
+        if recheck:
+            if page.get("status") in recheck:
+                ready.append((0, page.get("checked", 0), key))
+            continue
         if options.known_only and key not in tracked and key not in seeds and not page.get("candidate"):
             continue
         chosen = (
@@ -69,7 +90,7 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
         if page.get("status") == "verified" and not page.get("candidate"):
             page.pop("etag", None)
             page.pop("modified", None)
-        outcome = client.get(page["url"], None if options.force else page)
+        outcome = fetch_bio(client, page["url"], firm, None if options.force or recheck else page)
         transient = transient + 1 if outcome.status in {0, 500, 502, 503, 504} else 0
         if outcome.status == 304:
             page["checked"] = now
@@ -83,7 +104,9 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
             status = "gone"
         elif outcome.status != 200:
             status = "error"
-        elif not is_profile(outcome.url, firm):
+        elif outcome.url.rstrip("/") != page["url"].rstrip("/") and not is_profile(outcome.url, firm):
+            # Only a redirect away from the bio means it moved; trusted bio URLs
+            # from a people sitemap need not match the URL patterns.
             status = "redirected"
         else:
             result, status = extract(outcome.body, outcome.url, firm)

@@ -283,7 +283,7 @@ def publish(catalog, firms, repository, updated):
         "id": firm["id"], "name": firm["name"], "url": firm["url"],
         "rank": firm["rank"], "profiles": counts[firm["id"]],
         "coverage": catalog["coverage"].get(firm["id"], {}).get("coverage", "Awaiting initial scan"),
-    } for firm in sorted(firms.values(), key=lambda item: folded(item["name"]))]
+    } for firm in sorted(firms.values(), key=lambda item: folded(item["name"])) if not firm.get("merged_into")]
     payload = {
         "version": 1, "updated": updated, "repository": repository, "seniorities": SENIORITIES,
         "practices": list(PRACTICES), "firms": friendly_firms, "people": people,

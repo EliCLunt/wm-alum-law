@@ -1,1 +1,4166 @@
-[]
+[
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-sean-t-conway",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/sean-t-conway",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Sean T. Conway",
+      "firm": "akingump.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2003,
+          "evidence": "B.A., William & Mary, magna cum laude, 2003"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-elizabeth-a-miller",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/elizabeth-a-miller",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Elizabeth A. Miller",
+      "firm": "akingump.com",
+      "title": "Chief Legal Talent Officer",
+      "seniority": "Support",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1992,
+          "evidence": "Bachelor of Arts, William & Mary, 1992"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-spencer-s-daus-haberle",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Spencer S. Daus-Haberle",
+      "firm": "akingump.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-eugene-e-elder",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Eugene E. Elder",
+      "firm": "akingump.com",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-francine-e-friedman",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Francine E. Friedman",
+      "firm": "akingump.com",
+      "title": "Senior Policy Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-talia-l-helfrick",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Talia Lee Helfrick",
+      "firm": "akingump.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-anna-rhoads",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/anna-rhoads",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Anna Rhoads",
+      "firm": "akingump.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-akingump.com-en-lawyers-advisors-hannah-h-sherman",
+    "action": "approve",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Hannah H. Sherman",
+      "firm": "akingump.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-jenner.com-en-people-samuel-l-feder",
+    "action": "approve",
+    "bio": "https://www.jenner.com/en/people/samuel-l-feder",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Sam Feder",
+      "firm": "jenner.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-jenner.com-en-people-jon-skladany",
+    "action": "approve",
+    "bio": "https://www.jenner.com/en/people/jon-skladany",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jon Skladany",
+      "firm": "jenner.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-jenner.com-en-people-colleen-marie-reddan",
+    "action": "approve",
+    "bio": "https://www.jenner.com/en/people/colleen-marie-reddan",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Colleen M. Reddan",
+      "firm": "jenner.com",
+      "title": "Department Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-jenner.com-en-people-michele-l-slachetka",
+    "action": "approve",
+    "bio": "https://www.jenner.com/en/people/michele-l-slachetka",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Michele Slachetka",
+      "firm": "jenner.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-jenner.com-en-people-megan-bodenhamer",
+    "action": "approve",
+    "bio": "https://www.jenner.com/en/people/megan-bodenhamer",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Megan Bodenhamer",
+      "firm": "jenner.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-b-megan-bisk",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/b/megan-bisk",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Megan Bisk",
+      "firm": "ropesgray.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Boston"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-k-justin-kliger",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/k/justin-kliger",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Justin Kliger",
+      "firm": "ropesgray.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Boston"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-l-ani-rae-lovell",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/l/ani-rae-lovell",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Ani-Rae Lovell",
+      "firm": "ropesgray.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-a-eli-avila",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/a/eli-avila",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Eli Avila",
+      "firm": "ropesgray.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-b-vanessa-bateau-smyth",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/b/vanessa-bateau-smyth",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Vanessa Bateau Smyth",
+      "firm": "ropesgray.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-b-john-burns",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/b/john-burns",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "John Burns",
+      "firm": "ropesgray.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary; The College of William & Mary, Raymond A. Mason School of Business in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-h-elise-heaton",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/h/elise-heaton",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Elise Heaton",
+      "firm": "ropesgray.com",
+      "title": "Senior Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-r-katherine-rogers",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/r/katherine-rogers",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Katherine (Katie) Rogers",
+      "firm": "ropesgray.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ropesgray.com-en-people-o-anthony-onuoha",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/o/anthony-onuoha",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Anthony K. Onuoha",
+      "firm": "ropesgray.com",
+      "title": "Funds Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Boston"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William & Mary, Raymond A. Mason School of Business in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-william-bryant-abbott",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/william-bryant-abbott/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Billy Abbott",
+      "firm": "omm.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Silicon Valley"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William and Mary, B.A., Government and Mathematics: summa cum laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-david-w-cartwright",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/david-w-cartwright/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "David Cartwright",
+      "firm": "omm.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1978,
+          "evidence": "College of William and Mary, A.B., history and economics, 1978"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-alexander-ely",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/alexander-ely/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Alexander N. Ely",
+      "firm": "omm.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William and Mary, B.A., Government"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-kathryn-falcone",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/kathryn-falcone/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Katie Falcone",
+      "firm": "omm.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "The College of William & Mary, B.A., Government: cum laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-trevor-garmey",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/trevor-garmey/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Trevor T. Garmey",
+      "firm": "omm.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William and Mary, B.A., History: highest honors"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-eleanor-gilbert-dunn",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/eleanor-gilbert-dunn/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Eleanor Gilbert Dunn",
+      "firm": "omm.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Dallas"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary School of Law, J.D."
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-david-n-kelley",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/david-n-kelley/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "David N. Kelley",
+      "firm": "omm.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1981,
+          "evidence": "The College of William & Mary, A.B., 1981"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-jessica-l-lu",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/jessica-l-lu/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jessica L. Lu",
+      "firm": "omm.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": 2011,
+          "evidence": "College of William and Mary, 2011, magna cum laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-ben-singer",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/ben-singer/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Benjamin D. Singer",
+      "firm": "omm.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1999,
+          "evidence": "The College of William & Mary, B.A., 1999: with honors"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-omm.com-professionals-colin-stanton",
+    "action": "approve",
+    "bio": "https://www.omm.com/professionals/colin-stanton/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Colin Stanton",
+      "firm": "omm.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William and Mary, B.A., Economics"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-thomas-macwright",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/thomas-macwright",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Thomas MacWright",
+      "firm": "whitecase.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-gregory-starner",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/gregory-starner",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Gregory Starner",
+      "firm": "whitecase.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-kenneth-barr",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/kenneth-barr",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Kenneth R. Barr",
+      "firm": "whitecase.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-arianna-talaie",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/arianna-talaie",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Arianna Talaie",
+      "firm": "whitecase.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-david-johansen",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/david-johansen",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "David Johansen",
+      "firm": "whitecase.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under Marshall-Wythe School of Law, College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-jacqueline-chung",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/jacqueline-chung",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jacqueline L. Chung",
+      "firm": "whitecase.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-whitecase.com-people-lubna-alamri",
+    "action": "approve",
+    "bio": "https://www.whitecase.com/people/lubna-alamri",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Lubna Alamri",
+      "firm": "whitecase.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Riyadh"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-brucedepaola",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/brucedepaola",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Bruce S. DePaola",
+      "firm": "paulhastings.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-davidbrigleb",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/davidbrigleb",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "David Brigleb",
+      "firm": "paulhastings.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-emilyfruchterman",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/emilyfruchterman",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Emily Fruchterman",
+      "firm": "paulhastings.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-noralogsdon",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/noralogsdon",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Nora Logsdon",
+      "firm": "paulhastings.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-brennanmccray",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/brennanmccray",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Brennan O. McCray",
+      "firm": "paulhastings.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-melissaschwartz",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/melissaschwartz",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Melissa C. Schwartz",
+      "firm": "paulhastings.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-sarahspencer",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/sarahspencer",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Sarah E. Spencer",
+      "firm": "paulhastings.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-lynnmehler",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/lynnmehler",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Lynn Mehler",
+      "firm": "paulhastings.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-christophersickles",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/christophersickles",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Christopher A. Sickles",
+      "firm": "paulhastings.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-paulhastings.com-professionals-clarencehawkes",
+    "action": "approve",
+    "bio": "https://www.paulhastings.com/professionals/clarencehawkes",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Clarence R. Hawkes III",
+      "firm": "paulhastings.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-jeffrey-bingham",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/jeffrey-bingham",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jeffrey Bingham",
+      "firm": "sheppard.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Dallas"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-justin-mahramas",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/justin-mahramas",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Justin J. Mahramas",
+      "firm": "sheppard.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-ram-reddy",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/ram-reddy",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Ram Reddy",
+      "firm": "sheppard.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-nathan-yu",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/nathan-yu",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Nathan C. Yu",
+      "firm": "sheppard.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-jeffery-bowling",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/jeffery-bowling",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jeffery Bowling",
+      "firm": "sheppard.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-maria-laura-coltre",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/maria-laura-coltre",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Maria-Laura Coltre",
+      "firm": "sheppard.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-patrick-diaz",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/patrick-diaz",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Patrick C. Diaz",
+      "firm": "sheppard.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-meredith-lerner",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/meredith-lerner",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Meredith Lerner",
+      "firm": "sheppard.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-imad-matini",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/imad-matini",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Imad S. Matini",
+      "firm": "sheppard.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-ashley-wheelock",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/ashley-wheelock",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Ashley Wheelock",
+      "firm": "sheppard.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Houston"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sheppard.com-people-reid-whitten",
+    "action": "approve",
+    "bio": "https://www.sheppard.com/people/reid-whitten",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Reid Whitten",
+      "firm": "sheppard.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "London"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary (undergraduate or graduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-fenwick.com-people-carrie-schroll",
+    "action": "approve",
+    "bio": "https://www.fenwick.com/people/carrie-schroll",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Carrie Schroll",
+      "firm": "fenwick.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-clara-farraye",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/clara-farraye",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Clara Farraye",
+      "firm": "friedfrank.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-monica-k-thurmond",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/monica-k-thurmond",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Monica Thurmond",
+      "firm": "friedfrank.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-natalia-caruso",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/natalia-caruso",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Natalia Caruso",
+      "firm": "friedfrank.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-isaac-cohen",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/isaac-cohen",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Isaac Cohen",
+      "firm": "friedfrank.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-renuka-santhanagopalan",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/renuka-santhanagopalan",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Renuka Santhanagopalan",
+      "firm": "friedfrank.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-josh-la-grange",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/josh-la-grange",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Josh La Grange",
+      "firm": "friedfrank.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (college) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-bella-guan",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/bella-guan",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Bella Guan",
+      "firm": "friedfrank.com",
+      "title": "Law Clerk",
+      "seniority": "Support",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (college) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-conor-j-rooney",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/conor-j-rooney",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Conor Rooney",
+      "firm": "friedfrank.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (college) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-tristan-schmidt",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/tristan-schmidt",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Tristan Schmidt",
+      "firm": "friedfrank.com",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (college) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-aamina-shaikh",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/aamina-shaikh",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Aamina Shaikh",
+      "firm": "friedfrank.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (college) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-friedfrank.com-our-people-andrew-penman",
+    "action": "approve",
+    "bio": "https://www.friedfrank.com/our-people/andrew-penman",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Andrew G. Penman",
+      "firm": "friedfrank.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under The College of William & Mary (college) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wlrk.com-attorney-asmackler",
+    "action": "approve",
+    "bio": "https://www.wlrk.com/attorney/asmackler/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Alexander S. Mackler",
+      "firm": "wlrk.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wlrk.com-attorney-mbabbar",
+    "action": "approve",
+    "bio": "https://www.wlrk.com/attorney/mbabbar/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Meher Babbar",
+      "firm": "wlrk.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (undergraduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wlrk.com-attorney-gwdecker",
+    "action": "approve",
+    "bio": "https://www.wlrk.com/attorney/gwdecker/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Gray W. Decker",
+      "firm": "wlrk.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (undergraduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wlrk.com-attorney-mamiroff",
+    "action": "approve",
+    "bio": "https://www.wlrk.com/attorney/mamiroff/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Maxim (Max) A. Miroff",
+      "firm": "wlrk.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (undergraduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wlrk.com-attorney-mjschobel",
+    "action": "approve",
+    "bio": "https://www.wlrk.com/attorney/mjschobel/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Michael J. Schobel",
+      "firm": "wlrk.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (undergraduate) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-alyssa-n-glass",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/alyssa-n-glass/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Alyssa N. Glass",
+      "firm": "blankrome.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law; College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-shannon-e-mcclure",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/shannon-e-mcclure/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Shannon E. McClure",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law; College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-megan-a-wotherspoon",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/megan-a-wotherspoon/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Megan A. Wotherspoon",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York",
+        "Pittsburgh"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-keith-b-letourneau",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/keith-b-letourneau/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Keith B. Letourneau",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Houston"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-anthony-a-mingione",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/anthony-a-mingione/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Anthony A. Mingione",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-gregory-p-ranzini",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/gregory-p-ranzini/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Gregory P. Ranzini",
+      "firm": "blankrome.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Wilmington"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-jeremy-a-rist",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/jeremy-a-rist/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jeremy A. Rist",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-omid-safa",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/omid-safa/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Omid Safa",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-blankrome.com-people-steven-a-shoumer",
+    "action": "approve",
+    "bio": "https://www.blankrome.com/people/steven-a-shoumer/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Steven A. Shoumer",
+      "firm": "blankrome.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-vedder.com-people-matthew-r-keehn",
+    "action": "approve",
+    "bio": "https://www.vedder.com/people/matthew-r-keehn/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Matthew R. Keehn",
+      "firm": "vedder.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-vedder.com-people-heidemarie-gregoriev",
+    "action": "approve",
+    "bio": "https://www.vedder.com/people/heidemarie-gregoriev/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Heidemarie Gregoriev",
+      "firm": "vedder.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-vedder.com-people-allison-h-howell",
+    "action": "approve",
+    "bio": "https://www.vedder.com/people/allison-h-howell/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Allison H. Howell",
+      "firm": "vedder.com",
+      "title": "Assistant General Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-vedder.com-people-cathy-gonzales-okelly",
+    "action": "approve",
+    "bio": "https://www.vedder.com/people/cathy-gonzales-okelly/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Cathy Gonzales O'Kelly",
+      "firm": "vedder.com",
+      "title": "Shareholder",
+      "seniority": "Partner",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-michaelbest.com-people-daniel-borchert",
+    "action": "approve",
+    "bio": "https://www.michaelbest.com/people/daniel-borchert/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Daniel R. Borchert",
+      "firm": "michaelbest.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-michaelbest.com-people-richard-ensor",
+    "action": "approve",
+    "bio": "https://www.michaelbest.com/people/richard-ensor/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Richard F. Ensor",
+      "firm": "michaelbest.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-michaelbest.com-people-evan-lonergan",
+    "action": "approve",
+    "bio": "https://www.michaelbest.com/people/evan-lonergan/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Evan Lonergan",
+      "firm": "michaelbest.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-michaelbest.com-people-amanda-wait",
+    "action": "approve",
+    "bio": "https://www.michaelbest.com/people/amanda-wait/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Amanda L. Wait",
+      "firm": "michaelbest.com",
+      "title": "Managing Partner, D.C. Office",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-thompsonhine.com-professionals-nancy-barnes",
+    "action": "approve",
+    "bio": "https://www.thompsonhine.com/professionals/nancy-barnes/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Nancy M. Barnes",
+      "firm": "thompsonhine.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Cleveland",
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-thompsonhine.com-professionals-robert-p-johnson",
+    "action": "approve",
+    "bio": "https://www.thompsonhine.com/professionals/robert-p-johnson/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Robert P. Johnson",
+      "firm": "thompsonhine.com",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-thompsonhine.com-professionals-katherine-b-kohn",
+    "action": "approve",
+    "bio": "https://www.thompsonhine.com/professionals/katherine-b-kohn/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Katherine B. Kohn",
+      "firm": "thompsonhine.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-thompsonhine.com-professionals-elizabeth-b-wright",
+    "action": "approve",
+    "bio": "https://www.thompsonhine.com/professionals/elizabeth-b-wright/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Elizabeth B. Wright",
+      "firm": "thompsonhine.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-bipc.com-people-gregory-t-lowen",
+    "action": "approve",
+    "bio": "https://www.bipc.com/people/gregory-t-lowen",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Gregory T. Lowen",
+      "firm": "bipc.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-0-5-7-hillary-dang",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/0/5/7/Hillary-Dang",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Hillary Dang",
+      "firm": "orrick.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-3-3-8-olivia-davis",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/3/3/8/Olivia-Davis",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Olivia Davis",
+      "firm": "orrick.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-7-b-c-alison-harmes",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/7/B/C/Alison-Harmes",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Alison Harmes",
+      "firm": "orrick.com",
+      "title": "Managing Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School; William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-d-f-5-andrew-r-livingston",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/D/F/5/Andrew-R-Livingston",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Andrew R. Livingston",
+      "firm": "orrick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-a-5-7-allison-lofgren",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/A/5/7/Allison-Lofgren",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Allison Lofgren Bradham",
+      "firm": "orrick.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-6-c-b-joshua-mackinnon",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/6/C/B/Joshua-Mackinnon",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Joshua Mackinnon",
+      "firm": "orrick.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-4-c-0-ken-wiggins",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/4/C/0/Ken-Wiggins",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Ken Wiggins",
+      "firm": "orrick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Miami"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-9-1-5-gregory-beaman",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/9/1/5/Gregory-Beaman",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Gregory Beaman",
+      "firm": "orrick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary / College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-c-4-0-james-burke",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/C/4/0/James-Burke",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "James Burke",
+      "firm": "orrick.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary / College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-c-1-d-craig-falls",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/C/1/D/Craig-Falls",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Craig Falls",
+      "firm": "orrick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary / College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-5-2-0-brenna-ferris-neustater",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/5/2/0/Brenna-Ferris-Neustater",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Brenna Ferris Neustater",
+      "firm": "orrick.com",
+      "title": "Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary / College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-0-f-2-matthew-labrie",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Matthew D. LaBrie",
+      "firm": "orrick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Boston",
+        "San Francisco"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary / College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-orrick.com-en-people-a-4-c-eric-newman",
+    "action": "approve",
+    "bio": "https://www.orrick.com/en/People/A/4/C/Eric-Newman",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Eric Newman",
+      "firm": "orrick.com",
+      "title": "E & I Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Austin"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary / College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-cozen.com-people-bios-bedi-james",
+    "action": "approve",
+    "bio": "https://www.cozen.com/people/bios/bedi-james",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "James Bedi",
+      "firm": "cozen.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Pittsburgh"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-cozen.com-people-bios-carter-sean",
+    "action": "approve",
+    "bio": "https://www.cozen.com/people/bios/carter-sean",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Sean P. Carter",
+      "firm": "cozen.com",
+      "title": "Member",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-cozen.com-people-bios-garborg-maggie",
+    "action": "approve",
+    "bio": "https://www.cozen.com/people/bios/garborg-maggie",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Maggie Garborg",
+      "firm": "cozen.com",
+      "title": "Member",
+      "seniority": "Partner",
+      "offices": [
+        "Minneapolis"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-cozen.com-people-bios-gerber-steven",
+    "action": "approve",
+    "bio": "https://www.cozen.com/people/bios/gerber-steven",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Steven K. Gerber",
+      "firm": "cozen.com",
+      "title": "Member",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-cozen.com-people-bios-maycon-howard",
+    "action": "approve",
+    "bio": "https://www.cozen.com/people/bios/maycon-howard",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Howard D. Maycon",
+      "firm": "cozen.com",
+      "title": "Member, Co-Chair, Subrogation & Recovery Department",
+      "seniority": "Partner",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-cozen.com-people-bios-kilgore-jerry",
+    "action": "approve",
+    "bio": "https://www.cozen.com/people/bios/kilgore-jerry",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jerry W. Kilgore",
+      "firm": "cozen.com",
+      "title": "Member, Co-Chair, State Attorneys General",
+      "seniority": "Partner",
+      "offices": [
+        "Richmond",
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wilmerhale.com-en-people-charlie-cox",
+    "action": "approve",
+    "bio": "https://www.wilmerhale.com/en/people/charlie-cox",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Charles T. Cox Jr.",
+      "firm": "wilmerhale.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "JD, William and Mary School of Law, 2015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wilmerhale.com-en-people-mykaila-delesdernier",
+    "action": "approve",
+    "bio": "https://www.wilmerhale.com/en/people/mykaila-delesdernier",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Mykaila T. Delesdernier",
+      "firm": "wilmerhale.com",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2010,
+          "evidence": "JD, William and Mary School of Law, 2010"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wilmerhale.com-en-people-kelly-todd",
+    "action": "approve",
+    "bio": "https://www.wilmerhale.com/en/people/kelly-todd",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Kelly Todd",
+      "firm": "wilmerhale.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2015,
+          "evidence": "BA, Psychology and Health Psychology, The College of William & Mary, 2015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wilmerhale.com-en-people-nicholas-dambra",
+    "action": "approve",
+    "bio": "https://www.wilmerhale.com/en/people/nicholas-dambra",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Nicholas C. D'Ambra",
+      "firm": "wilmerhale.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "JD, William and Mary School of Law, 2021"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-mark-bass-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/mark-bass.html",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Mark Bass",
+      "firm": "wsgr.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., College of William & Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-megan-arthur-schilling-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/megan-arthur-schilling.html",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Megan Arthur Schilling",
+      "firm": "wsgr.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "San Diego"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2004,
+          "evidence": "B.B.A., College of William & Mary, 2004"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-megan-j-baier-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/megan-j-baier.html",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Megan J. Baier",
+      "firm": "wsgr.com",
+      "title": "Chief Executive Officer",
+      "seniority": "Support",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2004,
+          "evidence": "B.B.A., College of William & Mary, 2004"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-kate-mccarthy-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/kate-mccarthy.html",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Kate McCarthy",
+      "firm": "wsgr.com",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "New York",
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., College of William & Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-betty-c-rowe-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/betty-c-rowe.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Betty C. Rowe",
+      "firm": "wsgr.com",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Palo Alto"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-reese-waters-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/reese-waters.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Reese Waters",
+      "firm": "wsgr.com",
+      "title": "Law Clerk",
+      "seniority": "Support",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Bachelor’s",
+          "year": null,
+          "evidence": "Listed under College of William & Mary and the University of St. Andrews (Joint Degree Program) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-mark-a-hayden-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/mark-a-hayden.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Mark A. Hayden",
+      "firm": "wsgr.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-cassie-l-black-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/cassie-l-black.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Cassie Leigh Black",
+      "firm": "wsgr.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-adam-enochs-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/adam-enochs.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Adam Enochs",
+      "firm": "wsgr.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-jacob-daniels-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/jacob-daniels.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jacob Daniels",
+      "firm": "wsgr.com",
+      "title": "Patent Agent",
+      "seniority": "Support",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-dana-j-hall-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/dana-j-hall.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Dana J. Hall",
+      "firm": "wsgr.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Palo Alto"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-tim-broas-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/tim-broas.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Tim Broas",
+      "firm": "wsgr.com",
+      "title": "Senior Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-brian-currie-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/brian-currie.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Brian Currie",
+      "firm": "wsgr.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Wilmington"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-nicholas-r-miller-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/nicholas-r-miller.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Nicholas R. Miller",
+      "firm": "wsgr.com",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-mitchell-andersen-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/mitchell-andersen.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Mitchell Andersen",
+      "firm": "wsgr.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Palo Alto"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-hayden-w-smith-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/hayden-w-smith.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Hayden W. Smith",
+      "firm": "wsgr.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-wsgr.com-en-people-allie-zunski-html",
+    "action": "approve",
+    "bio": "https://www.wsgr.com/en/people/allie-zunski.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Allie Zunski",
+      "firm": "wsgr.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-sanam-analouei",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/sanam-analouei",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Sanam Analouei",
+      "firm": "dentons.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Denver"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2019,
+          "evidence": "College of William and Mary, 2019, BA, political science"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-joanna-borman",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/joanna-borman",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Joanna Borman",
+      "firm": "dentons.com",
+      "title": "Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2015,
+          "evidence": "College of William and Mary, 2015, BA, summa cum laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-heidi-brown",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/heidi-brown",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Heidi M. Brown",
+      "firm": "dentons.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Naples"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "Heidi earned her J.D. from William & Mary School of Law"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-nathan-chubb",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/nathan-chubb",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "H. Nathan N. Chubb",
+      "firm": "dentons.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2006,
+          "evidence": "College of William and Mary, 2006, BA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-thomas-dantonio",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/thomas-dantonio",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Thomas J. D'Antonio",
+      "firm": "dentons.com",
+      "title": "Senior Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2014,
+          "evidence": "College of William and Mary School of Law, 2014, JD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-elaine-hillgrove",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/elaine-hillgrove",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Elaine M. Hillgrove",
+      "firm": "dentons.com",
+      "title": "Senior Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "College of William and Mary, 2013, BA"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-theodore-hunt",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/theodore-hunt",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Theodore L. Hunt",
+      "firm": "dentons.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2000,
+          "evidence": "William and Mary Law School, 2000, J.D."
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-emily-little",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/emily-little",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Emily R. Little",
+      "firm": "dentons.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Salt Lake City"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "William and Mary Law School, 2025, JD, concentration in Business Law"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-brett-morgan",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/brett-morgan",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Brett C. Morgan",
+      "firm": "dentons.com",
+      "title": "Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Atlanta"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "William and Mary, 2019, JD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-kimberly-nolte",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/kimberly-nolte",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Kimberly M. Nolte",
+      "firm": "dentons.com",
+      "title": "Senior Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William and Mary Law School, 2017, JD, Cum Laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-bailey-roese",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/bailey-roese",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Bailey Roese",
+      "firm": "dentons.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Louisville"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "William and Mary Law School, 2013, JD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-connor-webb",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/connor-webb",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Connor Webb",
+      "firm": "dentons.com",
+      "title": "Managing Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "William and Mary Law School, 2021, JD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dentons.com-en-suzanne-schaeffer",
+    "action": "approve",
+    "bio": "https://www.dentons.com/en/suzanne-schaeffer",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Suzanne R. (Susi) Schaeffer",
+      "firm": "dentons.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1985,
+          "evidence": "The College of William & Mary, 1985, BA, cum laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-geoffreymgoodale-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/geoffreymgoodale.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Geoffrey M. Goodale",
+      "firm": "duanemorris.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-amandakita-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/amandakita.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Amanda Kita",
+      "firm": "duanemorris.com",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-ngordonknox-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/ngordonknox.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "N. Gordon Knox",
+      "firm": "duanemorris.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Baltimore"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-jscottkramer-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/jscottkramer.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "J. Scott Kramer",
+      "firm": "duanemorris.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-patrickcmuldoon-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/patrickcmuldoon.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Patrick C. Muldoon",
+      "firm": "duanemorris.com",
+      "title": "Special Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-jmanlyparks-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/jmanlyparks.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "J. Manly Parks",
+      "firm": "duanemorris.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-gabriellepelura-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/gabriellepelura.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Gabrielle Pelura",
+      "firm": "duanemorris.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-elissasanford-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/elissasanford.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Elissa Sanford",
+      "firm": "duanemorris.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-elizabethmincer-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/elizabethmincer.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Elizabeth Mincer",
+      "firm": "duanemorris.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-duanemorris.com-attorneys-zekevankeuren-html",
+    "action": "approve",
+    "bio": "https://www.duanemorris.com/attorneys/zekevankeuren.html",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Zeke Van Keuren",
+      "firm": "duanemorris.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Atlanta"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-paul-ainsworth",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/paul-ainsworth/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Paul A. Ainsworth",
+      "firm": "sternekessler.com",
+      "title": "Director",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-nirav-n-desai",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/nirav-n-desai/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Nirav N. Desai",
+      "firm": "sternekessler.com",
+      "title": "Director",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-paige-e-cloud",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/paige-e-cloud/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Paige E. Cloud",
+      "firm": "sternekessler.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-cristen-a-corry",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/cristen-a-corry/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Cristen A. Corry",
+      "firm": "sternekessler.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-michael-f-guzzano",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/michael-f-guzzano/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Michael F. Guzzano",
+      "firm": "sternekessler.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-shane-d-grzegorczyk",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/shane-d-grzegorczyk/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Shane D. Grzegorczyk",
+      "firm": "sternekessler.com",
+      "title": "Paralegal",
+      "seniority": "Support",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sternekessler.com-professionals-julia-seeley-hall",
+    "action": "approve",
+    "bio": "https://www.sternekessler.com/professionals/julia-seeley-hall/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Julia Seeley-Hall",
+      "firm": "sternekessler.com",
+      "title": "Manager, Trademark Team",
+      "seniority": "Support",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary / William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-spencerfane.com-professionals-terry-cipoletti",
+    "action": "approve",
+    "bio": "https://www.spencerfane.com/professionals/terry-cipoletti/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Terry Cipoletti",
+      "firm": "spencerfane.com",
+      "title": "Of Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Denver"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-spencerfane.com-professionals-john-cunningham",
+    "action": "approve",
+    "bio": "https://www.spencerfane.com/professionals/john-cunningham/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "John P. Cunningham",
+      "firm": "spencerfane.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-spencerfane.com-professionals-chris-ralston",
+    "action": "approve",
+    "bio": "https://www.spencerfane.com/professionals/chris-ralston/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Christopher K. Ralston",
+      "firm": "spencerfane.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New Orleans"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-spencerfane.com-professionals-troy-rackham",
+    "action": "approve",
+    "bio": "https://www.spencerfane.com/professionals/troy-rackham/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Troy Rackham",
+      "firm": "spencerfane.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Denver"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-spencerfane.com-professionals-valentine-uduebor",
+    "action": "approve",
+    "bio": "https://www.spencerfane.com/professionals/valentine-uduebor/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Valentine Uduebor",
+      "firm": "spencerfane.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Plano"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-hansonbridgett.com-our-attorneys-ryan-cunningham",
+    "action": "approve",
+    "bio": "https://www.hansonbridgett.com/Our-Attorneys/ryan-cunningham",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Ryan Cunningham",
+      "firm": "hansonbridgett.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Francisco"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under The College of William and Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-brownrudnick.com-people-peter-farrell",
+    "action": "approve",
+    "bio": "https://brownrudnick.com/people/peter-farrell/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Peter Farrell",
+      "firm": "brownrudnick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-brownrudnick.com-people-tammy-hopkins",
+    "action": "approve",
+    "bio": "https://brownrudnick.com/people/tammy-hopkins/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Tammy Hopkins",
+      "firm": "brownrudnick.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-brownrudnick.com-people-susan-sieger-grimm",
+    "action": "approve",
+    "bio": "https://brownrudnick.com/people/susan-sieger-grimm/",
+    "reason": "Verified by hand from the firm's school filter; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Susan Sieger-Grimm",
+      "firm": "brownrudnick.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Law degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-davispolk.com-lawyers-daniel-stipano",
+    "action": "approve",
+    "bio": "https://www.davispolk.com/lawyers/daniel-stipano",
+    "reason": "Bio lists 'J.D., William & Mary Law School'; its title 'Head of AML/CFT' has no seniority, and the firm's own Title filter files him under Partner (School = William & Mary Law School, Title = Partner).",
+    "fields": {
+      "name": "Daniel P. Stipano",
+      "firm": "davispolk.com",
+      "title": "Head of AML/CFT",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parser-fix-2026-11-30-maryjowhite",
+    "action": "correct",
+    "bio": "https://www.debevoise.com/maryjowhite",
+    "reason": "Parser fix: the honorific 'Ms.' was read as an M.S. degree. The bio lists her W&M degree as a B.A.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., College of William & Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parser-fix-2026-11-30-su-sue",
+    "action": "correct",
+    "bio": "https://www.gibsondunn.com/lawyer/su-sue/",
+    "reason": "Parser fix: 'Ms. Su received her Juris Doctor...' was read as an M.S. The bio lists a W&M B.A. (2019).",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2019,
+          "evidence": "College of William & Mary - 2019 Bachelor of Arts"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parser-fix-2026-11-30-mcdowell",
+    "action": "correct",
+    "bio": "https://www.clearygottlieb.com/professionals/gwendolyn-sydney-mcdowell-washington",
+    "reason": "Parser fix: her J.D. is from George Washington University Law School; only the B.A. is from W&M.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William and Mary B.A."
+        }
+      ]
+    }
+  },
+  {
+    "id": "cooley-charles-king-2026-11-30",
+    "action": "approve",
+    "bio": "https://www.cooley.com/people/charles-king",
+    "reason": "Cooley bio lists 'College of William & Mary BA, History/Religion, 2003'; he is Cooley's Director of Administration, not the Shumaker attorney Charles H. King.",
+    "fields": {
+      "name": "Charles King",
+      "firm": "cooley.com",
+      "title": "Director of Administration",
+      "seniority": "Support",
+      "offices": [
+        "Palo Alto"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2003,
+          "evidence": "College of William & Mary BA, History/Religion, 2003"
+        }
+      ]
+    }
+  }
+]

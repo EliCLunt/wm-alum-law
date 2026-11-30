@@ -37,9 +37,23 @@ The crawler uses public sitemaps, linked people pages, and profile URLs in publi
 .venv/bin/python -m pipeline.refresh
 .venv/bin/python -m pipeline.refresh --firm hunton --discover --force --per-firm 100
 .venv/bin/python -m pipeline.refresh --firm latham --dry-run
+# Full sweep of every discovered bio (hours; per-firm time budget in seconds)
+.venv/bin/python -m pipeline.refresh --dry-run --per-firm 100000 --budget 36000 --workers 120
+# After a parser change, re-read only the bios whose result could change
+.venv/bin/python -m pipeline.refresh --known-only --recheck other_affiliation,unclear_degree,unclear_title,no_profile,verified
 ```
 
-- `config/firms.tsv` defines the annual roster and the usual people-directory path. Use `config/sources.json` to specify a firm's additional public sitemap or directory paths, permitted host aliases, profile URL patterns, and template selectors.
+- `config/firms.tsv` defines the annual roster and the usual people-directory path. Use `config/sources.json` to specify a firm's additional public sitemap or directory paths, permitted host aliases, profile URL patterns, and template selectors. Other source options:
+  - `url` and `hosts` follow a firm to a new domain (for example a merger) while keeping its firm ID.
+  - `profile_paths` lists bio URL prefixes; the longest matching prefix wins.
+  - `root_profiles` accepts short, name-like root slugs (`/jane-doe`) on sites that publish bios beside articles.
+  - `people_sitemaps` lists sitemaps that contain only bios; every URL in them is a bio candidate.
+  - `school_search` queries the firm's own people search for each W&M school name and prioritizes the bios it returns.
+  - `api` reads bios from a firm's JSON API (currently Great Jakes sites) and renders them for the usual extractor.
+  - `delay` slows requests for a firm that rate-limits the crawler.
+- `docs/FIRM_SOURCES.md` lists, for every firm, how its alumni are collected, the crawl numbers, and the exact links or steps to check the count on the firm's own site. Regenerate it with `python -m pipeline.sources_report` after each refresh. The verification routes come from the `check` entries in `config/sources.json`.
+- To update firms checked by hand: open each link under the firm in `docs/FIRM_SOURCES.md`, compare the names with `config/manual-alumni.json`, add or remove entries, then run `python -m pipeline.manual` and `python -m pipeline.refresh --publish-only`. An entry may set `seniority` when a firm's title is unusual (Sterne Kessler's "Director" is a partner).
+- `config/manual-alumni.json` records alumni verified by hand at firms whose sites block automated requests or forbid crawling in robots.txt. Each entry cites the public bio text or the firm's school filter. `python -m pipeline.manual` converts the entries to approve decisions in `data/decisions.json`.
 - `config/seed-bios.txt` accepts leads from human research and correction reports. A URL enters through the usual source verification before publication.
 - `.wm-cache/` keeps crawl queues, request validators, the most recent observations, and bounded enrichment state. GitHub Actions restores this cache before refreshes. Losing the cache restarts discovery and preserves published records in `data/catalog.json`.
 - `config/practices.json` defines 36 standardized practice areas. The four seniority values are Partner, Counsel, Associate, and Support. International office markets are in scope.

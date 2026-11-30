@@ -1,8 +1,10 @@
+import json
 import unittest
 from copy import deepcopy
 import os
 from unittest.mock import patch
 
+from pipeline.crawl import fetch_bio
 from pipeline.catalog import apply_decisions, new_id, reconcile, record_changes
 from pipeline.common import load_firms
 from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
@@ -56,6 +58,296 @@ class EducationTests(unittest.TestCase):
         self.assertEqual(result["practices"], ["Banking & Finance"])
         self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 2016), ("M.B.A.", 2016)])
 
+    def test_education_entries_with_their_own_subheadings(self):
+        # Goodwin: an h3 section heading, then one h4 per entry holding degree and year.
+        html = """
+        <main><h1>Justin C. Pierce</h1><p class="title">Partner</p>
+        <h2>Professional Experience</h2>
+        <p>He served as an editor of the William &amp; Mary Law Review.</p>
+        <h2>Credentials</h2>
+        <div class="PeopleEducation_container">
+          <div class="PeopleEducation_heading"><h3>Education</h3></div>
+          <div class="PeopleEducation_list">
+            <div class="PeopleEducationItem"><h4><span>JD</span><span>2016</span></h4>
+              <div><p>William &amp; Mary School of Law</p><div><div>(summa cum laude, Order of the Coif)</div></div></div></div>
+            <div class="PeopleEducationItem"><h4><span>BA</span><span>2012</span></h4>
+              <div><p>University of Virginia</p></div></div>
+          </div>
+        </div>
+        <h2>Recognition</h2><p>Member of the William &amp; Mary negotiation team.</p>
+        </main>
+        """
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 2016)])
+        # Both degrees from W&M: the bare school line repeats an entry already read.
+        both = html.replace("<span>BA</span><span>2012</span></h4>\n              <div><p>University of Virginia</p>",
+                            "<span>BA</span><span>2012</span></h4>\n              <div><p>William &amp; Mary</p>")
+        result, status = extract(both, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual({(d["degree"], d["year"]) for d in result["degrees"]}, {("J.D.", 2016), ("B.A.", 2012)})
+
+    def test_paragraph_heading_and_school_paragraph_with_degree_list(self):
+        # Seward & Kissel: <p> heading, school in <p><strong>, degrees in the next <ul>.
+        html = """
+        <main><h1>Elyse Moy</h1><p class="title">Associate</p>
+        <section><div class="col-12"><p class="p-large">Education</p>
+          <p><strong>University of Virginia School of Law</strong></p><ul><li>J.D., 2018</li></ul>
+          <p><strong>The College of William and Mary</strong></p><ul><li>B.A., 2014</li><li><em>magna cum laude</em></li></ul>
+        </div></section>
+        <section><div class="col-12"><p class="p-large">Bar Admissions</p><p>New York</p></div></section>
+        </main>
+        """
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("B.A.", 2014)])
+
+    def test_heading_with_trailing_colon_keeps_entry_year(self):
+        # Gibson Dunn: <h5><strong>Education:</strong></h5><ul>…</ul>, plus prose without the year.
+        html = """
+        <main><h1>Joe Ruckert</h1><p class="title">Associate</p>
+        <p>He earned a Bachelor of Science degree in Biology, summa cum laude, from the College of William &amp; Mary.</p>
+        <h2>Credentials</h2><h5><strong>Education:</strong></h5>
+        <ul><li>Harvard University - 2019 Juris Doctor</li><li>College of William &amp; Mary - 2012 Bachelor of Science</li></ul>
+        <h5><strong>Admissions:</strong></h5><ul><li>District of Columbia</li></ul></main>
+        """
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("B.S.", 2012)])
+
+    def test_honorific_ms_is_not_a_degree(self):
+        degrees, _ = school_degrees(["Ms. Su received her Juris Doctor from Columbia Law School and graduated "
+                                     "from the College of William & Mary."], graduation_only=True)
+        self.assertEqual(degrees, [])
+        degrees, _ = school_degrees(["College of William & Mary, M.S., Computer Science, 2010"])
+        self.assertEqual([(d["degree"], d["year"]) for d in degrees], [("M.S.", 2010)])
+
+    def test_degree_on_both_sides_prefers_the_one_after_the_school(self):
+        # Cleary: "George Washington University Law School J.D. College of William and Mary B.A."
+        # can be split so a line starts with the previous school's degree.
+        degrees, _ = school_degrees(["J.D. College of William and Mary B.A."])
+        self.assertEqual([d["degree"] for d in degrees], ["B.A."])
+
+    def test_former_student_is_not_credited_with_the_next_schools_degree(self):
+        degrees, _ = school_degrees([
+            "Georgia Institute of Technology , B.S., Chemistry , highest honors Previously a student at "
+            "the College of William & Mary, where she played NCAA Division 1 soccer"
+        ])
+        self.assertEqual(degrees, [])
+
+    def test_footnote_marker_after_name(self):
+        # Greenberg Traurig marks some lawyers "Jeffrey A. D. Cohen&nbsp;<sup>‡</sup>".
+        html = """
+        <main><h1 class="name"> Jeffrey A. D. Cohen&nbsp;<sup>‡</sup> </h1><span class="main-title">Shareholder</span>
+        <h2>Education</h2><ul><li>J.D., College of William and Mary, Marshall-Wythe School of Law</li></ul></main>
+        """
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual(result["name"], "Jeffrey A. D. Cohen")
+
+    def test_span_heading_inside_accordion_button(self):
+        # Dechert: <li><button><div><span>Education</span><svg/></div></button><div>entries</div></li>
+        html = """
+        <head><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person",
+          "name":"William Kearney","alumniOf":[{"@type":"CollegeOrUniversity","name":"College of William & Mary"},
+          {"@type":"CollegeOrUniversity","name":"William & Mary Law School"}]}</script></head>
+        <main><h1>William Kearney</h1><p class="title">Partner</p>
+        <ul class="shadow-box"><li><button><div class="flex"><span class="text-2xl">Education</span><svg></svg></div></button>
+          <div class="panel"><ul><li>College of William &amp; Mary, B.A., Economics, 1992</li>
+          <li>William &amp; Mary Law School, J.D., 1996</li></ul></div></li>
+        <li><button><div class="flex"><span class="text-2xl">Admission</span></div></button>
+          <div class="panel"><ul><li>District of Columbia</li></ul></div></li></ul></main>
+        """
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual({(d["degree"], d["year"]) for d in result["degrees"]}, {("B.A.", 1992), ("J.D.", 1996)})
+
+    def test_entry_div_with_nested_honors_list(self):
+        # McCarter: spans for school, degree and year, then an honors list.
+        html = """
+        <main><h1>Ethan Whitaker</h1><p class="title">Associate</p>
+        <section class="widget education"><h2 class="widgettitle">Education</h2><div class="widget-content">
+          <div class="education-entry"><span class="school">William &amp; Mary Law School</span>
+            <span class="degree">JD</span>, <span class="year">2022</span>
+            <div class="honors"><ul><li>Online Editor, <em>William &amp; Mary Law Review</em></li></ul></div></div>
+          <div class="education-entry"><span class="school">University of Tennessee</span>
+            <span class="degree">BA</span>, <span class="year">2018</span></div>
+        </div></section>
+        <section><h2>Bar Admissions</h2><p>New Jersey</p></section></main>
+        """
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 2022)])
+
+    def test_styled_div_section_title_and_configured_heading(self):
+        firm = {**self.firm, "heading": [".bio-name"]}
+        html = """
+        <div class="bio"><div class="bio-name type__h1">Avery Harper</div><div class="pos">Partner</div></div>
+        <div class="tabs__subsection"><div class="tabs__subsectionTitle type__h3">Education</div>
+          <ul><li><span>J.D., University of Chicago Law School</span></li>
+              <li><span>B.A., College of William &amp; Mary, 2004</span></li></ul></div>
+        """
+        result, status = extract(html, self.url, firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("B.A.", 2004)])
+
+    def test_name_from_page_title_when_template_has_no_h1(self):
+        html = """<html><head><title>Avery Harper | Example LLP</title></head><body>
+        <nav><a>Avery Harper</a></nav>
+        <div class="bio"><div class="bio-name">Avery Harper</div><div class="pos">Partner</div></div>
+        <div><div class="sectionTitle">Education</div>
+          <ul><li>J.D., William &amp; Mary Law School, 2011</li></ul></div></body></html>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual((result["name"], result["title"]), ("Avery Harper", "Partner"))
+
+    def education_result(self, entries):
+        html = f"""<main><h1>Avery Harper</h1><p>Partner</p>
+        <div class="credentials"><h2>Education</h2>{entries}</div>
+        <div><h2>Admissions</h2><ul><li>Virginia</li></ul></div></main>"""
+        result, status = extract(html, self.url, self.firm)
+        return status, result and sorted((d["degree"], d["year"]) for d in result["degrees"])
+
+    def test_degree_in_div_beside_honors_list(self):
+        status, degrees = self.education_result("""<div class="field-degrees">
+          <div><div class="degree">J.D., William &amp; Mary Law School, 2012</div><ul><li>Order of the Coif</li></ul></div>
+          <div><div class="degree">B.A., University of Florida</div><ul><li><em>cum laude</em></li></ul></div></div>""")
+        self.assertEqual((status, degrees), ("verified", [("J.D.", 2012)]))
+
+    def test_degree_year_school_order(self):
+        status, degrees = self.education_result("""<ul>
+          <li><div>LL.M., 2023, New York University School of Law</div></li>
+          <li><div>J.D., 2017, William &amp; Mary Law School</div><div><em>cum laude</em></div></li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("J.D.", 2017)]))
+
+    def test_law_school_listed_without_degree(self):
+        status, degrees = self.education_result("""<ul>
+          <li><span>William &amp; Mary Law School (2008)</span> <div><p>With Honors</p></div></li>
+          <li><span>Lawrence University (2005)</span></li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("J.D.", 2008)]))
+
+    def test_undergraduate_listed_without_degree_beside_another_law_school(self):
+        status, degrees = self.education_result("""<ul>
+          <li><span>University of Virginia School of Law (2008)</span></li>
+          <li><span>College of William &amp; Mary (2005)</span></li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("Bachelor’s", 2005)]))
+
+    def test_label_class_heading(self):
+        html = """<main><h1>Avery Harper</h1><p>Partner</p><section><div class="column"><div class="credential-label">Education</div>
+          <ul><li>J.D., <em>cum laude</em>, William &amp; Mary Law School</li><li>B.S., Georgia Tech</li></ul></div>
+          <p>Avery is admitted in Texas and studied at William &amp; Mary.</p></section></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual((status, [d["degree"] for d in result["degrees"]] if result else None), ("verified", ["J.D."]))
+
+    def test_accordion_heading_nested_in_button(self):
+        html = """<main><h1>Avery Harper</h1><p>Partner</p><div class="accordion">
+          <div class="accordion__header"><button><div class="info"><p class="accordion__title">Education</p></div>
+          <span>+</span></button></div>
+          <div class="accordion__content"><ul><li>J.D., William &amp; Mary Law School, 1986<br>cum laude</li>
+          <li>B.A., UCLA, 1969</li></ul></div></div></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 1986)])
+
+    def test_structured_alumni_of(self):
+        html = """<html><head><script type="application/ld+json">{"@type": "Person", "name": "Avery Harper",
+          "alumniOf": [{"@type": "EducationalOrganization", "name": "William & Mary Law School, J.D."}]}</script></head>
+          <body><main><h1>Avery Harper</h1><p>Partner</p><p>Avery studied at William &amp; Mary.</p></main></body></html>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([d["degree"] for d in result["degrees"]], ["J.D."])
+
+    def test_degree_line_without_recognized_heading(self):
+        html = """<main><h1>Avery Harper</h1><p>Partner</p><div class="cred"><div class="x">Schooling</div>
+          <span class="item">J.D., William &amp; Mary Law School, 2004</span><span class="item">B.A., Duke University</span></div>
+          <ul><li>Board of Visitors, College of William &amp; Mary</li></ul></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 2004)])
+
+    def test_education_accordion_nested_in_list_item(self):
+        html = """<main><h1>Avery Harper</h1><p>Partner</p><ul class="box"><li class="relative">
+          <button><span>Education</span><svg></svg></button><div class="panel"><ul>
+          <li>William &amp; Mary, B.A. (Hons), Philosophy</li><li>BPP University Law School, LL.B.</li></ul></div>
+          </li></ul></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([d["degree"] for d in result["degrees"]], ["B.A."])
+
+    def test_certificate_in_later_honors_does_not_void_degree(self):
+        status, degrees = self.education_result("""<ul><li>William &amp; Mary Law School, J.D., 2004, magna cum laude;
+          Public Interest Law Fellowship; Certificate, Environmental and Natural Resources Law</li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("J.D.", 2004)]))
+
+    def test_member_title_prefix_and_prose_title(self):
+        html = """<main><h1>Avery Harper</h1><h2 class="bio-subtitle">Member / Co-chair, Construction Law Practice</h2>
+          <h2>Education</h2><ul><li>J.D., William &amp; Mary Law School</li></ul></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual((status, result["seniority"]), ("verified", "Partner"))
+        html = """<main><h1>Avery Harper</h1><div>Miami Phone 305 539 8400</div>
+          <p>Avery is a partner in the firm's Miami office and focuses on complex litigation.</p>
+          <h2>Education</h2><ul><li>J.D., William &amp; Mary Law School</li></ul></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual((status, result["title"], result["seniority"]), ("verified", "Partner", "Partner"))
+
+    def test_collapsed_inert_accordion_and_education_outside_main(self):
+        html = """<main><h1>Avery Harper</h1><p>Partner</p><div class="accordion"><button>Education</button>
+          <div data-accordion-panel-inner inert=""><ul><li>J.D., William &amp; Mary Law School, 2015</li></ul></div></div></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        html = """<body><nav><a>Home</a></nav><main><h1>Avery Harper</h1><p>Partner</p></main>
+          <div class="itemSection"><h3>Education</h3><p>J.D., William &amp; Mary Law School, 2015</p></div>
+          <footer>Contact</footer></body>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+
+    def test_other_schools_degree_before_year_is_not_borrowed(self):
+        status, degrees = self.education_result("""<ul><li>University of Kentucky College of Law J.D. 2018
+          University of Reading M.Sc. 2022 College of William &amp; Mary B.S. 2015</li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("B.S.", 2015)]))
+
+    def test_student_team_after_degree_entry(self):
+        status, degrees = self.education_result("""<ul><li>William &amp; Mary Law School J.D. 2015
+          William &amp; Mary Arbitration Team William &amp; Mary Law Review</li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("J.D.", 2015)]))
+
+    def test_major_named_international_relations(self):
+        status, degrees = self.education_result("""<ul><li>J.D., Georgetown University Law Center</li>
+          <li>B.A., International Relations, College of William &amp; Mary</li></ul>""")
+        self.assertEqual((status, degrees), ("verified", [("B.A.", None)]))
+
+    def test_previous_schools_trailing_degree_is_not_borrowed(self):
+        status, degrees = self.education_result(
+            "<ul><li>Georgetown University Law Center, J.D. William &amp; Mary, B.A.</li></ul>")
+        self.assertEqual((status, degrees), ("verified", [("B.A.", None)]))
+        status, degrees = self.education_result(
+            "<ul><li>J.D., William &amp; Mary Law School B.A., Duke University</li></ul>")
+        self.assertEqual((status, degrees), ("verified", [("J.D.", None)]))
+
+    def test_education_in_component_attribute_json(self):
+        data = '[{"title": "Tulane University", "description": "<p>B.A., 1991</p>"},' \
+               ' {"title": "William &amp; Mary Law School", "description": "<p>J.D., 1995</p>"}]'
+        html = f"""<main><h1>Avery Harper</h1><p>Partner</p>
+          <credentials :education='{data}'></credentials></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 1995)])
+
+    def test_alumni_of_only_in_structured_data(self):
+        html = """<html><head><script type="application/ld+json">{"@type": "Person", "name": "Avery Harper",
+          "alumniOf": [{"@type": "EducationalOrganization", "name": "William & Mary Law School"},
+                       {"@type": "EducationalOrganization", "name": "Duke University"}]}</script></head>
+          <body><main><h1>Avery Harper</h1><p>Partner</p><p>Avery tries cases.</p></main></body></html>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([d["degree"] for d in result["degrees"]], ["J.D."])
+
+    def test_board_membership_alone_is_not_a_degree(self):
+        html = """<main><h1>Avery Harper</h1><p>Partner</p><h2>Education</h2><ul><li>J.D., Duke University School of Law</li></ul>
+          <h2>Community</h2><ul><li>Board of Visitors, College of William &amp; Mary</li></ul></main>"""
+        result, status = extract(html, self.url, self.firm)
+        self.assertNotEqual(status, "verified")
+
     def test_non_degree_affiliation_and_honorary_award(self):
         for line in (
             "William & Mary Law School, J.D. candidate",
@@ -81,6 +373,77 @@ class EducationTests(unittest.TestCase):
             "and a Bachelor of Arts degree from the University of the South."
         ], graduation_only=True)
         self.assertEqual([degree["degree"] for degree in degrees], ["J.D."])
+
+    def test_second_degree_from_the_same_school_in_one_entry(self):
+        cases = {
+            "College of William & Mary (Master of Public Policy, Accelerated BA/MPP Program, 2016) "
+            "(B.A., International Relations, summa cum laude, 2015)": {("M.P.P.", 2016), ("B.A.", 2015)},
+            "College of William & Mary (B.A., 2015) (M.P.P., 2016)": {("B.A.", 2015), ("M.P.P.", 2016)},
+            "College of William & Mary, B.A., 2015; M.P.P., 2016": {("B.A.", 2015), ("M.P.P.", 2016)},
+            "William & Mary Law School (J.D., 2012, magna cum laude) (LL.M., 2013)": {("J.D.", 2012), ("LL.M.", 2013)},
+        }
+        for line, expected in cases.items():
+            with self.subTest(line=line):
+                degrees, _ = school_degrees([line])
+                self.assertEqual({(d["degree"], d["year"]) for d in degrees}, expected)
+
+    def test_more_degree_spellings_and_activity_names(self):
+        cases = {
+            "Bachelor Degree, College of William & Mary, 2011": [("Bachelor’s", 2011)],
+            "ML&T, William & Mary Law School, 1981": [("M.L.T.", 1981)],
+            "The College of William & Mary ME Educational Leadership 2010": [("M.Ed.", 2010)],
+            # The B.B.A. belongs to W&M even though another university precedes it.
+            "J.D., University of Virginia School of Law M.A., History, University of Virginia "
+            "B.B.A., Business, The College of William and Mary": [("B.B.A.", None)],
+            "Legal Fellow, William & Mary Center for the Study of Law and Markets": [],
+        }
+        for line, expected in cases.items():
+            with self.subTest(line=line):
+                degrees, ambiguous = school_degrees([line])
+                self.assertEqual([(d["degree"], d["year"]) for d in degrees], expected)
+                self.assertFalse(ambiguous)
+        # A degree separated from W&M by another school is not W&M's.
+        degrees, _ = school_degrees(["B.A., University of Virginia William & Mary Law School"])
+        self.assertEqual(degrees, [])
+
+    def test_prose_graduation_with_date_or_where_clause(self):
+        cases = {
+            "She graduated from William & Mary in May 2026 with a B.A. in government.": [("B.A.", 2026)],
+            "She graduated magna cum laude from Washington & Lee University School of Law and summa "
+            "cum laude from William & Mary, where she completed her undergraduate degree in English.":
+                [("Bachelor’s", None)],
+        }
+        for line, expected in cases.items():
+            with self.subTest(line=line):
+                degrees, _ = school_degrees([line], graduation_only=True)
+                self.assertEqual([(d["degree"], d["year"]) for d in degrees], expected)
+        degrees, _ = school_degrees(["He attended a conference at William & Mary in May 2019 with a J.D. candidate."],
+                                    graduation_only=True)
+        self.assertEqual(degrees, [])
+
+    def test_study_abroad_at_william_and_mary_is_not_a_degree(self):
+        degrees, _ = school_degrees(["University of South Carolina School of Law, JD",
+                                     "William & Mary Law School, Legal study abroad"])
+        self.assertEqual(degrees, [])
+
+    def test_bare_school_line_counts_when_its_entry_line_yields_nothing(self):
+        # Seyfarth: the entry line runs into "Environmental Law and Policy Review",
+        # so only the bare school line identifies the degree.
+        degrees, _ = school_degrees([
+            "JD, William and Mary Law School Environmental Law and Policy Review Veterans Benefits Clinic",
+            "William and Mary Law School",
+        ])
+        self.assertEqual([d["degree"] for d in degrees], ["J.D."])
+
+    def test_next_schools_degree_is_not_added_to_william_and_mary(self):
+        for line in [
+            "William & Mary, J.D., 2010; Virginia Tech, B.S., 2007",
+            "William & Mary (B.A., 2007); Georgetown University Law Center (J.D., 2010)",
+            "College of William & Mary, B.A., 2007; J.D., 2010, Georgetown University",
+        ]:
+            with self.subTest(line=line):
+                degrees, _ = school_degrees([line])
+                self.assertEqual(len(degrees), 1)
 
     def test_nested_name_and_title_do_not_publish_contact_info(self):
         html = """
@@ -182,8 +545,115 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(client.get("https://example.com/people/bio").issue, "off-site redirect")
             self.assertEqual(raw.call_count, 2)
 
+    def test_directory_index_page_is_not_a_profile(self):
+        firm = {"url": "https://www.finnegan.com", "people_path": "/en/professionals"}
+        self.assertFalse(is_profile("https://www.finnegan.com/en/professionals/index.html", firm))
+        self.assertTrue(is_profile("https://www.finnegan.com/en/professionals/alyssa-mottahed.html", firm))
+
+    def test_great_jakes_api_listing_and_bio(self):
+        firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people",
+                "api": {"type": "greatjakes", "index": "alpha_production"}}
+        client = FirmClient(firm)
+        person = {
+            "post_type": "person", "slug": "/avery-harper", "post_title": "Avery Harper",
+            "position": [{"term": "Partner"}],
+            "office_location": [{"slug": "/office-locations/richmond-va", "address_locality": "Richmond"}],
+            "education_fieldset": [{"degree": [{"term": "J.D."}], "school": [{"term": "William & Mary Law School"}], "year": "2011"}],
+            "practice_area": [{"slug": "/litigation", "post_title": "Commercial Litigation"}],
+            "full_content": "<p>Avery tries cases.</p>",
+        }
+        listing = {"content": {"query": {"total": 1}, "hits": {"person": {"hits": [{"_source": person}]}}}}
+        bio = {"content": [{"_source": person}]}
+        replies = {
+            "https://example.com/robots.txt": Response(200, "", b"User-agent: *\nDisallow:"),
+            "https://gj-api.com/people?search[post_type]=person&from=0": Response(200, "", json.dumps(listing).encode()),
+            "https://gj-api.com/avery-harper": Response(200, "", json.dumps(bio).encode()),
+        }
+        with patch.object(client, "raw", side_effect=lambda url, *a, **k: replies.get(url, Response(404, url))):
+            found, _, errors = discover(client)
+            self.assertEqual(list(found.values()), ["https://example.com/avery-harper"])
+            page = client.get("https://example.com/avery-harper")
+        result, status = extract(page.body, page.url, firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual((result["title"], result["offices"]), ("Partner", ["Richmond"]))
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 2011)])
+
+    def test_longest_profile_path_wins(self):
+        firm = {"url": "https://example.com", "people_path": "/people", "profile_paths": ["/people/attorneys"]}
+        self.assertTrue(is_profile("https://example.com/people/attorneys/karen-abraham", firm))
+        self.assertFalse(is_profile("https://example.com/people/attorneys", firm))
+
+    def test_root_profile_slugs_exclude_topics(self):
+        firm = {"url": "https://example.com", "people_path": "/people", "root_profiles": True}
+        for path in ["/harty", "/clark-daniel", "/peter-c-brockmeyer", "/w-doak-barnhardt-jr"]:
+            self.assertTrue(is_profile("https://example.com" + path, firm), path)
+        for path in ["/real-estate-litigation", "/about-us", "/new-sec-rule-on-climate-disclosure",
+                     "/two-attorneys-elected-to-the-board", "/hipaa", "/careers", "/harty/news"]:
+            self.assertFalse(is_profile("https://example.com" + path, firm), path)
+
+    def test_people_sitemap_urls_are_trusted(self):
+        firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people", "directories": [],
+                "people_sitemaps": ["/team-sitemap.xml"], "skip_sitemaps": True}
+        client = FirmClient(firm)
+        sitemap = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                   '<url><loc>https://example.com/aaronwest</loc></url></urlset>')
+        replies = {
+            "https://example.com/robots.txt": Response(200, "", b"User-agent: *"),
+            "https://example.com/team-sitemap.xml": Response(200, "", sitemap.encode()),
+        }
+        with patch.object(client, "raw", side_effect=lambda url, *a, **k: replies.get(url, Response(404, url))):
+            found, _, _ = discover(client)
+        self.assertEqual(list(found.values()), ["https://example.com/aaronwest"])
+
+    def test_school_search_pages_through_firm_filter(self):
+        firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people", "skip_sitemaps": True,
+                "directories": [], "school_search": {
+                    "url": "/api/search", "method": "POST", "schools": ["William & Mary Law School"],
+                    "params": {"school": "{school}", "pagenum": "{page}"}, "json_field": "results"}}
+        client = FirmClient(firm)
+        calls = []
+        def reply(url, *args, **kwargs):
+            calls.append(url)
+            if url.endswith("/robots.txt"):
+                return Response(200, url, b"User-agent: *")
+            page = 1 if "pagenum=1" in url else 2 if "pagenum=2" in url else 3
+            body = {1: '<a href="/people/avery-harper">A</a>', 2: '<a href=\\"/people/blake-lee\\">B</a>', 3: ''}[page]
+            return Response(200, url, json.dumps({"results": body}).encode())
+        with patch.object(client, "raw", side_effect=reply):
+            found, prioritized, _ = discover(client)
+        self.assertEqual(sorted(prioritized.values()), ["https://example.com/people/avery-harper",
+                                                         "https://example.com/people/blake-lee"])
+        self.assertTrue(any("school=William+%26+Mary+Law+School" in call for call in calls))
+
+    def test_relative_robots_sitemap_is_resolved_against_the_firm(self):
+        firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people", "directories": []}
+        client = FirmClient(firm)
+        bio = "https://example.com/people/avery-harper"
+        sitemap = f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{bio}</loc></url></urlset>'
+        replies = {
+            "https://example.com/robots.txt": Response(200, "", b"User-agent: *\nSitemap: /sitemap.xml"),
+            "https://example.com/sitemap.xml": Response(200, "", sitemap.encode()),
+        }
+        with patch.object(client, "raw", side_effect=lambda url, *a, **k: replies.get(url, Response(404, url))):
+            found, _, _ = discover(client)
+        self.assertEqual(list(found.values()), [bio])
+
+    def test_failed_declared_sitemap_falls_back_to_standard_locations(self):
+        firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people", "directories": []}
+        client = FirmClient(firm)
+        bio = "https://example.com/people/avery-harper"
+        sitemap = f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{bio}</loc></url></urlset>'
+        replies = {
+            "https://example.com/robots.txt": Response(200, "", b"User-agent: *\nSitemap: https://example.com/broken.xml"),
+            "https://example.com/sitemap.xml": Response(200, "", sitemap.encode()),
+        }
+        with patch.object(client, "raw", side_effect=lambda url, *a, **k: replies.get(url, Response(404, url))):
+            found, _, _ = discover(client)
+        self.assertEqual(list(found.values()), [bio])
+
     def test_directory_only_adapter_uses_roster_without_fetching_sitemap(self):
-        firm = load_firms()["sidley.com"]
+        firm = {"id": "sidley.com", "url": "https://www.sidley.com", "people_path": "/en/people",
+                "skip_sitemaps": True, "directories": ["/en/people"]}
         client = FirmClient(firm)
         roster = firm["url"] + "/en/people"
         bio = roster + "/h/harper-avery"
@@ -285,6 +755,24 @@ class ModelTests(unittest.TestCase):
             self.assertTrue(model.enrich(record))
             self.assertEqual(record["practices"], ["Banking & Finance"])
             self.assertFalse(model.enrich(record))
+
+
+class FetchBioTests(unittest.TestCase):
+    def test_missing_suffix_page_falls_back_to_plain_bio(self):
+        class Client:
+            def __init__(self): self.calls = []
+            def get(self, url, conditional=None):
+                self.calls.append(url)
+                status = 404 if url.endswith("/in-depth") else 200
+                return Response(status=status, url=url, body=b"<h1>Charles King</h1>")
+        firm = {"bio_suffix": "in-depth"}
+        client = Client()
+        outcome = fetch_bio(client, "https://www.cooley.com/people/charles-king/in-depth", firm)
+        self.assertEqual(outcome.status, 200)
+        self.assertEqual(outcome.url, "https://www.cooley.com/people/charles-king")
+        # Without a suffix rule a 404 stays a 404.
+        outcome = fetch_bio(Client(), "https://www.example.com/people/a/in-depth", {})
+        self.assertEqual(outcome.status, 404)
 
 
 if __name__ == "__main__":
