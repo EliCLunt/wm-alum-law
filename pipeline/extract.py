@@ -53,8 +53,11 @@ UNCONFERRED = re.compile(
     r"visiting student|summer program|study abroad|coursework|attended|did not graduate|studied at)\b", re.I
 )
 TITLE_WORDS = r"(?:partner|counsel|associate|attorney|lawyer|solicitor|paralegal|agent|advisor|adviser|analyst|assistant|consultant|coordinator|director|manager|officer|specialist|strategist|fellow|secretary|administrator|librarian|president|engineer|scientist|intern|professional|clerk|trainee|economist|advocate|technologist|broker)"
-TITLE_STOP = re.compile(r"\b(?:prior|represents|representation|graduated|received|focuses|serves|joined|works|advises|includes|experience|their|with|his|her)\b", re.I)
-SCHOOL_PUBLICATION = re.compile(r"^\s+(?:law review|law journal|bill of rights|journal|law quarterly|law symposium|environmental law and policy review)\b", re.I)
+TITLE_STOP = re.compile(r"\b(?:prior|represents|representation|graduated|received|focuses|serves|joined|works|advises|includes|experience|their|with|his|her|was|is)\b", re.I)
+SCHOOL_PUBLICATION = re.compile(
+    r"^\s+(?:law review|law journal|business law review|bill of rights|journal|law quarterly|law symposium|"
+    r"environmental law and policy review|national trial team|trial team|moot court)\b", re.I,
+)
 CONTACT_DETAIL = re.compile(r"@|\b\d{3}[.\s-]+\d{3}[.\s-]*\d{4}\b|\+\d[\d .()-]{7,}")
 NAME = re.compile(r'''^[^\W\d_]+[\w.'’\-]*(?:[ ,]+[\w.'’"“”()\-]+){1,8}$''', re.UNICODE)
 EDUCATION = re.compile(r"^(?:education|academic background|academic credentials|qualifications and education)$", re.I)
@@ -68,7 +71,8 @@ OFFICE_PATH = re.compile(r"/(?:offices?|locations?)(?:/|[-_])", re.I)
 PRACTICE_PATH = re.compile(r"/(?:practices?|services|expertise|areas-of-focus|capabilities|industries)(?:/|[-_])", re.I)
 CITY_ALIASES = {
     "washington": "Washington, DC", "washington dc": "Washington, DC",
-    "washington d c": "Washington, DC", "dc": "Washington, DC",
+    "washington d c": "Washington, DC",
+    "washington d c region": "Washington, DC", "dc": "Washington, DC",
     "district of columbia": "Washington, DC", "new york": "New York",
     "new york city": "New York", "new york ny": "New York", "nyc": "New York",
     "manhattan": "New York", "los angeles downtown": "Los Angeles",
@@ -354,6 +358,12 @@ def advanced_labels(root, url, firm, heading, person):
                 office_labels.append(label)
     for selector in ["#bioOffice a", "#bioOffices a", "[itemprop=workLocation]", *firm.get("office", [])]:
         office_labels.extend(text(node) for node in root.select(selector))
+    for selector in firm.get("office_links", []):
+        for anchor in root.select(selector):
+            path = url_path(urljoin(url, anchor["href"]))
+            office = path.rsplit("/", 1)[-1].removesuffix(".html").replace("-", " ")
+            if city := city_label(office, allow_unknown=False):
+                office_labels.append(city)
     top = heading.parent
     for _ in range(4):
         if top.parent and top.parent.name not in {"body", "main", "article", "html"} and len(text(top.parent)) < 1800:
@@ -382,7 +392,11 @@ def extract(html, url, firm):
     primary = soup.find("main") or soup.find(attrs={"role": "main"})
     heading = next((node for selector in firm.get("heading", []) if (node := body.select_one(selector))), None)
     if heading is None:
-        heading = (primary.find("h1") if primary else None) or body.find("h1")
+        for region in (primary, body):
+            if region is not None:
+                heading = next((node for node in region.find_all("h1") if text(node)), None)
+            if heading is not None:
+                break
     if heading is None:
         return None, "no_profile"
     region = primary if primary and primary in heading.parents and firm.get("region") != "body" else body
@@ -414,14 +428,20 @@ def extract(html, url, firm):
     ]
     header_nodes = heading.find_all_next(["h2", "h3", "h4", "p", "span", "div"], limit=22)
     title_candidates += [text(node) for node in header_nodes]
-    title = next((candidate for candidate in title_candidates if get_title(candidate)), "").strip(" \u200b\ufeff")
-    if not title and any(re.fullmatch(r"(?:retired|former) (?:partner|counsel|attorney)|partner emeritus",
-                                     folded(candidate)) for candidate in title_candidates[:12]):
-        return None, "inactive_title"
+    title = ""
+    for index, candidate in enumerate(title_candidates):
+        if index < 12 and re.fullmatch(r"(?:retired|former) (?:partner|counsel|attorney)|partner emeritus",
+                                       folded(candidate)):
+            return None, "inactive_title"
+        if get_title(candidate):
+            title = candidate.strip(" \u200b\ufeff")
+            break
 
     if not SCHOOL.search(text(region)):
         return None, "no_school"
     education = list(following_sections(region, EDUCATION))
+    for selector in firm.get("education", []):
+        education.extend(text(node) for node in region.select(selector))
     for node in region.select("[class*='education'] li,[id*='education'] li,[class*='education'] p,[id*='education'] p"):
         education.append(text(node))
     degrees, ambiguous_education = school_degrees(education)

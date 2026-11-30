@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 from pipeline.catalog import apply_decisions, new_id, reconcile, record_changes
 from pipeline.common import load_firms
-from pipeline.discover import FirmClient, Response, profile_key, sitemap_urls, unique_profiles
+from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
 from pipeline.extract import extract, is_profile, school_degrees
 from pipeline.model import PracticeNormalizer
 
@@ -114,6 +114,33 @@ class EducationTests(unittest.TestCase):
         """
         self.assertEqual(extract(html, self.url, self.firm), (None, "unclear_degree"))
 
+    def test_degree_headings_and_student_team_mentions(self):
+        firm = self.firms["stblaw.com"]
+        html = """
+        <main><h2 class="stb-article-block__heading wp-block-title--xxl">Avery Harper</h2>
+          <div class="position-terms">Associate</div>
+          <h2>Education</h2><h2 class="wp-block-title--xxxs">William &amp; Mary School of Law, J.D., 2024</h2>
+          <p>William &amp; Mary National Trial Team</p>
+        </main>
+        """
+        url = firm["url"] + "/our-team/associates/avery-harper"
+        result, status = extract(html, url, firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(degree["degree"], degree["year"]) for degree in result["degrees"]], [("J.D.", 2024)])
+        degrees, ambiguous = school_degrees([
+            "J.D., William & Mary Law School, 2024; William & Mary National Trial Team"
+        ])
+        self.assertFalse(ambiguous)
+        self.assertEqual(degrees[0]["year"], 2024)
+
+    def test_retired_title_precedes_other_partner_mentions(self):
+        html = """
+        <main><h1>Avery Harper</h1><div itemprop="jobTitle">Retired Partner</div>
+          <div>Partner</div><h2>Education</h2><p>J.D., William &amp; Mary Law School</p>
+        </main>
+        """
+        self.assertEqual(extract(html, self.url, self.firm), (None, "inactive_title"))
+
 
 class DiscoveryTests(unittest.TestCase):
     def test_complete_roster(self):
@@ -154,6 +181,19 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(client.get("https://example.com/private/bio").issue, "disallowed by robots.txt")
             self.assertEqual(client.get("https://example.com/people/bio").issue, "off-site redirect")
             self.assertEqual(raw.call_count, 2)
+
+    def test_directory_only_adapter_uses_roster_without_fetching_sitemap(self):
+        firm = load_firms()["sidley.com"]
+        client = FirmClient(firm)
+        roster = firm["url"] + "/en/people"
+        bio = roster + "/h/harper-avery"
+        with patch.object(client, "raw", side_effect=[
+            Response(200, firm["url"] + "/robots.txt", b"User-agent: *\nSitemap: https://www.sidley.com/sitemap.xml"),
+            Response(200, roster, f'<main><a href="{bio}">Avery Harper</a></main>'.encode()),
+        ]) as raw:
+            found, _, _ = discover(client)
+            self.assertEqual(list(found.values()), [bio])
+            self.assertEqual(raw.call_args_list[1].args[0], roster)
 
 
 class CatalogTests(unittest.TestCase):

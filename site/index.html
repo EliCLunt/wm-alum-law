@@ -20,7 +20,8 @@
         <span class="brand-name">William &amp; Mary <b>BigLaw Directory</b></span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#directory">Directory</a>
+        <a href="#rankings">Firm rankings</a>
+        <a class="nav-directory" href="#directory">Directory</a>
         <a href="#methodology">Methodology</a>
         <button class="outline correction" type="button" data-report>Suggest a correction</button>
       </nav>
@@ -29,29 +30,25 @@
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> AN INDEPENDENT ALUMNI DIRECTORY</p>
-          <h1 id="hero-title">William &amp; Mary<br><em>in BigLaw</em></h1>
-          <p class="hero-description">Find W&amp;M alumni working at Am Law firms and leading boutiques, from associates and partners to the professionals who support their work.</p>
-          <a class="hero-link" href="#directory">Explore the directory</a>
-        </div>
-        <figure class="hero-photo">
-          <img src="assets/wren.webp" width="1400" height="933" alt="The brick west façade of the Wren Building at William & Mary">
-          <figcaption><span></span> THE WREN BUILDING <i></i> WILLIAMSBURG, VA</figcaption>
-        </figure>
+        <h1 id="hero-title">William &amp; Mary<br><em>in BigLaw</em></h1>
+        <img class="hero-photo" src="assets/law-school.webp" width="1500" height="1000" alt="The Hixon Center at William &amp; Mary Law School">
       </div>
     </section>
-    <section class="metrics" aria-label="Directory at a glance">
-      <div class="shell metrics-inner">
-        <div><strong id="stat-people">—</strong><span>Verified alumni</span></div>
-        <div><strong id="stat-firms">—</strong><span>Firms represented</span></div>
-        <div><strong id="stat-offices">—</strong><span>Office markets</span></div>
-        <div class="metric-coverage"><a href="#coverage"><strong id="stat-target">225</strong><span>Firms in scope</span></a></div>
+    <section id="rankings" class="ranking-section" aria-labelledby="ranking-title">
+      <div class="shell ranking-inner">
+        <div class="section-head ranking-head">
+          <h2 id="ranking-title">Law firm rankings</h2>
+          <p>By verified W&amp;M alumni</p>
+        </div>
+        <p id="ranking-message" role="status">Loading firm rankings…</p>
+        <ol class="ranking-list" id="top-firms" role="list" aria-label="Top 25 firms"></ol>
+        <button class="ranking-toggle" id="firm-toggle" type="button" aria-expanded="false" aria-controls="other-firms" hidden></button>
+        <ol class="ranking-list" id="other-firms" role="list" aria-label="Remaining firms" hidden></ol>
       </div>
     </section>
     <section id="directory" class="shell directory" aria-labelledby="directory-title">
       <div class="section-head">
-        <div><p class="eyebrow"><span></span> EXPLORE THE NETWORK</p><h2 id="directory-title">Alumni directory</h2></div>
+        <h2 id="directory-title">Alumni directory</h2>
         <p id="freshness" class="freshness">Loading directory…</p>
       </div>
       <form id="filters" class="filters" role="search" aria-label="Filter the directory">
@@ -91,24 +88,16 @@
           <p>Listings require a conferred William &amp; Mary degree and a public bio at a firm in scope. The directory includes all degree types and publicly listed firm professionals.</p>
           <p>Scheduled checks look for new profiles and changes to the source bios. Clear matches can publish automatically. Uncertain degrees, possible duplicate people, and unexplained missing bios go to review.</p>
           <p>Practice areas and office names use a shared taxonomy. Seniority follows the firm’s published title and is grouped into Partner, Counsel, Associate, and Support.</p>
+          <p>Firm rankings use verified directory listings. A zero means the directory has yet to verify any alumni at that firm.</p>
           <button class="link-button" type="button" data-report>Suggest a correction or addition</button>
         </div>
-      </div>
-      <div class="shell coverage" id="coverage">
-        <details>
-          <summary>Firm coverage <span id="coverage-summary"></span></summary>
-          <p>The target is the Am Law 200 and 25 selected boutiques. A firm with no published matches may have profiles still being checked or a source that needs review.</p>
-          <label for="coverage-search">Find a firm <input id="coverage-search" type="search" placeholder="Search the firm roster"></label>
-          <div id="coverage-list" aria-live="polite"></div>
-          <button class="link-button" id="coverage-more" type="button" hidden>Show more firms</button>
-        </details>
       </div>
     </section>
   </main>
   <footer>
     <div class="shell footer-inner">
-      <span>William &amp; Mary BigLaw Directory <small>Independent alumni project</small></span>
-      <span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Wren_Building_West_Exposure.jpg" target="_blank" rel="noopener">Wren Building photo</a> by Smash the Iron Cage · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
+      <span>William &amp; Mary BigLaw Directory</span>
+      <span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg" target="_blank" rel="noopener">Photo by Passpeas</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
     </div>
   </footer>
   <dialog id="report-dialog" aria-labelledby="dialog-title">

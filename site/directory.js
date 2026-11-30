@@ -3,13 +3,13 @@ const filters = byId("filters");
 const sort = byId("sort");
 const controls = [...filters.elements];
 const pageSize = 25;
+const rankingSize = 25;
 const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 const number = new Intl.NumberFormat("en");
 const dates = new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: "UTC" });
 let directory;
 let rows = [];
 let page = 1;
-let coverageLimit = 30;
 
 function fold(value) {
   return value.toLowerCase().normalize("NFKD").replace(/\p{Diacritic}/gu, "")
@@ -134,30 +134,48 @@ function render() {
   saveFilters();
 }
 
-function renderCoverage() {
-  if (!directory) return;
-  const query = fold(byId("coverage-search").value);
-  const list = document.createElement("ol");
-  const matching = directory.firms.filter((firm) => fold(firm.name).includes(query));
-  for (const firm of matching.slice(0, coverageLimit)) {
-    const row = element("li", "");
-    const url = safeLink(firm.url);
-    const label = element(url ? "a" : "span", firm.name);
-    if (url) {
-      label.href = url;
-      label.target = "_blank";
-      label.rel = "noopener";
+function renderRankings() {
+  const firms = [...directory.firms].sort((a, b) =>
+    b.profiles - a.profiles || collator.compare(a.name, b.name)
+  );
+  const leading = Math.min(rankingSize, firms.filter(({ profiles }) => profiles > 0).length);
+  const message = byId("ranking-message");
+  message.hidden = leading > 0;
+  message.textContent = "Firm rankings will appear as alumni are verified.";
+
+  let rank = 0;
+  const items = firms.map((firm, index) => {
+    if (index === 0 || firms[index - 1].profiles !== firm.profiles) rank = index + 1;
+    const row = element("li", "", "ranking-row");
+    const position = element("span", firm.profiles ? number.format(rank) : "—", "ranking-position");
+    position.setAttribute("aria-label", firm.profiles ? "Rank " + rank : "Unranked");
+
+    const name = element(firm.profiles ? "a" : "span", firm.name, "ranking-name");
+    if (firm.profiles) {
+      const params = new URLSearchParams({ firm: firm.name });
+      name.href = "?" + params + "#directory";
     }
-    const count = firm.profiles ? number.format(firm.profiles) + (firm.profiles === 1 ? " profile" : " profiles") : "No verified profiles";
-    const basis = firm.rank ? " · Am Law #" + firm.rank : " · Selected boutique";
-    row.append(label, element("small", firm.coverage + " · " + count + basis));
-    list.append(row);
-  }
-  const status = matching.length > coverageLimit
-    ? "Showing " + coverageLimit + " of " + number.format(matching.length) + " firms."
-    : matching.length ? "" : "No firms match this search.";
-  byId("coverage-list").replaceChildren(list, element("p", status));
-  byId("coverage-more").hidden = matching.length <= coverageLimit;
+    const label = element("span", "", "ranking-firm");
+    label.append(name);
+    if (!firm.profiles) label.append(element("small", firm.coverage));
+
+    const count = element("span", number.format(firm.profiles), "ranking-count");
+    count.setAttribute("aria-label", number.format(firm.profiles) + (firm.profiles === 1 ? " verified alumnus" : " verified alumni"));
+    row.append(position, label, count);
+    return row;
+  });
+  byId("top-firms").replaceChildren(...items.slice(0, leading));
+  const other = byId("other-firms");
+  other.replaceChildren(...items.slice(leading));
+  const toggle = byId("firm-toggle");
+  const showAll = "Show all " + number.format(firms.length) + " firms";
+  toggle.hidden = firms.length <= leading;
+  toggle.textContent = showAll;
+  toggle.addEventListener("click", () => {
+    other.hidden = !other.hidden;
+    toggle.setAttribute("aria-expanded", String(!other.hidden));
+    toggle.textContent = other.hidden ? showAll : "Show fewer firms";
+  });
 }
 
 function reportRepository() {
@@ -196,34 +214,21 @@ async function load() {
       return { ...person, changed: person.changed || person.verified, firmName, search: fold(terms.join(" ")) };
     });
     const offices = rows.flatMap((person) => person.offices);
-    byId("stat-people").textContent = number.format(rows.length);
-    byId("stat-firms").textContent = number.format(new Set(rows.map((person) => person.firm)).size);
-    byId("stat-offices").textContent = number.format(new Set(offices).size);
-    byId("stat-target").textContent = number.format(directory.firms.length);
     const date = formatDate(directory.updated);
     byId("freshness").textContent = date ? "Directory refreshed " + date : "Initial coverage in progress";
-    byId("coverage-summary").textContent = number.format(directory.firms.length) + " firms in scope";
 
-    setOptions("firm", rows.map((person) => person.firmName));
+    renderRankings();
+    setOptions("firm", directory.firms.map((firm) => firm.name));
     setOptions("practice", rows.flatMap((person) => person.practices));
     setOptions("office", offices);
     for (const level of directory.seniorities) byId("seniority").add(new Option(level, level));
 
     restoreFilters();
     render();
-    byId("coverage-search").addEventListener("input", () => {
-      coverageLimit = 30;
-      renderCoverage();
-    });
-    byId("coverage-more").addEventListener("click", () => {
-      coverageLimit += 30;
-      renderCoverage();
-      if (byId("coverage-more").hidden) byId("coverage-search").focus();
-    });
-    byId("coverage").querySelector("details").addEventListener("toggle", renderCoverage);
   } catch (error) {
     console.error(error);
     byId("freshness").textContent = "Directory unavailable";
+    byId("ranking-message").textContent = "Firm rankings could not load.";
     byId("result-count").textContent = "Profiles could not load";
     byId("profiles").hidden = true;
     const message = byId("directory-message");

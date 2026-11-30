@@ -1,6 +1,6 @@
 # William & Mary BigLaw Directory
 
-A searchable directory of William & Mary graduates at Am Law firms and selected boutiques. The static site lives in `site/`. The Python pipeline discovers public bios, verifies degree evidence, normalizes practice areas and office names, and republishes the verified data.
+A searchable directory of William & Mary graduates at Am Law firms and selected boutiques. The firm ranking uses published profile counts. Expand it to view the full tracked roster. The static site lives in `site/`. The Python pipeline discovers public bios, verifies degree evidence, normalizes practice areas and office names, and republishes the verified data.
 
 ## Run locally
 
@@ -87,4 +87,4 @@ The default-branch push runs the editorial publisher and deploys the corrected d
 
 ## Credits
 
-The directory is an independent alumni project. The campus photo is a resized WebP from Smash the Iron Cage under CC BY-SA 4.0. The locally hosted Instrument Serif and Public Sans fonts are distributed with their SIL Open Font Licenses in `site/assets/`. [Wren Building original](https://commons.wikimedia.org/wiki/File:Wren_Building_West_Exposure.jpg) · [Photo license](https://creativecommons.org/licenses/by-sa/4.0/)
+The directory is an independent alumni project. The page displays a cropped view of the William & Mary Law School photo by Passpeas, served as a resized WebP under CC BY-SA 4.0. The locally hosted Instrument Serif and Public Sans fonts are distributed with their SIL Open Font Licenses in `site/assets/`. [William & Mary Law School photo](https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg) · [Photo license](https://creativecommons.org/licenses/by-sa/4.0/)

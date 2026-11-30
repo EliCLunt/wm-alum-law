@@ -204,5 +204,82 @@
     "office": [
       ".hero__contact a[href*=\"/offices/\"]"
     ]
+  },
+  "sidley.com": {
+    "skip_sitemaps": true,
+    "directories": [
+      "/en/people"
+    ]
+  },
+  "nortonrosefulbright.com": {
+    "skip_sitemaps": true,
+    "directories": [
+      "/en-us/people",
+      "/en-gb/people"
+    ]
+  },
+  "stblaw.com": {
+    "profile_patterns": [
+      "/our-team/(?:associates|partners|counsel|senior-counsel|professional-staff)/[a-z0-9.\\-]+"
+    ],
+    "heading": [
+      "h2.stb-article-block__heading.wp-block-title--xxl"
+    ],
+    "title": [
+      ".position-terms"
+    ],
+    "education": [
+      "h2.wp-block-title--xxxs"
+    ]
+  },
+  "paulweiss.com": {
+    "profile_patterns": [
+      "/professionals/(?:associates|partners-and-counsel|professionals)/[a-z0-9.\\-]+"
+    ]
+  },
+  "cozen.com": {
+    "profile_patterns": [
+      "/people/bios/[a-z0-9.\\-]+"
+    ]
+  },
+  "orrick.com": {
+    "profile_patterns": [
+      "(?:/en)?/people/[a-z0-9]/[a-z0-9]/[a-z0-9]/[a-z0-9.\\-]+"
+    ]
+  },
+  "ballardspahr.com": {
+    "profile_patterns": [
+      "/people/(?:attorneys|professionals)/[a-z]/[a-z0-9.\\-]+"
+    ]
+  },
+  "debevoise.com": {
+    "profile_patterns": [
+      "/carllasker"
+    ]
+  },
+  "mvalaw.com": {
+    "profile_patterns": [
+      "/people-[a-z0-9.\\-]+"
+    ]
+  },
+  "cov.com": {
+    "education": [
+      "table.info-list tr:has(> :is(th,td):first-child:-soup-contains(\"Education\")) td > ul > li"
+    ]
+  },
+  "finnegan.com": {
+    "office_links": [
+      ".detail-hero__details a[href*=\"/offices/\"]"
+    ]
+  },
+  "mintz.com": {
+    "office": [
+      ".sidebar-list--office .sidebar-list__item--office a"
+    ]
+  },
+  "jacksonlewis.com": {
+    "office": [
+      ".position-office .office"
+    ]
   }
 }

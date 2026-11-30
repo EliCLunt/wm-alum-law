@@ -267,10 +267,12 @@ def discover(client, search_key="", use_search=False):
     rules = client.policy(root)
     if rules is None:
         return {}, {}, ["robots.txt unavailable"]
-    waiting = [urljoin(root, item) for item in firm.get("sitemaps", [])]
-    waiting += list(rules.sitemaps)
-    if not waiting:
-        waiting += [urljoin(root, item) for item in FALLBACK_SITEMAPS]
+    waiting = []
+    if not firm.get("skip_sitemaps"):
+        waiting = [urljoin(root, item) for item in firm.get("sitemaps", [])]
+        waiting += list(rules.sitemaps)
+        if not waiting:
+            waiting = [urljoin(root, item) for item in FALLBACK_SITEMAPS]
     visited = set()
     indexed = []
     failures = []
