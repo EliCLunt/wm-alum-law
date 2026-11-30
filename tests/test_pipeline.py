@@ -5,11 +5,12 @@ import os
 from unittest.mock import patch
 
 from pipeline.crawl import fetch_bio
-from pipeline.catalog import apply_decisions, new_id, reconcile, record_changes
+from pipeline.catalog import apply_decisions, display_degree, new_id, reconcile, record_changes
 from pipeline.common import load_firms
 from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
-from pipeline.extract import extract, is_profile, school_degrees
+from pipeline.extract import extract, get_title, is_profile, school_degrees
 from pipeline.model import PracticeNormalizer
+from pipeline.tidy import tidy_name, tidy_offices, tidy_title
 
 
 def candidate(firm, name="Avery J. Harper", year=2018, title="Associate"):
@@ -396,6 +397,8 @@ class EducationTests(unittest.TestCase):
             "J.D., University of Virginia School of Law M.A., History, University of Virginia "
             "B.B.A., Business, The College of William and Mary": [("B.B.A.", None)],
             "Legal Fellow, William & Mary Center for the Study of Law and Markets": [],
+            "BSc, The College of William and Mary": [("B.S.", None)],
+            "College of William & Mary, B.Sc., American Chemical Society Certified, 1997": [("B.S.", 1997)],
         }
         for line, expected in cases.items():
             with self.subTest(line=line):
@@ -741,6 +744,13 @@ class CatalogTests(unittest.TestCase):
         self.assertIn(new_id(self.old), self.catalog["people"])
 
 
+class DisplayDegreeTests(unittest.TestCase):
+    def test_abbreviations_drop_periods(self):
+        for label, shown in [("J.D.", "JD"), ("LL.M.", "LLM"), ("B.A.", "BA"), ("M.P.A.", "MPA"),
+                             ("Ph.D.", "PhD"), ("M.Ed.", "MEd"), ("M.Acc.", "MAcc"), ("Law degree", "Law degree")]:
+            self.assertEqual(display_degree(label), shown)
+
+
 class ModelTests(unittest.TestCase):
     def test_unknown_tags_and_unseen_evidence_are_discarded(self):
         with patch.dict(os.environ, {"DEEPSEEK_API_KEY": "test-value", "LLM_PROVIDER": "deepseek"}, clear=True):
@@ -755,6 +765,62 @@ class ModelTests(unittest.TestCase):
             self.assertTrue(model.enrich(record))
             self.assertEqual(record["practices"], ["Banking & Finance"])
             self.assertFalse(model.enrich(record))
+
+
+class GenericDegreeTests(unittest.TestCase):
+    def test_generic_level_dropped_when_specific_degree_named(self):
+        html = """<html><body><main><h1>Thomas R. Frantz</h1><p class="title">Partner</p>
+        <p>Tom graduated from the College of William & Mary with an accounting degree in 1970.
+        He received his Masters in law and taxation from William & Mary in 1981.</p>
+        <h2>Education</h2><ul><li>College of William & Mary School of Law (LLM)</li>
+        <li>College of William & Mary School of Law (J.D.)</li><li>College of William & Mary (B.B.A.)</li></ul>
+        </main></body></html>"""
+        result, status = extract(html, "https://example.com/people/frantz", {"id": "alpha", "url": "https://example.com"})
+        self.assertEqual(status, "verified")
+        self.assertEqual(sorted(item["degree"] for item in result["degrees"]), ["B.B.A.", "J.D.", "LL.M."])
+
+
+class TidyTests(unittest.TestCase):
+    def test_names(self):
+        cases = {
+            "Dr. Frank Zhu": "Frank Zhu",
+            "Karen E. Flanagan, P.C.": "Karen E. Flanagan",
+            "Tolga Gulmen, Ph.D.": "Tolga Gulmen",
+            "Cecil E. Martin, III": "Cecil E. Martin III",
+            "Thomas ''Jeff'' Jefferson, IV": "Thomas “Jeff” Jefferson IV",
+            "Ciara L. Harper Play Audio Recording of Name Pronunciation": "Ciara L. Harper",
+            "J. Thomas (Tommy) Miller": "J. Thomas (Tommy) Miller",
+        }
+        for raw, shown in cases.items():
+            self.assertEqual(tidy_name(raw), shown)
+
+    def test_titles(self):
+        places = {"Chicago", "Greenville", "Washington, DC", "Dallas", "Detroit", "New York"}
+        cases = {
+            "Partner Chicago": "Partner",
+            "Associate | Greenville": "Associate",
+            "Partner Washington, D.C. (Dupont Circle)": "Partner",
+            "Senior Associate Detroit (Southfield)": "Senior Associate",
+            "Partner Global Regulatory": "Partner, Global Regulatory",
+            "Associate Attorney": "Associate Attorney",
+            "Partner in Charge – Chicago": "Partner in Charge – Chicago",
+            "Partner Baker & McKenzie LLP New York": "Partner",
+            "Shareholder,Co-Chair, Workplace Policy Institute": "Shareholder, Co-Chair, Workplace Policy Institute",
+            "Partner Co-Chair, Government Contracts &amp; Global Trade Practice": "Partner, Co-Chair, Government Contracts & Global Trade Practice",
+            '[{"name":"Counsel"}]': "Counsel",
+            "Associate *": "Associate",
+        }
+        for raw, shown in cases.items():
+            self.assertEqual(tidy_title(raw, "Baker McKenzie", places), shown)
+        self.assertEqual(tidy_title("Chief Executive Officer of Wilson Sonsini", "Wilson Sonsini", places), "Chief Executive Officer")
+
+    def test_seniority_for_clerks_and_chairs(self):
+        self.assertEqual(get_title("Law Clerk, Mergers and Acquisitions"), "Associate")
+        self.assertEqual(get_title("Co-Chair, State Attorneys General"), "Partner")
+        self.assertEqual(get_title("Chief Administrative Officer"), "Support")
+
+    def test_offices(self):
+        self.assertEqual(tidy_offices(["Baker Botts - Dallas", "Virtual", "Dallas"]), ["Dallas"])
 
 
 class FetchBioTests(unittest.TestCase):

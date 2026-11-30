@@ -1,0 +1,21 @@
+{
+  "_about": "Office labels are shown as the firm names them, after these fixes. 'aliases' repairs malformed labels, 'drop' removes labels that are not places, and 'metros' groups suburban offices with their city for the site's location filter (the row still shows the actual office).",
+  "aliases": {
+    "Baker Botts - Dallas": "Dallas",
+    "Baker Botts - New York": "New York",
+    "L.A. - Downtown": "Los Angeles",
+    "Rochester - Downtown": "Rochester"
+  },
+  "drop": ["Virtual", "The Link Virtual", "Remote"],
+  "metros": {
+    "Washington, DC area": ["Washington, DC", "Tysons", "McLean", "Reston", "Northern Virginia", "Bethesda", "Alexandria", "Vienna"],
+    "New York area": ["New York", "White Plains", "Stamford", "Jersey City", "Newark", "Florham Park", "Berkeley Heights", "New Jersey"],
+    "Los Angeles area": ["Los Angeles", "Century City"],
+    "Orange County": ["Orange County", "Irvine", "Costa Mesa"],
+    "Silicon Valley": ["Silicon Valley", "Palo Alto"],
+    "Philadelphia area": ["Philadelphia", "Berwyn", "King of Prussia", "Mount Laurel"],
+    "Dallas area": ["Dallas", "Plano", "Southlake"],
+    "Baltimore area": ["Baltimore", "Timonium"],
+    "Hampton Roads": ["Virginia Beach", "Norfolk", "Williamsburg"]
+  }
+}

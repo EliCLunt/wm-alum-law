@@ -18,7 +18,8 @@ SOURCE = CONFIG / "manual-alumni.json"
 
 def degree_for(entry):
     if entry.get("evidence"):
-        degrees, _ = school_degrees([entry["evidence"]], infer=False)
+        # Several W&M degrees can be recorded in one evidence string, separated by "; ".
+        degrees, _ = school_degrees(entry["evidence"].split("; "), infer=False)
         if degrees:
             return degrees
         return [{"degree": entry.get("degree", "Degree"), "year": entry.get("year"),

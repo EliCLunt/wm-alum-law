@@ -25,7 +25,7 @@ DEGREES = {
     "M.L.T.": r"m[.\s]*l[.\s]*&[.\s]*t\.?|master of law and taxation",
     "S.J.D.": r"s[.\s]*j[.\s]*d\.?|j[.\s]*s[.\s]*d\.?|doctor of juridical science",
     "B.A.": r"b[.\s]*a\.?|a[.\s]*b\.?|bachelor of arts",
-    "B.S.": r"b[.\s]*s\.?|s[.\s]*b\.?|bachelor of science",
+    "B.S.": r"b[.\s]*s(?:c)?\.?|s[.\s]*b\.?|bachelor of science",
     "B.B.A.": r"b[.\s]*b[.\s]*a\.?|bachelor of business administration",
     "B.Ed.": r"b[.\s]*ed\.?|bachelor of education",
     "B.F.A.": r"b[.\s]*f[.\s]*a\.?|bachelor of fine arts",
@@ -488,6 +488,13 @@ def get_title(title):
         and not CONTACT_DETAIL.search(title)
     ):
         return "Partner"
+    if len(title) <= 100 and not CONTACT_DETAIL.search(title):
+        # BigLaw "law clerks" are graduates working as associates pending bar admission.
+        if re.search(r"\blaw clerk\b", normalized):
+            return "Associate"
+        # A practice group's chair or co-chair is a partner-level lawyer.
+        if re.match(r"(?:co ?-?)?chair\b", normalized):
+            return "Partner"
     if not re.search(r"\b" + TITLE_WORDS + r"s?\b", normalized, re.I):
         return None
     if len(title) > 100 or CONTACT_DETAIL.search(title) or TITLE_STOP.search(normalized) or normalized.startswith((
@@ -618,6 +625,8 @@ def extract(html, url, firm):
     name = re.sub(r"\s+,", ",", text(heading_name or heading))
     # Footnote markers after a name ("Jeffrey A. D. Cohen ‡") point to a disclaimer.
     name = re.sub(r"[\s ]*[‡†*§¶]+$", "", name)
+    # Audio-button labels inside the heading ("Play Audio Recording of Name Pronunciation").
+    name = re.sub(r"\s*Play Audio Recording of Name Pronunciation\s*", " ", name).strip()
     title_candidates = [text(heading_title)] if heading_title else []
     title_candidates += [text(node) for selector in firm.get("title", []) for node in region.select(selector)]
     for child in heading.find_all(["span", "small"], recursive=False):
@@ -715,10 +724,15 @@ def extract(html, url, firm):
         # entry-like lines anywhere in the bio that pair W&M with an explicit degree.
         entries = [line for line in block_lines(region, nested=True) if len(line) <= 250 and SCHOOL.search(line)]
         degrees, _ = school_degrees(entries, infer=False)
-    prefixes = {"Bachelor’s": "B.", "Master’s": "M.", "Doctorate": "Ph."}
+    # Drop a generic level when the bio also names the specific degree at that level.
+    levels = {
+        "Bachelor’s": lambda label: label.startswith("B.") or label == "LL.B.",
+        "Master’s": lambda label: label.startswith("M.") or label == "LL.M.",
+        "Doctorate": lambda label: label in {"Ph.D.", "Ed.D.", "S.J.D."},
+    }
     degrees = [
-        item for item in degrees if item["degree"] not in prefixes
-        or not any(other["degree"].startswith(prefixes[item["degree"]]) for other in degrees)
+        item for item in degrees if item["degree"] not in levels
+        or not any(levels[item["degree"]](other["degree"]) for other in degrees)
     ]
     if not degrees:
         return None, "unclear_degree" if ambiguous_education or ambiguous_prose else "other_affiliation"

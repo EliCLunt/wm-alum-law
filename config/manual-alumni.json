@@ -30,7 +30,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "akingump.com",
@@ -41,7 +42,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "akingump.com",
@@ -52,7 +54,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "akingump.com",
@@ -63,7 +66,8 @@
    "New York"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "akingump.com",
@@ -74,7 +78,8 @@
    "Los Angeles"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "akingump.com",
@@ -85,7 +90,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "jenner.com",
@@ -96,7 +102,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA, cum laude, 1992"
  },
  {
   "firm": "jenner.com",
@@ -107,7 +114,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA, 2001"
  },
  {
   "firm": "jenner.com",
@@ -118,7 +126,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA, High honors, 1996"
  },
  {
   "firm": "jenner.com",
@@ -129,7 +138,8 @@
    "Chicago"
   ],
   "school": "College of William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "jenner.com",
@@ -140,7 +150,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "ropesgray.com",
@@ -151,7 +162,8 @@
    "Boston"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "JD, William & Mary Law School"
  },
  {
   "firm": "ropesgray.com",
@@ -162,7 +174,8 @@
    "Boston"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "MS (Computer Science), William & Mary; BA (Government and Psychology), summa cum laude, William & Mary"
  },
  {
   "firm": "ropesgray.com",
@@ -173,7 +186,8 @@
    "New York"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA (Government), summa cum laude, William & Mary, 2013"
  },
  {
   "firm": "ropesgray.com",
@@ -184,7 +198,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "JD, William & Mary Law School, 2025"
  },
  {
   "firm": "ropesgray.com",
@@ -195,7 +210,8 @@
    "New York"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "JD, William & Mary Law School, 2020"
  },
  {
   "firm": "ropesgray.com",
@@ -206,7 +222,8 @@
    "New York"
   ],
   "school": "College of William and Mary; The College of William & Mary, Raymond A. Mason School of Business",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "MS (Business Analytics), College of William and Mary, 2021; BBA (Finance), cum laude, College of William and Mary, 2020"
  },
  {
   "firm": "ropesgray.com",
@@ -217,7 +234,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, magna cum laude, William & Mary, 2015"
  },
  {
   "firm": "ropesgray.com",
@@ -228,7 +246,8 @@
    "Chicago"
   ],
   "school": "William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA (Public Policy), William & Mary, 2012"
  },
  {
   "firm": "ropesgray.com",
@@ -239,7 +258,8 @@
    "Boston"
   ],
   "school": "The College of William & Mary, Raymond A. Mason School of Business",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "J.D., William & Mary Law School, 2019; M.B.A., The College of William & Mary, Raymond A. Mason School of Business"
  },
  {
   "firm": "omm.com",
@@ -327,7 +347,7 @@
    "Washington, DC"
   ],
   "evidence": "College of William and Mary, 2011, magna cum laude",
-  "degree": "Bachelor’s",
+  "degree": "B.A.",
   "year": 2011,
   "source": "bio"
  },
@@ -362,7 +382,8 @@
    "New York"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BS, College of William & Mary"
  },
  {
   "firm": "whitecase.com",
@@ -373,7 +394,8 @@
    "New York"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, College of William & Mary"
  },
  {
   "firm": "whitecase.com",
@@ -384,7 +406,8 @@
    "New York"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BS, College of William & Mary"
  },
  {
   "firm": "whitecase.com",
@@ -395,7 +418,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, College of William & Mary"
  },
  {
   "firm": "whitecase.com",
@@ -406,7 +430,8 @@
    "New York"
   ],
   "school": "Marshall-Wythe School of Law, College of William & Mary",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "whitecase.com",
@@ -417,7 +442,8 @@
    "New York"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "whitecase.com",
@@ -428,7 +454,8 @@
    "Riyadh"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "paulhastings.com",
@@ -439,7 +466,8 @@
    "New York"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., 1988"
  },
  {
   "firm": "paulhastings.com",
@@ -450,7 +478,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.B.A."
  },
  {
   "firm": "paulhastings.com",
@@ -461,7 +490,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.S., 2015"
  },
  {
   "firm": "paulhastings.com",
@@ -472,7 +502,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., 2019"
  },
  {
   "firm": "paulhastings.com",
@@ -483,7 +514,8 @@
    "New York"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., 2020"
  },
  {
   "firm": "paulhastings.com",
@@ -494,7 +526,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., 1992"
  },
  {
   "firm": "paulhastings.com",
@@ -505,7 +538,8 @@
    "New York"
   ],
   "school": "College of William & Mary, Marshall-Wythe School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "paulhastings.com",
@@ -516,7 +550,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "paulhastings.com",
@@ -527,7 +562,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "paulhastings.com",
@@ -538,7 +574,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "sheppard.com",
@@ -549,7 +586,7 @@
    "Dallas"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -561,7 +598,7 @@
    "Los Angeles"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -573,7 +610,7 @@
    "Los Angeles"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -585,7 +622,7 @@
    "Los Angeles"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -597,7 +634,8 @@
    "Washington, DC"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.B.A., College of William and Mary, 2012, magna cum laude"
  },
  {
   "firm": "sheppard.com",
@@ -608,7 +646,8 @@
    "Washington, DC"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., College of William and Mary, 2014"
  },
  {
   "firm": "sheppard.com",
@@ -619,7 +658,8 @@
    "Washington, DC"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., College of William & Mary, 2013"
  },
  {
   "firm": "sheppard.com",
@@ -630,7 +670,8 @@
    "Washington, DC"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A. (International Honours), College of William & Mary and University of St Andrews, 2016"
  },
  {
   "firm": "sheppard.com",
@@ -641,7 +682,8 @@
    "Washington, DC"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., College of William and Mary, 2011"
  },
  {
   "firm": "sheppard.com",
@@ -652,7 +694,8 @@
    "Houston"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., Psychology and American Studies, The College of William & Mary"
  },
  {
   "firm": "sheppard.com",
@@ -663,7 +706,8 @@
    "London"
   ],
   "school": "The College of William and Mary (undergraduate or graduate)",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., The College of William & Mary, 2002, cum laude"
  },
  {
   "firm": "fenwick.com",
@@ -674,7 +718,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., College of William and Mary"
  },
  {
   "firm": "friedfrank.com",
@@ -685,7 +730,7 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -697,7 +742,8 @@
    "New York"
   ],
   "school": "William and Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "friedfrank.com",
@@ -708,7 +754,8 @@
    "New York"
   ],
   "school": "William and Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "friedfrank.com",
@@ -719,7 +766,8 @@
    "New York"
   ],
   "school": "William and Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "friedfrank.com",
@@ -730,7 +778,8 @@
    "New York"
   ],
   "school": "William and Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "friedfrank.com",
@@ -741,8 +790,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary (college)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "AB, College of William and Mary, magna cum laude"
  },
  {
   "firm": "friedfrank.com",
@@ -753,8 +802,8 @@
    "New York"
   ],
   "school": "College of William and Mary (college)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, College of William and Mary"
  },
  {
   "firm": "friedfrank.com",
@@ -765,8 +814,8 @@
    "New York"
   ],
   "school": "College of William and Mary (college)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, College of William and Mary"
  },
  {
   "firm": "friedfrank.com",
@@ -777,8 +826,8 @@
    "New York"
   ],
   "school": "College of William and Mary (college)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, College of William and Mary"
  },
  {
   "firm": "friedfrank.com",
@@ -789,8 +838,8 @@
    "New York"
   ],
   "school": "College of William and Mary (college)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BBA, College of William and Mary"
  },
  {
   "firm": "friedfrank.com",
@@ -801,8 +850,8 @@
    "Washington, DC"
   ],
   "school": "The College of William & Mary (college)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "BA, The College of William & Mary, cum laude"
  },
  {
   "firm": "wlrk.com",
@@ -813,7 +862,8 @@
    "New York"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wlrk.com",
@@ -824,8 +874,8 @@
    "New York"
   ],
   "school": "College of William and Mary (undergraduate)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A. 2018, summa cum laude"
  },
  {
   "firm": "wlrk.com",
@@ -836,8 +886,8 @@
    "New York"
   ],
   "school": "College of William and Mary (undergraduate)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A. 2016, cum laude"
  },
  {
   "firm": "wlrk.com",
@@ -848,8 +898,8 @@
    "New York"
   ],
   "school": "College of William and Mary (undergraduate)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.S. 2016, magna cum laude"
  },
  {
   "firm": "wlrk.com",
@@ -860,8 +910,8 @@
    "New York"
   ],
   "school": "College of William and Mary (undergraduate)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A. 2006, cum laude"
  },
  {
   "firm": "blankrome.com",
@@ -872,7 +922,8 @@
    "Philadelphia"
   ],
   "school": "William & Mary School of Law; College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, BBA, magna cum laude; William & Mary School of Law, JD"
  },
  {
   "firm": "blankrome.com",
@@ -883,7 +934,8 @@
    "Philadelphia"
   ],
   "school": "William & Mary School of Law; College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA; William & Mary School of Law, JD"
  },
  {
   "firm": "blankrome.com",
@@ -895,7 +947,8 @@
    "Pittsburgh"
   ],
   "school": "William & Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "blankrome.com",
@@ -906,7 +959,8 @@
    "Houston"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, Marshall-Wythe School of Law, JD, Order of the Coif"
  },
  {
   "firm": "blankrome.com",
@@ -917,7 +971,8 @@
    "New York"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, Marshall-Wythe School of Law, JD"
  },
  {
   "firm": "blankrome.com",
@@ -928,7 +983,8 @@
    "Wilmington"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA, summa cum laude"
  },
  {
   "firm": "blankrome.com",
@@ -939,7 +995,8 @@
    "Philadelphia"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA, summa cum laude"
  },
  {
   "firm": "blankrome.com",
@@ -950,7 +1007,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, Marshall-Wythe School of Law, JD"
  },
  {
   "firm": "blankrome.com",
@@ -961,7 +1019,8 @@
    "Philadelphia"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, BA"
  },
  {
   "firm": "vedder.com",
@@ -972,7 +1031,8 @@
    "New York"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "vedder.com",
@@ -983,7 +1043,8 @@
    "Chicago"
   ],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., 1992"
  },
  {
   "firm": "vedder.com",
@@ -994,7 +1055,8 @@
    "Chicago"
   ],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., magna cum laude, 2010"
  },
  {
   "firm": "vedder.com",
@@ -1005,7 +1067,8 @@
    "Chicago"
   ],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, A.B., 1975"
  },
  {
   "firm": "michaelbest.com",
@@ -1014,7 +1077,8 @@
   "title": "Partner",
   "offices": [],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "michaelbest.com",
@@ -1023,7 +1087,8 @@
   "title": "Partner",
   "offices": [],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "michaelbest.com",
@@ -1032,7 +1097,8 @@
   "title": "Associate",
   "offices": [],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "michaelbest.com",
@@ -1043,7 +1109,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "thompsonhine.com",
@@ -1055,7 +1122,8 @@
    "Cleveland"
   ],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., 1991, summa cum laude"
  },
  {
   "firm": "thompsonhine.com",
@@ -1064,7 +1132,8 @@
   "title": "Senior Counsel",
   "offices": [],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., 1985"
  },
  {
   "firm": "thompsonhine.com",
@@ -1075,7 +1144,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., 2006, summa cum laude"
  },
  {
   "firm": "thompsonhine.com",
@@ -1084,16 +1154,8 @@
   "title": "Partner",
   "offices": [],
   "school": "College of William and Mary",
-  "source": "school_filter"
- },
- {
-  "firm": "bipc.com",
-  "bio": "https://www.bipc.com/people/gregory-t-lowen",
-  "name": "Gregory T. Lowen",
-  "title": "Attorney",
-  "offices": [],
-  "school": "College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., 1981"
  },
  {
   "firm": "orrick.com",
@@ -1104,7 +1166,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "orrick.com",
@@ -1115,7 +1178,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "orrick.com",
@@ -1126,7 +1190,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School; William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "William & Mary Law School, J.D., 2018, magna cum laude; College of William & Mary, B.A., Sociology, 2011"
  },
  {
   "firm": "orrick.com",
@@ -1137,7 +1202,8 @@
    "San Francisco"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "orrick.com",
@@ -1148,7 +1214,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "orrick.com",
@@ -1159,7 +1226,8 @@
    "New York"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "orrick.com",
@@ -1170,7 +1238,8 @@
    "Miami"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "orrick.com",
@@ -1181,7 +1250,8 @@
    "New York"
   ],
   "school": "William & Mary / College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., English, 2006"
  },
  {
   "firm": "orrick.com",
@@ -1192,7 +1262,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary / College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., Economics, 2005, summa cum laude"
  },
  {
   "firm": "orrick.com",
@@ -1203,7 +1274,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary / College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., 1995"
  },
  {
   "firm": "orrick.com",
@@ -1214,7 +1286,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary / College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., summa cum laude"
  },
  {
   "firm": "orrick.com",
@@ -1226,7 +1299,8 @@
    "San Francisco"
   ],
   "school": "William & Mary / College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.A., Government and English, 2011, summa cum laude"
  },
  {
   "firm": "orrick.com",
@@ -1237,7 +1311,8 @@
    "Austin"
   ],
   "school": "William & Mary / College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.S., Geology"
  },
  {
   "firm": "cozen.com",
@@ -1248,7 +1323,7 @@
    "Pittsburgh"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -1260,7 +1335,7 @@
    "Philadelphia"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -1272,7 +1347,7 @@
    "Minneapolis"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -1284,7 +1359,7 @@
    "Philadelphia"
   ],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -1294,7 +1369,7 @@
   "title": "Member, Co-Chair, Subrogation & Recovery Department",
   "offices": [],
   "school": "College of William and Mary (law school)",
-  "degree": "Law degree",
+  "degree": "J.D.",
   "source": "school_filter"
  },
  {
@@ -1307,7 +1382,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wilmerhale.com",
@@ -1402,7 +1478,8 @@
    "Palo Alto"
   ],
   "school": "College of William & Mary, Marshall-Wythe School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1413,8 +1490,8 @@
    "New York"
   ],
   "school": "College of William & Mary and the University of St. Andrews (Joint Degree Program)",
-  "degree": "Bachelor’s",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A. (International Honors), Classical Studies, College of William & Mary and the University of St. Andrews (Joint Degree Program), 2022"
  },
  {
   "firm": "wsgr.com",
@@ -1425,7 +1502,8 @@
    "New York"
   ],
   "school": "The College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.B.A., Finance, The College of William & Mary"
  },
  {
   "firm": "wsgr.com",
@@ -1434,7 +1512,8 @@
   "title": "Associate",
   "offices": [],
   "school": "The College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., Government and Psychology, The College of William and Mary, 2014"
  },
  {
   "firm": "wsgr.com",
@@ -1443,7 +1522,8 @@
   "title": "Associate",
   "offices": [],
   "school": "The College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., The College of William and Mary, 2015"
  },
  {
   "firm": "wsgr.com",
@@ -1454,7 +1534,8 @@
    "New York"
   ],
   "school": "The College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.S., Double Major in Chemistry and Neuroscience, The College of William and Mary, 2015"
  },
  {
   "firm": "wsgr.com",
@@ -1465,7 +1546,8 @@
    "Palo Alto"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1476,7 +1558,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1487,7 +1570,8 @@
    "Wilmington"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1498,7 +1582,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1509,7 +1594,8 @@
    "Palo Alto"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1520,7 +1606,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "wsgr.com",
@@ -1531,7 +1618,8 @@
    "New York"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "dentons.com",
@@ -1685,7 +1773,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, M.A., 1992; College of William & Mary, B.A., 1988"
  },
  {
   "firm": "duanemorris.com",
@@ -1696,7 +1785,8 @@
    "Philadelphia"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William and Mary, B.A., 2010"
  },
  {
   "firm": "duanemorris.com",
@@ -1707,7 +1797,8 @@
    "Baltimore"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, A.B., 1990"
  },
  {
   "firm": "duanemorris.com",
@@ -1718,7 +1809,8 @@
    "Philadelphia"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, B.S., Psychology"
  },
  {
   "firm": "duanemorris.com",
@@ -1729,7 +1821,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary, Marshall-Wythe School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "duanemorris.com",
@@ -1740,7 +1833,8 @@
    "Philadelphia"
   ],
   "school": "College of William and Mary, Marshall-Wythe School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "duanemorris.com",
@@ -1751,7 +1845,8 @@
    "New York"
   ],
   "school": "College of William and Mary, Marshall-Wythe School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "duanemorris.com",
@@ -1762,7 +1857,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary, Marshall-Wythe School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "duanemorris.com",
@@ -1773,7 +1869,8 @@
    "Philadelphia"
   ],
   "school": "William and Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "duanemorris.com",
@@ -1784,7 +1881,8 @@
    "Atlanta"
   ],
   "school": "William and Mary School of Law",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "sternekessler.com",
@@ -1795,8 +1893,9 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter",
-  "seniority": "Partner"
+  "source": "bio",
+  "seniority": "Partner",
+  "evidence": "J.D., William & Mary Law School"
  },
  {
   "firm": "sternekessler.com",
@@ -1807,8 +1906,9 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter",
-  "seniority": "Partner"
+  "source": "bio",
+  "seniority": "Partner",
+  "evidence": "J.D., William & Mary Law School"
  },
  {
   "firm": "sternekessler.com",
@@ -1819,7 +1919,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "J.D., William & Mary Law School, cum laude"
  },
  {
   "firm": "sternekessler.com",
@@ -1830,7 +1931,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.S., Chemistry, College of William and Mary"
  },
  {
   "firm": "sternekessler.com",
@@ -1841,7 +1943,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.S., The College of William & Mary"
  },
  {
   "firm": "sternekessler.com",
@@ -1852,7 +1955,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., Government & Religious Studies, College of William and Mary"
  },
  {
   "firm": "sternekessler.com",
@@ -1863,7 +1967,8 @@
    "Washington, DC"
   ],
   "school": "College of William and Mary / William & Mary Law School",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., Russian and Post-Soviet Studies, College of William and Mary"
  },
  {
   "firm": "spencerfane.com",
@@ -1874,7 +1979,8 @@
    "Denver"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary (B.A.)"
  },
  {
   "firm": "spencerfane.com",
@@ -1885,7 +1991,8 @@
    "Washington, DC"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary (B.A.)"
  },
  {
   "firm": "spencerfane.com",
@@ -1896,7 +2003,8 @@
    "New Orleans"
   ],
   "school": "College of William & Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "College of William & Mary, 1992 (B.A.)"
  },
  {
   "firm": "spencerfane.com",
@@ -1907,7 +2015,8 @@
    "Denver"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "spencerfane.com",
@@ -1918,7 +2027,8 @@
    "Plano"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "hansonbridgett.com",
@@ -1929,7 +2039,8 @@
    "San Francisco"
   ],
   "school": "The College of William and Mary",
-  "source": "school_filter"
+  "source": "bio",
+  "evidence": "B.A., The College of William and Mary, 2007"
  },
  {
   "firm": "brownrudnick.com",
@@ -1940,7 +2051,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "brownrudnick.com",
@@ -1951,7 +2063,8 @@
    "Washington, DC"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "brownrudnick.com",
@@ -1962,7 +2075,8 @@
    "New York"
   ],
   "school": "William & Mary Law School",
-  "source": "school_filter"
+  "source": "school_filter",
+  "degree": "J.D."
  },
  {
   "firm": "davispolk.com",
@@ -1975,5 +2089,17 @@
   "evidence": "J.D., William & Mary Law School",
   "seniority": "Partner",
   "note": "Bio lists 'J.D., William & Mary Law School'; its title 'Head of AML/CFT' has no seniority, and the firm's own Title filter files him under Partner (School = William & Mary Law School, Title = Partner)."
+ },
+ {
+  "firm": "bipc.com",
+  "bio": "https://www.bipc.com/gregory-t-lowen",
+  "name": "Gregory T. Lowen",
+  "title": "Shareholder",
+  "offices": [
+   "Washington, DC"
+  ],
+  "evidence": "College of William and Mary, J.D.",
+  "source": "bio",
+  "note": "Verified by hand from the public bio on 2026-11-30 (bio moved from /people/gregory-t-lowen)."
  }
 ]

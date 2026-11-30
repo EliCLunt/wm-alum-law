@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#112b25">
+  <meta name="theme-color" content="#004e38">
   <meta name="description" content="Explore William & Mary alumni at Am Law firms and selected boutiques. Search public firm-bio listings by firm, office, practice, and seniority.">
   <title>William & Mary BigLaw Directory</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/wm-griffin-favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="directory.js"></script>
@@ -16,34 +16,29 @@
   <header class="masthead">
     <div class="shell masthead-inner">
       <a class="brand" href="./" aria-label="William & Mary BigLaw Directory home">
-        <span class="brand-mark" aria-hidden="true">W<span>&amp;</span>M</span>
+        <img class="brand-mark" src="assets/wm-griffin-favicon.svg" width="44" height="44" alt="">
         <span class="brand-name">William &amp; Mary <b>BigLaw Directory</b></span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#rankings">Firm rankings</a>
-        <a class="nav-directory" href="#directory">Directory</a>
-        <a href="#methodology">Methodology</a>
-        <button class="outline correction" type="button" data-report>Suggest a correction</button>
+        <a href="about.html">About</a>
       </nav>
     </div>
   </header>
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell hero-inner">
-        <h1 id="hero-title">William &amp; Mary<br><em>in BigLaw</em></h1>
-        <img class="hero-photo" src="assets/law-school.webp" width="1500" height="1000" alt="The Hixon Center at William &amp; Mary Law School">
+        <h1 id="hero-title">William &amp; Mary <em>in BigLaw</em></h1>
+        <img class="hero-photo" src="assets/law-school.webp" width="1400" height="773" alt="William &amp; Mary Law School, with the flag flying outside">
       </div>
     </section>
     <section id="rankings" class="ranking-section" aria-labelledby="ranking-title">
       <div class="shell ranking-inner">
-        <div class="section-head ranking-head">
-          <h2 id="ranking-title">Law firm rankings</h2>
-          <p>By verified W&amp;M alumni</p>
-        </div>
+        <h2 id="ranking-title" class="ranking-title">Ranking law firms based on # of W&amp;M alumni</h2>
         <p id="ranking-message" role="status">Loading firm rankings…</p>
-        <ol class="ranking-list" id="top-firms" role="list" aria-label="Top 25 firms"></ol>
-        <button class="ranking-toggle" id="firm-toggle" type="button" aria-expanded="false" aria-controls="other-firms" hidden></button>
+        <ol class="ranking-list" id="top-firms" role="list" aria-label="Top firms"></ol>
         <ol class="ranking-list" id="other-firms" role="list" aria-label="Remaining firms" hidden></ol>
+        <button class="ranking-toggle" id="firm-toggle" type="button" aria-expanded="false" aria-controls="other-firms" hidden></button>
       </div>
     </section>
     <section id="directory" class="shell directory" aria-labelledby="directory-title">
@@ -60,16 +55,16 @@
         </label>
         <label for="firm">Firm<select id="firm" name="firm"><option value="">All firms</option></select></label>
         <label for="practice">Practice area<select id="practice" name="practice"><option value="">All practices</option></select></label>
-        <label for="office">Office<select id="office" name="office"><option value="">All offices</option></select></label>
+        <label for="office">Location<select id="office" name="office"><option value="">All locations</option></select></label>
         <label for="seniority">Seniority<select id="seniority" name="seniority"><option value="">All seniority levels</option></select></label>
       </form>
       <div class="results-toolbar">
         <div><p id="result-count" role="status">Loading profiles…</p><button class="link-button" id="reset" type="button" hidden>Clear filters</button></div>
-        <label for="sort">Sort by <select id="sort"><option value="name">Name A–Z</option><option value="firm">Firm A–Z</option><option value="changed">Recently changed</option><option value="updated">Recently verified</option></select></label>
+        <label for="sort">Sort by <select id="sort"><option value="name">Name A–Z</option><option value="firm">Firm A–Z</option><option value="newest">Graduation year, newest</option><option value="oldest">Graduation year, oldest</option></select></label>
       </div>
       <div class="table-frame">
         <table id="profiles" role="table">
-          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Name &amp; degree</th><th scope="col" role="columnheader">Firm &amp; role</th><th scope="col" role="columnheader">Office</th><th scope="col" role="columnheader">Practice areas</th><th scope="col" role="columnheader"><span class="sr-only">Source</span></th></tr></thead>
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Name &amp; degree</th><th scope="col" role="columnheader">Firm &amp; role</th><th scope="col" role="columnheader">Office</th><th scope="col" role="columnheader">Practice areas</th></tr></thead>
           <tbody id="profile-rows" role="rowgroup"></tbody>
         </table>
         <p id="directory-message" class="directory-message" hidden></p>
@@ -81,33 +76,9 @@
       </nav>
       <noscript><p>Enable JavaScript to search the directory, or <a href="data/directory.json">view directory data</a>.</p></noscript>
     </section>
-    <section id="methodology" class="methodology">
-      <div class="shell methodology-inner">
-        <div><p class="eyebrow"><span></span> ABOUT THE DATA</p><h2>How the directory works</h2></div>
-        <div class="methodology-copy">
-          <p>Listings require a conferred William &amp; Mary degree and a public bio at a firm in scope. The directory includes all degree types and publicly listed firm professionals.</p>
-          <p>Scheduled checks look for new profiles and changes to the source bios. Clear matches can publish automatically. Uncertain degrees, possible duplicate people, and unexplained missing bios go to review.</p>
-          <p>Practice areas and office names use a shared taxonomy. Seniority follows the firm’s published title and is grouped into Partner, Counsel, Associate, and Support.</p>
-          <p>Firm rankings use verified directory listings. A zero means the directory has yet to verify any alumni at that firm.</p>
-          <button class="link-button" type="button" data-report>Suggest a correction or addition</button>
-        </div>
-      </div>
-    </section>
   </main>
   <footer>
-    <div class="shell footer-inner">
-      <span>William &amp; Mary BigLaw Directory</span>
-      <span class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg" target="_blank" rel="noopener">Photo by Passpeas</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
-    </div>
+    <p class="shell contact">Please email me at <a href="mailto:elunt@wm.edu">elunt@wm.edu</a> if you have a suggestion.</p>
   </footer>
-  <dialog id="report-dialog" aria-labelledby="dialog-title">
-    <form class="dialog-inner" method="dialog">
-      <button class="close" aria-label="Close" value="cancel">×</button>
-      <h2 id="dialog-title">Suggest a correction</h2>
-      <p>Share the name, the update, and a link to a public firm bio. Submissions go to the project’s public GitHub issue tracker.</p>
-      <a class="primary" id="report-link" href="#" hidden>Open correction form</a>
-      <p id="report-status" hidden>The public correction form will be available when the GitHub repository is connected.</p>
-    </form>
-  </dialog>
 </body>
 </html>

@@ -21,11 +21,11 @@ node --check site/directory.js
 
 ## Host on GitHub Pages
 
-1. Push the project to your GitHub repository with `main` as its default branch. Enable Issues if you want to receive corrections through the included issue form.
+1. Push the project to your GitHub repository with `main` as its default branch.
 2. In **Settings → Pages → Build and deployment**, choose **GitHub Actions**. Run **Refresh and publish the directory** from the **Actions** tab for the first refresh and deployment. [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 3. The workflow runs daily at 09:23 UTC, saves verified data to `main`, and deploys `site/` from that run. The repository must allow the workflow token to push generated data to `main`. If branch rules block the bot, give the automation an appropriate route to write generated data before relying on unattended refreshes. GitHub can disable scheduled workflows in public repositories after 60 days without repository activity. [GitHub Actions schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
-The correction link derives the repository from the GitHub Pages URL. The workflow embeds the repository name in the directory data for custom domains.
+Suggestions come by email; the address is in the site footer.
 
 ## Refresh and coverage
 
@@ -101,4 +101,4 @@ The default-branch push runs the editorial publisher and deploys the corrected d
 
 ## Credits
 
-The directory is an independent alumni project. The page displays a cropped view of the William & Mary Law School photo by Passpeas, served as a resized WebP under CC BY-SA 4.0. The locally hosted Instrument Serif and Public Sans fonts are distributed with their SIL Open Font Licenses in `site/assets/`. [William & Mary Law School photo](https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg) · [Photo license](https://creativecommons.org/licenses/by-sa/4.0/)
+The directory is an independent alumni project. The page displays the William & Mary Law School photo by Passpeas, edited with Adobe Firefly to remove its watermark, then cropped and served as a resized WebP under CC BY-SA 4.0. The credit appears on the About page. The locally hosted Instrument Serif and Public Sans fonts are distributed with their SIL Open Font Licenses in `site/assets/`. [William & Mary Law School photo](https://commons.wikimedia.org/wiki/File:William_%26_Mary_Law_School.jpg) · [Photo license](https://creativecommons.org/licenses/by-sa/4.0/)

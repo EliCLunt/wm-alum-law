@@ -4,6 +4,8 @@ from hashlib import sha256
 
 from .common import DATA, PUBLIC, SENIORITIES, folded, read_json, site_host, write_json
 from .discover import profile_key
+from .extract import CITY_NAMES
+from .tidy import metro_map, tidy_name, tidy_offices, tidy_title
 from .extract import CONTACT_DETAIL, PRACTICES
 
 ACTIVE_FIELDS = ("name", "firm", "bio", "title", "seniority", "offices", "practices", "degrees")
@@ -265,17 +267,27 @@ def record_changes(catalog, before, day):
     return changes
 
 
+def display_degree(label):
+    """Show degree abbreviations without periods (J.D. -> JD, LL.M. -> LLM, Ph.D. -> PhD)."""
+    return label.replace(".", "") if "." in label else label
+
+
 def publish(catalog, firms, repository, updated):
     people = []
     seen = set()
-    for person_id, record in sorted(catalog["people"].items(), key=lambda item: folded(item[1]["name"])):
+    places = set(CITY_NAMES) | {office for record in catalog["people"].values() for office in record["offices"]}
+    for person_id, record in sorted(catalog["people"].items(), key=lambda item: folded(tidy_name(item[1]["name"]))):
         validate_person(record, firms)
         key = profile_key(record["bio"])
         if key in seen:
             raise ValueError(f"Duplicate published bio: {record['bio']}")
         seen.add(key)
         person = {field: record[field] for field in ACTIVE_FIELDS if field != "degrees"}
-        person["degrees"] = [{"degree": item["degree"], "year": item["year"]} for item in record["degrees"]]
+        person["name"] = tidy_name(person["name"])
+        person["title"] = tidy_title(person["title"], firms[record["firm"]]["name"], places)
+        person["offices"] = tidy_offices(person["offices"])
+        person["degrees"] = [{"degree": display_degree(item["degree"]), "year": item["year"]}
+                             for item in record["degrees"]]
         people.append({**person, "id": person_id, "verified": record["verified"],
                        "changed": record.get("changed", record["added"])})
     counts = Counter(person["firm"] for person in people)
@@ -286,7 +298,7 @@ def publish(catalog, firms, repository, updated):
     } for firm in sorted(firms.values(), key=lambda item: folded(item["name"])) if not firm.get("merged_into")]
     payload = {
         "version": 1, "updated": updated, "repository": repository, "seniorities": SENIORITIES,
-        "practices": list(PRACTICES), "firms": friendly_firms, "people": people,
+        "practices": list(PRACTICES), "metros": metro_map(), "firms": friendly_firms, "people": people,
     }
     write_json(DATA / "catalog.json", catalog)
     write_json(PUBLIC, payload, compact=True)
