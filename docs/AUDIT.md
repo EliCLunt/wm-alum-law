@@ -6,10 +6,10 @@ lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,540 people** published across **184** of **224** firms in scope.
-- **1,361** found and re-checked automatically from firm bios; **179** verified by hand at firms that block automated access (these are **not** re-checked automatically).
+- **1,541 people** published across **184** of **224** firms in scope.
+- **1,362** found and re-checked automatically from firm bios; **179** verified by hand at firms that block automated access (these are **not** re-checked automatically).
 - **194** people have at least one field set by hand (see *Manual overrides*).
-- **77** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
+- **35** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Firms with gaps
 
@@ -18,73 +18,89 @@ No alumni can be listed for these firms until a way to read their bios is found.
 
 - **3. DLA Piper** — no bios collected and none checked by hand (robots.txt unavailable)
 - **167. Goldberg Segalla** — no bios collected and none checked by hand (sitemap HTTP 403, origin throttled)
+- **179. Greenspoon Marder** — no bios collected and none checked by hand (firm time budget reached, firm time budget reached)
 - **Boutique. Desmarais** — no bios collected and none checked by hand (HTTP 404)
 
 ### Covered only by hand
 These sites block automated requests, so the people listed were checked by hand once and are **not** updated automatically. New hires, departures, and promotions will be missed until someone re-checks the firm (links are in `docs/FIRM_SOURCES.md`).
 
 - **7. Ropes & Gray** — 9 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **9. White & Case** — 7 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **18. Dentons** — 13 people, all checked by hand; site issue: robots.txt unavailable
 - **22. Paul Hastings** — 10 people, all checked by hand; site issue: robots.txt unavailable
-- **34. Orrick** — 13 people, all checked by hand; site issue: disallowed by robots.txt
 - **36. Akin** — 8 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **38. WilmerHale** — 4 people, all checked by hand; site issue: robots.txt unavailable
 - **46. Wachtell, Lipton, Rosen & Katz** — 5 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **47. Sheppard** — 11 people, all checked by hand; site issue: robots.txt unavailable
-- **52. Fried Frank** — 11 people, all checked by hand; site issue: robots.txt unavailable
-- **57. O’Melveny & Myers** — 10 people, all checked by hand; site issue: robots.txt unavailable
-- **69. Fenwick** — 1 person, all checked by hand; site issue: sitemap HTTP 403, origin throttled
+- **52. Fried Frank** — 11 people, all checked by hand; site issue: robots.txt unavailable, repeated request errors
+- **57. O’Melveny & Myers** — 10 people, all checked by hand; site issue: robots.txt unavailable, repeated request errors
+- **69. Fenwick** — 1 person, all checked by hand; site issue: robots.txt unavailable
 - **73. Blank Rome** — 9 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **80. Cozen O’Connor** — 6 people, all checked by hand; site issue: ReadTimeout
 - **81. Jenner & Block** — 5 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **84. Duane Morris** — 10 people, all checked by hand; site issue: off-site redirect
 - **118. Spencer Fane** — 5 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **123. Vedder Price** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
 - **131. Buchanan Ingersoll & Rooney** — 1 person, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **137. Thompson Hine** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **141. Brown Rudnick** — 3 people, all checked by hand; site issue: disallowed by robots.txt
+- **141. Brown Rudnick** — 3 people, all checked by hand; site issue: disallowed by robots.txt, repeated request errors
 - **163. Michael Best** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
 - **189. Hanson Bridgett** — 1 person, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **Boutique. Sterne, Kessler, Goldstein & Fox** — 7 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 
 ### Discovery warnings
-For 42 firms, one page or sitemap used to find bios returned an error on the last run. The bios that were found were read, so this usually means nothing is missing, but a bio listed only on the failing page would not have been found. Worth a spot-check if a firm's count looks low.
+For 63 firms, one page or sitemap used to find bios returned an error on the last run. The bios that were found were read, so this usually means nothing is missing, but a bio listed only on the failing page would not have been found. Worth a spot-check if a firm's count looks low.
 
 <details><summary>Show the firms</summary>
 
+- Sidley Austin (firm time budget reached)
+- Simpson Thacher & Bartlett (firm time budget reached)
 - Morgan, Lewis & Bockius (sitemap HTTP 500)
+- Hogan Lovells Cadwalader (firm time budget reached)
 - Davis Polk (disallowed by robots.txt)
 - Greenberg Traurig (sitemap HTTP 500)
+- Goodwin (firm time budget reached)
 - Sullivan & Cromwell (sitemap HTTP 500, off-site redirect)
 - Milbank (HTTP 404)
-- Troutman Pepper Locke (HTTP 404)
+- Troutman Pepper Locke (firm time budget reached)
+- Orrick (disallowed by robots.txt, firm time budget reached)
 - Debevoise & Plimpton (HTTP 404)
-- Wilson Sonsini (HTTP 404)
+- Wilson Sonsini (HTTP 404, firm time budget reached)
+- K&L Gates (repeated request errors)
 - Cravath, Swaine & Moore (HTTP 404)
+- McGuireWoods (ReadTimeout)
+- BakerHostetler (firm time budget reached)
 - Pillsbury (off-site redirect)
 - Bryan Cave Leighton Paisner (HTTP 404)
+- Gordon Rees Scully Mansukhani (robots.txt unavailable, repeated request errors)
 - Fragomen (HTTP 404)
-- Ogletree Deakins (sitemap HTTP 403, origin throttled)
+- Ogletree Deakins (sitemap HTTP 403)
+- Duane Morris (off-site redirect)
+- Crowell & Moring (firm time budget reached)
 - Williams & Connolly (HTTP 404)
+- Ballard Spahr (firm time budget reached)
+- Davis Wright Tremaine (ReadTimeout)
+- ArentFox Schiff (firm time budget reached)
 - Akerman (HTTP 404)
 - Steptoe (HTTP 404)
-- Bradley (HTTP 429)
+- Dorsey & Whitney (firm time budget reached)
+- Bradley (HTTP 429, origin throttled)
+- Gunderson Dettmer (firm time budget reached)
 - Baker Donelson (HTTP 404)
-- Lowenstein Sandler (disallowed by robots.txt)
-- Jackson Walker (off-site redirect)
+- Lowenstein Sandler (disallowed by robots.txt, firm time budget reached)
+- Jackson Walker (off-site redirect, repeated request errors)
+- Fisher Phillips (firm time budget reached)
 - Choate, Hall & Stewart (HTTP 404)
-- Finnegan (HTTP 404)
-- Marshall Dennehey (HTTP 404)
-- Allen Matkins (HTTP 404)
-- Dykema (HTTP 404)
+- Finnegan (HTTP 404, firm time budget reached)
+- Marshall Dennehey (HTTP 404, firm time budget reached)
+- Kelley Drye & Warren (robots.txt unavailable, repeated request errors)
+- Allen Matkins (HTTP 404, firm time budget reached)
+- Hinshaw & Culbertson (firm time budget reached)
+- Dykema (HTTP 404, firm time budget reached)
 - Boies Schiller Flexner (HTTP 404)
 - Lathrop GPM (HTTP 404)
 - Phelps Dunbar (HTTP 404)
 - Williams Mullen (disallowed by robots.txt)
-- Shumaker (firm time budget reached)
-- Greenspoon Marder (HTTP 404)
+- Shumaker (HTTP 504, firm time budget reached)
+- Armstrong Teasdale (firm time budget reached)
 - Atkinson, Andelson, Loya, Ruud & Romo (HTTP 404)
+- Porter Wright (firm time budget reached)
 - Herrick (HTTP 404)
 - Hinckley Allen (HTTP 404)
 - Bartlit Beck (HTTP 404)
@@ -94,6 +110,7 @@ For 42 firms, one page or sitemap used to find bios returned an error on the las
 - Kellogg, Hansen, Todd, Figel & Frederick (HTTP 404)
 - Lewis & Llewellyn (HTTP 404)
 - Reid Collins & Tsai (HTTP 404)
+- Wheeler Trigg O’Donnell (firm time budget reached)
 - Wilkinson Stekloff (HTTP 404)
 
 </details>
@@ -101,13 +118,191 @@ For 42 firms, one page or sitemap used to find bios returned an error on the las
 ### Bios not read yet
 More than 5% of the firm's bios have not been read yet (large firms fill in over several daily runs). Alumni among the unread bios are missing for now.
 
-- **63. Seyfarth Shaw** — 962 of 1088 bios not read yet
-- **67. Bryan Cave Leighton Paisner** — 816 of 1116 bios not read yet
-- **88. Nixon Peabody** — 667 of 831 bios not read yet
-- **105. Jackson Walker** — 342 of 393 bios not read yet
-- **111. Holland & Hart** — 267 of 1087 bios not read yet
-- **112. Dinsmore** — 680 of 855 bios not read yet
-- **196. Herrick** — 159 of 209 bios not read yet
+- **1. Kirkland & Ellis** — 4194 of 4254 bios not read yet
+- **2. Latham & Watkins** — 4111 of 4171 bios not read yet
+- **4. Gibson Dunn** — 2271 of 2331 bios not read yet
+- **5. Skadden** — 2069 of 2129 bios not read yet
+- **6. Sidley Austin** — 2050 of 2073 bios not read yet
+- **8. Baker McKenzie** — 3274 of 3334 bios not read yet
+- **9. White & Case** — 2785 of 2845 bios not read yet
+- **10. Simpson Thacher & Bartlett** — 2222 of 2225 bios not read yet
+- **11. Morgan, Lewis & Bockius** — 2022 of 2082 bios not read yet
+- **12. Hogan Lovells Cadwalader** — 19 of 51 bios not read yet
+- **13. Paul, Weiss** — 1447 of 1507 bios not read yet
+- **14. Davis Polk** — 1280 of 1340 bios not read yet
+- **15. Jones Day** — 2452 of 2512 bios not read yet
+- **16. McDermott Will & Schulte** — 1585 of 1645 bios not read yet
+- **17. Greenberg Traurig** — 3134 of 3194 bios not read yet
+- **20. Quinn Emanuel** — 1137 of 1197 bios not read yet
+- **21. Goodwin** — 1845 of 1862 bios not read yet
+- **23. King & Spalding** — 1448 of 1508 bios not read yet
+- **24. Cooley** — 1628 of 1688 bios not read yet
+- **25. Sullivan & Cromwell** — 996 of 1056 bios not read yet
+- **26. Holland & Knight** — 2211 of 2271 bios not read yet
+- **27. Mayer Brown** — 1918 of 1978 bios not read yet
+- **28. Milbank** — 950 of 1010 bios not read yet
+- **29. Weil, Gotshal & Manges** — 1204 of 1264 bios not read yet
+- **30. Covington & Burling** — 1512 of 1572 bios not read yet
+- **31. Willkie Farr & Gallagher** — 1527 of 1587 bios not read yet
+- **32. Cleary Gottlieb** — 1049 of 1109 bios not read yet
+- **33. Troutman Pepper Locke** — 2158 of 2158 bios not read yet
+- **34. Orrick** — 1374 of 1417 bios not read yet
+- **35. Debevoise & Plimpton** — 1076 of 1136 bios not read yet
+- **37. Wilson Sonsini** — 1194 of 1233 bios not read yet
+- **38. WilmerHale** — 1050 of 1110 bios not read yet
+- **39. Dechert** — 915 of 975 bios not read yet
+- **40. Reed Smith** — 1488 of 1548 bios not read yet
+- **41. Proskauer** — 2383 of 2443 bios not read yet
+- **42. Morrison Foerster** — 1016 of 1076 bios not read yet
+- **43. Foley & Lardner** — 1431 of 1491 bios not read yet
+- **44. Alston & Bird** — 1112 of 1172 bios not read yet
+- **45. Squire Patton Boggs** — 1409 of 1469 bios not read yet
+- **48. K&L Gates** — 1609 of 1622 bios not read yet
+- **49. Winston & Strawn** — 1441 of 1501 bios not read yet
+- **50. Cravath, Swaine & Moore** — 168 of 228 bios not read yet
+- **51. Perkins Coie** — 2179 of 2239 bios not read yet
+- **53. Arnold & Porter** — 1010 of 1070 bios not read yet
+- **54. McGuireWoods** — 1038 of 1098 bios not read yet
+- **55. Polsinelli** — 1177 of 1237 bios not read yet
+- **56. Faegre Drinker** — 1216 of 1276 bios not read yet
+- **58. Vinson & Elkins** — 651 of 711 bios not read yet
+- **59. BakerHostetler** — 1102 of 1106 bios not read yet
+- **60. Nelson Mullins** — 1057 of 1117 bios not read yet
+- **61. Taft** — 1528 of 1588 bios not read yet
+- **62. Littler** — 1861 of 1921 bios not read yet
+- **63. Seyfarth Shaw** — 1079 of 1088 bios not read yet
+- **64. Hunton Andrews Kurth** — 745 of 817 bios not read yet
+- **65. Pillsbury** — 813 of 873 bios not read yet
+- **66. Katten** — 578 of 638 bios not read yet
+- **67. Bryan Cave Leighton Paisner** — 1055 of 1115 bios not read yet
+- **68. Venable** — 790 of 850 bios not read yet
+- **71. Fox Rothschild** — 955 of 1015 bios not read yet
+- **72. Lewis Brisbois** — 1507 of 1567 bios not read yet
+- **74. Fragomen** — 889 of 949 bios not read yet
+- **75. Baker Botts** — 617 of 677 bios not read yet
+- **76. Womble Bond Dickinson** — 711 of 771 bios not read yet
+- **77. Ogletree Deakins** — 1185 of 1245 bios not read yet
+- **78. Barnes & Thornburg** — 1214 of 1274 bios not read yet
+- **79. Jackson Lewis** — 1370 of 1430 bios not read yet
+- **82. Husch Blackwell** — 1331 of 1391 bios not read yet
+- **83. Mintz** — 617 of 677 bios not read yet
+- **85. Haynes Boone** — 753 of 813 bios not read yet
+- **86. Crowell & Moring** — 754 of 774 bios not read yet
+- **87. Williams & Connolly** — 403 of 463 bios not read yet
+- **88. Nixon Peabody** — 771 of 831 bios not read yet
+- **89. Ballard Spahr** — 740 of 764 bios not read yet
+- **90. Davis Wright Tremaine** — 767 of 827 bios not read yet
+- **91. ArentFox Schiff** — 669 of 681 bios not read yet
+- **92. Susman Godfrey** — 184 of 244 bios not read yet
+- **93. Shook, Hardy & Bacon** — 535 of 595 bios not read yet
+- **94. Wilson Elser** — 1437 of 1497 bios not read yet
+- **95. Kilpatrick** — 735 of 795 bios not read yet
+- **96. Akerman** — 614 of 674 bios not read yet
+- **98. Steptoe** — 459 of 519 bios not read yet
+- **99. Dorsey & Whitney** — 759 of 805 bios not read yet
+- **100. Bradley** — 867 of 867 bios not read yet
+- **101. Gunderson Dettmer** — 371 of 391 bios not read yet
+- **102. Baker Donelson** — 1544 of 1604 bios not read yet
+- **103. Fish & Richardson** — 436 of 496 bios not read yet
+- **104. Lowenstein Sandler** — 389 of 412 bios not read yet
+- **105. Jackson Walker** — 392 of 395 bios not read yet
+- **106. Manatt** — 474 of 534 bios not read yet
+- **107. Cahill Gordon & Reindel** — 286 of 346 bios not read yet
+- **108. Loeb & Loeb** — 477 of 537 bios not read yet
+- **109. Snell & Wilmer** — 532 of 592 bios not read yet
+- **110. Fisher Phillips** — 941 of 961 bios not read yet
+- **111. Holland & Hart** — 1027 of 1087 bios not read yet
+- **112. Dinsmore** — 795 of 855 bios not read yet
+- **113. Clark Hill** — 958 of 1018 bios not read yet
+- **114. Honigman** — 461 of 521 bios not read yet
+- **115. Quarles & Brady** — 600 of 660 bios not read yet
+- **116. Benesch** — 397 of 457 bios not read yet
+- **117. Buchalter** — 585 of 645 bios not read yet
+- **119. Frost Brown Todd** — 788 of 848 bios not read yet
+- **120. Maynard Nexsen** — 659 of 719 bios not read yet
+- **121. Dickinson Wright** — 539 of 599 bios not read yet
+- **122. Choate, Hall & Stewart** — 255 of 315 bios not read yet
+- **124. Chapman and Cutler** — 293 of 353 bios not read yet
+- **125. Bracewell** — 322 of 382 bios not read yet
+- **126. Vorys** — 381 of 441 bios not read yet
+- **127. Finnegan** — 376 of 399 bios not read yet
+- **128. Munger, Tolles & Olson** — 147 of 207 bios not read yet
+- **129. Kutak Rock** — 565 of 625 bios not read yet
+- **130. Stinson** — 469 of 529 bios not read yet
+- **132. McCarter & English** — 401 of 461 bios not read yet
+- **133. Winstead** — 261 of 321 bios not read yet
+- **134. Foley Hoag** — 294 of 354 bios not read yet
+- **135. Moore & Van Allen** — 387 of 447 bios not read yet
+- **136. Saul Ewing** — 441 of 501 bios not read yet
+- **138. Cole, Scott & Kissane** — 585 of 645 bios not read yet
+- **139. Stoel Rives** — 349 of 409 bios not read yet
+- **142. Thompson Coburn** — 480 of 540 bios not read yet
+- **143. Marshall Dennehey** — 442 of 488 bios not read yet
+- **144. Ice Miller** — 398 of 458 bios not read yet
+- **145. Fredrikson & Byron** — 479 of 539 bios not read yet
+- **146. Kelley Drye & Warren** — 3 of 6 bios not read yet
+- **147. Burr & Forman** — 378 of 438 bios not read yet
+- **148. Allen Matkins** — 274 of 297 bios not read yet
+- **149. Epstein Becker Green** — 270 of 330 bios not read yet
+- **150. Hinshaw & Culbertson** — 635 of 654 bios not read yet
+- **151. Dykema** — 410 of 430 bios not read yet
+- **152. Knobbe Martens** — 164 of 224 bios not read yet
+- **153. Boies Schiller Flexner** — 219 of 279 bios not read yet
+- **154. Lathrop GPM** — 371 of 431 bios not read yet
+- **155. Carlton Fields** — 332 of 392 bios not read yet
+- **156. Butler Snow** — 370 of 430 bios not read yet
+- **157. Phelps Dunbar** — 439 of 499 bios not read yet
+- **158. Patterson Belknap** — 117 of 177 bios not read yet
+- **159. Hughes Hubbard & Reed** — 109 of 169 bios not read yet
+- **160. Wiley Rein** — 169 of 229 bios not read yet
+- **161. Day Pitney** — 213 of 273 bios not read yet
+- **162. Goulston & Storrs** — 227 of 287 bios not read yet
+- **164. Smith, Gambrell & Russell** — 319 of 379 bios not read yet
+- **165. Kobre & Kim** — 151 of 211 bios not read yet
+- **166. Cole Schotz** — 338 of 398 bios not read yet
+- **168. Kasowitz** — 62 of 122 bios not read yet
+- **169. Pryor Cashman** — 195 of 255 bios not read yet
+- **170. Shutts & Bowen** — 240 of 300 bios not read yet
+- **171. Fennemore** — 394 of 454 bios not read yet
+- **172. Freeman Mathis & Gary** — 582 of 642 bios not read yet
+- **173. Stradley Ronon** — 183 of 243 bios not read yet
+- **174. Williams Mullen** — 227 of 287 bios not read yet
+- **175. Robinson+Cole** — 256 of 316 bios not read yet
+- **176. Shumaker** — 393 of 412 bios not read yet
+- **177. Adams and Reese** — 323 of 383 bios not read yet
+- **178. Seward & Kissel** — 128 of 188 bios not read yet
+- **180. Offit Kurman** — 369 of 429 bios not read yet
+- **181. Armstrong Teasdale** — 238 of 284 bios not read yet
+- **182. Atkinson, Andelson, Loya, Ruud & Romo** — 261 of 321 bios not read yet
+- **184. Arnall Golden Gregory** — 181 of 241 bios not read yet
+- **185. Hodgson Russ** — 226 of 286 bios not read yet
+- **186. Miles & Stockbridge** — 169 of 229 bios not read yet
+- **187. Stevens & Lee** — 199 of 259 bios not read yet
+- **188. Bond, Schoeneck & King** — 322 of 382 bios not read yet
+- **190. Cox, Castle & Nicholson** — 101 of 161 bios not read yet
+- **191. Robins Kaplan** — 153 of 213 bios not read yet
+- **192. Porter Wright** — 144 of 190 bios not read yet
+- **193. Eckert Seamans** — 252 of 312 bios not read yet
+- **194. Tucker Ellis** — 186 of 246 bios not read yet
+- **195. Sullivan & Worcester** — 153 of 213 bios not read yet
+- **196. Herrick** — 194 of 209 bios not read yet
+- **197. UB Greensfelder** — 214 of 274 bios not read yet
+- **198. Rutan & Tucker** — 120 of 180 bios not read yet
+- **199. Procopio** — 111 of 171 bios not read yet
+- **200. Hinckley Allen** — 166 of 226 bios not read yet
+- **Boutique. Axinn, Veltrop & Harkrider** — 52 of 112 bios not read yet
+- **Boutique. Bartlit Beck** — 36 of 96 bios not read yet
+- **Boutique. Caplin & Drysdale** — 18 of 78 bios not read yet
+- **Boutique. Groom Law Group** — 43 of 103 bios not read yet
+- **Boutique. Hecker Fink** — 35 of 95 bios not read yet
+- **Boutique. Hueston Hennigan** — 42 of 102 bios not read yet
+- **Boutique. Irell & Manella** — 33 of 93 bios not read yet
+- **Boutique. Keker, Van Nest & Peters** — 81 of 141 bios not read yet
+- **Boutique. Kellogg, Hansen, Todd, Figel & Frederick** — 91 of 151 bios not read yet
+- **Boutique. McKool Smith** — 61 of 121 bios not read yet
+- **Boutique. Selendy Gay** — 58 of 118 bios not read yet
+- **Boutique. Wheeler Trigg O’Donnell** — 120 of 139 bios not read yet
+- **Boutique. Zuckerman Spaeder** — 38 of 98 bios not read yet
 
 ### No way recorded to double-check the count
 113 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, Arnold & Porter, McGuireWoods, Polsinelli, Faegre Drinker, BakerHostetler, Taft, Littler, Seyfarth Shaw, Pillsbury, Bryan Cave Leighton Paisner, Venable, Gordon Rees Scully Mansukhani, Lewis Brisbois, Fragomen, Baker Botts, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Haynes Boone, Crowell & Moring, Williams & Connolly, Nixon Peabody, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Dorsey & Whitney, Bradley, Gunderson Dettmer, Baker Donelson, Fish & Richardson, Lowenstein Sandler, Jackson Walker, Manatt, Loeb & Loeb, Fisher Phillips, Dinsmore, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Saul Ewing, Cole, Scott & Kissane, Brownstein Hyatt Farber Schreck, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Knobbe Martens, Boies Schiller Flexner, Lathrop GPM, Butler Snow, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Greenspoon Marder, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, Herrick, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
@@ -592,18 +787,28 @@ These bios are kept off the directory on purpose.
 
 The pipeline was unsure about these, so it did not change the directory. Possible alumni in this list are **not** published yet. Resolve each one with an entry in `data/decisions.json`.
 
-### The bio's degree text changed; the published degrees were kept pending a check. (40)
+### The bio no longer lists an office; the published office was kept pending a check. (17)
 
-- Baker Botts: <https://www.bakerbotts.com/people/z/zhu-frank>
-- Cooley: <https://www.cooley.com/people/david-fletcher/in-depth>
-- Cozen O’Connor: <https://www.cozen.com/people/bios/kilgore-jerry>
-- Dechert: <https://www.dechert.com/people/c/gregory-t--chuebon-.html>
-- Dechert: <https://www.dechert.com/people/h/philip-hinkle.html>
-- Dechert: <https://www.dechert.com/people/h/robert-heim.html>
-- Dechert: <https://www.dechert.com/people/k/lily-kazemi.html>
-- Dechert: <https://www.dechert.com/people/l/rebecca-lee.html>
-- Dechert: <https://www.dechert.com/people/p/andrew-pontano.html>
-- Dechert: <https://www.dechert.com/people/s/paul-stevens.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/amandakita.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/elissasanford.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/elizabethmincer.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/gabriellepelura.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/geoffreymgoodale.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/jmanlyparks.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/jscottkramer.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/ngordonknox.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/patrickcmuldoon.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/zekevankeuren.html>
+- White & Case: <https://www.whitecase.com/people/arianna-talaie>
+- White & Case: <https://www.whitecase.com/people/david-johansen>
+- White & Case: <https://www.whitecase.com/people/gregory-starner>
+- White & Case: <https://www.whitecase.com/people/jacqueline-chung>
+- White & Case: <https://www.whitecase.com/people/kenneth-barr>
+- White & Case: <https://www.whitecase.com/people/lubna-alamri>
+- White & Case: <https://www.whitecase.com/people/thomas-macwright>
+
+### The bio's degree text changed; the published degrees were kept pending a check. (9)
+
 - Finnegan: <https://www.finnegan.com/en/professionals/christie-baty-hudgins.html>
 - Finnegan: <https://www.finnegan.com/en/professionals/christopher-b-anderson.html>
 - Finnegan: <https://www.finnegan.com/en/professionals/dara-m-emami.html>
@@ -612,86 +817,34 @@ The pipeline was unsure about these, so it did not change the directory. Possibl
 - Finnegan: <https://www.finnegan.com/en/professionals/mark-d-sweet.html>
 - Finnegan: <https://www.finnegan.com/en/professionals/michele-c-bosch.html>
 - Finnegan: <https://www.finnegan.com/en/professionals/taylor-l-stark.html>
-- Fisher Phillips: <https://www.fisherphillips.com/en/people/arthur-m-wolfson>
-- Fisher Phillips: <https://www.fisherphillips.com/en/people/lisa-chinai>
-- Fisher Phillips: <https://www.fisherphillips.com/en/people/robert-e-dezort>
-- Gibson Dunn: <https://www.gibsondunn.com/lawyer/lewis-grace-murray/>
-- Greenberg Traurig: <https://www.gtlaw.com/en/professionals/c/crewdson-robert-l>
-- Greenberg Traurig: <https://www.gtlaw.com/en/professionals/h/hudson-rebecca>
 - Hughes Hubbard & Reed: <https://www.hugheshubbard.com/people/javad-husain>
-- Robinson+Cole: <https://www.rc.com/j-tyler-butts>
-- Robinson+Cole: <https://www.rc.com/victor-carlo-carreno>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/adam-enochs.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/allie-zunski.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/betty-c-rowe.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/brian-currie.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/cassie-l-black.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/dana-j-hall.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/hayden-w-smith.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/jacob-daniels.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/mark-a-hayden.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/mitchell-andersen.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/nicholas-r-miller.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/reese-waters.html>
-- Wilson Sonsini: <https://www.wsgr.com/en/people/tim-broas.html>
 
-### Bio mentions a W&M degree but the job title could not be read. (23)
+### The name on an existing bio changed. (3)
 
-- Akerman: <https://www.akerman.com/en/people/damien-delaney.html>
-- Boies Schiller Flexner: <https://www.bsfllp.com/people/michael-fay.html>
-- Boies Schiller Flexner: <https://www.bsfllp.com/people/robert-nevin.html>
-- Butler Snow: <https://www.butlersnow.com/professionals/bryony-harris>
-- Butler Snow: <https://www.butlersnow.com/professionals/diana-miller>
-- Butler Snow: <https://www.butlersnow.com/professionals/john-alford>
-- Frost Brown Todd: <https://fbtgibbons.com/people/gus-herbert/>
-- K&L Gates: <https://www.klgates.com/lawyers/T-Richard-Giovannelli>
-- McGuireWoods: <https://www.mcguirewoods.com/people/b/tracy-m-baynard/>
+- Husch Blackwell: <https://www.huschblackwell.com/professionals/ciara-harper>
+- Husch Blackwell: <https://www.huschblackwell.com/professionals/michaeli-hennessy>
+- Husch Blackwell: <https://www.huschblackwell.com/professionals/ragini-acharya>
+
+### Bio mentions a W&M degree but the job title could not be read. (3)
+
 - MoloLamken: <https://www.mololamken.com/professionals-christian-bale>
 - Norton Rose Fulbright: <https://www.nortonrosefulbright.com/en-us/people/d/andrea-l-d-ambra>
-- Pillsbury: <https://www.pillsburylaw.com/en/lawyers/roger-roy.html>
-- Saul Ewing: <https://www.saul.com/professionals/elizabeth-u-witmer>
-- Saul Ewing: <https://www.saul.com/professionals/garry-r-boehlert>
-- Saul Ewing: <https://www.saul.com/professionals/ian-mclin>
-- Saul Ewing: <https://www.saul.com/professionals/jesse-i-bogacz>
-- Saul Ewing: <https://www.saul.com/professionals/mary-hutchings-davidson>
-- Skadden: <https://www.skadden.com/professionals/e/ely-richard-a>
-- Skadden: <https://www.skadden.com/professionals/h/hicks-hal>
-- Skadden: <https://www.skadden.com/professionals/p/pincus-robert-b>
-- Stevens & Lee: <https://www.stevenslee.com/professional/ernie-choquette/>
-- Taft: <https://www.taftlaw.com/people/thomas-terp/>
 - Winstead: <https://www.winstead.com/People/Alex-Allemann>
 
-### Bio mentions W&M but the degree could not be read with confidence. (6)
-
-- BakerHostetler: <https://www.bakerlaw.com/professionals/ayumi-t-somers/>
-- Buchalter: <https://www.buchalter.com/lawyer/kelly-mullally/>
-- Hogan Lovells Cadwalader: <https://www.hlc.com/en/professionals/john-e-osborn>
-- K&L Gates: <https://www.klgates.com/lawyers/David-R-Osipovich>
-- Nelson Mullins: <https://www.nelsonmullins.com/professionals/michael-pratt>
-- Smith, Gambrell & Russell: <https://www.sgrlaw.com/attorneys/huff-jason>
-
-### Several new bios share one name; needs a person to sort out. (6)
+### Several new bios share one name; needs a person to sort out. (2)
 
 - Kilpatrick: <https://ktslaw.com/en/people/a/adamskristinm>
 - Kilpatrick: <https://ktslaw.com/people/a/adamskristinm>
-- Lewis Brisbois: <https://lewisbrisbois.com/attorneys/kretschmann-jennifer>
-- Lewis Brisbois: <https://lewisbrisbois.com/attorneys/moncrief-ania>
-- Lewis Brisbois: <https://lewisbrisbois.com/attorneys/oldshein-evan>
-- Lewis Brisbois: <https://lewisbrisbois.com/attorneys/wood-christopher-h>
 
 ### A listed person's bio no longer shows a clear title. (1)
 
 - Davis Polk: <https://www.davispolk.com/lawyers/daniel-stipano>
 
-### The name on an existing bio changed. (1)
-
-- Steptoe: <https://www.steptoe.com/en/lawyers/kimberly-cassidy.html>
-
 ## Missing or vague details
 
 - **453** people have no graduation year on their bio (they sort last by year).
 - **105** people have no office listed.
-- **397** people have no practice area that maps to the site's categories.
+- **363** people have no practice area that maps to the site's categories.
 - **0** people have a degree without a specific type.
 
 ## Standing assumptions

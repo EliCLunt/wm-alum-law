@@ -10,14 +10,14 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 1. Kirkland & Ellis — 23 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 4251 bios found, 4251 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 4254 bios found, 60 read, 4194 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kirkland.com/lawyers → School filter → 'William & Mary Law School' (the only W&M entry; undergraduate schools are not listed).>
 
 ## 2. Latham & Watkins — 22 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 4171 bios found, 4171 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 4171 bios found, 60 read, 4111 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.lw.com/en/people#f-peopleschools=William%20%26%20Mary,William%20%26%20Mary%20Law%20School&sortCriteria=%40peoplelastname%20ascending>
   - School filter (People > School) with both W&M options. 2026-11-30: 22 results = 21 current + Michael G. Egge (Retired Partner, excluded). The filter misses Laura C. Whitworth, whose bio lists 'BS in Chemistry, College of William & Mary'; the site lists 22 current alumni.
@@ -32,21 +32,21 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 4. Gibson Dunn — 15 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2321 bios found, 2321 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 2331 bios found, 60 read, 2271 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.gibsondunn.com/people/ → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 5. Skadden — 11 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2119 bios found, 2119 read, 0 not yet read, 3 held (Discovery active)
+- **Crawl:** 2129 bios found, 60 read, 2069 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.skadden.com/professionals → education field ('Start Typing...') → type 'Mary' and pick each W&M entry.>
 
 ## 6. Sidley Austin — 25 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2066 bios found, 2066 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 2073 bios found, 23 read, 2050 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.sidley.com/en/people → 'Search Education' field → type 'Mary' and pick each W&M entry.>
 
@@ -62,7 +62,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 8. Baker McKenzie — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 3335 bios found, 3335 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 3334 bios found, 60 read, 3274 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.bakermckenzie.com/en/people/?keyword=William%20%26%20Mary&sort=2>
   - <https://www.bakermckenzie.com/en/people/?keyword=William%20and%20Mary&sort=2>
@@ -70,8 +70,8 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 
 ## 9. White & Case — 7 published
 
-- **Method:** Checked by hand: the site blocks automated requests or forbids crawling, so alumni come from the firm's school filter or search, recorded in `config/manual-alumni.json`.
-- **Crawl:** 7 bios found, 0 read, 7 not yet read, 0 held (Source needs review)
+- **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
+- **Crawl:** 2845 bios found, 60 read, 2785 not yet read, 0 held (Discovery active)
 - **Checked by hand:** 7 people
 - **How to verify:**
   - <https://www.whitecase.com/people/all/all/all/all/all/2481/search_api_relevance/DESC>
@@ -81,7 +81,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 10. Simpson Thacher & Bartlett — 11 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2179 bios found, 2179 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 2225 bios found, 3 read, 2222 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.stblaw.com/our-team/?school=8258%2C8699>
   - Schools filter with 'College of William and Mary' and 'William and Mary School of Law' (type 'William' in the Schools box). 2026-11-30: 11 results = 11 published, same people.
@@ -89,7 +89,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 11. Morgan, Lewis & Bockius — 22 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2081 bios found, 2081 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 2082 bios found, 60 read, 2022 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.morganlewis.com/our-people > More Search Options > School: type 'William' and pick each W&M entry in turn, then Search (the URL does not change): 'College of William & Mary', 'College of William & Mary, Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School', 'William and Mary School of Law'.>
   - 2026-11-30: the five searches return 17, 7, 17, 12 and 12 results (the spelling pairs are merged by the site) - 22 unique people = 22 published, same people.
@@ -97,14 +97,14 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 12. Hogan Lovells Cadwalader — 35 published
 
 - **Method:** The firm's own people search, filtered by each W&M school name, is queried automatically; every bio it returns is fetched and checked.
-- **Crawl:** 51 bios found, 51 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 51 bios found, 31 read, 19 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.hlc.com/en/people → Expand search options → Education → 'College of William & Mary' and 'William & Mary Law School'. Automated through the same search's API.>
 
 ## 13. Paul, Weiss — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1499 bios found, 1499 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1507 bios found, 60 read, 1447 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18124>
   - <https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18316>
@@ -114,7 +114,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 14. Davis Polk — 13 published
 
 - **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1338 bios found, 1338 read, 0 not yet read, 1 held (Partial access)
+- **Crawl:** 1340 bios found, 60 read, 1280 not yet read, 1 held (Partial access)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.davispolk.com/lawyers?lawyer_search_en%5BrefinementList%5D%5Bschool%5D%5B0%5D=College%20of%20William%20%26%20Mary&lawyer_search_en%5BrefinementList%5D%5Bschool%5D%5B1%5D=William%20%26%20Mary%20Law%20School>
@@ -123,7 +123,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 15. Jones Day — 13 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2511 bios found, 2511 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 2512 bios found, 60 read, 2452 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.jonesday.com/en/lawyers#sort=relevancy&f:@facetz95xschool=[William%20and%20Mary%20(College%20of)]>
   - Advanced Search > Schools: type 'William' and tick 'William and Mary (College of)' (the only W&M entry; the filter matches from the start of the name, so 'Mary' alone does not find it). 2026-11-30: 13 results = 13 published, same people. Ignore the 'Lawyer Spotlight' carousel links.
@@ -131,7 +131,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 16. McDermott Will & Schulte — 14 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1646 bios found, 1646 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1645 bios found, 60 read, 1585 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mcdermottlaw.com/people/?sch=William+%26+Mary+Law+School>
   - Filter > Law school only (no undergraduate filter). 2026-11-30: 6 results = the 6 published W&M J.D.s (ignore the promo cards above the results). The other 8 published alumni hold W&M undergraduate or master's degrees, which the site cannot filter; their bios were read in the full crawl.
@@ -139,7 +139,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 17. Greenberg Traurig — 17 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 3194 bios found, 3194 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 3194 bios found, 60 read, 3134 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.gtlaw.com/en/professionals?schools=097b5620-f28a-46ec-aa94-11438f83f3a1>
   - <https://www.gtlaw.com/en/professionals?schools=7810c645-53d3-4f4d-b11c-d47517a0e61c>
@@ -169,7 +169,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 20. Quinn Emanuel — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1200 bios found, 1200 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1197 bios found, 60 read, 1137 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.quinnemanuel.com/attorneys (filters are country, office, practice area, profile type; the search box matches names only).
   - Full roster: all 1,200 bios are listed in https://www.quinnemanuel.com/sitemap and every one is read. Spot-check by opening the bios listed on the site; a browser scan of all 1,200 bios on 2026-11-30 found the same 4 alumni.
@@ -177,7 +177,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 21. Goodwin — 19 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1862 bios found, 1862 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1862 bios found, 17 read, 1845 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.goodwinlaw.com/en/search#tab=people&q=%22William%20%26%20Mary%22>
   - <https://www.goodwinlaw.com/en/search#tab=people&q=%22William%20and%20Mary%22>
@@ -196,7 +196,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 23. King & Spalding — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1510 bios found, 1510 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1508 bios found, 60 read, 1448 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kslaw.com/people?pageSize=48&filter_LawSchool=William+%26+Mary+Law+School>
   - Law School filter only (no undergraduate filter). 2026-11-30: 4 results = the 4 published W&M J.D.s. The other 6 published alumni hold W&M undergraduate degrees, which the site cannot filter; their bios were read in the full crawl.
@@ -204,7 +204,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 24. Cooley — 23 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1688 bios found, 1688 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1688 bios found, 60 read, 1628 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.cooley.com/people#t=cooley-coveo-tab-people-listing&sort=%40personsortname%20ascending&numberOfResults=50&f:cooley-schools-facet=[William%20%26%20Mary,William%20%26%20Mary%20Law%20School,College%20of%20William%20%26%20Mary]>
   - School facet: type 'William' (gives 'William & Mary' and 'William & Mary Law School') and 'College of W' (gives 'College of William & Mary'); the facet search matches from the start of the name. 2026-11-30: 23 results = every published alumnus. Two were added after this check: MaryBeth Shreiner, and Charles King, whose /in-depth page is missing (the crawler now falls back to the plain bio).
@@ -212,7 +212,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 25. Sullivan & Cromwell — 12 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1056 bios found, 1056 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 1056 bios found, 60 read, 996 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.sullcrom.com/LawyerListing?custom_is_school=%281817016%29+%2832868%29>
   - Lawyers > Show All Filters > School: 'William & Mary' and 'William & Mary Law School', then Find Lawyers. (The plain text search matches first names, so do not use it.) 2026-11-30: 12 results = 12 published.
@@ -220,7 +220,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 26. Holland & Knight — 29 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2269 bios found, 2269 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 2271 bios found, 60 read, 2211 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.hklaw.com/en/professionals?school=eb52e697-6149-4793-a9e4-f359f5a7d9d5>
   - <https://www.hklaw.com/en/professionals?school=f1ba360f-4f29-469a-8cd8-b2ffc2c10404>
@@ -229,7 +229,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 27. Mayer Brown — 17 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1983 bios found, 1983 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1978 bios found, 60 read, 1918 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mayerbrown.com/en/people?q=William%20%26%20Mary&numberOfResults=32>
   - No school filter (Services, Industries, Positions, Offices, Regions). The people search reads bio text but matches the words loosely: 2026-11-30 it returned 23 results - 16 published alumni plus 7 people whose bios never mention W&M (name matches such as William Maddison). It misses A. Joseph Jay III, whose bio lists 'William and Mary School of Law, JD' and 'College of William & Mary, BA'. 17 published; every bio was read in the full crawl.
@@ -237,7 +237,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 28. Milbank — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1012 bios found, 1012 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 1010 bios found, 60 read, 950 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=20404&20404_name=William%20%26%20Mary>
   - <https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=95939&95939_name=College%20of%20William%20%26%20Mary>
@@ -247,14 +247,14 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 29. Weil, Gotshal & Manges — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1272 bios found, 1272 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1264 bios found, 60 read, 1204 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - No school filter (Practice, Sector, Office, Title); the search box matches names only. All 1,272 bios on the site are read in the full crawl.
 
 ## 30. Covington & Burling — 34 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1571 bios found, 1571 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1572 bios found, 60 read, 1512 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.cov.com/en/professionals#sort=%40titlesort%20descending&numberOfResults=60&f:Schools=[College%20of%20William%20and%20Mary,College%20of%20William%20and%20Mary%2C%20Marshall-Wythe%20School%20of%20Law,William%20%26%20Mary%20Law%20School]>
   - Schools facet with 'College of William and Mary' (19), 'College of William and Mary, Marshall-Wythe School of Law' (14), 'William & Mary Law School' (2). 2026-11-30: 34 unique = 34 published.
@@ -262,7 +262,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 31. Willkie Farr & Gallagher — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1589 bios found, 1589 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1587 bios found, 60 read, 1527 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.willkie.com/professionals?school=0d5906f7-49c4-43d9-8d86-cc4fe8d3a7c3>
   - <https://www.willkie.com/professionals?school=2da3c08c-12cb-4617-bd20-7dc17bb43331>
@@ -272,7 +272,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 32. Cleary Gottlieb — 8 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1109 bios found, 1109 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1109 bios found, 60 read, 1049 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=College+of+William+and+Mary>
   - <https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=College+of+William+%26+Mary>
@@ -282,7 +282,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 33. Troutman Pepper Locke — 78 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2157 bios found, 2157 read, 0 not yet read, 4 held (Partial access)
+- **Crawl:** 2158 bios found, 0 read, 2158 not yet read, 0 held (Profiles queued)
 - **How to verify:**
   - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400>
   - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666>
@@ -294,7 +294,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 34. Orrick — 13 published
 
 - **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
-- **Crawl:** 15 bios found, 2 read, 13 not yet read, 0 held (Partial access)
+- **Crawl:** 1417 bios found, 43 read, 1374 not yet read, 0 held (Partial access)
 - **Checked by hand:** 13 people
 - **How to verify:**
   - <https://www.orrick.com/People?s=William%2B%2526%2BMary%2BLaw%2BSchool&t=personnel>
@@ -304,7 +304,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 35. Debevoise & Plimpton — 7 published
 
 - **Method:** Full crawl of every bio found through people sitemap and people directory pages.
-- **Crawl:** 1136 bios found, 1136 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 1136 bios found, 60 read, 1076 not yet read, 0 held (Partial access)
 - **How to verify:**
   - No school filter on https://www.debevoise.com/professionals (Capabilities, Title, Office); the keyword search does not return education matches. All 1,136 bios in the firm's people sitemap are read in the full crawl.
 
@@ -322,7 +322,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 37. Wilson Sonsini — 17 published
 
 - **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1233 bios found, 1233 read, 0 not yet read, 1 held (Partial access)
+- **Crawl:** 1233 bios found, 39 read, 1194 not yet read, 0 held (Partial access)
 - **Checked by hand:** 17 people
 - **How to verify:**
   - <https://www.wsgr.com/en/people/?sc=3590>
@@ -333,10 +333,10 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
   - <https://www.wsgr.com/en/people/?sc=3828>
   - Search School has six W&M spellings; each link is one of them. Exclude Partner Emeritus.
 
-## 38. WilmerHale — 4 published
+## 38. WilmerHale — 5 published
 
-- **Method:** Checked by hand: the site blocks automated requests or forbids crawling, so alumni come from the firm's school filter or search, recorded in `config/manual-alumni.json`.
-- **Crawl:** 4 bios found, 0 read, 4 not yet read, 0 held (Source needs review)
+- **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
+- **Crawl:** 1110 bios found, 60 read, 1050 not yet read, 0 held (Discovery active)
 - **Checked by hand:** 4 people
 - **How to verify:**
   - No school filter on wilmerhale.com/en/people (filters: Name, Solution, Position, Location, Experience). Found by web search for site:wilmerhale.com/en/people "William & Mary"; each bio opened and confirmed. Partial.
@@ -344,7 +344,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 39. Dechert — 14 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 975 bios found, 975 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 975 bios found, 60 read, 915 not yet read, 1 held (Discovery active)
 - **How to verify:**
   - <https://www.dechert.com/people-search.html#school=William+%26+Mary+Law+School>
   - <https://www.dechert.com/people-search.html#school=College+of+William+%26+Mary>
@@ -354,14 +354,14 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 40. Reed Smith — 11 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1552 bios found, 1552 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1548 bios found, 60 read, 1488 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.reedsmith.com/our-people/ (Practices, Industries, Solutions, Title, Offices); the search box matches names only. All 1,552 bios are read in the full crawl.
 
 ## 41. Proskauer — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2443 bios found, 2436 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 2443 bios found, 60 read, 2383 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.proskauer.com/professionals?general=no&schools=190,246,699,819>
   - Filter by > Schools (open it, type 'William'): 'College of William and Mary', '... Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School'. 2026-11-30: 5 results = 5 published, same people. (Proskauer's sitemap still lists many departed lawyers; those bios return 404 and are skipped.)
@@ -369,21 +369,21 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 42. Morrison Foerster — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1076 bios found, 1076 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1076 bios found, 60 read, 1016 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mofo.com/people > More Search Options > Education: 'College of William & Mary', then 'William & Mary School of Law' (the URL does not change). 2026-11-30: 3 + 2 = 5 (Fitz Collings, Jeff Jaeckel, Scott Lesmes, Daniel Farraye, Sam Habein). Three were missing from the site because a temporary connection failure marked their bios as errors; they are re-read before publishing.>
 
 ## 43. Foley & Lardner — 14 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1488 bios found, 1488 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1491 bios found, 60 read, 1431 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.foley.com/people/ (Title, Sector, Practice Area, Location). The 'name or keyword' search matches the words loosely (for example everyone named William), so it cannot check alumni. All 1,488 bios are read in the full crawl.
 
 ## 44. Alston & Bird — 7 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1172 bios found, 1172 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1172 bios found, 60 read, 1112 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.alston.com/en/professionals/?school=bdf4cd76-ba72-47f6-a904-e307b6fdf8d6>
   - Advanced Search > School: 'William & Mary' (the only W&M entry). 2026-11-30: 7 results = 7 published, same people.
@@ -391,7 +391,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 45. Squire Patton Boggs — 12 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1468 bios found, 1468 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1469 bios found, 60 read, 1409 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.squirepattonboggs.com/our-people/ (Services, Industries, Hot topics, Locations); the search matches names (for example everyone named William or Mary). All 1,468 bios are read in the full crawl.
 
@@ -417,21 +417,21 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 48. K&L Gates — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1610 bios found, 1610 read, 0 not yet read, 2 held (Discovery active)
+- **Crawl:** 1622 bios found, 10 read, 1609 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.klgates.com/People → school/education filter → select each of: 'College of William and Mary'; 'William and Mary School of Law'. Compare the combined list with the published names.>
 
 ## 49. Winston & Strawn — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1502 bios found, 1502 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1501 bios found, 60 read, 1441 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.winstontaylor.com/people (Practice Area, Role, Location, Sector); the search matches names. All 1,502 bios are read in the full crawl.
 
 ## 50. Cravath, Swaine & Moore — 4 published
 
 - **Method:** The firm's own people search, filtered by each W&M school name, is queried automatically; every bio it returns is fetched and checked.
-- **Crawl:** 229 bios found, 226 read, 2 not yet read, 0 held (Partial access)
+- **Crawl:** 228 bios found, 60 read, 168 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.cravath.com/people/index.html?sc=35011>
   - People > Search All Schools: type 'William', pick 'College of William & Mary' (the only W&M entry). 2026-11-30: 4 lawyers (Michael Patrick Daly, Thomas E. Dunn, Jennifer S. Leete, John F. Kendrick). Dunn was in the crawl queue but not yet read; the crawl only reached 226 Cravath bios and is being completed.
@@ -440,13 +440,13 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 51. Perkins Coie — 6 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 2231 bios found, 2231 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 2239 bios found, 60 read, 2179 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 52. Fried Frank — 11 published
 
 - **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
-- **Crawl:** 11 bios found, 0 read, 11 not yet read, 0 held (Source needs review)
+- **Crawl:** 11 bios found, 0 read, 8 not yet read, 0 held (Source needs review)
 - **Checked by hand:** 11 people
 - **How to verify:**
   - <https://www.friedfrank.com/our-people?law_school=College+of+William+and+Mary>
@@ -457,31 +457,31 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 53. Arnold & Porter — 21 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1070 bios found, 1070 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1070 bios found, 60 read, 1010 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 54. McGuireWoods — 80 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1099 bios found, 1099 read, 0 not yet read, 13 held (Discovery active)
+- **Crawl:** 1098 bios found, 59 read, 1038 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 55. Polsinelli — 8 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 1232 bios found, 1232 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1237 bios found, 60 read, 1177 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 56. Faegre Drinker — 19 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1274 bios found, 1274 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1276 bios found, 60 read, 1216 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 57. O’Melveny & Myers — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
-- **Crawl:** 10 bios found, 0 read, 10 not yet read, 0 held (Source needs review)
+- **Crawl:** 10 bios found, 0 read, 7 not yet read, 0 held (Source needs review)
 - **Checked by hand:** 10 people
 - **How to verify:**
   - <https://www.omm.com/professionals?page=1&query=William%20%26%20Mary&engine=elastic&filter=relevance>
@@ -490,77 +490,77 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 58. Vinson & Elkins — 9 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 711 bios found, 711 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 711 bios found, 60 read, 651 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.velaw.com/people/ → school/education filter → select each of: 'William and Mary School of Law'. Compare the combined list with the published names.>
 
 ## 59. BakerHostetler — 6 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1107 bios found, 1107 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1106 bios found, 4 read, 1102 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 60. Nelson Mullins — 11 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1117 bios found, 1117 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1117 bios found, 60 read, 1057 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.nelsonmullins.com/professionals → school/education filter → select each of: 'College of William and Mary'; 'College of William and Mary School of Law'; 'Marshall-Wythe School of Law, College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 61. Taft — 15 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1589 bios found, 1589 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1588 bios found, 60 read, 1528 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 62. Littler — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1921 bios found, 1921 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1921 bios found, 60 read, 1861 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 63. Seyfarth Shaw — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1088 bios found, 126 read, 962 not yet read, 0 held (Discovery active)
+- **Crawl:** 1088 bios found, 8 read, 1079 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 64. Hunton Andrews Kurth — 57 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 817 bios found, 817 read, 0 not yet read, 3 held (Discovery active)
+- **Crawl:** 817 bios found, 72 read, 745 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.hunton.com/people → school/education filter → select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 65. Pillsbury — 6 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 874 bios found, 874 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 873 bios found, 60 read, 813 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 66. Katten — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 639 bios found, 639 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 638 bios found, 60 read, 578 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://katten.com/professionals → school/education filter → select each of: 'College of William and Mary'; 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 67. Bryan Cave Leighton Paisner — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1116 bios found, 300 read, 816 not yet read, 0 held (Partial access)
+- **Crawl:** 1115 bios found, 60 read, 1055 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 68. Venable — 36 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 849 bios found, 849 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 850 bios found, 60 read, 790 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 69. Fenwick — 1 published
 
 - **Method:** Checked by hand: the site blocks automated requests or forbids crawling, so alumni come from the firm's school filter or search, recorded in `config/manual-alumni.json`.
-- **Crawl:** 1 bios found, 0 read, 1 not yet read, 0 held (Source needs review)
+- **Crawl:** 1 bios found, 0 read, 0 not yet read, 0 held (Source needs review)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.fenwick.com/people?education%5B80611%5D=80611&query=>
@@ -568,13 +568,13 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 70. Gordon Rees Scully Mansukhani — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 216 bios found, 213 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 3 bios found, 0 read, 0 not yet read, 0 held (Source needs review)
 - **How to verify:** *not recorded yet*
 
 ## 71. Fox Rothschild — 8 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 1016 bios found, 1016 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1015 bios found, 60 read, 955 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.foxrothschild.com/people?search%5Bpost_type%5D=person&search%5Beducation_fieldset%5D=821>
   - Advanced Search → Select a school → also 'The College of William and Mary' and 'William & Mary Law School'. Automated through the site's data feed (Great Jakes).
@@ -582,7 +582,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 72. Lewis Brisbois — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1567 bios found, 1567 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1567 bios found, 60 read, 1507 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 73. Blank Rome — 9 published
@@ -598,37 +598,37 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 74. Fragomen — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 950 bios found, 950 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 949 bios found, 60 read, 889 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 75. Baker Botts — 13 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 677 bios found, 677 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 677 bios found, 60 read, 617 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 76. Womble Bond Dickinson — 7 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 771 bios found, 771 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 771 bios found, 60 read, 711 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 77. Ogletree Deakins — 14 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1242 bios found, 1242 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 1245 bios found, 60 read, 1185 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 78. Barnes & Thornburg — 9 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1271 bios found, 1271 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1274 bios found, 60 read, 1214 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 79. Jackson Lewis — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1428 bios found, 1428 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 1430 bios found, 60 read, 1370 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.jacksonlewis.com/people?school=College+of+William+%26+Mary>
   - <https://www.jacksonlewis.com/people?school=College+of+William+%26+Mary+Law+School>
@@ -638,7 +638,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 80. Cozen O’Connor — 6 published
 
 - **Method:** Checked by hand: the site blocks automated requests or forbids crawling, so alumni come from the firm's school filter or search, recorded in `config/manual-alumni.json`.
-- **Crawl:** 7 bios found, 2 read, 5 not yet read, 0 held (Partial access)
+- **Crawl:** 7 bios found, 7 read, 0 not yet read, 0 held (Discovery active)
 - **Checked by hand:** 6 people
 - **How to verify:**
   - <https://www.cozen.com/people → Law School filter → 'College of William and Mary', then 'William & Mary Law School' (the filter does not change the URL).>
@@ -656,20 +656,20 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 82. Husch Blackwell — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1397 bios found, 1397 read, 0 not yet read, 2 held (Discovery active)
+- **Crawl:** 1391 bios found, 60 read, 1331 not yet read, 1 held (Discovery active)
 - **How to verify:**
   - <https://www.huschblackwell.com/people → school/education filter → select each of: 'College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 83. Mintz — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 677 bios found, 677 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 677 bios found, 60 read, 617 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 84. Duane Morris — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps; plus alumni checked by hand.
-- **Crawl:** 10 bios found, 0 read, 10 not yet read, 0 held (Source needs review)
+- **Crawl:** 10 bios found, 10 read, 0 not yet read, 0 held (Partial access)
 - **Checked by hand:** 10 people
 - **How to verify:**
   - <https://www.duanemorris.com/site/listings/peoplesearch.html → Attorneys tab → type 'Mary' in Educational Institutions → pick 'College of William & Mary', submit; repeat with 'College of William and Mary, Marshall-Wythe School of Law' and 'William and Mary School of Law' (the filter does not change the URL).>
@@ -677,75 +677,75 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 85. Haynes Boone — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 813 bios found, 813 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 813 bios found, 59 read, 753 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 86. Crowell & Moring — 16 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 774 bios found, 774 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 774 bios found, 20 read, 754 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 87. Williams & Connolly — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 463 bios found, 463 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 463 bios found, 60 read, 403 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 88. Nixon Peabody — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 831 bios found, 164 read, 667 not yet read, 0 held (Discovery active)
+- **Crawl:** 831 bios found, 60 read, 771 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 89. Ballard Spahr — 10 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 763 bios found, 763 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 764 bios found, 24 read, 740 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.ballardspahr.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 90. Davis Wright Tremaine — 9 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 825 bios found, 825 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 827 bios found, 60 read, 767 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.dwt.com/people → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
 
 ## 91. ArentFox Schiff — 8 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 679 bios found, 679 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 681 bios found, 12 read, 669 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 92. Susman Godfrey — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 244 bios found, 244 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 244 bios found, 60 read, 184 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 93. Shook, Hardy & Bacon — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 594 bios found, 594 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 595 bios found, 60 read, 535 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 94. Wilson Elser — 12 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 1506 bios found, 1506 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1497 bios found, 60 read, 1437 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 95. Kilpatrick — 8 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 795 bios found, 795 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 795 bios found, 60 read, 735 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 96. Akerman — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 677 bios found, 677 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 674 bios found, 60 read, 614 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 97. Cadwalader — 0 published
@@ -756,126 +756,126 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 98. Steptoe — 6 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 520 bios found, 520 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 519 bios found, 60 read, 459 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 99. Dorsey & Whitney — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 805 bios found, 805 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 805 bios found, 46 read, 759 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 100. Bradley — 6 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 866 bios found, 866 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 867 bios found, 0 read, 867 not yet read, 0 held (Source needs review)
 - **How to verify:** *not recorded yet*
 
 ## 101. Gunderson Dettmer — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 391 bios found, 391 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 391 bios found, 20 read, 371 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 102. Baker Donelson — 8 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1604 bios found, 1602 read, 0 not yet read, 3 held (Partial access)
+- **Crawl:** 1604 bios found, 59 read, 1544 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 103. Fish & Richardson — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 495 bios found, 495 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 496 bios found, 60 read, 436 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 104. Lowenstein Sandler — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 413 bios found, 413 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 412 bios found, 23 read, 389 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 105. Jackson Walker — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 393 bios found, 4 read, 342 not yet read, 0 held (Partial access)
+- **Crawl:** 395 bios found, 0 read, 392 not yet read, 0 held (Profile parsing needs review)
 - **How to verify:** *not recorded yet*
 
 ## 106. Manatt — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 534 bios found, 533 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 534 bios found, 60 read, 474 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 107. Cahill Gordon & Reindel — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 346 bios found, 346 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 346 bios found, 60 read, 286 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.cahill.com/professionals → school/education filter → select each of: 'The College of William & Mary'; 'The College of William and Mary'. Compare the combined list with the published names.>
 
 ## 108. Loeb & Loeb — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 536 bios found, 536 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 537 bios found, 60 read, 477 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 109. Snell & Wilmer — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 591 bios found, 591 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 592 bios found, 60 read, 532 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.swlaw.com/people/ → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 110. Fisher Phillips — 9 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 961 bios found, 961 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 961 bios found, 20 read, 941 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 111. Holland & Hart — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1087 bios found, 788 read, 267 not yet read, 0 held (Discovery active)
+- **Crawl:** 1087 bios found, 60 read, 1027 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.hollandhart.com/people → school/education filter → select each of: 'College of William and Mary'; 'William & Mary School of Law'. Compare the combined list with the published names.>
 
 ## 112. Dinsmore — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 855 bios found, 175 read, 680 not yet read, 2 held (Discovery active)
+- **Crawl:** 855 bios found, 60 read, 795 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 113. Clark Hill — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 1018 bios found, 1018 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 1018 bios found, 60 read, 958 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 114. Honigman — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 521 bios found, 521 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 521 bios found, 60 read, 461 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.honigman.com/professionals → school/education filter → select each of: 'The College of William & Mary'. Compare the combined list with the published names.>
 
 ## 115. Quarles & Brady — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 659 bios found, 659 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 660 bios found, 60 read, 600 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.quarles.com/people → school/education filter → select each of: 'William & Mary'; 'William & Mary Law School'; 'William & Mary Raymond A. Mason School of Business'. Compare the combined list with the published names.>
 
 ## 116. Benesch — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 457 bios found, 457 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 457 bios found, 60 read, 397 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 117. Buchalter — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 644 bios found, 644 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 645 bios found, 60 read, 585 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 118. Spencer Fane — 5 published
@@ -891,26 +891,26 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 119. Frost Brown Todd — 7 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 848 bios found, 848 read, 0 not yet read, 2 held (Discovery active)
+- **Crawl:** 848 bios found, 60 read, 788 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 120. Maynard Nexsen — 9 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 717 bios found, 717 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 719 bios found, 60 read, 659 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.maynardnexsen.com/professionals → school/education filter → select each of: 'College of William & Mary'; 'College of William & Mary Law School'; 'College of William and Mary'; 'The College of William & Mary'. Compare the combined list with the published names.>
 
 ## 121. Dickinson Wright — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 599 bios found, 599 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 599 bios found, 60 read, 539 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 122. Choate, Hall & Stewart — 0 published
 
 - **Method:** Full crawl of every bio found through people sitemap and people directory pages.
-- **Crawl:** 313 bios found, 313 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 315 bios found, 60 read, 255 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 123. Vedder Price — 4 published
@@ -925,53 +925,53 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 124. Chapman and Cutler — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 353 bios found, 353 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 353 bios found, 60 read, 293 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.chapman.com/people → school/education filter → select each of: 'College of William and Mary'. Compare the combined list with the published names.>
 
 ## 125. Bracewell — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 383 bios found, 383 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 382 bios found, 60 read, 322 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 126. Vorys — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 441 bios found, 441 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 441 bios found, 60 read, 381 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.vorys.com/professionals → school/education filter → select each of: 'College of William and Mary School of Law'. Compare the combined list with the published names.>
 
 ## 127. Finnegan — 9 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 399 bios found, 399 read, 0 not yet read, 1 held (Partial access)
+- **Crawl:** 399 bios found, 23 read, 376 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 128. Munger, Tolles & Olson — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 206 bios found, 206 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 207 bios found, 60 read, 147 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 129. Kutak Rock — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 627 bios found, 627 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 625 bios found, 60 read, 565 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kutakrock.com/people → school/education filter → select each of: 'College of William and Mary School of Law'; 'William and Mary School of Law'. Compare the combined list with the published names.>
 
 ## 130. Stinson — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 530 bios found, 530 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 529 bios found, 60 read, 469 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.stinson.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 131. Buchanan Ingersoll & Rooney — 1 published
 
 - **Method:** Checked by hand: the site blocks automated requests or forbids crawling, so alumni come from the firm's school filter or search, recorded in `config/manual-alumni.json`.
-- **Crawl:** 1 bios found, 0 read, 1 not yet read, 0 held (Source needs review)
+- **Crawl:** 0 bios found, 0 read, 0 not yet read, 0 held (Source needs review)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.bipc.com/people → Filter → Schools → each W&M spelling (8 variants; the filter does not change the URL). Owner confirmed 1 result.>
@@ -979,35 +979,35 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 132. McCarter & English — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 461 bios found, 461 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 461 bios found, 60 read, 401 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mccarter.com/people/ → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 133. Winstead — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 321 bios found, 321 read, 0 not yet read, 2 held (Discovery active)
+- **Crawl:** 321 bios found, 60 read, 261 not yet read, 1 held (Discovery active)
 - **How to verify:**
   - <https://www.winstead.com/People → school/education filter → select each of: 'William & Mary Law School'; 'College of William and Mary'. Compare the combined list with the published names.>
 
 ## 134. Foley Hoag — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 354 bios found, 354 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 354 bios found, 60 read, 294 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://foleyhoag.com/people/ → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
 
 ## 135. Moore & Van Allen — 12 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 447 bios found, 447 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 447 bios found, 60 read, 387 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mvalaw.com/people → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
 
 ## 136. Saul Ewing — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 495 bios found, 495 read, 0 not yet read, 5 held (Discovery active)
+- **Crawl:** 501 bios found, 60 read, 441 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 137. Thompson Hine — 4 published
@@ -1021,13 +1021,13 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 138. Cole, Scott & Kissane — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 646 bios found, 646 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 645 bios found, 60 read, 585 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 139. Stoel Rives — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 408 bios found, 408 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 409 bios found, 60 read, 349 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.stoel.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
@@ -1040,7 +1040,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 141. Brown Rudnick — 3 published
 
 - **Method:** Checked by hand: the site blocks automated requests or forbids crawling, so alumni come from the firm's school filter or search, recorded in `config/manual-alumni.json`.
-- **Crawl:** 3 bios found, 0 read, 3 not yet read, 0 held (Source needs review)
+- **Crawl:** 3 bios found, 0 read, 0 not yet read, 0 held (Source needs review)
 - **Checked by hand:** 3 people
 - **How to verify:**
   - <https://brownrudnick.com/all-people/?education_query=WILLIAM-MARY-LAW-SCHOOL>
@@ -1049,133 +1049,133 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 142. Thompson Coburn — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 539 bios found, 539 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 540 bios found, 60 read, 480 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 143. Marshall Dennehey — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 488 bios found, 488 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 488 bios found, 46 read, 442 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 144. Ice Miller — 4 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 458 bios found, 458 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 458 bios found, 60 read, 398 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 145. Fredrikson & Byron — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 539 bios found, 539 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 539 bios found, 60 read, 479 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.fredlaw.com/professionals → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 146. Kelley Drye & Warren — 6 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 355 bios found, 355 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 6 bios found, 0 read, 3 not yet read, 0 held (Source needs review)
 - **How to verify:** *not recorded yet*
 
 ## 147. Burr & Forman — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 438 bios found, 438 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 438 bios found, 60 read, 378 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.burr.com/people → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 148. Allen Matkins — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 297 bios found, 297 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 297 bios found, 23 read, 274 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 149. Epstein Becker Green — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 330 bios found, 330 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 330 bios found, 60 read, 270 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.ebglaw.com/people → school/education filter → select each of: 'College of William and Mary'; 'The College of William and Mary'. Compare the combined list with the published names.>
 
 ## 150. Hinshaw & Culbertson — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 654 bios found, 654 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 654 bios found, 19 read, 635 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 151. Dykema — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 431 bios found, 431 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 430 bios found, 20 read, 410 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 152. Knobbe Martens — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 223 bios found, 223 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 224 bios found, 60 read, 164 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 153. Boies Schiller Flexner — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 280 bios found, 280 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 279 bios found, 60 read, 219 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 154. Lathrop GPM — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 431 bios found, 431 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 431 bios found, 60 read, 371 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 155. Carlton Fields — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 392 bios found, 392 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 392 bios found, 60 read, 332 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.carltonfields.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 156. Butler Snow — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 430 bios found, 430 read, 0 not yet read, 3 held (Discovery active)
+- **Crawl:** 430 bios found, 60 read, 370 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 157. Phelps Dunbar — 5 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 499 bios found, 499 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 499 bios found, 60 read, 439 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 158. Patterson Belknap — 2 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 177 bios found, 177 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 177 bios found, 60 read, 117 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 159. Hughes Hubbard & Reed — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 167 bios found, 167 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 169 bios found, 60 read, 109 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 160. Wiley Rein — 8 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 229 bios found, 229 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 229 bios found, 60 read, 169 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.wiley.law/people → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 161. Day Pitney — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 265 bios found, 265 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 273 bios found, 58 read, 213 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.daypitney.com/attorneys → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'; 'William and Mary School of Law'. Compare the combined list with the published names.>
 
 ## 162. Goulston & Storrs — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 287 bios found, 287 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 287 bios found, 60 read, 227 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 163. Michael Best — 4 published
@@ -1189,20 +1189,20 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 164. Smith, Gambrell & Russell — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 379 bios found, 379 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 379 bios found, 60 read, 319 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.sgrlaw.com/attorneys → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
 
 ## 165. Kobre & Kim — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 211 bios found, 211 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 211 bios found, 60 read, 151 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 166. Cole Schotz — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 397 bios found, 397 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 398 bios found, 60 read, 338 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 167. Goldberg Segalla — 0 published
@@ -1215,40 +1215,40 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 168. Kasowitz — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 123 bios found, 123 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 122 bios found, 60 read, 62 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kasowitz.com/people → school/education filter → select each of: 'William & Mary'. Compare the combined list with the published names.>
 
 ## 169. Pryor Cashman — 3 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 255 bios found, 255 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 255 bios found, 60 read, 195 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 170. Shutts & Bowen — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 300 bios found, 300 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 300 bios found, 60 read, 240 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.shutts.com/professionals → school/education filter → select each of: 'College of William & Mary School of Law'. Compare the combined list with the published names.>
 
 ## 171. Fennemore — 0 published
 
 - **Method:** Full crawl of every bio found through people sitemap and people directory pages.
-- **Crawl:** 463 bios found, 457 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 454 bios found, 60 read, 394 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.fennemorelaw.com/people/ → school/education filter → select each of: 'The College of William and Mary'. Compare the combined list with the published names.>
 
 ## 172. Freeman Mathis & Gary — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 638 bios found, 638 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 642 bios found, 60 read, 582 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 173. Stradley Ronon — 3 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 243 bios found, 243 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 243 bios found, 60 read, 183 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.stradley.com/people?search%5Bpost_type%5D=person&search%5Beducation_fieldset%5D=365>
   - Also 'The College of William and Mary School of Law' in the school filter. Automated through the site's data feed (Great Jakes).
@@ -1256,7 +1256,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 174. Williams Mullen — 45 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 287 bios found, 287 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 287 bios found, 60 read, 227 not yet read, 0 held (Partial access)
 - **How to verify:**
   - <https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary>
   - <https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law>
@@ -1265,75 +1265,75 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 175. Robinson+Cole — 4 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 323 bios found, 323 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 316 bios found, 60 read, 256 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 176. Shumaker — 6 published
 
 - **Method:** Full crawl of every bio found through people sitemap and people directory pages.
-- **Crawl:** 424 bios found, 424 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 412 bios found, 19 read, 393 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 177. Adams and Reese — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 383 bios found, 383 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 383 bios found, 60 read, 323 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 178. Seward & Kissel — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 188 bios found, 188 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 188 bios found, 60 read, 128 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 179. Greenspoon Marder — 0 published
 
-- **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 217 bios found, 217 read, 0 not yet read, 0 held (Partial access)
+- **Method:** **Not covered.** No bios could be collected automatically and no alumni have been checked by hand; see the verification notes.
+- **Crawl:** 0 bios found, 0 read, 0 not yet read, 0 held (Source needs review)
 - **How to verify:** *not recorded yet*
 
 ## 180. Offit Kurman — 4 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 429 bios found, 429 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 429 bios found, 60 read, 369 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 181. Armstrong Teasdale — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 284 bios found, 284 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 284 bios found, 46 read, 238 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 182. Atkinson, Andelson, Loya, Ruud & Romo — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 321 bios found, 321 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 321 bios found, 60 read, 261 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 183. GrayRobinson — 1 published
 
 - **Method:** Full crawl of every bio found through people directory pages.
-- **Crawl:** 16 bios found, 16 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 17 bios found, 17 read, 0 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 184. Arnall Golden Gregory — 3 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 240 bios found, 240 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 241 bios found, 60 read, 181 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.agg.com/professionals → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 185. Hodgson Russ — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 286 bios found, 286 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 286 bios found, 60 read, 226 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.hodgsonruss.com/professionals → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
 
 ## 186. Miles & Stockbridge — 11 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 229 bios found, 229 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 229 bios found, 60 read, 169 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mslaw.com/people — no school filter (Position, Service, Industry, Location, Bar admission); the keyword box searches names. Automated through the site's data feed (Great Jakes), which reads every bio.>
 - **Note:** Domain moved from milesstockbridge.com to mslaw.com.
@@ -1341,13 +1341,13 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 187. Stevens & Lee — 4 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 258 bios found, 257 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 259 bios found, 60 read, 199 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 188. Bond, Schoeneck & King — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 383 bios found, 383 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 382 bios found, 60 read, 322 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.bsk.com/people → school/education filter → select each of: 'College of William and Mary School of Law'; 'William & Mary'. Compare the combined list with the published names.>
 
@@ -1363,99 +1363,99 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## 190. Cox, Castle & Nicholson — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 161 bios found, 161 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 161 bios found, 60 read, 101 not yet read, 1 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 191. Robins Kaplan — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 213 bios found, 213 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 213 bios found, 60 read, 153 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 192. Porter Wright — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 190 bios found, 190 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 190 bios found, 46 read, 144 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 193. Eckert Seamans — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 311 bios found, 311 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 312 bios found, 60 read, 252 not yet read, 1 held (Discovery active)
 - **How to verify:**
   - <https://www.eckertseamans.com/our-people → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
 
 ## 194. Tucker Ellis — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 248 bios found, 248 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 246 bios found, 60 read, 186 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 195. Sullivan & Worcester — 1 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 215 bios found, 215 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 213 bios found, 60 read, 153 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 196. Herrick — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps and people directory pages.
-- **Crawl:** 209 bios found, 50 read, 159 not yet read, 0 held (Partial access)
+- **Crawl:** 209 bios found, 14 read, 194 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 197. UB Greensfelder — 2 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 274 bios found, 274 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 274 bios found, 60 read, 214 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 198. Rutan & Tucker — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 170 bios found, 170 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 180 bios found, 60 read, 120 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.rutan.com/attorneys/ → school/education filter → select each of: 'College of William and Mary, Marshall-Wythe School of Law'. Compare the combined list with the published names.>
 
 ## 199. Procopio — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 171 bios found, 171 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 171 bios found, 60 read, 111 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 200. Hinckley Allen — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 226 bios found, 226 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 226 bios found, 60 read, 166 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Axinn, Veltrop & Harkrider — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 112 bios found, 112 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 112 bios found, 60 read, 52 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Bartlit Beck — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 96 bios found, 96 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 96 bios found, 60 read, 36 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Bird Marella — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 61 bios found, 61 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 61 bios found, 60 read, 1 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Bookoff McAndrews — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 44 bios found, 44 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 45 bios found, 45 read, 0 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Caplin & Drysdale — 2 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 78 bios found, 78 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 78 bios found, 60 read, 18 not yet read, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.caplindrysdale.com/professionals → school/education filter → select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
 
@@ -1469,7 +1469,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## Boutique. Dovel & Luner — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 34 bios found, 34 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 36 bios found, 36 read, 0 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Elsberg Baker & Maruri — 1 published
@@ -1489,37 +1489,37 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## Boutique. Groom Law Group — 4 published
 
 - **Method:** Full crawl of every bio found through people sitemap and people directory pages.
-- **Crawl:** 103 bios found, 103 read, 0 not yet read, 0 held (Partial access)
+- **Crawl:** 103 bios found, 60 read, 43 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Hecker Fink — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 95 bios found, 95 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 95 bios found, 60 read, 35 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Hueston Hennigan — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 102 bios found, 102 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 102 bios found, 60 read, 42 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Irell & Manella — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 93 bios found, 93 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 93 bios found, 60 read, 33 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Keker, Van Nest & Peters — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 133 bios found, 133 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 141 bios found, 60 read, 81 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Kellogg, Hansen, Todd, Figel & Frederick — 1 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 151 bios found, 151 read, 0 not yet read, 2 held (Partial access)
+- **Crawl:** 151 bios found, 60 read, 91 not yet read, 1 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Lewis & Llewellyn — 0 published
@@ -1531,13 +1531,13 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## Boutique. McKool Smith — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 121 bios found, 121 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 121 bios found, 60 read, 61 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. MoloLamken — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 61 bios found, 61 read, 0 not yet read, 1 held (Discovery active)
+- **Crawl:** 61 bios found, 60 read, 1 not yet read, 1 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Reid Collins & Tsai — 0 published
@@ -1555,7 +1555,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## Boutique. Selendy Gay — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 118 bios found, 118 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 118 bios found, 60 read, 58 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Sterne, Kessler, Goldstein & Fox — 7 published
@@ -1570,7 +1570,7 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## Boutique. Wheeler Trigg O’Donnell — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 139 bios found, 139 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 139 bios found, 19 read, 120 not yet read, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Wilkinson Stekloff — 1 published
@@ -1582,5 +1582,5 @@ spellings, so check every link. Firms marked *not recorded* still need a check r
 ## Boutique. Zuckerman Spaeder — 0 published
 
 - **Method:** Full crawl of every bio found through site sitemaps.
-- **Crawl:** 95 bios found, 95 read, 0 not yet read, 0 held (Discovery active)
+- **Crawl:** 98 bios found, 60 read, 38 not yet read, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
