@@ -191,6 +191,11 @@
     ]
   },
   "fr.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.fr.com/our-people/?school_id=43"},
+      {"label": "William & Mary Law School", "url": "https://www.fr.com/our-people/?school_id=379"},
+      "Our People → School. Checked 2026-12-01: 1 and 2 results (Benjamin Halkowski; Mohammad Kameli, Jack R. Wilson IV), 3 distinct people, all listed."
+    ],
     "heading": [
       ".bio-title h2"
     ],
@@ -1305,6 +1310,39 @@
       {"label": "The College of William and Mary School of Law", "url": "https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001101"},
       {"label": "The College of William and Mary", "url": "https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001035"},
       "Lawyers → All Law Schools (v=attorney is required, or the page shows an error). Checked 2026-11-30: 3 and 5 results, 7 distinct people, all listed."
+    ]
+  },
+  "faegredrinker.com": {
+    "check": [
+      "https://www.faegredrinker.com/en/professionals → Advanced Search Filters → School → type 'William' → 'College of William & Mary', then 'William & Mary School of Law'. Checked 2026-12-01: 6 and 6 results, 12 distinct people, all listed; the directory lists 7 more whose bios name W&M."
+    ]
+  },
+  "littler.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.littler.com/people?education%5B0%5D=College%20of%20William%20%26%20Mary"},
+      {"label": "William & Mary Law School", "url": "https://www.littler.com/people?education%5B0%5D=William%20%26%20Mary%20Law%20School"},
+      {"label": "The College of William and Mary Marshall-Wythe School of Law", "url": "https://www.littler.com/people?education%5B0%5D=The%20College%20of%20William%20and%20Mary%20Marshall-Wythe%20School%20of%20Law"},
+      "People → Show Advanced → Education. Checked 2026-12-01: 5, 4, and 1 results, 10 distinct people, all listed."
+    ]
+  },
+  "grsm.com": {
+    "check": [
+      {"label": "William & Mary Law School", "url": "https://www.grsm.com/our-people/?law_school=6909"},
+      "Our People → Law School (the only W&M entry). Checked 2026-12-01: 9 results. Seven were missing because the crawler cannot read this site (Anthony C. Badami, Diana P. Danzberger, Juliet Israel, Meredith G. Johnson, William W. Sleeth III, Jeremy M. Tjia, Courtney C. Williams) and are added from their bios. The directory also lists Erica Elise Smedley, who is not tagged in the filter."
+    ]
+  },
+  "haynesboone.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.haynesboone.com/people?f.EducationSchools=College+of+William+%26+Mary"},
+      {"label": "William & Mary Law School", "url": "https://www.haynesboone.com/people?f.EducationSchools=William+%26++Mary+Law+School"},
+      "People → Schools → type 'William'. The law school value has two spaces before 'Mary'. Checked 2026-12-01: 3 and 7 results, 10 distinct people, all listed."
+    ]
+  },
+  "crowell.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.crowell.com/en/professionals?sc=59575"},
+      {"label": "College of William & Mary Marshall-Wythe School of Law", "url": "https://www.crowell.com/en/professionals?sc=59547"},
+      "Professionals → School. Checked 2026-12-01: 12 and 6 results, 17 distinct people; 16 current people, all listed, plus retired partner Robert A. Burton (not eligible)."
     ]
   }
 }

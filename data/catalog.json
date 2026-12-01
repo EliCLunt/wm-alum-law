@@ -39987,6 +39987,167 @@
       "verified": "2026-12-01",
       "added": "2026-12-01",
       "changed": "2026-12-01"
+    },
+    "5a1e9e16963e57b7": {
+      "name": "Anthony C. Badami",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/anthony-c-badami/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "St. Louis"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "c803cacbc519286b": {
+      "name": "Diana P. Danzberger",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/diana-p-danzberger/",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Seattle"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1994,
+          "evidence": "J.D., William and Mary School of Law, 1994"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., with honors, magna cum laude, Philosophy, College of William and Mary"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "852c01d5fcb806ad": {
+      "name": "Juliet Israel",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/juliet-israel/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Diego"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "J.D., William & Mary Law School, 2025"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "cb4d84b9b437500a": {
+      "name": "Meredith G. Johnson",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/meredith-grace-johnson/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "J.D., William & Mary Law School, 2024"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "6ecf292f98da29c5": {
+      "name": "William W. Sleeth III",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/william-w-sleeth/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Alexandria",
+        "Richmond",
+        "Williamsburg"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2008,
+          "evidence": "J.D., William and Mary School of Law, 2008"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "82d91c3b85994f93": {
+      "name": "Jeremy M. Tjia",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/jeremy-m-tjia/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Williamsburg"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "J.D., William & Mary Law School, 2020"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "cf973a25a002d159": {
+      "name": "Courtney C. Williams",
+      "firm": "grsm.com",
+      "bio": "https://www.grsm.com/lawyer/courtney-c-williams/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Alexandria",
+        "Atlanta",
+        "Chattanooga",
+        "Knoxville",
+        "Nashville",
+        "Richmond",
+        "Washington, DC",
+        "Williamsburg"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2010,
+          "evidence": "J.D., College of William & Mary, 2010"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
     }
   },
   "retired": [
@@ -42068,6 +42229,13 @@
     "manual-goldbergsegalla.com-our-team-michael-p-rausch",
     "manual-goldbergsegalla.com-our-team-robert-m-hanlon-jr",
     "manual-goldbergsegalla.com-our-team-victoria-lyons-hanafin",
+    "manual-grsm.com-lawyer-anthony-c-badami",
+    "manual-grsm.com-lawyer-courtney-c-williams",
+    "manual-grsm.com-lawyer-diana-p-danzberger",
+    "manual-grsm.com-lawyer-jeremy-m-tjia",
+    "manual-grsm.com-lawyer-juliet-israel",
+    "manual-grsm.com-lawyer-meredith-grace-johnson",
+    "manual-grsm.com-lawyer-william-w-sleeth",
     "manual-hansonbridgett.com-our-attorneys-ryan-cunningham",
     "manual-jenner.com-en-people-colleen-marie-reddan",
     "manual-jenner.com-en-people-jon-skladany",
@@ -42250,76 +42418,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "2b99fe300485f410",
-      "bio": "https://www.gtlaw.com/en/professionals/g/gardner-michael-mike",
-      "fields": {
-        "listing": {
-          "after": "https://www.gtlaw.com/en/professionals/g/gardner-michael-mike"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "7dbd7daa0cd9fc7e",
-      "bio": "https://www.gtlaw.com/en/professionals/j/jongbloed-john-s",
-      "fields": {
-        "listing": {
-          "after": "https://www.gtlaw.com/en/professionals/j/jongbloed-john-s"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "02462677a959f54d",
-      "bio": "https://www.gtlaw.com/en/professionals/o/owens-john-d",
-      "fields": {
-        "listing": {
-          "after": "https://www.gtlaw.com/en/professionals/o/owens-john-d"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "d06d745ada9f8bd0",
-      "bio": "https://www.milbank.com/en/professionals/gurbir-s-grewal.html",
-      "fields": {
-        "listing": {
-          "after": "https://www.milbank.com/en/professionals/gurbir-s-grewal.html"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "7b90adcbec0ec220",
-      "bio": "https://www.cravath.com/people/thomas-e-dunn.html",
-      "fields": {
-        "listing": {
-          "after": "https://www.cravath.com/people/thomas-e-dunn.html"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "19b60a92e8f1ce91",
-      "bio": "https://www.mccarter.com/people/ethan-whitaker/",
-      "fields": {
-        "listing": {
-          "after": "https://www.mccarter.com/people/ethan-whitaker/"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "b3f474eb781cfa48",
-      "bio": "https://www.mccarter.com/people/jacob-n-haddad/",
-      "fields": {
-        "listing": {
-          "after": "https://www.mccarter.com/people/jacob-n-haddad/"
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "4170197ea1269e39",
@@ -51044,6 +51142,76 @@
       "fields": {
         "listing": {
           "after": "https://www.manatt.com/people/megan-a-christensen"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "5a1e9e16963e57b7",
+      "bio": "https://www.grsm.com/lawyer/anthony-c-badami/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/anthony-c-badami/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "c803cacbc519286b",
+      "bio": "https://www.grsm.com/lawyer/diana-p-danzberger/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/diana-p-danzberger/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "852c01d5fcb806ad",
+      "bio": "https://www.grsm.com/lawyer/juliet-israel/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/juliet-israel/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "cb4d84b9b437500a",
+      "bio": "https://www.grsm.com/lawyer/meredith-grace-johnson/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/meredith-grace-johnson/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "6ecf292f98da29c5",
+      "bio": "https://www.grsm.com/lawyer/william-w-sleeth/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/william-w-sleeth/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "82d91c3b85994f93",
+      "bio": "https://www.grsm.com/lawyer/jeremy-m-tjia/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/jeremy-m-tjia/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "cf973a25a002d159",
+      "bio": "https://www.grsm.com/lawyer/courtney-c-williams/",
+      "fields": {
+        "listing": {
+          "after": "https://www.grsm.com/lawyer/courtney-c-williams/"
         }
       }
     }

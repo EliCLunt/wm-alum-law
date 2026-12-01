@@ -6,8 +6,8 @@ lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,600 people** published across **191** of **224** firms in scope.
-- **1,391** found and re-checked automatically from firm bios; **209** listed through manual verification.
+- **1,607 people** published across **191** of **224** firms in scope.
+- **1,391** found and re-checked automatically from firm bios; **216** listed through manual verification.
 - **200** people have at least one field set by hand (see *Manual overrides*).
 - **25** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
@@ -129,11 +129,11 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 | 38. WilmerHale | 5 | 5 | 0 | 0 |
 
 ### Firms without a recorded verification route
-94 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, Faegre Drinker, BakerHostetler, Littler, Gordon Rees Scully Mansukhani, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Haynes Boone, Crowell & Moring, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Fish & Richardson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Brownstein Hyatt Farber Schreck, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
+88 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, BakerHostetler, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Brownstein Hyatt Farber Schreck, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
 
 ## People not re-checked recently
 
-### Checked by hand (209)
+### Checked by hand (216)
 Verified once from the firm's people search or bio; not re-checked automatically.
 
 <details><summary>Show the list</summary>
@@ -218,6 +218,13 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Michael P. Rausch](https://www.goldbergsegalla.com/our-team/michael-p-rausch/) — Goldberg Segalla, JD 1994, BA 1986
 - [Robert M. Hanlon Jr.](https://www.goldbergsegalla.com/our-team/robert-m-hanlon-jr/) — Goldberg Segalla, BA 1989
 - [Victoria Lyons Hanafin](https://www.goldbergsegalla.com/our-team/victoria-lyons-hanafin/) — Goldberg Segalla, BA 2013
+- [Anthony C. Badami](https://www.grsm.com/lawyer/anthony-c-badami/) — Gordon Rees Scully Mansukhani, JD
+- [Courtney C. Williams](https://www.grsm.com/lawyer/courtney-c-williams/) — Gordon Rees Scully Mansukhani, JD 2010
+- [Diana P. Danzberger](https://www.grsm.com/lawyer/diana-p-danzberger/) — Gordon Rees Scully Mansukhani, JD 1994, BA
+- [Jeremy M. Tjia](https://www.grsm.com/lawyer/jeremy-m-tjia/) — Gordon Rees Scully Mansukhani, JD 2020
+- [Juliet Israel](https://www.grsm.com/lawyer/juliet-israel/) — Gordon Rees Scully Mansukhani, JD 2025
+- [Meredith G. Johnson](https://www.grsm.com/lawyer/meredith-grace-johnson/) — Gordon Rees Scully Mansukhani, JD 2024
+- [William W. Sleeth III](https://www.grsm.com/lawyer/william-w-sleeth/) — Gordon Rees Scully Mansukhani, JD 2008
 - [Ryan Cunningham](https://www.hansonbridgett.com/Our-Attorneys/ryan-cunningham) — Hanson Bridgett, BA 2007
 - [Colleen M. Reddan](https://www.jenner.com/en/people/colleen-marie-reddan) — Jenner & Block, BA 1996
 - [Jon Skladany](https://www.jenner.com/en/people/jon-skladany) — Jenner & Block, BA 2001
@@ -628,9 +635,9 @@ The pipeline held these entries for review. Possible alumni without a verified l
 
 ## Missing or vague details
 
-- **449** listings have no recorded graduation year (they sort last by year).
+- **450** listings have no recorded graduation year (they sort last by year).
 - **111** listings have no recorded office.
-- **398** listings have no recorded practice category.
+- **405** listings have no recorded practice category.
 - **0** people have a degree without a specific type.
 
 ## Standing assumptions

@@ -9373,5 +9373,180 @@
         }
       ]
     }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-anthony-c-badami",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/anthony-c-badami/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01); the bio lists the W&M J.D.",
+    "fields": {
+      "name": "Anthony C. Badami",
+      "firm": "grsm.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "St. Louis"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., William & Mary Law School"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-diana-p-danzberger",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/diana-p-danzberger/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01); the bio lists a W&M J.D. (1994) and B.A.",
+    "fields": {
+      "name": "Diana P. Danzberger",
+      "firm": "grsm.com",
+      "title": "Senior Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Seattle"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1994,
+          "evidence": "J.D., William and Mary School of Law, 1994"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., with honors, magna cum laude, Philosophy, College of William and Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-juliet-israel",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/juliet-israel/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01).",
+    "fields": {
+      "name": "Juliet Israel",
+      "firm": "grsm.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "San Diego"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "J.D., William & Mary Law School, 2025"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-meredith-grace-johnson",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/meredith-grace-johnson/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01).",
+    "fields": {
+      "name": "Meredith G. Johnson",
+      "firm": "grsm.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "J.D., William & Mary Law School, 2024"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-william-w-sleeth",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/william-w-sleeth/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01).",
+    "fields": {
+      "name": "William W. Sleeth III",
+      "firm": "grsm.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Alexandria",
+        "Richmond",
+        "Williamsburg"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2008,
+          "evidence": "J.D., William and Mary School of Law, 2008"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-jeremy-m-tjia",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/jeremy-m-tjia/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01).",
+    "fields": {
+      "name": "Jeremy M. Tjia",
+      "firm": "grsm.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Williamsburg"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "J.D., William & Mary Law School, 2020"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-grsm.com-lawyer-courtney-c-williams",
+    "action": "approve",
+    "bio": "https://www.grsm.com/lawyer/courtney-c-williams/",
+    "reason": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01).",
+    "fields": {
+      "name": "Courtney C. Williams",
+      "firm": "grsm.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Alexandria",
+        "Atlanta",
+        "Chattanooga",
+        "Knoxville",
+        "Nashville",
+        "Richmond",
+        "Washington, DC",
+        "Williamsburg"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2010,
+          "evidence": "J.D., College of William & Mary, 2010"
+        }
+      ]
+    }
   }
 ]
