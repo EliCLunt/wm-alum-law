@@ -541,10 +541,11 @@ Find other firms and any browser steps below.
 - **How to verify:**
   - <https://www.velaw.com/people/> → school/education filter → select each of: 'William and Mary School of Law'. Compare the combined list with the published names.
 
-## 59. BakerHostetler — 6 published
+## 59. BakerHostetler — 7 published
 
-- **Method:** Automated crawl uses site sitemaps.
+- **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 1107 candidate URLs, 1106 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Checked by hand:** 1 people
 - **How to verify:** *not recorded yet*
 
 ## 60. Nelson Mullins — 11 published
@@ -1137,11 +1138,13 @@ Find other firms and any browser steps below.
 - **How to verify:**
   - <https://www.stoel.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
-## 140. Brownstein Hyatt Farber Schreck — 0 published
+## 140. Brownstein Hyatt Farber Schreck — 1 published
 
-- **Method:** Automated crawl uses site sitemaps.
+- **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 25 candidate URLs, 25 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **Checked by hand:** 1 people
+- **How to verify:**
+  - <https://www.bhfs.com/people> → More Filter Options → Education → type 'William' → 'The College of William & Mary' (the only W&M entry; the filter does not change the URL). Checked 2026-12-01: 1 result, Geoffrey G. Burr, who was missing and is added.
 
 ## 141. Brown Rudnick — 3 published
 
@@ -1301,10 +1304,11 @@ Find other firms and any browser steps below.
 - **How to verify:**
   - <https://www.michaelbest.com/people/?school=William+%26+Mary+Law+School>
 
-## 164. Smith, Gambrell & Russell — 2 published
+## 164. Smith, Gambrell & Russell — 3 published
 
-- **Method:** Automated crawl uses site sitemaps.
+- **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 379 candidate URLs, 379 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.sgrlaw.com/attorneys> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
@@ -1427,11 +1431,12 @@ Find other firms and any browser steps below.
 - **Crawl:** 321 candidate URLs, 321 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
-## 183. GrayRobinson — 1 published
+## 183. GrayRobinson — 3 published
 
 - **Method:** Automated crawl uses people directory pages.
-- **Crawl:** 16 candidate URLs, 16 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 313 candidate URLs, 313 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
+- **Note:** /biographies builds its list with JavaScript; the server-rendered A-Z pages list every bio (checked 2026-12-01).
 
 ## 184. Arnall Golden Gregory — 3 published
 

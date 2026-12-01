@@ -9548,5 +9548,75 @@
         }
       ]
     }
+  },
+  {
+    "id": "manual-bakerlaw.com-professionals-ayumi-t-somers",
+    "action": "approve",
+    "bio": "https://www.bakerlaw.com/professionals/ayumi-t-somers/",
+    "reason": "Held in the review queue (unclear degree): the bio's education list loads from page data. It lists an MBA from W&M's Mason School of Business (checked 2026-12-01).",
+    "fields": {
+      "name": "Ayumi T. Somers",
+      "firm": "bakerlaw.com",
+      "title": "Senior Advisor",
+      "seniority": "Support",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "M.B.A.",
+          "year": null,
+          "evidence": "MBA, Raymond A. Mason School of Business at William & Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-sgrlaw.com-attorneys-huff-jason",
+    "action": "approve",
+    "bio": "https://www.sgrlaw.com/attorneys/huff-jason",
+    "reason": "Held in the review queue (unclear degree): the bio's Education section lists 'College of William & Mary' and 'Wake Forest University' without degree types (checked 2026-12-01).",
+    "fields": {
+      "name": "Jason P. Huff",
+      "firm": "sgrlaw.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Atlanta",
+        "Charlotte"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "College of William & Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-bhfs.com-people-geoffrey-burr",
+    "action": "approve",
+    "bio": "https://www.bhfs.com/people/geoffrey-burr/",
+    "reason": "Listed in Brownstein's Education filter under 'The College of William & Mary' (2026-12-01); the crawler had read only 25 Brownstein bios.",
+    "fields": {
+      "name": "Geoffrey G. Burr",
+      "firm": "bhfs.com",
+      "title": "Policy Director",
+      "seniority": "Support",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1999,
+          "evidence": "B.A., 1999, The College of William & Mary"
+        }
+      ]
+    }
   }
 ]

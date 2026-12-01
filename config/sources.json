@@ -706,8 +706,34 @@
   },
   "gray-robinson.com": {
     "skip_sitemaps": true,
+    "note": "/biographies builds its list with JavaScript; the server-rendered A-Z pages list every bio (checked 2026-12-01).",
     "directories": [
-      "/biographies"
+      "/attorneys/by-letter/a",
+      "/attorneys/by-letter/b",
+      "/attorneys/by-letter/c",
+      "/attorneys/by-letter/d",
+      "/attorneys/by-letter/e",
+      "/attorneys/by-letter/f",
+      "/attorneys/by-letter/g",
+      "/attorneys/by-letter/h",
+      "/attorneys/by-letter/i",
+      "/attorneys/by-letter/j",
+      "/attorneys/by-letter/k",
+      "/attorneys/by-letter/l",
+      "/attorneys/by-letter/m",
+      "/attorneys/by-letter/n",
+      "/attorneys/by-letter/o",
+      "/attorneys/by-letter/p",
+      "/attorneys/by-letter/q",
+      "/attorneys/by-letter/r",
+      "/attorneys/by-letter/s",
+      "/attorneys/by-letter/t",
+      "/attorneys/by-letter/u",
+      "/attorneys/by-letter/v",
+      "/attorneys/by-letter/w",
+      "/attorneys/by-letter/x",
+      "/attorneys/by-letter/y",
+      "/attorneys/by-letter/z"
     ],
     "profile_paths": [
       "/attorneys-professionals"
@@ -1343,6 +1369,11 @@
       {"label": "College of William & Mary", "url": "https://www.crowell.com/en/professionals?sc=59575"},
       {"label": "College of William & Mary Marshall-Wythe School of Law", "url": "https://www.crowell.com/en/professionals?sc=59547"},
       "Professionals → School. Checked 2026-12-01: 12 and 6 results, 17 distinct people; 16 current people, all listed, plus retired partner Robert A. Burton (not eligible)."
+    ]
+  },
+  "bhfs.com": {
+    "check": [
+      "https://www.bhfs.com/people → More Filter Options → Education → type 'William' → 'The College of William & Mary' (the only W&M entry; the filter does not change the URL). Checked 2026-12-01: 1 result, Geoffrey G. Burr, who was missing and is added."
     ]
   }
 }

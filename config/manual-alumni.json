@@ -2567,5 +2567,43 @@
   "evidence": "J.D., College of William & Mary, 2010",
   "source": "bio",
   "note": "Listed in Gordon Rees's 'William & Mary Law School' filter (2026-12-01)."
+ },
+ {
+  "firm": "bakerlaw.com",
+  "bio": "https://www.bakerlaw.com/professionals/ayumi-t-somers/",
+  "name": "Ayumi T. Somers",
+  "title": "Senior Advisor",
+  "offices": [
+   "Washington, DC"
+  ],
+  "evidence": "MBA, Raymond A. Mason School of Business at William & Mary",
+  "source": "bio",
+  "note": "Held in the review queue (unclear degree): the bio's education list loads from page data. It lists an MBA from W&M's Mason School of Business (checked 2026-12-01)."
+ },
+ {
+  "firm": "sgrlaw.com",
+  "bio": "https://www.sgrlaw.com/attorneys/huff-jason",
+  "name": "Jason P. Huff",
+  "title": "Partner",
+  "offices": [
+   "Charlotte",
+   "Atlanta"
+  ],
+  "evidence": "College of William & Mary",
+  "degree": "Degree",
+  "source": "bio",
+  "note": "Held in the review queue (unclear degree): the bio's Education section lists 'College of William & Mary' and 'Wake Forest University' without degree types (checked 2026-12-01)."
+ },
+ {
+  "firm": "bhfs.com",
+  "bio": "https://www.bhfs.com/people/geoffrey-burr/",
+  "name": "Geoffrey G. Burr",
+  "title": "Policy Director",
+  "offices": [
+   "Washington, DC"
+  ],
+  "evidence": "B.A., 1999, The College of William & Mary",
+  "source": "bio",
+  "note": "Listed in Brownstein's Education filter under 'The College of William & Mary' (2026-12-01); the crawler had read only 25 Brownstein bios."
  }
 ]

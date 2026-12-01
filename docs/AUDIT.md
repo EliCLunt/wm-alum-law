@@ -6,10 +6,10 @@ lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,607 people** published across **191** of **224** firms in scope.
-- **1,391** found and re-checked automatically from firm bios; **216** listed through manual verification.
+- **1,612 people** published across **192** of **224** firms in scope.
+- **1,393** found and re-checked automatically from firm bios; **219** listed through manual verification.
 - **200** people have at least one field set by hand (see *Manual overrides*).
-- **25** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
+- **23** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Manual spot-check (2026-11-30)
 
@@ -24,7 +24,7 @@ Checked 22 listings from the 1,596-profile working copy against firm bios. The s
 
 ## Firms with gaps
 
-The crawl cache has **149,723** candidate URLs outside the hand-only firms. It records **143,965** assessed pages, **2,320** queued URLs, **104** fetch failures, **999** redirects or unconfirmed bios, and **2,335** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
+The crawl cache has **150,020** candidate URLs outside the hand-only firms. It records **144,262** assessed pages, **2,320** queued URLs, **104** fetch failures, **999** redirects or unconfirmed bios, and **2,335** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
 
 ### Not covered at all
 No alumni can be listed for these firms until a way to read their bios is found. Any W&M alumni there are missing.
@@ -129,11 +129,11 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 | 38. WilmerHale | 5 | 5 | 0 | 0 |
 
 ### Firms without a recorded verification route
-88 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, BakerHostetler, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Brownstein Hyatt Farber Schreck, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
+87 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, BakerHostetler, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
 
 ## People not re-checked recently
 
-### Checked by hand (216)
+### Checked by hand (219)
 Verified once from the firm's people search or bio; not re-checked automatically.
 
 <details><summary>Show the list</summary>
@@ -146,6 +146,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Sean T. Conway](https://www.akingump.com/en/lawyers-advisors/sean-t-conway) — Akin, BA 2003
 - [Spencer S. Daus-Haberle](https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle) — Akin, JD
 - [Talia Lee Helfrick](https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick) — Akin, JD
+- [Ayumi T. Somers](https://www.bakerlaw.com/professionals/ayumi-t-somers/) — BakerHostetler, MBA
 - [Alyssa N. Glass](https://www.blankrome.com/people/alyssa-n-glass/) — Blank Rome, BBA, JD
 - [Anthony A. Mingione](https://www.blankrome.com/people/anthony-a-mingione/) — Blank Rome, JD
 - [Gregory P. Ranzini](https://www.blankrome.com/people/gregory-p-ranzini/) — Blank Rome, BA
@@ -158,6 +159,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Peter Farrell](https://brownrudnick.com/people/peter-farrell/) — Brown Rudnick, JD
 - [Susan Sieger-Grimm](https://brownrudnick.com/people/susan-sieger-grimm/) — Brown Rudnick, JD
 - [Tammy Hopkins](https://brownrudnick.com/people/tammy-hopkins/) — Brown Rudnick, JD
+- [Geoffrey G. Burr](https://www.bhfs.com/people/geoffrey-burr/) — Brownstein Hyatt Farber Schreck, BA 1999
 - [Gregory T. Lowen](https://www.bipc.com/gregory-t-lowen) — Buchanan Ingersoll & Rooney, JD
 - [Bryony Harris](https://www.butlersnow.com/professionals/bryony-harris) — Butler Snow, JD 2019
 - [Diana M. Miller](https://www.butlersnow.com/professionals/diana-miller) — Butler Snow, MPP 2008
@@ -299,6 +301,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Patrick C. Diaz](https://www.sheppard.com/people/patrick-diaz) — Sheppard, BA 2013
 - [Ram Reddy](https://www.sheppard.com/people/ram-reddy) — Sheppard, JD 2023
 - [Reid Whitten](https://www.sheppard.com/people/reid-whitten) — Sheppard, BA 2002
+- [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason) — Smith, Gambrell & Russell, Degree
 - [Christopher K. Ralston](https://www.spencerfane.com/professionals/chris-ralston/) — Spencer Fane, BA 1992
 - [John P. Cunningham](https://www.spencerfane.com/professionals/john-cunningham/) — Spencer Fane, BA
 - [Terry Cipoletti](https://www.spencerfane.com/professionals/terry-cipoletti/) — Spencer Fane, BA
@@ -628,17 +631,12 @@ The pipeline held these entries for review. Possible alumni without a verified l
 - Morgan, Lewis & Bockius: <https://www.morganlewis.com/bios/jeromeshaen>
 - Skadden: <https://www.skadden.com/professionals/s/somani-anisa-a>
 
-### Bio mentions W&M but the degree could not be read with confidence. (2)
-
-- BakerHostetler: <https://www.bakerlaw.com/professionals/ayumi-t-somers/>
-- Smith, Gambrell & Russell: <https://www.sgrlaw.com/attorneys/huff-jason>
-
 ## Missing or vague details
 
-- **450** listings have no recorded graduation year (they sort last by year).
+- **452** listings have no recorded graduation year (they sort last by year).
 - **111** listings have no recorded office.
-- **405** listings have no recorded practice category.
-- **0** people have a degree without a specific type.
+- **410** listings have no recorded practice category.
+- **1** people have a degree without a specific type: [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason).
 
 ## Standing assumptions
 
