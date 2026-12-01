@@ -2,8 +2,9 @@ import argparse
 import os
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from .catalog import active_data, apply_decisions, publish, reconcile, record_changes
 from .common import CACHE, CONFIG, DATA, PUBLIC, read_json, site_host, write_json, load_firms
@@ -46,7 +47,8 @@ def main():
     if len(firms) != 225 or {firm["rank"] for firm in firms.values() if firm["rank"]} != set(range(1, 201)):
         raise SystemExit("The firm roster must contain ranks 1–200 and 25 additional boutiques.")
 
-    day = datetime.now(timezone.utc).date().isoformat()
+    # Dates follow Williamsburg time, so a late-evening refresh is not stamped with tomorrow's UTC date.
+    day = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
     catalog = active_data()
     before = dict(catalog["people"])
     old_directory = read_json(PUBLIC, {})
