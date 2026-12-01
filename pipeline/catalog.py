@@ -81,7 +81,7 @@ def reconcile(catalog, observations):
             old = people[person_id]
             if date < old["verified"]:
                 continue
-            if folded(candidate["name"]) != folded(old["name"]):
+            if folded(tidy_name(candidate["name"])) != folded(tidy_name(old["name"])):
                 pending.append(review_item(candidate, "name_changed_at_existing_url"))
                 continue
             updated = make_record(candidate, date, old)

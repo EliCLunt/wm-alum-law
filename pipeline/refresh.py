@@ -106,12 +106,19 @@ def main():
     failed_firms = {item["firm"] for item in failures}
     pending.extend(item for item in old_report.get("items", [])
                    if options.publish_only or item["firm"] not in selected or item["firm"] in failed_firms)
-    active_sources = {person["bio"] for person in catalog["people"].values()}
+    active_sources = {profile_key(person["bio"]): person for person in catalog["people"].values()}
+    reviewed_fields = {
+        "existing_bio_unclear_title": "title",
+        "degrees_evidence_changed": "degrees",
+        "offices_evidence_changed": "offices",
+        "practices_evidence_changed": "practices",
+    }
     retired = set(catalog["retired"])
     unique = {
         (item["bio"], item["reason"]): item for item in pending
-        if profile_key(item["bio"]) not in retired
-        and not (item["bio"] in active_sources and item["reason"] in {"unclear_title", "unclear_degree"})
+        if (source := profile_key(item["bio"])) not in retired
+        and not (source in active_sources and item["reason"] in {"unclear_title", "unclear_degree"})
+        and reviewed_fields.get(item["reason"]) not in active_sources.get(source, {}).get("overrides", {})
     }
     changes = record_changes(catalog, before, day)
     mode = "editorial" if options.publish_only else "crawl"

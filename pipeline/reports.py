@@ -195,11 +195,12 @@ def write_audit():
     manual = read_json(CONFIG / "manual-alumni.json", [])
     decisions = read_json(DATA / "decisions.json", [])
     review = read_json(DATA / "latest-review.json", {})
+    spot_check = read_json(DATA / "audit-spot-check.json", {})
     coverage = catalog.get("coverage", {})
     today = date.today()
     in_scope = {key: firm for key, firm in firms.items() if not firm.get("merged_into")}
     manual_bios = {profile_key(entry["bio"]) for entry in manual}
-    manual_by_firm = Counter(entry["firm"] for entry in manual)
+    manual_by_firm = Counter(person["firm"] for person in published if profile_key(person["bio"]) in manual_bios)
     count_by_firm = Counter(person["firm"] for person in published)
     overridden = {key: person for key, person in people.items() if person.get("overrides")}
     firm_name = lambda key: firms.get(key, {}).get("name", key)
@@ -217,39 +218,52 @@ def write_audit():
         f"- **{len(published):,} people** published across **{sum(1 for k in in_scope if count_by_firm[k])}** of "
         f"**{len(in_scope)}** firms in scope.",
         f"- **{sum(1 for p in people.values() if profile_key(p['bio']) not in manual_bios):,}** found and re-checked "
-        f"automatically from firm bios; **{len(manual_bios):,}** verified by hand at firms that block automated "
-        "access (these are **not** re-checked automatically).",
+        f"automatically from firm bios; **{sum(manual_by_firm.values()):,}** listed through manual verification.",
         f"- **{len(overridden)}** people have at least one field set by hand (see *Manual overrides*).",
         f"- **{len(review.get('items', []))}** items are waiting for review (possible alumni not yet published, "
         "or published people whose bios changed).",
         "",
     ]
 
+    if spot_check:
+        lines.extend([f"## Manual spot-check ({spot_check['date']})", "", spot_check["method"], ""])
+        lines.extend(f"- {finding}" for finding in spot_check["findings"])
+        lines.append("")
+
     # Firms with gaps
     not_covered, partial, unread, no_route, hand_only = [], [], [], [], []
+    totals = Counter()
     for key, firm in sorted(in_scope.items(), key=lambda item: (item[1]["rank"] or 999, item[1]["name"])):
-        discovered, read, not_read, held = crawl_numbers(key)
+        scan = crawl_numbers(key)
         status = coverage.get(key, {})
         issues = ", ".join(status.get("issues", []))
         label = f"{firm['rank'] or 'Boutique'}. {firm['name']}"
-        if discovered == 0 and not manual_by_firm[key] and not firm.get("api"):
+        if not scan.found and not manual_by_firm[key]:
             not_covered.append(f"- **{label}** — no bios collected and none checked by hand"
                                + (f" ({issues})" if issues else ""))
-        elif manual_by_firm[key] and read < 5:
+        elif manual_by_firm[key] and manual_by_firm[key] == count_by_firm[key] and not scan.read:
             count = manual_by_firm[key]
             hand_only.append(f"- **{label}** — {count} {'person' if count == 1 else 'people'}, all checked by hand"
                              + (f"; site issue: {issues}" if issues else ""))
         else:
+            totals.update(scan._asdict())
             if issues:
-                # The crawler read the bios it found, but part of discovery failed, so a
-                # bio listed only on the failing page or sitemap could have been missed.
                 partial.append(f"{firm['name']} ({issues})")
-            if discovered and not_read / discovered > 0.05:
-                unread.append(f"- **{label}** — {not_read} of {discovered} bios not read yet")
+            unresolved = scan.queued + scan.failed + scan.unconfirmed
+            if scan.found and unresolved / scan.found > 0.05:
+                row = (f"| {label} | {scan.found:,} | {scan.queued:,} | {scan.failed:,} "
+                       f"| {scan.unconfirmed:,} |")
+                unread.append((unresolved, row))
         if not firm.get("check"):
             no_route.append(f"{firm['name']}")
     lines += [
         "## Firms with gaps",
+        "",
+        f"The crawl cache has **{totals['found']:,}** candidate URLs outside the hand-only firms. "
+        f"It records **{totals['read']:,}** assessed pages, **{totals['queued']:,}** queued URLs, "
+        f"**{totals['failed']:,}** fetch failures, **{totals['unconfirmed']:,}** redirects or unconfirmed bios, "
+        f"and **{totals['gone']:,}** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, "
+        "and pages outside the current roster. The size of the full eligible population is unknown.",
         "",
         "### Not covered at all",
         "No alumni can be listed for these firms until a way to read their bios is found. "
@@ -257,16 +271,13 @@ def write_audit():
         "",
         *(not_covered or ["- None."]), "",
         "### Covered only by hand",
-        "These sites block automated requests, so the people listed were checked by hand once and are "
-        "**not** updated automatically. New hires, departures, and promotions will be missed until "
-        "someone re-checks the firm (links are in `docs/FIRM_SOURCES.md`).",
+        "These firms have manually verified listings and no assessed bios in the current crawl cache. "
+        "Use the firm sources to recheck their rosters.",
         "",
         *(hand_only or ["- None."]), "",
         "### Discovery warnings",
-        f"For {len(partial)} firms, one page or sitemap used to find bios returned an error on the last "
-        "run. The bios that were found were read, so this usually means nothing is missing, but a bio "
-        "listed only on the failing page would not have been found. Worth a spot-check if a firm's "
-        "count looks low.",
+        f"For {len(partial)} firms, the cache records an error during discovery or a limited crawl. "
+        "A failed directory or sitemap can leave current bios outside the cache entirely.",
         "",
         "<details><summary>Show the firms</summary>",
         "",
@@ -274,12 +285,14 @@ def write_audit():
         "",
         "</details>",
         "",
-        "### Bios not read yet",
-        "More than 5% of the firm's bios have not been read yet (large firms fill in over several "
-        "daily runs). Alumni among the unread bios are missing for now.",
+        "### Unresolved candidate URLs",
+        "More than 5% of the firm's candidate URLs are queued, failed to load, redirected away from a bio, "
+        "or could not be identified as a bio.",
         "",
-        *(unread or ["- None."]), "",
-        "### No way recorded to double-check the count",
+        *(["| Firm | Candidate URLs | Queued | Fetch failures | Redirected or unconfirmed |",
+           "| --- | ---: | ---: | ---: | ---: |", *[row for _, row in sorted(unread, reverse=True)]]
+          if unread else ["- None."]), "",
+        "### Firms without a recorded verification route",
         f"{len(no_route)} firms have no recorded link for checking the count against the firm's own "
         "site: " + (", ".join(no_route) if no_route else "none") + ".",
         "",
@@ -312,17 +325,20 @@ def write_audit():
     ]
 
     # Inferences and overrides
-    inferred_jd = [e for e in manual if e.get("degree") == "J.D." and not e.get("evidence")]
+    published_bios = {profile_key(person["bio"]) for person in published}
+    school_filter_only = [entry for entry in manual if entry.get("source") == "school_filter"
+                          and profile_key(entry["bio"]) in published_bios]
     lines += [
         "## Inferences and manual overrides",
         "",
-        f"### Degrees inferred, not read from a bio ({len(inferred_jd)})",
-        "Listed as JD because the firm's school filter files them under the W&M law school. Every "
-        "law-school listing spot-checked on 2026-11-30 was a JD, but a few could be LLMs.",
+        f"### School-filter matches awaiting individual degree evidence ({len(school_filter_only)})",
+        "A firm's school filter matched W&M for these listings. Their degree type and year still need "
+        "individual confirmation.",
         "",
         "<details><summary>Show the list</summary>",
         "",
-        *[f"- {link(e['name'], e['bio'])} — {firm_name(e['firm'])} (filter: {e.get('school', '')})" for e in inferred_jd],
+        *[f"- {link(e['name'], e['bio'])} — {firm_name(e['firm'])} (filter: {e['school']})"
+          for e in school_filter_only],
         "",
         "</details>",
         "",
@@ -358,8 +374,8 @@ def write_audit():
     lines += [
         "## Waiting for review",
         "",
-        "The pipeline was unsure about these, so it did not change the directory. Possible alumni "
-        "in this list are **not** published yet. Resolve each one with an entry in `data/decisions.json`.",
+        "The pipeline held these entries for review. Possible alumni "
+        "without a verified listing remain unpublished. Reviewed corrections are recorded in `data/decisions.json`.",
         "",
     ]
     for reason, items in sorted(groups.items(), key=lambda kv: -len(kv[1])):
@@ -378,9 +394,9 @@ def write_audit():
     lines += [
         "## Missing or vague details",
         "",
-        f"- **{no_year:,}** people have no graduation year on their bio (they sort last by year).",
-        f"- **{no_office:,}** people have no office listed.",
-        f"- **{no_practice:,}** people have no practice area that maps to the site's categories.",
+        f"- **{no_year:,}** listings have no recorded graduation year (they sort last by year).",
+        f"- **{no_office:,}** listings have no recorded office.",
+        f"- **{no_practice:,}** listings have no recorded practice category.",
         f"- **{len(generic)}** people have a degree without a specific type"
         + (": " + ", ".join(link(p["name"], p["bio"]) for p in generic) if generic else "") + ".",
         "",

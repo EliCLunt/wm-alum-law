@@ -91,8 +91,11 @@
       "/[a-z]{2,}(?:-[a-z0-9]+){1,5}"
     ],
     "directories": [
-      "/people",
-      "/attorneys"
+      "/people/"
+    ],
+    "check": [
+      "https://www.herrick.com/people/?search%5Bpeople-school%5D=William+%26+Mary+Law+School",
+      "Advanced people search lists two results for William & Mary Law School on 2026-11-30. Check other degrees against the individual biographies in the people roster."
     ],
     "title": [
       ".person-position-title"
@@ -353,6 +356,7 @@
     ]
   },
   "finnegan.com": {
+    "education": [".description-list__subsection"],
     "office_links": [
       ".detail-hero__details a[href*=\"/offices/\"]"
     ]
@@ -844,18 +848,57 @@
   },
   "dlapiper.com": {
     "check": [
-      "No school filter (Advanced Filters: Country, Capability, Offices). https://www.dlapiper.com/en/people?q=%22William%20%26%20Mary%22&t=All returns name matches only (Mary, William, Williams). Site blocks crawlers. Not covered."
+      "No school filter. The people directory searches by name. Check current firm bios for William & Mary, William and Mary, and Marshall-Wythe; verified bios are recorded in config/manual-alumni.json."
     ]
   },
   "goldbergsegalla.com": {
     "check": [
-      "No school filter (Advanced Filters: Title, Offices, Practice, Industry, Admissions by State); both search boxes match names. Site blocks crawlers. Not covered."
+      "No school filter. The team directory searches by name. Check current firm bios and firm bio PDFs for William & Mary, William and Mary, and Marshall-Wythe; verified bios are recorded in config/manual-alumni.json."
     ]
   },
   "desmaraisllp.com": {
+    "skip_sitemaps": true,
+    "root_profiles": true,
+    "directory_profile_selector": "#gallery-thumbs-wrapper .profile-box > a[href]",
     "check": [
-      "https://www.desmaraisllp.com/professionals \u2014 filters are professional type and office only; 103 people. Site blocks crawlers. Not covered."
+      "https://www.desmaraisllp.com/professionals \u2014 the full roster links to the individual bios; check each bio's Education section."
     ]
+  },
+  "gmlaw.com": {
+    "skip_sitemaps": true,
+    "people_sitemaps": ["/attorneys-sitemap.xml"],
+    "directories": [],
+    "profile_paths": ["/attorneys"],
+    "check": [
+      "https://www.gmlaw.com/our-people/ \u2014 compare the people directory with the bios in the firm's sitemap and check each bio's Education section."
+    ]
+  },
+  "bclplaw.com": {
+    "directories": ["/en-US/people/index.html"],
+    "check": [
+      "https://www.bclplaw.com/en-US/people/index.html?sc=1000968",
+      "Advanced Search → School → College of William and Mary. The two results are Lauren A. Ford and Kurt Steinhouse. Both bios were checked."
+    ]
+  },
+  "seyfarth.com": {
+    "check": [
+      "https://www.seyfarth.com/people/index.html?sc=23830",
+      "https://www.seyfarth.com/people/index.html?sc=23829",
+      "https://www.seyfarth.com/people/index.html?sc=18025",
+      "The three school filters return 3 for William and Mary Law School, 6 for College of William and Mary, and 1 for College of William and Mary Marshall Wythe School of Law. Wendy Thomas Wendrowski appears in two filters and has both a W&M BA and JD. All nine distinct bios were checked."
+    ]
+  },
+  "nixonpeabody.com": {
+    "check": [
+      "https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School",
+      "Open additional filters → Law School → William & Mary Law School. The two results are Kaitlyn B. Greene and Carmen Saab. Both bios were checked. The filter covers law schools."
+    ]
+  },
+  "dinsmore.com": {
+    "education": [".education-list .education-heading"]
+  },
+  "bsfllp.com": {
+    "title": [".page-header__subtitle"]
   },
   "quinnemanuel.com": {
     "sitemaps": [

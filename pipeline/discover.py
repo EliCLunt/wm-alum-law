@@ -140,7 +140,8 @@ class FirmClient:
             response = self.raw(url, headers, max(0.5, delay), limit, method)
             if response.status not in REDIRECTS:
                 return response
-            url = response.url
+            # Some firms redirect to an HTTP spelling of their HTTPS bio URL.
+            url = https_url(response.url)
             headers = {}
         return Response(0, url, issue="redirect limit")
 
@@ -278,6 +279,12 @@ def html_directory(client, start, limit=12):
             continue
         soup = BeautifulSoup(response.body, "html.parser")
         main = soup.find("main") or soup.find(attrs={"role": "main"}) or soup
+        if selector := client.firm.get("directory_profile_selector"):
+            links = main.select(selector)
+            if not links:
+                failures.append("directory profile links not found")
+            found.extend(https_url(urljoin(response.url, link["href"])) for link in links)
+            continue
         for link in main.select("a[href]"):
             href = https_url(urljoin(response.url, link["href"]))
             if site_host(href) not in client.hosts:

@@ -7125,5 +7125,2201 @@
       ]
     },
     "reason": "The bio names W&M without a degree type; B.A. per her LinkedIn profile (checked by the site owner)."
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-d-daya-christine",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/d/daya-christine",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Christine Daya",
+      "firm": "dlapiper.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., International Relations, Economics, College of William and Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-e-egwuagu-chi-emeka",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/e/egwuagu-chi-emeka",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Chi-Emeka Egwuagu",
+      "firm": "dlapiper.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., College of William and Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-j-johnson-pam",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/j/johnson-pam",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Pam Johnson",
+      "firm": "dlapiper.com",
+      "title": "Senior Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Baltimore"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1989,
+          "evidence": "J.D., College of William and Mary School of Law, 1989"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-k-klepper-matt",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/k/klepper-matt",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Matt Klepper",
+      "firm": "dlapiper.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1996,
+          "evidence": "J.D., College of William and Mary School of Law, 1996"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-k-kozlowski-timothy",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/k/kozlowski-timothy",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Tim Kozlowski",
+      "firm": "dlapiper.com",
+      "title": "Staff Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., College of William and Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-k-kyle-peter",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/k/kyle-peter",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Peter H. Kyle",
+      "firm": "dlapiper.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Wilmington"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., College of William and Mary School of Law"
+        },
+        {
+          "degree": "M.P.P.",
+          "year": null,
+          "evidence": "M.P.P., College of William and Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-l-la-violette-frederick-w",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/l/la-violette-frederick-w",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Frederick W. La Violette",
+      "firm": "dlapiper.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "J.D., College of William and Mary, 2024"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-m-mcgeorge-jennifer",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/m/mcgeorge-jennifer",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Jennifer McGeorge",
+      "firm": "dlapiper.com",
+      "title": "Associate General Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Reston"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., College of William and Mary School of Law"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-dlapiper.com-en-people-s-singh-suraj",
+    "action": "approve",
+    "bio": "https://www.dlapiper.com/en/people/s/singh-suraj",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Suraj P. Singh",
+      "firm": "dlapiper.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Chicago"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., Business Law, William & Mary Law School"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-goldbergsegalla.com-our-team-robert-m-hanlon-jr",
+    "action": "approve",
+    "bio": "https://www.goldbergsegalla.com/our-team/robert-m-hanlon-jr/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Robert M. Hanlon Jr.",
+      "firm": "goldbergsegalla.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Princeton"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1989,
+          "evidence": "College of William & Mary, B.A., 1989"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-goldbergsegalla.com-our-team-michael-p-rausch",
+    "action": "approve",
+    "bio": "https://www.goldbergsegalla.com/our-team/michael-p-rausch/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Michael P. Rausch",
+      "firm": "goldbergsegalla.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Philadelphia"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1994,
+          "evidence": "Marshall-Wythe School of Law, College of William and Mary, J.D., 1994"
+        },
+        {
+          "degree": "B.A.",
+          "year": 1986,
+          "evidence": "College of William and Mary, B.A., 1986"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-goldbergsegalla.com-our-team-leonard-v-retter",
+    "action": "approve",
+    "bio": "https://www.goldbergsegalla.com/our-team/leonard-v-retter/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Leonard V. Retter",
+      "firm": "goldbergsegalla.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Los Angeles"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2011,
+          "evidence": "College of William and Mary, B.A., 2011"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-goldbergsegalla.com-our-team-victoria-lyons-hanafin",
+    "action": "approve",
+    "bio": "https://www.goldbergsegalla.com/our-team/victoria-lyons-hanafin/",
+    "reason": "Verified by hand from the public bio; the firm's site blocks automated requests.",
+    "fields": {
+      "name": "Victoria Lyons Hanafin",
+      "firm": "goldbergsegalla.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Raleigh"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "The College of William and Mary, B.A., 2013"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gibson-dunn-judith-alison-lee-in-memoriam",
+    "action": "hide",
+    "bio": "https://www.gibsondunn.com/lawyer/lee-judith-alison/",
+    "reason": "Gibson Dunn identifies this profile as In Memoriam."
+  },
+  {
+    "id": "kilpatrick-kristin-adams-locale-alias",
+    "action": "hide",
+    "bio": "https://ktslaw.com/en/people/a/adamskristinm",
+    "reason": "Duplicate locale alias for the same Kilpatrick bio at https://ktslaw.com/people/a/adamskristinm."
+  },
+  {
+    "id": "manual-butlersnow.com-professionals-john-alford",
+    "action": "approve",
+    "bio": "https://www.butlersnow.com/professionals/john-alford",
+    "reason": "Firm roster and bio confirm he is an attorney; the firm does not give a rank on the bio.",
+    "fields": {
+      "name": "John Robison Alford Jr.",
+      "firm": "butlersnow.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Birmingham"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "The College of William & Mary Law School, J.D., 2013"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-butlersnow.com-professionals-bryony-harris",
+    "action": "approve",
+    "bio": "https://www.butlersnow.com/professionals/bryony-harris",
+    "reason": "Firm roster and bio confirm she is an attorney; the firm does not give a rank on the bio.",
+    "fields": {
+      "name": "Bryony Harris",
+      "firm": "butlersnow.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Dallas"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "William & Mary Law School, J.D., 2019"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-butlersnow.com-professionals-diana-miller",
+    "action": "approve",
+    "bio": "https://www.butlersnow.com/professionals/diana-miller",
+    "reason": "Firm roster and bio confirm she is an attorney; the firm does not give a rank on the bio.",
+    "fields": {
+      "name": "Diana M. Miller",
+      "firm": "butlersnow.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [
+        "Richmond"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "M.P.P.",
+          "year": 2008,
+          "evidence": "College of William & Mary, M.P.P., 2008"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-frostbrowntodd.com-people-gus-herbert",
+    "action": "approve",
+    "bio": "https://fbtgibbons.com/people/gus-herbert/",
+    "reason": "The current firm bio lists the degree, title, and Louisville office.",
+    "fields": {
+      "name": "Gus Herbert",
+      "firm": "frostbrowntodd.com",
+      "title": "Government Relations Principal",
+      "seniority": "Support",
+      "offices": [
+        "Louisville"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "College of William and Mary, B.A., 2013"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-ktslaw.com-people-a-adamskristinm",
+    "action": "approve",
+    "bio": "https://ktslaw.com/people/a/adamskristinm",
+    "reason": "The firm publishes the same bio with and without an /en/ prefix. The directory uses the unprefixed bio.",
+    "fields": {
+      "name": "Kristin M. Adams",
+      "firm": "ktslaw.com",
+      "title": "Senior Associate",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School, J.D., 2017"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-mololamken.com-professionals-christian-bale",
+    "action": "approve",
+    "bio": "https://www.mololamken.com/professionals-christian-bale",
+    "reason": "The firm roster lists the associate title; the linked firm bio lists both degrees and the office.",
+    "fields": {
+      "name": "Christian Bale",
+      "firm": "mololamken.com",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "M.P.P.",
+          "year": null,
+          "evidence": "College of William & Mary, M.P.P."
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "College of William & Mary, B.A."
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-nortonrosefulbright.com-en-us-people-d-andrea-l-d-ambra",
+    "action": "approve",
+    "bio": "https://www.nortonrosefulbright.com/en-us/people/d/andrea-l-d-ambra",
+    "reason": "The current firm bio identifies her as a New York partner and lists the degree.",
+    "fields": {
+      "name": "Andrea L. D'Ambra",
+      "firm": "nortonrosefulbright.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "New York"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2003,
+          "evidence": "J.D., William and Mary School of Law, 2003"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-pillsburylaw.com-en-lawyers-roger-roy-html",
+    "action": "approve",
+    "bio": "https://www.pillsburylaw.com/en/lawyers/roger-roy.html",
+    "reason": "The current firm bio lists the consulting role and the degree.",
+    "fields": {
+      "name": "Roger C. Roy Jr.",
+      "firm": "pillsburylaw.com",
+      "title": "Consulting Principal",
+      "seniority": "Support",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1985,
+          "evidence": "B.B.A., Accounting, The College of William and Mary, 1985"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-saul.com-professionals-elizabeth-u-witmer",
+    "action": "approve",
+    "bio": "https://www.saul.com/professionals/elizabeth-u-witmer",
+    "reason": "The firm bio lists the degree; its 2026 Association of Corporate Counsel announcement gives the partner title.",
+    "fields": {
+      "name": "Elizabeth U. Witmer",
+      "firm": "saul.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1985,
+          "evidence": "B.B.A., College of William & Mary, 1985"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-saul.com-professionals-ian-mclin",
+    "action": "approve",
+    "bio": "https://www.saul.com/professionals/ian-mclin",
+    "reason": "The firm bio lists the degree; the firm announced his January 2026 promotion to counsel.",
+    "fields": {
+      "name": "Ian A. McLin",
+      "firm": "saul.com",
+      "title": "Counsel",
+      "seniority": "Counsel",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "J.D., cum laude, William & Mary Law School, 2017"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-saul.com-professionals-jesse-i-bogacz",
+    "action": "approve",
+    "bio": "https://www.saul.com/professionals/jesse-i-bogacz",
+    "reason": "The current firm bio confirms a litigation practice, bar admission, and the degree.",
+    "fields": {
+      "name": "Jesse I. Bogacz",
+      "firm": "saul.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "J.D., William & Mary Law School, 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-saul.com-professionals-mary-hutchings-davidson",
+    "action": "approve",
+    "bio": "https://www.saul.com/professionals/mary-hutchings-davidson",
+    "reason": "The current firm bio confirms a litigation practice and describes earning the degree.",
+    "fields": {
+      "name": "Mary Hutchings Davidson",
+      "firm": "saul.com",
+      "title": "Attorney",
+      "seniority": "Associate",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "Earned her J.D. at William & Mary Law School"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-stevenslee.com-professional-ernie-choquette",
+    "action": "approve",
+    "bio": "https://www.stevenslee.com/professional/ernie-choquette/",
+    "reason": "The firm bio lists the degree and identifies him as chairman of the law firm.",
+    "fields": {
+      "name": "Ernie Choquette",
+      "firm": "stevenslee.com",
+      "title": "Chairman",
+      "seniority": "Partner",
+      "offices": [
+        "Reading"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "LL.M.",
+          "year": null,
+          "evidence": "William & Mary Law School, LL.M. in Tax"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-winstead.com-people-alex-allemann",
+    "action": "approve",
+    "bio": "https://www.winstead.com/People/Alex-Allemann",
+    "reason": "The firm bio lists the degree; the firm search lists his shareholder title and the Austin office.",
+    "fields": {
+      "name": "Alex Allemann",
+      "firm": "winstead.com",
+      "title": "Shareholder",
+      "seniority": "Partner",
+      "offices": [
+        "Austin"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1998,
+          "evidence": "College of William and Mary B.A., Economics, 1998"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-mcguirewoods-people-b-tracy-m-baynard",
+    "action": "approve",
+    "bio": "https://www.mcguirewoods.com/people/b/tracy-m-baynard/",
+    "reason": "McGuireWoods publishes her current McGuireWoods Consulting role and W&M degree in its people directory.",
+    "fields": {
+      "name": "Tracy M. Baynard",
+      "firm": "mcguirewoods",
+      "title": "Sr. VP, Infrastructure and Economic Development & Gov. Relations Services",
+      "seniority": "Support",
+      "offices": [],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1983,
+          "evidence": "The College of William & Mary BA Political Science 1983"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-d00b9450abc3df89-education",
+    "action": "correct",
+    "bio": "https://www.cozen.com/people/bios/bedi-james",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2016,
+          "evidence": "College of William and Mary, B.A., 2016"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-7f4c069a8d3ecd26-education",
+    "action": "correct",
+    "bio": "https://www.cozen.com/people/bios/carter-sean",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 1993,
+          "evidence": "College of William and Mary, B.B.A., 1993"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-6f85524c5a706508-education",
+    "action": "correct",
+    "bio": "https://www.cozen.com/people/bios/garborg-maggie",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2006,
+          "evidence": "College of William and Mary, B.A., 2006"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-289856efeda42a77-education",
+    "action": "correct",
+    "bio": "https://www.cozen.com/people/bios/maycon-howard",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1993,
+          "evidence": "College of William and Mary, B.A., 1993"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-15cdba88e7e902ac-education",
+    "action": "correct",
+    "bio": "https://www.cozen.com/people/bios/gerber-steven",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1992,
+          "evidence": "College of William and Mary, J.D., 1992"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-8bf1953449425159-education",
+    "action": "correct",
+    "bio": "https://www.cozen.com/people/bios/kilgore-jerry",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1986,
+          "evidence": "William & Mary Law School, J.D., 1986"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-dac476d83fccc331-education",
+    "action": "correct",
+    "bio": "https://www.hugheshubbard.com/people/javad-husain",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "William & Mary, B.A."
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-63fc49d6d84ea754-education",
+    "action": "correct",
+    "bio": "https://www.orrick.com/en/People/3/3/8/Olivia-Davis",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School, J.D., 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-c0cb9f01a8c84c57-education",
+    "action": "correct",
+    "bio": "https://www.orrick.com/en/People/0/5/7/Hillary-Dang",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School, J.D., 2017"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-ddddeb49781e1831-education",
+    "action": "correct",
+    "bio": "https://www.orrick.com/en/People/D/F/5/Andrew-R-Livingston",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1990,
+          "evidence": "William & Mary Law School, J.D., 1990"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-4ed086a214bcb01b-education",
+    "action": "correct",
+    "bio": "https://www.orrick.com/en/People/6/C/B/Joshua-Mackinnon",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School, J.D., 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-7312a4d3dc79bafa-education",
+    "action": "correct",
+    "bio": "https://www.orrick.com/en/People/4/C/0/Ken-Wiggins",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2006,
+          "evidence": "William & Mary Law School, J.D., 2006"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-ab2eabc2242160d2-education",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/betty-c-rowe.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "J.D., College of William & Mary, Marshall-Wythe School of Law"
+        },
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "B.A., Economics, College of William & Mary"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-a2f3edabfe263fce-education",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/dana-j-hall.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2009,
+          "evidence": "J.D., William & Mary Law School, 2009"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-61d084d6f327c9df-education",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/brian-currie.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "J.D., William & Mary Law School, 2017"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-7767524c8f08cb3c-education",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/nicholas-r-miller.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2010,
+          "evidence": "J.D., William & Mary Law School, 2010"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-e5272958b3f73a02-education",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/mitchell-andersen.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "J.D., William & Mary Law School, 2025"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-100415e7f641d990-education",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/hayden-w-smith.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "J.D., William & Mary Law School, 2025"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-a42a464b8cda74bd-education",
+    "action": "correct",
+    "bio": "https://www.duanemorris.com/attorneys/patrickcmuldoon.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1998,
+          "evidence": "J.D., College of William and Mary School of Law, 1998"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-600cb5b71fedc9db-education",
+    "action": "correct",
+    "bio": "https://www.duanemorris.com/attorneys/jmanlyparks.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1994,
+          "evidence": "J.D., College of William and Mary School of Law, 1994"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-5ecf615e1adf3097-education",
+    "action": "correct",
+    "bio": "https://www.duanemorris.com/attorneys/gabriellepelura.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "J.D., College of William and Mary School of Law, 2020"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-e808b53cc3715ce4-education",
+    "action": "correct",
+    "bio": "https://www.duanemorris.com/attorneys/elissasanford.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2020,
+          "evidence": "J.D., College of William and Mary School of Law, 2020"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-c43f1fdb5436f1cf-education",
+    "action": "correct",
+    "bio": "https://www.duanemorris.com/attorneys/elizabethmincer.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "J.D., William and Mary School of Law, 2018"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-dc2afacd49316bd5-education",
+    "action": "correct",
+    "bio": "https://www.duanemorris.com/attorneys/zekevankeuren.html",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "J.D., William and Mary School of Law, 2016"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-1c346e83cbd93bdc-education",
+    "action": "correct",
+    "bio": "https://ktslaw.com/people/a/adamskristinm",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School, J.D., 2017"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-089b281d62debba3-office",
+    "action": "correct",
+    "bio": "https://www.lowenstein.com/people/attorneys/bridget-harris",
+    "reason": "The firm bio header identifies Roseland as her office.",
+    "fields": {
+      "offices": [
+        "Roseland"
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-ineligible-mullally",
+    "action": "hide",
+    "bio": "https://www.buchalter.com/lawyer/kelly-mullally/",
+    "reason": "The firm bio describes prior attendance at W&M and lists degrees from other schools."
+  },
+  {
+    "id": "audit-2026-11-30-ineligible-osborn",
+    "action": "hide",
+    "bio": "https://www.hlc.com/en/professionals/john-e-osborn",
+    "reason": "The firm lists W&M as attendance only, with degrees from other schools."
+  },
+  {
+    "id": "audit-2026-11-30-ineligible-osipovich",
+    "action": "hide",
+    "bio": "https://www.klgates.com/lawyers/David-R-Osipovich",
+    "reason": "The firm bio describes teaching at W&M. It lists degrees from other schools."
+  },
+  {
+    "id": "audit-2026-11-30-ineligible-pratt",
+    "action": "hide",
+    "bio": "https://www.nelsonmullins.com/professionals/michael-pratt",
+    "reason": "The firm lists legal study abroad at W&M. It lists degrees from other schools."
+  },
+  {
+    "id": "audit-2026-11-30-b15f5faabfdd3ebf-title",
+    "action": "correct",
+    "bio": "https://www.davispolk.com/lawyers/daniel-stipano",
+    "reason": "Davis Polk identifies him as Head of AML/CFT in its November 20, 2026 announcement.",
+    "fields": {
+      "title": "Head of AML/CFT"
+    }
+  },
+  {
+    "id": "audit-2026-11-30-77e9cabba84e716b-education",
+    "action": "correct",
+    "bio": "https://www.orrick.com/en/People/A/5/7/Allison-Lofgren",
+    "reason": "Her current firm bio dates the W&M JD to 2023.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School, J.D., 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-db12559c703f60f2-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-e823470d75ca4349-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-4db5b8c49cda8219-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-7778b15bc5821459-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-7feacdc8c47607f3-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/anna-rhoads",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-e460c83bfc7e2971-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-58e3a304b457ac5b-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.jenner.com/en/people/michele-l-slachetka",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-76c4895b761e19cf-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.jenner.com/en/people/megan-bodenhamer",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-5e9039740eb54eb6-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.whitecase.com/people/david-johansen",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under Marshall-Wythe School of Law, College of William & Mary in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-6011c7a6c9ca4826-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.whitecase.com/people/jacqueline-chung",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-a8dd94d9799abd8c-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.whitecase.com/people/lubna-alamri",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-cbb14652ea65378a-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/sarahspencer",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William & Mary, Marshall-Wythe School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-3ceaefc682c1b4ae-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/lynnmehler",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-b3e563d19fd61f3b-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/christophersickles",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-5cea2bd05ca610a3-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/clarencehawkes",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-979f94adbdff623c-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.sheppard.com/people/jeffrey-bingham",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "J.D., William & Mary, 2013"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-5465d22c5d6cf91b-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.sheppard.com/people/justin-mahramas",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "J.D., College of William and Mary, 2013"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-696c6aeb38e75bb1-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.sheppard.com/people/ram-reddy",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "J.D., College of William & Mary, 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-26b109a7d76754c5-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.sheppard.com/people/nathan-yu",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2014,
+          "evidence": "J.D., William & Mary Law School, 2014"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-5a74043b11d5d0aa-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/clara-farraye",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under College of William and Mary (law school) in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-7240cdc25f69b89a-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/monica-k-thurmond",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-ee4bf1ee69e074d5-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/natalia-caruso",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-1ee742e74d1ed700-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/isaac-cohen",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-d75459d214c646cf-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/renuka-santhanagopalan",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William and Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-d7809d42644bcd11-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.wlrk.com/attorney/asmackler/",
+    "reason": "Rechecked the degree in the firm bio’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2014,
+          "evidence": "William & Mary Law School, J.D. 2014"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-41bd823702f7d66e-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.blankrome.com/people/megan-a-wotherspoon/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary School of Law in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-434423ed692bbd4a-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.vedder.com/people/matthew-r-keehn/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-46f40f3075412e01-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/daniel-borchert/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-e9190771d4d46c46-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/richard-ensor/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-196bd612f046442f-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/evan-lonergan/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-09d927ac2272dd52-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/amanda-wait/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-5e2efd3a1a620678-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/allie-zunski.html",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-bd5a808ce93ecc49-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.spencerfane.com/professionals/troy-rackham/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-cd532cb0e8759f03-filter-evidence",
+    "action": "correct",
+    "bio": "https://www.spencerfane.com/professionals/valentine-uduebor/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-905d531a47750b2a-filter-evidence",
+    "action": "correct",
+    "bio": "https://brownrudnick.com/people/peter-farrell/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-9f468b8493f21cab-filter-evidence",
+    "action": "correct",
+    "bio": "https://brownrudnick.com/people/tammy-hopkins/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-365383761d563abe-filter-evidence",
+    "action": "correct",
+    "bio": "https://brownrudnick.com/people/susan-sieger-grimm/",
+    "reason": "The firm school filter supports the school listing. Its label does not establish the degree type.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "Degree",
+          "year": null,
+          "evidence": "Listed under William & Mary Law School in the firm's people-search school filter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-253b1d909182b2a6-education",
+    "action": "correct",
+    "bio": "https://www.finnegan.com/en/professionals/michele-c-bosch.html",
+    "reason": "Rechecked the degree and year in the firm’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1993,
+          "evidence": "College of William & Mary, J.D., 1993"
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit-2026-11-30-1639dce436e3a050-education",
+    "action": "correct",
+    "bio": "https://www.finnegan.com/en/professionals/taylor-l-stark.html",
+    "reason": "Rechecked the degree and year in the firm’s Education section.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2021,
+          "evidence": "William & Mary Law School, J.D., 2021"
+        },
+        {
+          "degree": "B.S.",
+          "year": 2015,
+          "evidence": "College of William & Mary, B.S., Chemistry, 2015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-db12559c703f60f2",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-e823470d75ca4349",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-4db5b8c49cda8219",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-7778b15bc5821459",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-7feacdc8c47607f3",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/anna-rhoads",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-e460c83bfc7e2971",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-58e3a304b457ac5b",
+    "action": "correct",
+    "bio": "https://www.jenner.com/en/people/michele-l-slachetka",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-76c4895b761e19cf",
+    "action": "correct",
+    "bio": "https://www.jenner.com/en/people/megan-bodenhamer",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-5e9039740eb54eb6",
+    "action": "correct",
+    "bio": "https://www.whitecase.com/people/david-johansen",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-6011c7a6c9ca4826",
+    "action": "correct",
+    "bio": "https://www.whitecase.com/people/jacqueline-chung",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-a8dd94d9799abd8c",
+    "action": "correct",
+    "bio": "https://www.whitecase.com/people/lubna-alamri",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-cbb14652ea65378a",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/sarahspencer",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-3ceaefc682c1b4ae",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/lynnmehler",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-b3e563d19fd61f3b",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/christophersickles",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-5cea2bd05ca610a3",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/clarencehawkes",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-5a74043b11d5d0aa",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/clara-farraye",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-7240cdc25f69b89a",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/monica-k-thurmond",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-ee4bf1ee69e074d5",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/natalia-caruso",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-1ee742e74d1ed700",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/isaac-cohen",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-d75459d214c646cf",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/renuka-santhanagopalan",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-41bd823702f7d66e",
+    "action": "correct",
+    "bio": "https://www.blankrome.com/people/megan-a-wotherspoon/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-434423ed692bbd4a",
+    "action": "correct",
+    "bio": "https://www.vedder.com/people/matthew-r-keehn/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-46f40f3075412e01",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/daniel-borchert/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-e9190771d4d46c46",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/richard-ensor/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-196bd612f046442f",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/evan-lonergan/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-09d927ac2272dd52",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/amanda-wait/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-5e2efd3a1a620678",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/allie-zunski.html",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-bd5a808ce93ecc49",
+    "action": "correct",
+    "bio": "https://www.spencerfane.com/professionals/troy-rackham/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-cd532cb0e8759f03",
+    "action": "correct",
+    "bio": "https://www.spencerfane.com/professionals/valentine-uduebor/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-905d531a47750b2a",
+    "action": "correct",
+    "bio": "https://brownrudnick.com/people/peter-farrell/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-9f468b8493f21cab",
+    "action": "correct",
+    "bio": "https://brownrudnick.com/people/tammy-hopkins/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "owner-verified-jd-365383761d563abe",
+    "action": "correct",
+    "bio": "https://brownrudnick.com/people/susan-sieger-grimm/",
+    "reason": "The project owner individually confirmed this person's William & Mary J.D.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "seyfarth-william-c-gaskins-jr-school-filter",
+    "action": "approve",
+    "bio": "https://www.seyfarth.com/people/william-c-gaskins-jr.html",
+    "reason": "Confirmed the W&M BA, associate title, and Charlotte office in the current firm bio after finding the listing in Seyfarth's school filter.",
+    "fields": {
+      "firm": "seyfarth.com",
+      "name": "William C. Gaskins Jr.",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Charlotte"
+      ],
+      "practices": [
+        "Capital Markets & Securities",
+        "Corporate & Governance",
+        "Real Estate",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "BA, College of William and Mary"
+        }
+      ]
+    }
   }
 ]

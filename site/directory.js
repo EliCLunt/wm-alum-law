@@ -212,6 +212,7 @@ function showFirm(event, firmName) {
   filters.elements.firm.value = firmName;
   page = 1;
   render();
+  byId("directory").focus({ preventScroll: true });
   scrollToDirectory("smooth");
   track("select_firm", { firm_name: firmName, source: "rankings" });
 }

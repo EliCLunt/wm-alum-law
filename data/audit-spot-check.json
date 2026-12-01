@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-30",
+  "method": "Checked 22 listings from the 1,596-profile working copy against firm bios. The sample used a seeded shuffle (610223) and selected 14 automated and eight manual listings, with one listing per firm in each group. The checks covered the firm and W&M education, with spot-checks of degree year and office. The sample cannot establish a directory-wide error rate or an estimate of missing alumni.",
+  "findings": [
+    "Firm sources supported the listed employer and W&M education for 21 of the 22 selected people. One firm bio could not be independently retrieved. One accessible bio named W&M without specifying the degree type.",
+    "The audit corrected a misattributed JD for [James Bedi](https://www.cozen.com/people/bios/bedi-james). Cozen's bio places the JD at Pittsburgh and the BA at W&M. The follow-up across all six Cozen listings based on its school filter found four misattributed degree types and corrected them to match the bios.",
+    "The sample also surfaced a missing JD year for [Olivia Davis](https://www.orrick.com/en/People/3/3/8/Olivia-Davis) and a missing Roseland office for [Bridget Harris](https://www.lowenstein.com/people/attorneys/bridget-harris). Both fields were filled from their firm bios.",
+    "The project owner individually confirmed the William & Mary JDs for all 32 listings that had been relabeled Degree during the audit. The directory again lists each of them as JD.",
+    "In a focused school-filter check, the three Seyfarth searches returned ten hits covering nine people. Wendy Thomas Wendrowski appeared twice. All nine bios supported the listed W&M degrees, roles, and offices, including [William C. Gaskins Jr.](https://www.seyfarth.com/people/william-c-gaskins-jr.html), who was added. BCLP and Nixon Peabody each returned two people, whose bios matched their existing listings. The exact filter links are in the firm sources report."
+  ]
+}

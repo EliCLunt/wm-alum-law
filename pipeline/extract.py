@@ -15,6 +15,7 @@ SCHOOL = re.compile(
     r"(?:[ ,’']+(?:law\s+school|(?:marshall[–— -]+wythe\s+)?school\s+of\s+law|"
     r"raymond\s+a\.?\s+mason\s+school\s+of\s+business))?"
     r"|\bmarshall[–— -]+wythe\s+(?:school\s+of\s+law|law\s+school)\b"
+    r"(?:(?:,\s*|\s+at\s+)(?:the\s+)?college\s+of\s+william\s*(?:&|and)\s*mary\b)?"
     r"|\braymond\s+a\.?\s+mason\s+school\s+of\s+business\b",
     re.I,
 )
@@ -662,8 +663,10 @@ def extract(html, url, firm):
     title_candidates += [text(node) for node in header_nodes]
     title = ""
     for index, candidate in enumerate(title_candidates):
-        if index < 12 and re.fullmatch(r"(?:retired|former) (?:partner|counsel|attorney)|partner emeritus",
-                                       folded(candidate)):
+        if index < 12 and re.match(
+            r"^(?:(?:retired|former)\s+(?:partner|counsel|attorney)|partner\s+emeritus)(?:\s*[,\u2013\u2014(-]|$)",
+            candidate.strip(), re.I,
+        ):
             return None, "inactive_title"
         if get_title(candidate):
             title = candidate.strip(" \u200b\ufeff")
@@ -681,8 +684,8 @@ def extract(html, url, firm):
     # e.g. <credentials :education='[{"title": "School", "description": "J.D., 2005"}]'>.
     attribute_education = []
     for node in soup.find_all(lambda tag: any("education" in name.lower() for name in tag.attrs)):
-        for name, value in node.attrs.items():
-            if "education" not in name.lower() or not isinstance(value, str) or value.strip()[:1] not in "[{":
+        for attribute, value in node.attrs.items():
+            if "education" not in attribute.lower() or not isinstance(value, str) or value.strip()[:1] not in "[{":
                 continue
             try:
                 entries = json.loads(value)

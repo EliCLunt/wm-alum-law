@@ -9,8 +9,10 @@ from pipeline.catalog import apply_decisions, display_degree, new_id, reconcile,
 from pipeline.common import load_firms
 from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
 from pipeline.extract import extract, get_title, is_profile, school_degrees
+from pipeline.manual import degree_for
 from pipeline.model import PracticeNormalizer
 from pipeline.reports import ledger_entries
+from pipeline.sources_report import CrawlNumbers, crawl_numbers
 from pipeline.tidy import tidy_name, tidy_offices, tidy_title
 
 
@@ -88,6 +90,26 @@ class EducationTests(unittest.TestCase):
         result, status = extract(both, self.url, self.firm)
         self.assertEqual(status, "verified")
         self.assertEqual({(d["degree"], d["year"]) for d in result["degrees"]}, {("J.D.", 2016), ("B.A.", 2012)})
+
+    def test_dinsmore_education_heading_with_historical_law_school_name(self):
+        firm = self.firms["dinsmore.com"]
+        html = b"""<main><h1>Avery Harper</h1><h2>Of Counsel</h2>
+        <h3>Education</h3><div class="education-list">
+          <article><h4 class="education-heading">Marshall-Wythe School of Law at the College of William &amp; Mary (J.D., 1980)</h4><ul><li>Law Review</li></ul></article>
+          <article><h4 class="education-heading">Miami University (B.A., 1977)</h4><ul><li>Political Science</li></ul></article>
+        </div></main>"""
+        result, status = extract(html, firm["url"] + "/people/avery-harper/", firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 1980)])
+
+    def test_finnegan_description_list_keeps_the_degree_with_its_school(self):
+        firm = self.firms["finnegan.com"]
+        html = b"""<main><h1>Avery Harper</h1><p>Partner</p><h2>Education</h2>
+        <div><dl class="description-list__subsection"><dt>College of William &amp; Mary</dt><dd>J.D., 1993</dd></dl>
+        <dl class="description-list__subsection"><dt>University of Virginia</dt><dd>B.A., 1990</dd></dl></div></main>"""
+        result, status = extract(html, firm["url"] + "/en/professionals/avery-harper.html", firm)
+        self.assertEqual(status, "verified")
+        self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 1993)])
 
     def test_paragraph_heading_and_school_paragraph_with_degree_list(self):
         # Seward & Kissel: <p> heading, school in <p><strong>, degrees in the next <ul>.
@@ -330,9 +352,10 @@ class EducationTests(unittest.TestCase):
         data = '[{"title": "Tulane University", "description": "<p>B.A., 1991</p>"},' \
                ' {"title": "William &amp; Mary Law School", "description": "<p>J.D., 1995</p>"}]'
         html = f"""<main><h1>Avery Harper</h1><p>Partner</p>
-          <credentials :education='{data}'></credentials></main>"""
+          <credentials :education='{data}' :languages='[]'></credentials></main>"""
         result, status = extract(html, self.url, self.firm)
         self.assertEqual(status, "verified")
+        self.assertEqual(result["name"], "Avery Harper")
         self.assertEqual([(d["degree"], d["year"]) for d in result["degrees"]], [("J.D.", 1995)])
 
     def test_alumni_of_only_in_structured_data(self):
@@ -506,10 +529,21 @@ class EducationTests(unittest.TestCase):
           <div>Partner</div><h2>Education</h2><p>J.D., William &amp; Mary Law School</p>
         </main>
         """
-        self.assertEqual(extract(html, self.url, self.firm), (None, "inactive_title"))
+        for title in ("Retired Partner", "Retired Partner, Corporate", "Partner Emeritus (Retired)"):
+            with self.subTest(title=title):
+                self.assertEqual(extract(html.replace("Retired Partner", title), self.url, self.firm),
+                                 (None, "inactive_title"))
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_crawl_counts_do_not_treat_redirects_and_missing_pages_as_read(self):
+        pages = {str(index): {"status": status} for index, status in enumerate([
+            "verified", "no_school", "other_affiliation", "inactive_title", "unclear_title",
+            None, "error", "redirected", "no_profile", "gone",
+        ])}
+        with patch("pipeline.sources_report.read_json", return_value={"pages": pages}):
+            self.assertEqual(crawl_numbers("example.com"), CrawlNumbers(10, 5, 1, 1, 2, 1, 1))
+
     def test_complete_roster(self):
         firms = list(load_firms().values())
         self.assertEqual({firm["rank"] for firm in firms if firm["rank"]}, set(range(1, 201)))
@@ -548,6 +582,18 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(client.get("https://example.com/private/bio").issue, "disallowed by robots.txt")
             self.assertEqual(client.get("https://example.com/people/bio").issue, "off-site redirect")
             self.assertEqual(raw.call_count, 2)
+
+    def test_same_firm_http_redirect_is_followed_over_https(self):
+        firm = {"url": "https://example.com", "people_path": "/people"}
+        client = FirmClient(firm)
+        bio = "https://example.com/people/avery-harper"
+        with patch.object(client, "raw", side_effect=[
+            Response(200, "https://example.com/robots.txt", b"User-agent: *"),
+            Response(301, "http://example.com/people/avery-harper/"),
+            Response(200, bio + "/"),
+        ]) as raw:
+            self.assertEqual(client.get(bio).status, 200)
+            self.assertEqual(raw.call_args.args[0], bio + "/")
 
     def test_directory_index_page_is_not_a_profile(self):
         firm = {"url": "https://www.finnegan.com", "people_path": "/en/professionals"}
@@ -669,6 +715,24 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(list(found.values()), [bio])
             self.assertEqual(raw.call_args_list[1].args[0], roster)
 
+    def test_desmarais_roster_distinguishes_root_bios_from_other_pages(self):
+        firm = load_firms()["desmaraisllp.com"]
+        client = FirmClient(firm)
+        roster = firm["url"] + firm["people_path"]
+        html = b"""<main>
+          <a href="/practice-overview">Practice overview</a>
+          <ul id="gallery-thumbs-wrapper">
+            <li class="profile-box"><a href="/avery-harper">Avery Harper</a></li>
+          </ul>
+        </main>"""
+        with patch.object(client, "raw", side_effect=[
+            Response(200, firm["url"] + "/robots.txt", b"User-agent: *"),
+            Response(200, roster, html),
+        ]):
+            found, _, errors = discover(client)
+        self.assertEqual(list(found.values()), [firm["url"] + "/avery-harper"])
+        self.assertFalse(errors)
+
 
 class CatalogTests(unittest.TestCase):
     def setUp(self):
@@ -769,6 +833,10 @@ class ModelTests(unittest.TestCase):
 
 
 class GenericDegreeTests(unittest.TestCase):
+    def test_manual_entry_preserves_explicit_degree_type(self):
+        degree, = degree_for({"school": "College of William and Mary (law school)", "degree": "J.D."})
+        self.assertEqual((degree["degree"], degree["year"]), ("J.D.", None))
+
     def test_generic_level_dropped_when_specific_degree_named(self):
         html = """<html><body><main><h1>Thomas R. Frantz</h1><p class="title">Partner</p>
         <p>Tom graduated from the College of William & Mary with an accounting degree in 1970.
