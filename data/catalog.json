@@ -34428,14 +34428,9 @@
       ],
       "degrees": [
         {
-          "degree": "B.A.",
-          "year": 2016,
-          "evidence": "College of William and Mary, B.A. and B.B.A.; year per LinkedIn: William & Mary, Bachelor of Business Administration, English, double major in Finance, 2012 – 2016 (LinkedIn names the undergraduate degree a BBA)"
-        },
-        {
           "degree": "B.B.A.",
           "year": 2016,
-          "evidence": "She also received her B.A. and B.B.A. from The College of William & Mary in 2016."
+          "evidence": "William & Mary, Bachelor of Business Administration, 2012 – 2016 (LinkedIn); confirmed by the project owner"
         }
       ],
       "verified": "2026-12-01",
@@ -34443,14 +34438,9 @@
       "overrides": {
         "degrees": [
           {
-            "degree": "B.A.",
-            "year": 2016,
-            "evidence": "College of William and Mary, B.A. and B.B.A.; year per LinkedIn: William & Mary, Bachelor of Business Administration, English, double major in Finance, 2012 – 2016 (LinkedIn names the undergraduate degree a BBA)"
-          },
-          {
             "degree": "B.B.A.",
             "year": 2016,
-            "evidence": "She also received her B.A. and B.B.A. from The College of William & Mary in 2016."
+            "evidence": "William & Mary, Bachelor of Business Administration, 2012 – 2016 (LinkedIn); confirmed by the project owner"
           }
         ]
       },
@@ -40430,6 +40420,28 @@
       "verified": "2026-12-01",
       "added": "2026-12-01",
       "changed": "2026-12-01"
+    },
+    "db057a62f3f3c0d3": {
+      "name": "Thomas Terp",
+      "firm": "taftlaw.com",
+      "bio": "https://www.taftlaw.com/people/thomas-terp/",
+      "title": "Partner Emeritus (Retired)",
+      "seniority": "Partner",
+      "offices": [
+        "Cincinnati",
+        "Columbus"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1973,
+          "evidence": "William & Mary Law School (1973); the bio says he is a graduate of the William and Mary Law School"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
     }
   },
   "retired": [
@@ -42632,6 +42644,7 @@
     "manual-sternekessler.com-professionals-paul-ainsworth",
     "manual-sternekessler.com-professionals-shane-d-grzegorczyk",
     "manual-stevenslee.com-professional-ernie-choquette",
+    "manual-taftlaw.com-people-thomas-terp",
     "manual-thompsonhine.com-professionals-elizabeth-b-wright",
     "manual-thompsonhine.com-professionals-katherine-b-kohn",
     "manual-thompsonhine.com-professionals-nancy-barnes",
@@ -42674,6 +42687,7 @@
     "manual-wsgr.com-en-people-nicholas-r-miller-html",
     "manual-wsgr.com-en-people-reese-waters-html",
     "manual-wsgr.com-en-people-tim-broas-html",
+    "owner-degree-lutick-bba",
     "owner-verified-jd-09d927ac2272dd52",
     "owner-verified-jd-196bd612f046442f",
     "owner-verified-jd-1ee742e74d1ed700",
@@ -42727,26 +42741,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "016b10af8c2b1b43",
-      "bio": "https://www.goodwinlaw.com/en/people/v/versfelt-chris",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/v/versfelt-chris"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "198449ec6194e4f1",
-      "bio": "https://www.goodwinlaw.com/en/people/p/pierce-justin",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/p/pierce-justin"
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "9a4a245b4555b755",
@@ -51801,6 +51795,41 @@
               2015
             ]
           ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "20866ccfadfc9e5e",
+      "bio": "https://www.stblaw.com/our-team/counsel/amanda-lutick/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              2016
+            ],
+            [
+              "B.B.A.",
+              2016
+            ]
+          ],
+          "after": [
+            [
+              "B.B.A.",
+              2016
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "db057a62f3f3c0d3",
+      "bio": "https://www.taftlaw.com/people/thomas-terp/",
+      "fields": {
+        "listing": {
+          "after": "https://www.taftlaw.com/people/thomas-terp/"
         }
       }
     }

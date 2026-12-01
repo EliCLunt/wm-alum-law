@@ -10,7 +10,7 @@ Working log for making the directory complete. Updated 2026-12-01. Generated fac
 
 ## Status at a glance
 
-- **1612 people** published (1,599 at the start of 2026-11-30's review).
+- **1613 people** published (1,599 at the start of 2026-11-30's review).
 - **1177** have a year for every W&M degree; **435** are missing at least one year.
 - LinkedIn lookups: **30 done** on 2026-12-01 (24 years found, 6 no match). **428 people** with a missing year have not been looked up yet.
 - School-filter checks done in this pass: **19 firms** (listed below). Firms with a recorded verification route: see `docs/FIRM_SOURCES.md`.
@@ -84,9 +84,9 @@ Perkins Coie, Dovel & Luner, Gibbs & Bruns, Lewis & Llewellyn, Reid Collins & Ts
 ### Data questions to resolve
 
 - **Jason P. Huff** (Smith Gambrell): bio lists "College of William & Mary" with no degree; published as "Degree" until LinkedIn confirms it.
-- **Thomas Terp** (Taft): W&M Law 1973; retired from practice in 2024 but still on Taft's site advising through Taft Business Consulting. Left off as inactive — decide whether to include.
-- **Alyssa N. Glass** (Blank Rome): LinkedIn gave the B.B.A. year (2016); J.D. year still missing.
-- **Amanda Lutick** (Simpson Thacher): LinkedIn calls the W&M undergraduate degree a B.B.A.; the directory shows B.A. (year 2016 applied to it).
+- ~~Thomas Terp~~ — resolved 2026-12-01: owner decided to include him (Partner Emeritus, advising through Taft Business Consulting).
+- **Alyssa N. Glass** (Blank Rome): B.B.A. 2016 from LinkedIn. J.D. year has no public source (owner found no LinkedIn showing it); leave blank unless the bio adds it.
+- ~~Amanda Lutick~~ — resolved 2026-12-01: corrected to B.B.A., 2016.
 
 ### LinkedIn: no match yet (retry by full name)
 

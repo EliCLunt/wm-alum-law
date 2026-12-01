@@ -6,8 +6,8 @@ lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,612 people** published across **192** of **224** firms in scope.
-- **1,393** found and re-checked automatically from firm bios; **219** listed through manual verification.
+- **1,613 people** published across **192** of **224** firms in scope.
+- **1,393** found and re-checked automatically from firm bios; **220** listed through manual verification.
 - **219** people have at least one field set by hand (see *Manual overrides*).
 - **23** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
@@ -133,7 +133,7 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 
 ## People not re-checked recently
 
-### Checked by hand (219)
+### Checked by hand (220)
 Verified once from the firm's people search or bio; not re-checked automatically.
 
 <details><summary>Show the list</summary>
@@ -315,6 +315,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Paul A. Ainsworth](https://www.sternekessler.com/professionals/paul-ainsworth/) — Sterne, Kessler, Goldstein & Fox, JD
 - [Shane D. Grzegorczyk](https://www.sternekessler.com/professionals/shane-d-grzegorczyk/) — Sterne, Kessler, Goldstein & Fox, BA
 - [Ernie Choquette](https://www.stevenslee.com/professional/ernie-choquette/) — Stevens & Lee, LLM
+- [Thomas Terp](https://www.taftlaw.com/people/thomas-terp/) — Taft, JD 1973
 - [Elizabeth B. Wright](https://www.thompsonhine.com/professionals/elizabeth-b-wright/) — Thompson Hine, BA 1981
 - [Katherine B. Kohn](https://www.thompsonhine.com/professionals/katherine-b-kohn/) — Thompson Hine, BA 2006
 - [Nancy M. Barnes](https://www.thompsonhine.com/professionals/nancy-barnes/) — Thompson Hine, BA 1991
@@ -543,7 +544,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Patrick C. Diaz](https://www.sheppard.com/people/patrick-diaz) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., College of William & Mary, 2013". |
 | [Ram Reddy](https://www.sheppard.com/people/ram-reddy) | Sheppard | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Reid Whitten](https://www.sheppard.com/people/reid-whitten) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William & Mary, 2002, cum laude". |
-| [Amanda Lutick](https://www.stblaw.com/our-team/counsel/amanda-lutick/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Amanda Lutick](https://www.stblaw.com/our-team/counsel/amanda-lutick/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. / Owner decision (2026-12-01): her W&M undergraduate degree is a B.B.A. (LinkedIn: Bachelor of Business Administration, 2012 – 2016); the bio's 'B.A.' was read too loosely. |
 | [Debra Wong Sutter](https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Ian Stapleton](https://www.skadden.com/professionals/s/stapleton-ian) | Skadden | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Kaitlyn Ferguson](https://www.skadden.com/professionals/f/ferguson-kaitlyn) | Skadden | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
@@ -654,7 +655,7 @@ The pipeline held these entries for review. Possible alumni without a verified l
 
 - **429** listings have no recorded graduation year (they sort last by year).
 - **111** listings have no recorded office.
-- **410** listings have no recorded practice category.
+- **411** listings have no recorded practice category.
 - **1** people have a degree without a specific type: [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason).
 
 ## Standing assumptions

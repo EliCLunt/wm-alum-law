@@ -2605,5 +2605,22 @@
   "evidence": "B.A., 1999, The College of William & Mary",
   "source": "bio",
   "note": "Listed in Brownstein's Education filter under 'The College of William & Mary' (2026-12-01); the crawler had read only 25 Brownstein bios."
+ },
+ {
+  "firm": "taftlaw.com",
+  "bio": "https://www.taftlaw.com/people/thomas-terp/",
+  "name": "Thomas Terp",
+  "title": "Partner Emeritus (Retired)",
+  "seniority": "Partner",
+  "offices": [
+   "Cincinnati",
+   "Columbus"
+  ],
+  "degree": "J.D.",
+  "year": 1973,
+  "school": "William & Mary Law School",
+  "evidence": "William & Mary Law School (1973); the bio says he is a graduate of the William and Mary Law School",
+  "source": "bio",
+  "note": "Owner decision (2026-12-01): include. Retired from the practice of law in 2024 but still listed on Taft's site and advising clients through Taft Business Consulting. Listed in Taft's William & Mary Law School filter."
  }
 ]

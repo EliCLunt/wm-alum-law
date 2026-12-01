@@ -555,10 +555,11 @@ Find other firms and any browser steps below.
 - **How to verify:**
   - <https://www.nelsonmullins.com/professionals> → school/education filter → select each of: 'College of William and Mary'; 'College of William and Mary School of Law'; 'Marshall-Wythe School of Law, College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
-## 61. Taft — 15 published
+## 61. Taft — 16 published
 
-- **Method:** Automated crawl uses site sitemaps.
+- **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 1589 candidate URLs, 1589 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Checked by hand:** 1 people
 - **How to verify:**
   - [William & Mary Law School](<https://www.taftlaw.com/people?lawschool=21&perpage=100&page=1&peopletype=all>)
   - People → Advanced Search → Law School (law schools only; no undergraduate filter). Checked 2026-11-30: 12 results; 11 current people, all listed, plus Thomas Terp, who retired from practice in 2024 and now advises through Taft Business Consulting (left off as inactive).

@@ -116,13 +116,17 @@ tr.linked:hover .person-link, .person-link:focus-visible { text-decoration:under
 .about h1 { color:var(--green); font-size:clamp(2.8rem,5vw,4.2rem); margin-bottom:1.6rem; }
 .about-copy { font-size:1rem; line-height:1.7; }
 .about-copy p { margin-bottom:1rem; }
-.about-copy .photo-credit { margin-top:2.2rem; color:var(--muted); font-size:.8rem; }
+.about-lede { font-size:1.12rem; }
+.about-copy h2 { margin:2rem 0 .7rem; font-size:clamp(1.7rem,2.6vw,2.1rem); line-height:1.1; }
+.about-fineprint { margin-top:2.6rem; padding-top:1.4rem; border-top:1px solid #e2e0da; color:var(--muted); font-size:.86rem; line-height:1.6; }
+.about-fineprint p { margin-bottom:.6rem; }
+.about-fineprint .photo-credit { font-size:.8rem; }
 .about-copy a { color:var(--gold-text); text-underline-offset:.18em; }
 .about-copy a:hover { color:var(--green); }
 
 footer { background:linear-gradient(var(--footer-top) 0%, var(--footer-bottom) 100%); color:var(--mint); font-size:.8rem; }
 .contact a { color:inherit; text-underline-offset:.18em; }
-.contact { padding-block:1.4rem; color:var(--sage); font-size:.72rem; text-align:center; }
+.contact { padding-block:1.4rem; color:#f4f1ea; font-size:.84rem; text-align:center; }
 
 @media(max-width:970px) {
   .shell { width:calc(100% - 56px); }

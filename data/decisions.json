@@ -9988,5 +9988,44 @@
         }
       ]
     }
+  },
+  {
+    "id": "owner-degree-lutick-bba",
+    "action": "correct",
+    "bio": "https://www.stblaw.com/our-team/counsel/amanda-lutick/",
+    "reason": "Owner decision (2026-12-01): her W&M undergraduate degree is a B.B.A. (LinkedIn: Bachelor of Business Administration, 2012 – 2016); the bio's 'B.A.' was read too loosely.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2016,
+          "evidence": "William & Mary, Bachelor of Business Administration, 2012 – 2016 (LinkedIn); confirmed by the project owner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-taftlaw.com-people-thomas-terp",
+    "action": "approve",
+    "bio": "https://www.taftlaw.com/people/thomas-terp/",
+    "reason": "Owner decision (2026-12-01): include. Retired from the practice of law in 2024 but still listed on Taft's site and advising clients through Taft Business Consulting. Listed in Taft's William & Mary Law School filter.",
+    "fields": {
+      "name": "Thomas Terp",
+      "firm": "taftlaw.com",
+      "title": "Partner Emeritus (Retired)",
+      "seniority": "Partner",
+      "offices": [
+        "Cincinnati",
+        "Columbus"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1973,
+          "evidence": "William & Mary Law School (1973); the bio says he is a graduate of the William and Mary Law School"
+        }
+      ]
+    }
   }
 ]
