@@ -39945,6 +39945,48 @@
       "verified": "2026-12-01",
       "added": "2026-12-01",
       "changed": "2026-12-01"
+    },
+    "8518c2422d317b80": {
+      "name": "Garry R. Boehlert",
+      "firm": "saul.com",
+      "bio": "https://www.saul.com/professionals/garry-r-boehlert",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1981,
+          "evidence": "J.D., William & Mary Law School, 1981"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "bb9ea81c07e3bded": {
+      "name": "Megan A. Christensen",
+      "firm": "manatt.com",
+      "bio": "https://www.manatt.com/people/megan-a-christensen",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1996,
+          "evidence": "The College of William & Mary, B.A., 1996"
+        }
+      ],
+      "verified": "2026-12-01",
+      "added": "2026-12-01",
+      "changed": "2026-12-01"
     }
   },
   "retired": [
@@ -42033,6 +42075,7 @@
     "manual-jenner.com-en-people-michele-l-slachetka",
     "manual-jenner.com-en-people-samuel-l-feder",
     "manual-ktslaw.com-people-a-adamskristinm",
+    "manual-manatt.com-people-megan-a-christensen",
     "manual-mcguirewoods-people-b-tracy-m-baynard",
     "manual-michaelbest.com-people-amanda-wait",
     "manual-michaelbest.com-people-daniel-borchert",
@@ -42084,6 +42127,7 @@
     "manual-ropesgray.com-en-people-o-anthony-onuoha",
     "manual-ropesgray.com-en-people-r-katherine-rogers",
     "manual-saul.com-professionals-elizabeth-u-witmer",
+    "manual-saul.com-professionals-garry-r-boehlert",
     "manual-saul.com-professionals-ian-mclin",
     "manual-saul.com-professionals-jesse-i-bogacz",
     "manual-saul.com-professionals-mary-hutchings-davidson",
@@ -42206,26 +42250,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "f7ee7ee483a9cef7",
-      "bio": "https://www.crowell.com/en/professionals/carlton-greene",
-      "fields": {
-        "listing": {
-          "after": "https://www.crowell.com/en/professionals/carlton-greene"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "9eda55da948f6a1c",
-      "bio": "https://www.gtlaw.com/en/professionals/c/cohen-jeffrey-a-d",
-      "fields": {
-        "listing": {
-          "after": "https://www.gtlaw.com/en/professionals/c/cohen-jeffrey-a-d"
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "2b99fe300485f410",
@@ -51000,6 +51024,26 @@
       "fields": {
         "listing": {
           "before": "https://www.troutman.com/professionals/brian-hamilton/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "8518c2422d317b80",
+      "bio": "https://www.saul.com/professionals/garry-r-boehlert",
+      "fields": {
+        "listing": {
+          "after": "https://www.saul.com/professionals/garry-r-boehlert"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "bb9ea81c07e3bded",
+      "bio": "https://www.manatt.com/people/megan-a-christensen",
+      "fields": {
+        "listing": {
+          "after": "https://www.manatt.com/people/megan-a-christensen"
         }
       }
     }

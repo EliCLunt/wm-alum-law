@@ -6,10 +6,10 @@ lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,598 people** published across **191** of **224** firms in scope.
-- **1,391** found and re-checked automatically from firm bios; **207** listed through manual verification.
+- **1,600 people** published across **191** of **224** firms in scope.
+- **1,391** found and re-checked automatically from firm bios; **209** listed through manual verification.
 - **200** people have at least one field set by hand (see *Manual overrides*).
-- **26** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
+- **25** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Manual spot-check (2026-11-30)
 
@@ -129,11 +129,11 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 | 38. WilmerHale | 5 | 5 | 0 | 0 |
 
 ### Firms without a recorded verification route
-106 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, Arnold & Porter, Polsinelli, Faegre Drinker, BakerHostetler, Taft, Littler, Pillsbury, Gordon Rees Scully Mansukhani, Lewis Brisbois, Fragomen, Baker Botts, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Haynes Boone, Crowell & Moring, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Dorsey & Whitney, Bradley, Gunderson Dettmer, Baker Donelson, Fish & Richardson, Lowenstein Sandler, Jackson Walker, Manatt, Loeb & Loeb, Fisher Phillips, Dinsmore, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Saul Ewing, Cole, Scott & Kissane, Brownstein Hyatt Farber Schreck, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Knobbe Martens, Boies Schiller Flexner, Lathrop GPM, Butler Snow, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
+94 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, Faegre Drinker, BakerHostetler, Littler, Gordon Rees Scully Mansukhani, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Haynes Boone, Crowell & Moring, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Fish & Richardson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Brownstein Hyatt Farber Schreck, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
 
 ## People not re-checked recently
 
-### Checked by hand (207)
+### Checked by hand (209)
 Verified once from the firm's people search or bio; not re-checked automatically.
 
 <details><summary>Show the list</summary>
@@ -225,6 +225,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Michele Slachetka](https://www.jenner.com/en/people/michele-l-slachetka) — Jenner & Block, JD
 - [Sam Feder](https://www.jenner.com/en/people/samuel-l-feder) — Jenner & Block, BA 1992
 - [Kristin M. Adams](https://ktslaw.com/people/a/adamskristinm) — Kilpatrick, JD 2017
+- [Megan A. Christensen](https://www.manatt.com/people/megan-a-christensen) — Manatt, BA 1996
 - [Tracy M. Baynard](https://www.mcguirewoods.com/people/b/tracy-m-baynard/) — McGuireWoods, BA 1983
 - [Amanda L. Wait](https://www.michaelbest.com/people/amanda-wait/) — Michael Best, JD
 - [Daniel R. Borchert](https://www.michaelbest.com/people/daniel-borchert/) — Michael Best, JD
@@ -276,6 +277,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Megan Bisk](https://www.ropesgray.com/en/people/b/megan-bisk) — Ropes & Gray, JD
 - [Vanessa Bateau Smyth](https://www.ropesgray.com/en/people/b/vanessa-bateau-smyth) — Ropes & Gray, JD 2020
 - [Elizabeth U. Witmer](https://www.saul.com/professionals/elizabeth-u-witmer) — Saul Ewing, BBA 1985
+- [Garry R. Boehlert](https://www.saul.com/professionals/garry-r-boehlert) — Saul Ewing, JD 1981
 - [Ian A. McLin](https://www.saul.com/professionals/ian-mclin) — Saul Ewing, JD 2017
 - [Jesse I. Bogacz](https://www.saul.com/professionals/jesse-i-bogacz) — Saul Ewing, JD 2023
 - [Mary Hutchings Davidson](https://www.saul.com/professionals/mary-hutchings-davidson) — Saul Ewing, JD
@@ -624,15 +626,11 @@ The pipeline held these entries for review. Possible alumni without a verified l
 - BakerHostetler: <https://www.bakerlaw.com/professionals/ayumi-t-somers/>
 - Smith, Gambrell & Russell: <https://www.sgrlaw.com/attorneys/huff-jason>
 
-### Bio mentions a W&M degree but the job title could not be read. (1)
-
-- Saul Ewing: <https://www.saul.com/professionals/garry-r-boehlert>
-
 ## Missing or vague details
 
 - **449** listings have no recorded graduation year (they sort last by year).
 - **111** listings have no recorded office.
-- **396** listings have no recorded practice category.
+- **398** listings have no recorded practice category.
 - **0** people have a degree without a specific type.
 
 ## Standing assumptions

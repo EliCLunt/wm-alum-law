@@ -164,6 +164,11 @@
     ]
   },
   "bakerbotts.com": {
+    "check": [
+      {"label": "College of William and Mary", "url": "https://www.bakerbotts.com/people/?schools=72ab7d15-165b-4a2f-9f11-71b8adc30a07"},
+      {"label": "William and Mary Law School", "url": "https://www.bakerbotts.com/people/?schools=fe232ea5-24d6-4809-a193-0f2f1b2cdffb"},
+      "People → Schools → Select School. Checked 2026-11-30: 5 and 8 results, 13 distinct people, all listed."
+    ],
     "heading": [
       ".bio-card-name"
     ],
@@ -531,12 +536,23 @@
     }
   },
   "polsinelli.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=984"},
+      {"label": "William & Mary", "url": "https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=1258"},
+      {"label": "William & Mary Law School", "url": "https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=1027"},
+      "People → Toggle Advanced search → Select a school (type 'William'). Checked 2026-11-30: 1, 2, and 4 results, 7 distinct people, all listed. The directory also lists paralegal Carlen C. Sellers, whom the attorney filter does not cover."
+    ],
     "api": {
       "type": "greatjakes",
       "index": "polsinelli_production"
     }
   },
   "dorsey.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.dorsey.com/people/search?filters[education]=1252"},
+      {"label": "William and Mary Law School", "url": "https://www.dorsey.com/people/search?filters[education]=2200"},
+      "People → Filter by school. Checked 2026-11-30: 2 and 1 results (Lanier Saperstein, John Sutton; Qing (Jason) Lin), 3 distinct people, all listed."
+    ],
     "root_profiles": true
   },
   "marshalldennehey.com": {
@@ -555,6 +571,9 @@
     ]
   },
   "manatt.com": {
+    "check": [
+      "https://www.manatt.com/people → Law School → 'William & Mary Law School' (the filter does not change the URL; it also returns people whose W&M degree is undergraduate). Checked 2026-11-30: 3 results — Megan A. Christensen (missing, added), John Dalton, Shawn E. McDonald. The directory also lists Mac McDermott, whose bio names W&M but who is not tagged."
+    ],
     "root_profiles": true
   },
   "hollandhart.com": {
@@ -911,6 +930,12 @@
     ]
   },
   "dinsmore.com": {
+    "check": [
+      {"label": "College of William and Mary, Marshall-Wythe School of Law", "url": "https://www.dinsmore.com/people/?_school=011ef8f214e9b57e960223d00c1c36f8"},
+      {"label": "Marshall-Wythe School of Law at the College of William & Mary", "url": "https://www.dinsmore.com/people/?_school=9ae1fd4fe1d18359fbd796c58b5bee3b"},
+      {"label": "William & Mary Law School", "url": "https://www.dinsmore.com/people/?_school=a6539fed1b2bc670e8fe2d46ac2b3be5"},
+      "People → School (law schools). Checked 2026-11-30: 2, 1, and 2 results (Christopher B. Ghio, Scott K. Sheets; Bradley W. Evers; John T. Golden, James “Mac” McClure), 5 distinct people, all listed."
+    ],
     "education": [".education-list .education-heading"]
   },
   "bsfllp.com": {
@@ -1234,5 +1259,52 @@
       ]
     },
     "note": "The sitemap lists only part of the roster (226 people); the firm's own search endpoint, filtered to the College of William & Mary (school id 35011), supplies the W&M alumni. robots.txt disallows only /people/index.html? URLs."
+  },
+  "saul.com": {
+    "check": [
+      {"label": "William and Mary School of Law", "url": "https://www.saul.com/professionals?f%5B0%5D=law_school%3A197"},
+      "Professionals → Law School facet (law schools only; no undergraduate filter). Checked 2026-11-30: 5 results — Garry R. Boehlert, Jesse I. Bogacz, Ian A. McLin, Peter Nanov, Mary Hutchings Davidson. Boehlert was missing (held for an unreadable title) and is added."
+    ]
+  },
+  "knobbe.com": {
+    "check": [
+      {"label": "College of William and Mary", "url": "https://www.knobbe.com/professionals/?_education=college-of-william-and-mary"},
+      {"label": "William & Mary", "url": "https://www.knobbe.com/professionals/?_education=william-mary"},
+      {"label": "William & Mary School of Law", "url": "https://www.knobbe.com/professionals/?_education=william-mary-school-of-law"},
+      "Professionals → Education. Checked 2026-11-30: 1, 1, and 1 results (Andrea Cheek, Shritika Dahal, Devanie DuFour), 3 distinct people, all listed."
+    ]
+  },
+  "arnoldporter.com": {
+    "check": [
+      "https://www.arnoldporter.com/en/people → Filters → Schools → 'College of William and Mary', then 'College of William and Mary Law School' (the filter does not change the URL). Checked 2026-11-30: 8 and 12 results, 19 distinct people, all listed. The directory also lists Natalie Beers and Kevin O'Neill, whose bios name W&M but who are not tagged in the filter."
+    ]
+  },
+  "bradley.com": {
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.bradley.com/people?schools=2dda1377-f0c5-4a6b-aec7-0737ba49a977"},
+      {"label": "College of William & Mary, Marshall Wythe School of Law", "url": "https://www.bradley.com/people?schools=a0cfdd10-1133-44eb-a894-617ac844abde"},
+      "People → Schools. Checked 2026-11-30: 7 and 1 results; 6 current people, all listed, plus retired partners Corby Cochran Anderson and Mark J. Horoschak (not eligible)."
+    ]
+  },
+  "butlersnow.com": {
+    "check": [
+      {"label": "College of William & Mary (College)", "url": "https://www.butlersnow.com/professionals?collegeId=7E77AD12-DB86-4F6B-830F-06FB2223D961"},
+      {"label": "College of William and Mary Law School (College)", "url": "https://www.butlersnow.com/professionals?collegeId=412117BB-9617-4B8A-B3BD-2DB02B79A393"},
+      {"label": "William & Mary Law School (Law School)", "url": "https://www.butlersnow.com/professionals?lawSchoolId=CB8FA61F-819F-49D8-B959-C5CD4D4527B7"},
+      "Professionals → College Education / Law School. Checked 2026-11-30: 1, 1, and 1 results (Diana M. Miller, John Robison Alford Jr., Bryony Harris), 3 distinct people, all listed."
+    ]
+  },
+  "taftlaw.com": {
+    "check": [
+      {"label": "William & Mary Law School", "url": "https://www.taftlaw.com/people?lawschool=21&perpage=100&page=1&peopletype=all"},
+      "People → Advanced Search → Law School (law schools only; no undergraduate filter). Checked 2026-11-30: 12 results; 11 current people, all listed, plus Thomas Terp, who retired from practice in 2024 and now advises through Taft Business Consulting (left off as inactive)."
+    ]
+  },
+  "pillsburylaw.com": {
+    "check": [
+      {"label": "The College of William and Mary School of Law", "url": "https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001101"},
+      {"label": "The College of William and Mary", "url": "https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001035"},
+      "Lawyers → All Law Schools (v=attorney is required, or the page shows an error). Checked 2026-11-30: 3 and 5 results, 7 distinct people, all listed."
+    ]
   }
 }

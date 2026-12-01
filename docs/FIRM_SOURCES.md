@@ -17,11 +17,21 @@ The verification notes point to firm search filters, rosters, or other firm sour
 | --- | --- | --- |
 | Troutman Pepper Locke | [College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400>) · [College of William & Mary, Marshall-Wythe School of Law](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666>) · [College of William & Mary, Raymond A. Mason School of Business](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617>) · [The College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179>) · [William & Mary Law School](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748>) | [View roster](https://wmbiglaw.com/?firm=Troutman+Pepper+Locke#directory) |
 | McGuireWoods | [William & Mary Law School](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Law+School>) · [The College of William & Mary](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=The+College+of+William+%26+Mary>) · [William & Mary Raymond A. Mason School of Business](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Raymond+A.+Mason+School+of+Business>) | [View roster](https://wmbiglaw.com/?firm=McGuireWoods#directory) |
+| Polsinelli | [College of William & Mary](<https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=984>) · [William & Mary](<https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=1258>) · [William & Mary Law School](<https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=1027>) | [View roster](https://wmbiglaw.com/?firm=Polsinelli#directory) |
+| Taft | [William & Mary Law School](<https://www.taftlaw.com/people?lawschool=21&perpage=100&page=1&peopletype=all>) | [View roster](https://wmbiglaw.com/?firm=Taft#directory) |
 | Seyfarth Shaw | [William and Mary Law School](<https://www.seyfarth.com/people/index.html?sc=23830>) · [College of William and Mary](<https://www.seyfarth.com/people/index.html?sc=23829>) · [College of William and Mary Marshall Wythe School of Law](<https://www.seyfarth.com/people/index.html?sc=18025>) | [View roster](https://wmbiglaw.com/?firm=Seyfarth+Shaw#directory) |
 | Hunton Andrews Kurth | [The College of William & Mary](<https://www.hunton.com/people?do_item_search=1&school=20067#form-search-results>) · [William & Mary Law School](<https://www.hunton.com/people?do_item_search=1&school=20103#form-search-results>) | [View roster](https://wmbiglaw.com/?firm=Hunton+Andrews+Kurth#directory) |
+| Pillsbury | [The College of William and Mary School of Law](<https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001101>) · [The College of William and Mary](<https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001035>) | [View roster](https://wmbiglaw.com/?firm=Pillsbury#directory) |
 | Bryan Cave Leighton Paisner | [College of William and Mary](<https://www.bclplaw.com/en-US/people/index.html?sc=1000968>) | [View roster](https://wmbiglaw.com/?firm=Bryan+Cave+Leighton+Paisner#directory) |
 | Venable | [College of William & Mary](<https://www.venable.com/professionals?school=1e16a5d10b2d473190673c970350d3a3>) · [College of William & Mary, Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=36d4e104796043e3858006b1cdc8762c>) · [The College of William & Mary](<https://www.venable.com/professionals?school=9c00896f40b949e0bcddf56612fcba3f>) · [William & Mary Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=f5e92440503e49b4965bf76ac7ea1c20>) · [William & Mary School of Law](<https://www.venable.com/professionals?school=5d9b186490634eb5a50b16dbfdbdafa6>) | [View roster](https://wmbiglaw.com/?firm=Venable#directory) |
+| Baker Botts | [College of William and Mary](<https://www.bakerbotts.com/people/?schools=72ab7d15-165b-4a2f-9f11-71b8adc30a07>) · [William and Mary Law School](<https://www.bakerbotts.com/people/?schools=fe232ea5-24d6-4809-a193-0f2f1b2cdffb>) | [View roster](https://wmbiglaw.com/?firm=Baker+Botts#directory) |
 | Nixon Peabody | [William & Mary Law School](<https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School>) | [View roster](https://wmbiglaw.com/?firm=Nixon+Peabody#directory) |
+| Dorsey & Whitney | [College of William & Mary](<https://www.dorsey.com/people/search?filters[education]=1252>) · [William and Mary Law School](<https://www.dorsey.com/people/search?filters[education]=2200>) | [View roster](https://wmbiglaw.com/?firm=Dorsey+%26+Whitney#directory) |
+| Bradley | [College of William & Mary](<https://www.bradley.com/people?schools=2dda1377-f0c5-4a6b-aec7-0737ba49a977>) · [College of William & Mary, Marshall Wythe School of Law](<https://www.bradley.com/people?schools=a0cfdd10-1133-44eb-a894-617ac844abde>) | [View roster](https://wmbiglaw.com/?firm=Bradley#directory) |
+| Dinsmore | [College of William and Mary, Marshall-Wythe School of Law](<https://www.dinsmore.com/people/?_school=011ef8f214e9b57e960223d00c1c36f8>) · [Marshall-Wythe School of Law at the College of William & Mary](<https://www.dinsmore.com/people/?_school=9ae1fd4fe1d18359fbd796c58b5bee3b>) · [William & Mary Law School](<https://www.dinsmore.com/people/?_school=a6539fed1b2bc670e8fe2d46ac2b3be5>) | [View roster](https://wmbiglaw.com/?firm=Dinsmore#directory) |
+| Saul Ewing | [William and Mary School of Law](<https://www.saul.com/professionals?f%5B0%5D=law_school%3A197>) | [View roster](https://wmbiglaw.com/?firm=Saul+Ewing#directory) |
+| Knobbe Martens | [College of William and Mary](<https://www.knobbe.com/professionals/?_education=college-of-william-and-mary>) · [William & Mary](<https://www.knobbe.com/professionals/?_education=william-mary>) · [William & Mary School of Law](<https://www.knobbe.com/professionals/?_education=william-mary-school-of-law>) | [View roster](https://wmbiglaw.com/?firm=Knobbe+Martens#directory) |
+| Butler Snow | [College of William & Mary (College)](<https://www.butlersnow.com/professionals?collegeId=7E77AD12-DB86-4F6B-830F-06FB2223D961>) · [College of William and Mary Law School (College)](<https://www.butlersnow.com/professionals?collegeId=412117BB-9617-4B8A-B3BD-2DB02B79A393>) · [William & Mary Law School (Law School)](<https://www.butlersnow.com/professionals?lawSchoolId=CB8FA61F-819F-49D8-B959-C5CD4D4527B7>) | [View roster](https://wmbiglaw.com/?firm=Butler+Snow#directory) |
 | Williams Mullen | [College of William & Mary](<https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary>) · [College of William & Mary School of Law](<https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law>) | [View roster](https://wmbiglaw.com/?firm=Williams+Mullen#directory) |
 
 Find other firms and any browser steps below.
@@ -479,7 +489,8 @@ Find other firms and any browser steps below.
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1070 candidate URLs, 1069 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - <https://www.arnoldporter.com/en/people> → Filters → Schools → 'College of William and Mary', then 'College of William and Mary Law School' (the filter does not change the URL). Checked 2026-11-30: 8 and 12 results, 19 distinct people, all listed. The directory also lists Natalie Beers and Kevin O'Neill, whose bios name W&M but who are not tagged in the filter.
 
 ## 54. McGuireWoods — 81 published
 
@@ -496,7 +507,11 @@ Find other firms and any browser steps below.
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
 - **Crawl:** 1232 candidate URLs, 1232 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William & Mary](<https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=984>)
+  - [William & Mary](<https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=1258>)
+  - [William & Mary Law School](<https://www.polsinelli.com/people?search[post_type]=person&search[education_fieldset]=1027>)
+  - People → Toggle Advanced search → Select a school (type 'William'). Checked 2026-11-30: 1, 2, and 4 results, 7 distinct people, all listed. The directory also lists paralegal Carlen C. Sellers, whom the attorney filter does not cover.
 
 ## 56. Faegre Drinker — 19 published
 
@@ -537,7 +552,9 @@ Find other firms and any browser steps below.
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1589 candidate URLs, 1589 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [William & Mary Law School](<https://www.taftlaw.com/people?lawschool=21&perpage=100&page=1&peopletype=all>)
+  - People → Advanced Search → Law School (law schools only; no undergraduate filter). Checked 2026-11-30: 12 results; 11 current people, all listed, plus Thomas Terp, who retired from practice in 2024 and now advises through Taft Business Consulting (left off as inactive).
 
 ## 62. Littler — 10 published
 
@@ -569,7 +586,10 @@ Find other firms and any browser steps below.
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 874 candidate URLs, 873 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 1 held (Partial access)
 - **Checked by hand:** 1 people
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [The College of William and Mary School of Law](<https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001101>)
+  - [The College of William and Mary](<https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001035>)
+  - Lawyers → All Law Schools (v=attorney is required, or the page shows an error). Checked 2026-11-30: 3 and 5 results, 7 distinct people, all listed.
 
 ## 66. Katten — 4 published
 
@@ -646,7 +666,10 @@ Find other firms and any browser steps below.
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 677 candidate URLs, 677 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William and Mary](<https://www.bakerbotts.com/people/?schools=72ab7d15-165b-4a2f-9f11-71b8adc30a07>)
+  - [William and Mary Law School](<https://www.bakerbotts.com/people/?schools=fe232ea5-24d6-4809-a193-0f2f1b2cdffb>)
+  - People → Schools → Select School. Checked 2026-11-30: 5 and 8 results, 13 distinct people, all listed.
 
 ## 76. Womble Bond Dickinson — 7 published
 
@@ -807,13 +830,19 @@ Find other firms and any browser steps below.
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 805 candidate URLs, 785 read, 0 queued, 0 failed, 20 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William & Mary](<https://www.dorsey.com/people/search?filters[education]=1252>)
+  - [William and Mary Law School](<https://www.dorsey.com/people/search?filters[education]=2200>)
+  - People → Filter by school. Checked 2026-11-30: 2 and 1 results (Lanier Saperstein, John Sutton; Qing (Jason) Lin), 3 distinct people, all listed.
 
 ## 100. Bradley — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 866 candidate URLs, 865 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William & Mary](<https://www.bradley.com/people?schools=2dda1377-f0c5-4a6b-aec7-0737ba49a977>)
+  - [College of William & Mary, Marshall Wythe School of Law](<https://www.bradley.com/people?schools=a0cfdd10-1133-44eb-a894-617ac844abde>)
+  - People → Schools. Checked 2026-11-30: 7 and 1 results; 6 current people, all listed, plus retired partners Corby Cochran Anderson and Mark J. Horoschak (not eligible).
 
 ## 101. Gunderson Dettmer — 3 published
 
@@ -845,11 +874,13 @@ Find other firms and any browser steps below.
 - **Crawl:** 396 candidate URLs, 233 read, 0 queued, 32 failed, 125 redirected or unconfirmed, 6 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
-## 106. Manatt — 3 published
+## 106. Manatt — 4 published
 
-- **Method:** Automated crawl uses site sitemaps.
+- **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 534 candidate URLs, 521 read, 0 queued, 1 failed, 10 redirected or unconfirmed, 2 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **Checked by hand:** 1 people
+- **How to verify:**
+  - <https://www.manatt.com/people> → Law School → 'William & Mary Law School' (the filter does not change the URL; it also returns people whose W&M degree is undergraduate). Checked 2026-11-30: 3 results — Megan A. Christensen (missing, added), John Dalton, Shawn E. McDonald. The directory also lists Mac McDermott, whose bio names W&M but who is not tagged.
 
 ## 107. Cahill Gordon & Reindel — 2 published
 
@@ -888,7 +919,11 @@ Find other firms and any browser steps below.
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 855 candidate URLs, 852 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William and Mary, Marshall-Wythe School of Law](<https://www.dinsmore.com/people/?_school=011ef8f214e9b57e960223d00c1c36f8>)
+  - [Marshall-Wythe School of Law at the College of William & Mary](<https://www.dinsmore.com/people/?_school=9ae1fd4fe1d18359fbd796c58b5bee3b>)
+  - [William & Mary Law School](<https://www.dinsmore.com/people/?_school=a6539fed1b2bc670e8fe2d46ac2b3be5>)
+  - People → School (law schools). Checked 2026-11-30: 2, 1, and 2 results (Christopher B. Ghio, Scott K. Sheets; Bradley W. Evers; John T. Golden, James “Mac” McClure), 5 distinct people, all listed.
 
 ## 113. Clark Hill — 5 published
 
@@ -1050,12 +1085,14 @@ Find other firms and any browser steps below.
 - **How to verify:**
   - <https://www.mvalaw.com/people> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
-## 136. Saul Ewing — 6 published
+## 136. Saul Ewing — 7 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 495 candidate URLs, 495 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 5 held (Discovery active)
-- **Checked by hand:** 4 people
-- **How to verify:** *not recorded yet*
+- **Checked by hand:** 5 people
+- **How to verify:**
+  - [William and Mary School of Law](<https://www.saul.com/professionals?f%5B0%5D=law_school%3A197>)
+  - Professionals → Law School facet (law schools only; no undergraduate filter). Checked 2026-11-30: 5 results — Garry R. Boehlert, Jesse I. Bogacz, Ian A. McLin, Peter Nanov, Mary Hutchings Davidson. Boehlert was missing (held for an unreadable title) and is added.
 
 ## 137. Thompson Hine — 4 published
 
@@ -1160,7 +1197,11 @@ Find other firms and any browser steps below.
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 223 candidate URLs, 223 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William and Mary](<https://www.knobbe.com/professionals/?_education=college-of-william-and-mary>)
+  - [William & Mary](<https://www.knobbe.com/professionals/?_education=william-mary>)
+  - [William & Mary School of Law](<https://www.knobbe.com/professionals/?_education=william-mary-school-of-law>)
+  - Professionals → Education. Checked 2026-11-30: 1, 1, and 1 results (Andrea Cheek, Shritika Dahal, Devanie DuFour), 3 distinct people, all listed.
 
 ## 153. Boies Schiller Flexner — 3 published
 
@@ -1186,7 +1227,11 @@ Find other firms and any browser steps below.
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 430 candidate URLs, 430 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 3 held (Discovery active)
 - **Checked by hand:** 3 people
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William & Mary (College)](<https://www.butlersnow.com/professionals?collegeId=7E77AD12-DB86-4F6B-830F-06FB2223D961>)
+  - [College of William and Mary Law School (College)](<https://www.butlersnow.com/professionals?collegeId=412117BB-9617-4B8A-B3BD-2DB02B79A393>)
+  - [William & Mary Law School (Law School)](<https://www.butlersnow.com/professionals?lawSchoolId=CB8FA61F-819F-49D8-B959-C5CD4D4527B7>)
+  - Professionals → College Education / Law School. Checked 2026-11-30: 1, 1, and 1 results (Diana M. Miller, John Robison Alford Jr., Bryony Harris), 3 distinct people, all listed.
 
 ## 157. Phelps Dunbar — 5 published
 

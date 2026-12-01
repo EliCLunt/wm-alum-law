@@ -2450,5 +2450,29 @@
   "evidence": "The College of William & Mary BA Political Science 1983",
   "source": "bio",
   "note": "McGuireWoods publishes her current McGuireWoods Consulting role and W&M degree in its people directory."
+ },
+ {
+  "firm": "saul.com",
+  "bio": "https://www.saul.com/professionals/garry-r-boehlert",
+  "name": "Garry R. Boehlert",
+  "title": "Partner",
+  "offices": [
+   "Washington"
+  ],
+  "evidence": "J.D., William & Mary Law School, 1981",
+  "source": "bio",
+  "note": "Listed in Saul Ewing's William and Mary School of Law filter (2026-11-30); the crawler had held the bio for an unreadable title."
+ },
+ {
+  "firm": "manatt.com",
+  "bio": "https://www.manatt.com/people/megan-a-christensen",
+  "name": "Megan A. Christensen",
+  "title": "Partner",
+  "offices": [
+   "Washington, DC"
+  ],
+  "evidence": "The College of William & Mary, B.A., 1996",
+  "source": "bio",
+  "note": "Returned by Manatt's 'William & Mary Law School' people filter (2026-11-30); the bio lists a W&M B.A., 1996."
  }
 ]

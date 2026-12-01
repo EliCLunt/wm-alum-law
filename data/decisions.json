@@ -9327,5 +9327,51 @@
     "action": "hide",
     "bio": "https://www.troutman.com/professionals/brian-hamilton/",
     "reason": "Not a W&M graduate: the bio says he was a visiting third-year law student at Marshall-Wythe and earned his J.D. from the University of Maryland Carey School of Law (2013). The bare W&M law school line in his education list had been read as a J.D."
+  },
+  {
+    "id": "manual-saul.com-professionals-garry-r-boehlert",
+    "action": "approve",
+    "bio": "https://www.saul.com/professionals/garry-r-boehlert",
+    "reason": "Listed in Saul Ewing's William and Mary School of Law filter (2026-11-30); the crawler had held the bio for an unreadable title.",
+    "fields": {
+      "name": "Garry R. Boehlert",
+      "firm": "saul.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1981,
+          "evidence": "J.D., William & Mary Law School, 1981"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manual-manatt.com-people-megan-a-christensen",
+    "action": "approve",
+    "bio": "https://www.manatt.com/people/megan-a-christensen",
+    "reason": "Returned by Manatt's 'William & Mary Law School' people filter (2026-11-30); the bio lists a W&M B.A., 1996.",
+    "fields": {
+      "name": "Megan A. Christensen",
+      "firm": "manatt.com",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1996,
+          "evidence": "The College of William & Mary, B.A., 1996"
+        }
+      ]
+    }
   }
 ]
