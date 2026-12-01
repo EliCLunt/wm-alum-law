@@ -8,7 +8,7 @@ lists the exact firms, people, or rules involved.
 
 - **1,612 people** published across **192** of **224** firms in scope.
 - **1,393** found and re-checked automatically from firm bios; **219** listed through manual verification.
-- **200** people have at least one field set by hand (see *Manual overrides*).
+- **219** people have at least one field set by hand (see *Manual overrides*).
 - **23** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Manual spot-check (2026-11-30)
@@ -147,7 +147,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Spencer S. Daus-Haberle](https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle) — Akin, JD
 - [Talia Lee Helfrick](https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick) — Akin, JD
 - [Ayumi T. Somers](https://www.bakerlaw.com/professionals/ayumi-t-somers/) — BakerHostetler, MBA
-- [Alyssa N. Glass](https://www.blankrome.com/people/alyssa-n-glass/) — Blank Rome, BBA, JD
+- [Alyssa N. Glass](https://www.blankrome.com/people/alyssa-n-glass/) — Blank Rome, BBA 2016, JD
 - [Anthony A. Mingione](https://www.blankrome.com/people/anthony-a-mingione/) — Blank Rome, JD
 - [Gregory P. Ranzini](https://www.blankrome.com/people/gregory-p-ranzini/) — Blank Rome, BA
 - [Jeremy A. Rist](https://www.blankrome.com/people/jeremy-a-rist/) — Blank Rome, BA
@@ -204,8 +204,8 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Patrick C. Muldoon](https://www.duanemorris.com/attorneys/patrickcmuldoon.html) — Duane Morris, JD 1998
 - [Zeke Van Keuren](https://www.duanemorris.com/attorneys/zekevankeuren.html) — Duane Morris, JD 2016
 - [Carrie Schroll](https://www.fenwick.com/people/carrie-schroll) — Fenwick, BA
-- [Aamina Shaikh](https://www.friedfrank.com/our-people/aamina-shaikh) — Fried Frank, BBA
-- [Andrew G. Penman](https://www.friedfrank.com/our-people/andrew-penman) — Fried Frank, BA
+- [Aamina Shaikh](https://www.friedfrank.com/our-people/aamina-shaikh) — Fried Frank, BBA 2014
+- [Andrew G. Penman](https://www.friedfrank.com/our-people/andrew-penman) — Fried Frank, BA 2006
 - [Bella Guan](https://www.friedfrank.com/our-people/bella-guan) — Fried Frank, BA
 - [Clara Farraye](https://www.friedfrank.com/our-people/clara-farraye) — Fried Frank, JD
 - [Conor Rooney](https://www.friedfrank.com/our-people/conor-j-rooney) — Fried Frank, BA
@@ -236,7 +236,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Kristin M. Adams](https://ktslaw.com/people/a/adamskristinm) — Kilpatrick, JD 2017
 - [Megan A. Christensen](https://www.manatt.com/people/megan-a-christensen) — Manatt, BA 1996
 - [Tracy M. Baynard](https://www.mcguirewoods.com/people/b/tracy-m-baynard/) — McGuireWoods, BA 1983
-- [Amanda L. Wait](https://www.michaelbest.com/people/amanda-wait/) — Michael Best, JD
+- [Amanda L. Wait](https://www.michaelbest.com/people/amanda-wait/) — Michael Best, JD 2004
 - [Daniel R. Borchert](https://www.michaelbest.com/people/daniel-borchert/) — Michael Best, JD
 - [Evan Lonergan](https://www.michaelbest.com/people/evan-lonergan/) — Michael Best, JD
 - [Richard F. Ensor](https://www.michaelbest.com/people/richard-ensor/) — Michael Best, JD
@@ -255,7 +255,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Ken Wiggins](https://www.orrick.com/en/People/4/C/0/Ken-Wiggins) — Orrick, JD 2006
 - [Matthew D. LaBrie](https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie) — Orrick, BA 2011
 - [Olivia Davis](https://www.orrick.com/en/People/3/3/8/Olivia-Davis) — Orrick, JD 2023
-- [Alexander N. Ely](https://www.omm.com/professionals/alexander-ely/) — O’Melveny & Myers, BA
+- [Alexander N. Ely](https://www.omm.com/professionals/alexander-ely/) — O’Melveny & Myers, BA 2009
 - [Benjamin D. Singer](https://www.omm.com/professionals/ben-singer/) — O’Melveny & Myers, BA 1999
 - [Billy Abbott](https://www.omm.com/professionals/william-bryant-abbott/) — O’Melveny & Myers, BA
 - [Colin Stanton](https://www.omm.com/professionals/colin-stanton/) — O’Melveny & Myers, BA
@@ -340,7 +340,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Mykaila T. Delesdernier](https://www.wilmerhale.com/en/people/mykaila-delesdernier) — WilmerHale, JD 2010
 - [Nicholas C. D'Ambra](https://www.wilmerhale.com/en/people/nicholas-dambra) — WilmerHale, JD 2021
 - [Adam Enochs](https://www.wsgr.com/en/people/adam-enochs.html) — Wilson Sonsini, BA 2015
-- [Allie Zunski](https://www.wsgr.com/en/people/allie-zunski.html) — Wilson Sonsini, JD
+- [Allie Zunski](https://www.wsgr.com/en/people/allie-zunski.html) — Wilson Sonsini, JD 2023
 - [Betty C. Rowe](https://www.wsgr.com/en/people/betty-c-rowe.html) — Wilson Sonsini, JD, BA
 - [Brian Currie](https://www.wsgr.com/en/people/brian-currie.html) — Wilson Sonsini, JD 2017
 - [Cassie Leigh Black](https://www.wsgr.com/en/people/cassie-l-black.html) — Wilson Sonsini, BA 2014
@@ -375,7 +375,7 @@ A firm's school filter matched W&M for these listings. Their degree type and yea
 
 </details>
 
-### Manual overrides (200)
+### Manual overrides (219)
 Fields set by hand that the crawler will not change while the bio stays the same. The reason is the one recorded in `data/decisions.json`.
 
 <details><summary>Show the list</summary>
@@ -397,7 +397,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Daniel Kirkpatrick](https://www.bakerlaw.com/professionals/daniel-kirkpatrick/) | BakerHostetler | degrees | Degree confirmed from the firm bio on 2026-11-30 (shown in an expandable section the parser missed). |
 | [Justin T. Yedor](https://www.bakerlaw.com/professionals/justin-t-yedor/) | BakerHostetler | degrees | Degree confirmed from the firm bio on 2026-11-30 (shown in an expandable section the parser missed). |
 | [Patrick T. Lewis](https://www.bakerlaw.com/professionals/patrick-t-lewis/) | BakerHostetler | degrees | Degree confirmed from the firm bio on 2026-11-30 (shown in an expandable section the parser missed). |
-| [Alyssa N. Glass](https://www.blankrome.com/people/alyssa-n-glass/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William and Mary, BBA, magna cum laude; William & Mary School of Law, JD". |
+| [Alyssa N. Glass](https://www.blankrome.com/people/alyssa-n-glass/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William and Mary, BBA, magna cum laude; William & Mary School of Law, JD". / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Anthony A. Mingione](https://www.blankrome.com/people/anthony-a-mingione/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, Marshall-Wythe School of Law, JD". |
 | [Gregory P. Ranzini](https://www.blankrome.com/people/gregory-p-ranzini/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, summa cum laude". |
 | [Jeremy A. Rist](https://www.blankrome.com/people/jeremy-a-rist/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, summa cum laude". |
@@ -406,6 +406,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Omid Safa](https://www.blankrome.com/people/omid-safa/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, Marshall-Wythe School of Law, JD". |
 | [Shannon E. McClure](https://www.blankrome.com/people/shannon-e-mcclure/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA; William & Mary School of Law, JD". |
 | [Steven A. Shoumer](https://www.blankrome.com/people/steven-a-shoumer/) | Blank Rome | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA". |
+| [Andrew Huntsinger](https://www.bsfllp.com/people/andrew-huntsinger.html) | Boies Schiller Flexner | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Peter Farrell](https://brownrudnick.com/people/peter-farrell/) | Brown Rudnick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Susan Sieger-Grimm](https://brownrudnick.com/people/susan-sieger-grimm/) | Brown Rudnick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Tammy Hopkins](https://brownrudnick.com/people/tammy-hopkins/) | Brown Rudnick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
@@ -444,9 +445,10 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Arthur M. Wolfson](https://www.fisherphillips.com/en/people/arthur-m-wolfson) | Fisher Phillips | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Lisa Chinai](https://www.fisherphillips.com/en/people/lisa-chinai) | Fisher Phillips | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Robert E. Dezort](https://www.fisherphillips.com/en/people/robert-e-dezort) | Fisher Phillips | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
+| [Amy Hansell](https://www.fmglaw.com/lawyers/amy-hansell/) | Freeman Mathis & Gary | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Anna Kjems](https://www.fmglaw.com/lawyers/anna-kjems/) | Freeman Mathis & Gary | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
-| [Aamina Shaikh](https://www.friedfrank.com/our-people/aamina-shaikh) | Fried Frank | degrees | Degree read from the firm bio on 2026-11-30: "BBA, College of William and Mary". |
-| [Andrew G. Penman](https://www.friedfrank.com/our-people/andrew-penman) | Fried Frank | degrees | Degree read from the firm bio on 2026-11-30: "BA, The College of William & Mary, cum laude". |
+| [Aamina Shaikh](https://www.friedfrank.com/our-people/aamina-shaikh) | Fried Frank | degrees | Degree read from the firm bio on 2026-11-30: "BBA, College of William and Mary". / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Andrew G. Penman](https://www.friedfrank.com/our-people/andrew-penman) | Fried Frank | degrees | Degree read from the firm bio on 2026-11-30: "BA, The College of William & Mary, cum laude". / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Bella Guan](https://www.friedfrank.com/our-people/bella-guan) | Fried Frank | degrees, seniority | Degree read from the firm bio on 2026-11-30: "BA, College of William and Mary". / BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Clara Farraye](https://www.friedfrank.com/our-people/clara-farraye) | Fried Frank | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Conor Rooney](https://www.friedfrank.com/our-people/conor-j-rooney) | Fried Frank | degrees | Degree read from the firm bio on 2026-11-30: "BA, College of William and Mary". |
@@ -464,16 +466,25 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Ryan Cunningham](https://www.hansonbridgett.com/Our-Attorneys/ryan-cunningham) | Hanson Bridgett | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William and Mary, 2007". |
 | [George W. Ingham](https://www.hlc.com/en/professionals/george-w-ingham) | Hogan Lovells Cadwalader | degrees | The bio names W&M without a degree type; W&M awards Economics as a B.A. |
 | [Liz Forro](https://www.hlc.com/en/professionals/forro-liz) | Hogan Lovells Cadwalader | degrees | The bio names W&M without a degree type; B.A. per the site owner. |
+| [Alison Ross Ellis](https://www.hklaw.com/en/professionals/e/ellis-alison) | Holland & Knight | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Javad Husain](https://www.hugheshubbard.com/people/javad-husain) | Hughes Hubbard & Reed | degrees | Rechecked the degree in the firm bio’s Education section. |
 | [Colleen M. Reddan](https://www.jenner.com/en/people/colleen-marie-reddan) | Jenner & Block | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, High honors, 1996". |
 | [Jon Skladany](https://www.jenner.com/en/people/jon-skladany) | Jenner & Block | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, 2001". |
 | [Megan Bodenhamer](https://www.jenner.com/en/people/megan-bodenhamer) | Jenner & Block | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Michele Slachetka](https://www.jenner.com/en/people/michele-l-slachetka) | Jenner & Block | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Sam Feder](https://www.jenner.com/en/people/samuel-l-feder) | Jenner & Block | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, cum laude, 1992". |
+| [Andrew J. Pecoraro](https://katten.com/professionals/andrew-pecoraro) | Katten | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Aaron J. Gold](https://www.kelleydrye.com/people/aaron-j-gold) | Kelley Drye & Warren | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Andrew T. Mills](https://ktslaw.com/people/m/millsandrewt) | Kilpatrick | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Kristin M. Adams](https://ktslaw.com/people/a/adamskristinm) | Kilpatrick | degrees | Rechecked the degree in the firm bio’s Education section. |
+| [Adriana Dunn](https://www.kslaw.com/People/Adriana-Dunn) | King & Spalding | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Jackson Eskay](https://www.kslaw.com/People/Jackson-Eskay) | King & Spalding | offices | Only office is Atlanta; 'Jackson' came from his first name. |
+| [Amy J. Blumenthal](https://www.kutakrock.com/people/b/blumenthal-amy-j) | Kutak Rock | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Bridget Harris](https://www.lowenstein.com/people/attorneys/bridget-harris) | Lowenstein Sandler | offices | The firm bio header identifies Roseland as her office. |
-| [Amanda L. Wait](https://www.michaelbest.com/people/amanda-wait/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Amanda Stephenson](https://www.mayerbrown.com/en/people/s/stephenson-amanda) | Mayer Brown | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Alexandra J. Jones](https://www.mccarter.com/people/alexandra-j-jones-phd/) | McCarter & English | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Andrew B. Lowy](https://www.mcdermottlaw.com/people/andrew-b-lowy/) | McDermott Will & Schulte | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Amanda L. Wait](https://www.michaelbest.com/people/amanda-wait/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Daniel R. Borchert](https://www.michaelbest.com/people/daniel-borchert/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Evan Lonergan](https://www.michaelbest.com/people/evan-lonergan/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Richard F. Ensor](https://www.michaelbest.com/people/richard-ensor/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
@@ -490,6 +501,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Ken Wiggins](https://www.orrick.com/en/People/4/C/0/Ken-Wiggins) | Orrick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Matthew D. LaBrie](https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie) | Orrick | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., Government and English, 2011, summa cum laude". |
 | [Olivia Davis](https://www.orrick.com/en/People/3/3/8/Olivia-Davis) | Orrick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
+| [Alexander N. Ely](https://www.omm.com/professionals/alexander-ely/) | O’Melveny & Myers | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Jessica L. Lu](https://www.omm.com/professionals/jessica-l-lu/) | O’Melveny & Myers | degrees | The bio names W&M without a degree type; B.A. per her LinkedIn profile (checked by the site owner). |
 | [Brennan O. McCray](https://www.paulhastings.com/professionals/brennanmccray) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 2020". |
 | [Bruce S. DePaola](https://www.paulhastings.com/professionals/brucedepaola) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 1988". |
@@ -501,9 +513,12 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Melissa C. Schwartz](https://www.paulhastings.com/professionals/melissaschwartz) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 1992". |
 | [Nora Logsdon](https://www.paulhastings.com/professionals/noralogsdon) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 2019". |
 | [Sarah E. Spencer](https://www.paulhastings.com/professionals/sarahspencer) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary, Marshall-Wythe School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Allison Muth](https://www.paulweiss.com/professionals/partners-and-counsel/allison-muth) | Paul, Weiss | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Lesley Sun](https://www.paulweiss.com/professionals/associates/lesley-sun) | Paul, Weiss | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Jeff J. Ross](https://www.pillsburylaw.com/en/lawyers/jeff-ross.html) | Pillsbury | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Kurt R. Erskine](https://www.polsinelli.com/kurt-r-erskine) | Polsinelli | degrees | The bio names W&M without a degree type; W&M's Public Policy undergraduate major is a B.A. |
+| [Adam B. Nowicki](https://www.proskauer.com/professionals/adam-nowicki) | Proskauer | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Andrew W. Monthey](https://www.proskauer.com/professionals/andrew-monthey) | Proskauer | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Lara H. Feder](https://www.proskauer.com/professionals/lara-feder) | Proskauer | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [J. Tyler Butts](https://www.rc.com/j-tyler-butts) | Robinson+Cole | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Victor Carlo Carreno](https://www.rc.com/victor-carlo-carreno) | Robinson+Cole | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
@@ -528,6 +543,8 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Patrick C. Diaz](https://www.sheppard.com/people/patrick-diaz) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., College of William & Mary, 2013". |
 | [Ram Reddy](https://www.sheppard.com/people/ram-reddy) | Sheppard | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Reid Whitten](https://www.sheppard.com/people/reid-whitten) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William & Mary, 2002, cum laude". |
+| [Amanda Lutick](https://www.stblaw.com/our-team/counsel/amanda-lutick/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Debra Wong Sutter](https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Ian Stapleton](https://www.skadden.com/professionals/s/stapleton-ian) | Skadden | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Kaitlyn Ferguson](https://www.skadden.com/professionals/f/ferguson-kaitlyn) | Skadden | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Christopher K. Ralston](https://www.spencerfane.com/professionals/chris-ralston/) | Spencer Fane | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, 1992 (B.A.)". |
@@ -536,6 +553,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Troy Rackham](https://www.spencerfane.com/professionals/troy-rackham/) | Spencer Fane | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Valentine Uduebor](https://www.spencerfane.com/professionals/valentine-uduebor/) | Spencer Fane | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Christopher W. Adams](https://www.squirepattonboggs.com/our-people/christopher-adams/) | Squire Patton Boggs | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
+| [Colby Richardson](https://www.steptoe.com/en/lawyers/colby-richardson.html) | Steptoe | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Cristen A. Corry](https://www.sternekessler.com/professionals/cristen-a-corry/) | Sterne, Kessler, Goldstein & Fox | degrees | Degree read from the firm bio on 2026-11-30: "B.S., Chemistry, College of William and Mary". |
 | [Julia Seeley-Hall](https://www.sternekessler.com/professionals/julia-seeley-hall/) | Sterne, Kessler, Goldstein & Fox | degrees | Degree read from the firm bio on 2026-11-30: "B.A., Russian and Post-Soviet Studies, College of William and Mary". |
 | [Michael F. Guzzano](https://www.sternekessler.com/professionals/michael-f-guzzano/) | Sterne, Kessler, Goldstein & Fox | degrees | Degree read from the firm bio on 2026-11-30: "B.S., The College of William & Mary". |
@@ -564,10 +582,11 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Kenneth R. Barr](https://www.whitecase.com/people/kenneth-barr) | White & Case | degrees | Degree read from the firm bio on 2026-11-30: "BS, College of William & Mary". |
 | [Lubna Alamri](https://www.whitecase.com/people/lubna-alamri) | White & Case | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Thomas MacWright](https://www.whitecase.com/people/thomas-macwright) | White & Case | degrees | Degree read from the firm bio on 2026-11-30: "BS, College of William & Mary". |
+| [Adrienne J. Kosak](https://www.wiley.law/people-AdrienneKosak) | Wiley Rein | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Thomas R. Frantz](https://www.williamsmullen.com/people/thomas-r-frantz) | Williams Mullen | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Drake T. Cave](https://www.willkie.com/professionals/c/cave-drake) | Willkie Farr & Gallagher | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Adam Enochs](https://www.wsgr.com/en/people/adam-enochs.html) | Wilson Sonsini | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William and Mary, 2015". |
-| [Allie Zunski](https://www.wsgr.com/en/people/allie-zunski.html) | Wilson Sonsini | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Allie Zunski](https://www.wsgr.com/en/people/allie-zunski.html) | Wilson Sonsini | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Betty C. Rowe](https://www.wsgr.com/en/people/betty-c-rowe.html) | Wilson Sonsini | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary, Marshall-Wythe School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Brian Currie](https://www.wsgr.com/en/people/brian-currie.html) | Wilson Sonsini | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Cassie Leigh Black](https://www.wsgr.com/en/people/cassie-l-black.html) | Wilson Sonsini | degrees | Degree read from the firm bio on 2026-11-30: "B.A., Government and Psychology, The College of William and Mary, 2014". |
@@ -633,7 +652,7 @@ The pipeline held these entries for review. Possible alumni without a verified l
 
 ## Missing or vague details
 
-- **452** listings have no recorded graduation year (they sort last by year).
+- **429** listings have no recorded graduation year (they sort last by year).
 - **111** listings have no recorded office.
 - **410** listings have no recorded practice category.
 - **1** people have a degree without a specific type: [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason).

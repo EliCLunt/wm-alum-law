@@ -9618,5 +9618,375 @@
         }
       ]
     }
+  },
+  {
+    "id": "linkedin-year-a0030ba23400",
+    "action": "correct",
+    "bio": "https://www.steptoe.com/en/lawyers/colby-richardson.html",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "J.D., William & Mary Law School, Articles Editor, Environmental Law and Policy Review; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2022 – 2025"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-09f6daa518a5",
+    "action": "correct",
+    "bio": "https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "William and Mary School of Law, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2012 – 2015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-8087617614d8",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/aamina-shaikh",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2014,
+          "evidence": "BBA, College of William and Mary; year per LinkedIn: William & Mary, Bachelor of Business Administration (B.B.A.), Finance and International Relations, 2010 – 2014"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-6c1c90fa205d",
+    "action": "correct",
+    "bio": "https://www.kelleydrye.com/people/aaron-j-gold",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "William & Mary Law School, J.D.; year per LinkedIn: William & Mary Law School, Juris Doctor (J.D.), 2012 – 2015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-f9dcd157a3af",
+    "action": "correct",
+    "bio": "https://www.proskauer.com/professionals/adam-nowicki",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2016,
+          "evidence": "College of William and Mary, B.A.; year per LinkedIn: William & Mary, Bachelor of Arts (B.A.), International Relations and Affairs & Minor in Finance, 2012 – 2016"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-c9859c29e285",
+    "action": "correct",
+    "bio": "https://www.kslaw.com/People/Adriana-Dunn",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "J.D., William & Mary Law School, Magna Cum Laude; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2020 – May 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-ee5b23d013b1",
+    "action": "correct",
+    "bio": "https://www.omm.com/professionals/alexander-ely/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2009,
+          "evidence": "College of William and Mary, B.A., Government; year per LinkedIn: William & Mary, BA, Government, 2005 – 2009"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-2f50ad1d6ffd",
+    "action": "correct",
+    "bio": "https://www.wiley.law/people-AdrienneKosak",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2009,
+          "evidence": "J.D., William & Mary Law School; year per LinkedIn: William & Mary Law School, J.D., Law, 2006 – 2009"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-a4a76a5cf69a",
+    "action": "correct",
+    "bio": "https://www.mccarter.com/people/alexandra-j-jones-phd/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.S.",
+          "year": 1997,
+          "evidence": "College of William & Mary BS; year per LinkedIn: William & Mary, 1993 – 1997 (degree not named on LinkedIn; the firm bio lists the W&M B.S.)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-ca5e5f04fa61",
+    "action": "correct",
+    "bio": "https://www.hklaw.com/en/professionals/e/ellis-alison",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2007,
+          "evidence": "William & Mary Law School, J.D., with honors in Legal Skills; year per LinkedIn: William & Mary, Juris Doctor (J.D.), 2004 – 2007"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-c5e93bdfe114",
+    "action": "correct",
+    "bio": "https://www.wsgr.com/en/people/allie-zunski.html",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, Aug 2020 – May 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-3b5cb230b8a2",
+    "action": "correct",
+    "bio": "https://www.paulweiss.com/professionals/partners-and-counsel/allison-muth",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2006,
+          "evidence": "B.B.A., College of William & Mary, summa cum laude; year per LinkedIn: William & Mary, BBA, Marketing, Psychology, 2002 – 2006"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-9349a12cbddc",
+    "action": "correct",
+    "bio": "https://www.blankrome.com/people/alyssa-n-glass/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.B.A.",
+          "year": 2016,
+          "evidence": "College of William and Mary, BBA, magna cum laude; year per LinkedIn: William & Mary, 2012 – 2016 (undergraduate entry; LinkedIn excerpt did not show the J.D.)"
+        },
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary School of Law, JD"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-fd669f174c78",
+    "action": "correct",
+    "bio": "https://www.michaelbest.com/people/amanda-wait/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2004,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), Law, 2001 – 2004"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-a5001855d00b",
+    "action": "correct",
+    "bio": "https://www.mayerbrown.com/en/people/s/stephenson-amanda",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "William & Mary Law School, JD; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2015 – 2018"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-19f2d77c46a3",
+    "action": "correct",
+    "bio": "https://www.fmglaw.com/lawyers/amy-hansell/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2003,
+          "evidence": "The College of William & Mary, Marshall-Wythe School of Law, J.D.; year per LinkedIn: William & Mary Law School, JD, Law, 2000 – 2003"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-bfff7781dd91",
+    "action": "correct",
+    "bio": "https://www.stblaw.com/our-team/counsel/amanda-lutick/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2016,
+          "evidence": "College of William and Mary, B.A. and B.B.A.; year per LinkedIn: William & Mary, Bachelor of Business Administration, English, double major in Finance, 2012 – 2016 (LinkedIn names the undergraduate degree a BBA)"
+        },
+        {
+          "degree": "B.B.A.",
+          "year": 2016,
+          "evidence": "She also received her B.A. and B.B.A. from The College of William & Mary in 2016."
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-50f4a993d944",
+    "action": "correct",
+    "bio": "https://www.kutakrock.com/people/b/blumenthal-amy-j",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2007,
+          "evidence": "J.D., College of William and Mary School of Law; year per LinkedIn: William & Mary Law School, J.D., 2004 – 2007"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-2d6da40e4ccf",
+    "action": "correct",
+    "bio": "https://www.mcdermottlaw.com/people/andrew-b-lowy/",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "William & Mary Law School, JD, William & Mary Moot Court Team, summa cum laude , William & Mary Law Review, Order of the Coif; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2015 – 2018"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-e538680e1b6b",
+    "action": "correct",
+    "bio": "https://www.friedfrank.com/our-people/andrew-penman",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2006,
+          "evidence": "BA, The College of William & Mary, cum laude; year per LinkedIn: William & Mary, BA, Philosophy, 2002 – 2006"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-86380d183d62",
+    "action": "correct",
+    "bio": "https://www.bsfllp.com/people/andrew-huntsinger.html",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2023,
+          "evidence": "William & Mary Law School , J.D. ; Business Law Review ; Phi Delta Phi Honor Society; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, Patent Law, 2020 – 2023"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-c69470172277",
+    "action": "correct",
+    "bio": "https://katten.com/professionals/andrew-pecoraro",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School, JD; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), Law, 2014 – 2017"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-18e18143ba31",
+    "action": "correct",
+    "bio": "https://ktslaw.com/people/m/millsandrewt",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2022,
+          "evidence": "William & Mary Law School J.D. Marshall-Wythe Scholarship , Phi Delta Phi Legal Honor Society; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2019 – 2022"
+        }
+      ]
+    }
+  },
+  {
+    "id": "linkedin-year-b313a4f7af2c",
+    "action": "correct",
+    "bio": "https://www.proskauer.com/professionals/andrew-monthey",
+    "reason": "Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2017,
+          "evidence": "William & Mary Law School, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law, Sep 2014 – May 2017"
+        }
+      ]
+    }
   }
 ]

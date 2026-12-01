@@ -10,6 +10,7 @@ from pipeline.common import load_firms
 from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
 from pipeline.extract import extract, get_title, is_profile, school_degrees
 from pipeline.manual import degree_for
+from pipeline.linkedin_years import fill_years
 from pipeline.model import PracticeNormalizer
 from pipeline.reports import ledger_entries
 from pipeline.sources_report import CrawlNumbers, crawl_numbers, format_check
@@ -980,3 +981,25 @@ class FetchBioTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LinkedInYearTests(unittest.TestCase):
+    def test_fills_only_the_named_missing_degree(self):
+        degrees = [{"degree": "B.A.", "year": None, "evidence": "B.A., W&M"},
+                   {"degree": "J.D.", "year": None, "evidence": "J.D., W&M"}]
+        filled = fill_years(degrees, {"JD": 2015}, "J.D., 2012 – 2015")
+        self.assertEqual([(d["degree"], d["year"]) for d in filled], [("B.A.", None), ("J.D.", 2015)])
+        self.assertIsNone(degrees[1]["year"])
+
+    def test_single_open_degree_takes_a_differently_labelled_year(self):
+        filled = fill_years([{"degree": "B.A.", "year": None, "evidence": "x"}], {"BBA": 2016}, "BBA, 2016")
+        self.assertEqual(filled[0]["year"], 2016)
+
+    def test_rejects_bad_years(self):
+        with self.assertRaises(ValueError):
+            fill_years([{"degree": "J.D.", "year": None}], {"JD": 1890}, "x")
+        with self.assertRaises(ValueError):
+            fill_years([{"degree": "B.A.", "year": 2012}, {"degree": "J.D.", "year": None}], {"JD": 2009}, "x")
+
+    def test_nothing_to_fill_returns_none(self):
+        self.assertIsNone(fill_years([{"degree": "J.D.", "year": 2010}], {"JD": 2010}, "x"))

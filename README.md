@@ -40,6 +40,8 @@ Spot an error or a missing alum? Email [elunt@wm.edu](mailto:elunt@wm.edu).
 | `docs/CHANGE_LEDGER.md` | Every change to the directory, with the reason (data in `data/ledger.jsonl`) |
 | `docs/AUDIT.md` | Where the data may be incomplete or uncertain, and the assumptions behind it |
 | `docs/FIRM_SOURCES.md` | How each firm's alumni are collected and how to verify them |
+| `docs/COVERAGE_PROGRESS.md` | Completeness work: filters checked, firms still to check, and the LinkedIn year queue |
+| `data/linkedin-years.jsonl` | Every LinkedIn year lookup, found or not (`python -m pipeline.linkedin_years` applies them) |
 | `tests/` | Pipeline tests |
 
 ## Running it locally

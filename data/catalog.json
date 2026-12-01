@@ -66,13 +66,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "J.D., William & Mary Law School, Magna Cum Laude"
+          "year": 2023,
+          "evidence": "J.D., William & Mary Law School, Magna Cum Laude; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2020 – May 2023"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-29",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2023,
+            "evidence": "J.D., William & Mary Law School, Magna Cum Laude; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2020 – May 2023"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "85758f6ffc861aae": {
       "name": "Aakshita Bansal",
@@ -197,13 +206,22 @@
       "degrees": [
         {
           "degree": "B.S.",
-          "year": null,
-          "evidence": "College of William & Mary BS"
+          "year": 1997,
+          "evidence": "College of William & Mary BS; year per LinkedIn: William & Mary, 1993 – 1997 (degree not named on LinkedIn; the firm bio lists the W&M B.S.)"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-29",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "B.S.",
+            "year": 1997,
+            "evidence": "College of William & Mary BS; year per LinkedIn: William & Mary, 1993 – 1997 (degree not named on LinkedIn; the firm bio lists the W&M B.S.)"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "0dea3fbfbc1d3db4": {
       "name": "Abigail M. Swift",
@@ -241,13 +259,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School , J.D. ; Business Law Review ; Phi Delta Phi Honor Society"
+          "year": 2023,
+          "evidence": "William & Mary Law School , J.D. ; Business Law Review ; Phi Delta Phi Honor Society; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, Patent Law, 2020 – 2023"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-29",
-      "changed": "2026-11-29"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2023,
+            "evidence": "William & Mary Law School , J.D. ; Business Law Review ; Phi Delta Phi Honor Society; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, Patent Law, 2020 – 2023"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "ef142d6a6d52108e": {
       "name": "Amanda E. Koman",
@@ -799,13 +826,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "J.D., William & Mary Law School"
+          "year": 2009,
+          "evidence": "J.D., William & Mary Law School; year per LinkedIn: William & Mary Law School, J.D., Law, 2006 – 2009"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-29",
-      "changed": "2026-11-29"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2009,
+            "evidence": "J.D., William & Mary Law School; year per LinkedIn: William & Mary Law School, J.D., Law, 2006 – 2009"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "666bd677767c1102": {
       "name": "Anna Pulliam Cathcart",
@@ -5267,13 +5303,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, JD"
+          "year": 2017,
+          "evidence": "William & Mary Law School, JD; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), Law, 2014 – 2017"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-29",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2017,
+            "evidence": "William & Mary Law School, JD; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), Law, 2014 – 2017"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "573bceaf40bac02d": {
       "name": "Carter Lawson",
@@ -5931,13 +5976,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, J.D."
+          "year": 2017,
+          "evidence": "William & Mary Law School, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law, Sep 2014 – May 2017"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-29",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2017,
+            "evidence": "William & Mary Law School, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law, Sep 2014 – May 2017"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "dc15430cb9373c4f": {
       "name": "Christopher McWhinney",
@@ -6045,13 +6099,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "J.D., William & Mary Law School, Articles Editor, Environmental Law and Policy Review"
+          "year": 2025,
+          "evidence": "J.D., William & Mary Law School, Articles Editor, Environmental Law and Policy Review; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2022 – 2025"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2025,
+            "evidence": "J.D., William & Mary Law School, Articles Editor, Environmental Law and Policy Review; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2022 – 2025"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "78e6426d8ffd9f25": {
       "name": "Carl Hahn",
@@ -7675,13 +7738,22 @@
       "degrees": [
         {
           "degree": "B.B.A.",
-          "year": null,
-          "evidence": "B.B.A., College of William & Mary, summa cum laude"
+          "year": 2006,
+          "evidence": "B.B.A., College of William & Mary, summa cum laude; year per LinkedIn: William & Mary, BBA, Marketing, Psychology, 2002 – 2006"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "B.B.A.",
+            "year": 2006,
+            "evidence": "B.B.A., College of William & Mary, summa cum laude; year per LinkedIn: William & Mary, BBA, Marketing, Psychology, 2002 – 2006"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "46770ac122447576": {
       "name": "Sraavya Poonuganti",
@@ -8900,13 +8972,22 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": null,
-          "evidence": "College of William and Mary, B.A., Government"
+          "year": 2009,
+          "evidence": "College of William and Mary, B.A., Government; year per LinkedIn: William & Mary, BA, Government, 2005 – 2009"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "B.A.",
+            "year": 2009,
+            "evidence": "College of William and Mary, B.A., Government; year per LinkedIn: William & Mary, BA, Government, 2005 – 2009"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "5a0f625ce4b2ca59": {
       "name": "Katie Falcone",
@@ -10247,22 +10328,22 @@
       "degrees": [
         {
           "degree": "B.B.A.",
-          "year": null,
-          "evidence": "BBA, College of William and Mary"
+          "year": 2014,
+          "evidence": "BBA, College of William and Mary; year per LinkedIn: William & Mary, Bachelor of Business Administration (B.B.A.), Finance and International Relations, 2010 – 2014"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
       "overrides": {
         "degrees": [
           {
             "degree": "B.B.A.",
-            "year": null,
-            "evidence": "BBA, College of William and Mary"
+            "year": 2014,
+            "evidence": "BBA, College of William and Mary; year per LinkedIn: William & Mary, Bachelor of Business Administration (B.B.A.), Finance and International Relations, 2010 – 2014"
           }
         ]
       },
-      "changed": "2026-11-30"
+      "changed": "2026-12-01"
     },
     "5470415315ac7b0b": {
       "name": "Andrew G. Penman",
@@ -10277,22 +10358,22 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": null,
-          "evidence": "BA, The College of William & Mary, cum laude"
+          "year": 2006,
+          "evidence": "BA, The College of William & Mary, cum laude; year per LinkedIn: William & Mary, BA, Philosophy, 2002 – 2006"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
       "overrides": {
         "degrees": [
           {
             "degree": "B.A.",
-            "year": null,
-            "evidence": "BA, The College of William & Mary, cum laude"
+            "year": 2006,
+            "evidence": "BA, The College of William & Mary, cum laude; year per LinkedIn: William & Mary, BA, Philosophy, 2002 – 2006"
           }
         ]
       },
-      "changed": "2026-11-30"
+      "changed": "2026-12-01"
     },
     "d7809d42644bcd11": {
       "name": "Alexander S. Mackler",
@@ -10457,8 +10538,8 @@
       "degrees": [
         {
           "degree": "B.B.A.",
-          "year": null,
-          "evidence": "College of William and Mary, BBA, magna cum laude"
+          "year": 2016,
+          "evidence": "College of William and Mary, BBA, magna cum laude; year per LinkedIn: William & Mary, 2012 – 2016 (undergraduate entry; LinkedIn excerpt did not show the J.D.)"
         },
         {
           "degree": "J.D.",
@@ -10466,14 +10547,14 @@
           "evidence": "William & Mary School of Law, JD"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
       "overrides": {
         "degrees": [
           {
             "degree": "B.B.A.",
-            "year": null,
-            "evidence": "College of William and Mary, BBA, magna cum laude"
+            "year": 2016,
+            "evidence": "College of William and Mary, BBA, magna cum laude; year per LinkedIn: William & Mary, 2012 – 2016 (undergraduate entry; LinkedIn excerpt did not show the J.D.)"
           },
           {
             "degree": "J.D.",
@@ -10482,7 +10563,7 @@
           }
         ]
       },
-      "changed": "2026-11-30"
+      "changed": "2026-12-01"
     },
     "2a5a71f179446f90": {
       "name": "Shannon E. McClure",
@@ -10952,8 +11033,8 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+          "year": 2004,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), Law, 2001 – 2004"
         }
       ],
       "verified": "2026-12-01",
@@ -10962,8 +11043,8 @@
         "degrees": [
           {
             "degree": "J.D.",
-            "year": null,
-            "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+            "year": 2004,
+            "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), Law, 2001 – 2004"
           }
         ]
       },
@@ -13237,13 +13318,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, J.D."
+          "year": 2015,
+          "evidence": "William & Mary Law School, J.D.; year per LinkedIn: William & Mary Law School, Juris Doctor (J.D.), 2012 – 2015"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2015,
+            "evidence": "William & Mary Law School, J.D.; year per LinkedIn: William & Mary Law School, Juris Doctor (J.D.), 2012 – 2015"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "88efe9ab93d78770": {
       "name": "Emilie A. Sickles",
@@ -15176,13 +15266,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "J.D., College of William and Mary School of Law"
+          "year": 2007,
+          "evidence": "J.D., College of William and Mary School of Law; year per LinkedIn: William & Mary Law School, J.D., 2004 – 2007"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2007,
+            "evidence": "J.D., College of William and Mary School of Law; year per LinkedIn: William & Mary Law School, J.D., 2004 – 2007"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "f6ef3c59d987c751": {
       "name": "Brooke D. Simons",
@@ -15858,13 +15957,22 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": null,
-          "evidence": "College of William and Mary, B.A."
+          "year": 2016,
+          "evidence": "College of William and Mary, B.A.; year per LinkedIn: William & Mary, Bachelor of Arts (B.A.), International Relations and Affairs & Minor in Finance, 2012 – 2016"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "B.A.",
+            "year": 2016,
+            "evidence": "College of William and Mary, B.A.; year per LinkedIn: William & Mary, Bachelor of Arts (B.A.), International Relations and Affairs & Minor in Finance, 2012 – 2016"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "28e048d8e35af441": {
       "name": "Julia N. Sullivan",
@@ -19158,13 +19266,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "The College of William & Mary, Marshall-Wythe School of Law, J.D."
+          "year": 2003,
+          "evidence": "The College of William & Mary, Marshall-Wythe School of Law, J.D.; year per LinkedIn: William & Mary Law School, JD, Law, 2000 – 2003"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2003,
+            "evidence": "The College of William & Mary, Marshall-Wythe School of Law, J.D.; year per LinkedIn: William & Mary Law School, JD, Law, 2000 – 2003"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "3aa91d070d887937": {
       "name": "Ryan R. Purcell",
@@ -20390,13 +20507,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, J.D., with honors in Legal Skills"
+          "year": 2007,
+          "evidence": "William & Mary Law School, J.D., with honors in Legal Skills; year per LinkedIn: William & Mary, Juris Doctor (J.D.), 2004 – 2007"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2007,
+            "evidence": "William & Mary Law School, J.D., with honors in Legal Skills; year per LinkedIn: William & Mary, Juris Doctor (J.D.), 2004 – 2007"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "83b209e7e816c965": {
       "name": "Paul Gibson",
@@ -21091,13 +21217,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, JD"
+          "year": 2018,
+          "evidence": "William & Mary Law School, JD; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2015 – 2018"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2018,
+            "evidence": "William & Mary Law School, JD; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2015 – 2018"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "3fdbb146ae384f57": {
       "name": "Douglas A. Smith",
@@ -21397,13 +21532,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School J.D. Marshall-Wythe Scholarship , Phi Delta Phi Legal Honor Society"
+          "year": 2022,
+          "evidence": "William & Mary Law School J.D. Marshall-Wythe Scholarship , Phi Delta Phi Legal Honor Society; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2019 – 2022"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2022,
+            "evidence": "William & Mary Law School J.D. Marshall-Wythe Scholarship , Phi Delta Phi Legal Honor Society; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, 2019 – 2022"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "26cfa6fba66a81e6": {
       "name": "Brian M. Murphy",
@@ -22326,13 +22470,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, JD, William & Mary Moot Court Team, summa cum laude , William & Mary Law Review, Order of the Coif"
+          "year": 2018,
+          "evidence": "William & Mary Law School, JD, William & Mary Moot Court Team, summa cum laude , William & Mary Law Review, Order of the Coif; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2015 – 2018"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2018,
+            "evidence": "William & Mary Law School, JD, William & Mary Moot Court Team, summa cum laude , William & Mary Law Review, Order of the Coif; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2015 – 2018"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "da9d04a73cd2a60e": {
       "name": "Sara E. Solfanelli",
@@ -30414,8 +30567,8 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+          "year": 2023,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, Aug 2020 – May 2023"
         }
       ],
       "verified": "2026-12-01",
@@ -30424,8 +30577,8 @@
         "degrees": [
           {
             "degree": "J.D.",
-            "year": null,
-            "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
+            "year": 2023,
+            "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per LinkedIn: William & Mary Law School, Doctor of Law - JD, Aug 2020 – May 2023"
           }
         ]
       },
@@ -34276,8 +34429,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": null,
-          "evidence": "College of William and Mary, B.A. and B.B.A."
+          "year": 2016,
+          "evidence": "College of William and Mary, B.A. and B.B.A.; year per LinkedIn: William & Mary, Bachelor of Business Administration, English, double major in Finance, 2012 – 2016 (LinkedIn names the undergraduate degree a BBA)"
         },
         {
           "degree": "B.B.A.",
@@ -34285,9 +34438,23 @@
           "evidence": "She also received her B.A. and B.B.A. from The College of William & Mary in 2016."
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "B.A.",
+            "year": 2016,
+            "evidence": "College of William and Mary, B.A. and B.B.A.; year per LinkedIn: William & Mary, Bachelor of Business Administration, English, double major in Finance, 2012 – 2016 (LinkedIn names the undergraduate degree a BBA)"
+          },
+          {
+            "degree": "B.B.A.",
+            "year": 2016,
+            "evidence": "She also received her B.A. and B.B.A. from The College of William & Mary in 2016."
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "f9614dcf1835e156": {
       "name": "Nicholas Tinker",
@@ -34434,13 +34601,22 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": null,
-          "evidence": "William and Mary School of Law, J.D."
+          "year": 2015,
+          "evidence": "William and Mary School of Law, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2012 – 2015"
         }
       ],
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "J.D.",
+            "year": 2015,
+            "evidence": "William and Mary School of Law, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2012 – 2015"
+          }
+        ]
+      },
+      "changed": "2026-12-01"
     },
     "9605628018aa54d6": {
       "name": "Kylie Doyle",
@@ -42254,6 +42430,30 @@
     "degree-check-2026-11-30-wsgr.com-en-people-tim-broas-html",
     "gibson-dunn-judith-alison-lee-in-memoriam",
     "kilpatrick-kristin-adams-locale-alias",
+    "linkedin-year-09f6daa518a5",
+    "linkedin-year-18e18143ba31",
+    "linkedin-year-19f2d77c46a3",
+    "linkedin-year-2d6da40e4ccf",
+    "linkedin-year-2f50ad1d6ffd",
+    "linkedin-year-3b5cb230b8a2",
+    "linkedin-year-50f4a993d944",
+    "linkedin-year-6c1c90fa205d",
+    "linkedin-year-8087617614d8",
+    "linkedin-year-86380d183d62",
+    "linkedin-year-9349a12cbddc",
+    "linkedin-year-a0030ba23400",
+    "linkedin-year-a4a76a5cf69a",
+    "linkedin-year-a5001855d00b",
+    "linkedin-year-b313a4f7af2c",
+    "linkedin-year-bfff7781dd91",
+    "linkedin-year-c5e93bdfe114",
+    "linkedin-year-c69470172277",
+    "linkedin-year-c9859c29e285",
+    "linkedin-year-ca5e5f04fa61",
+    "linkedin-year-e538680e1b6b",
+    "linkedin-year-ee5b23d013b1",
+    "linkedin-year-f9dcd157a3af",
+    "linkedin-year-fd669f174c78",
     "manual-akingump.com-en-lawyers-advisors-anna-rhoads",
     "manual-akingump.com-en-lawyers-advisors-elizabeth-a-miller",
     "manual-akingump.com-en-lawyers-advisors-eugene-e-elder",
@@ -42527,246 +42727,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "7cf5e844862328d9",
-      "bio": "https://www.shumaker.com/professional/delaney-berman/",
-      "fields": {
-        "listing": {
-          "after": "https://www.shumaker.com/professional/delaney-berman/"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "280032ffb3c127a7",
-      "bio": "https://www.hollandhart.com/kjones",
-      "fields": {
-        "listing": {
-          "after": "https://www.hollandhart.com/kjones"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "6e60e1b6f96af484",
-      "bio": "https://www.fisherphillips.com/en/people/enaita-chopra",
-      "fields": {
-        "listing": {
-          "after": "https://www.fisherphillips.com/en/people/enaita-chopra"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "b3efda69d8dc43bd",
-      "bio": "https://www.arnoldporter.com/en/people/b/beers-natalie",
-      "fields": {
-        "listing": {
-          "after": "https://www.arnoldporter.com/en/people/b/beers-natalie"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "a6da765cc039abd9",
-      "bio": "https://www.mcguirewoods.com/people/g/annabelle-g-glassman/",
-      "fields": {
-        "listing": {
-          "after": "https://www.mcguirewoods.com/people/g/annabelle-g-glassman/"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "80b18a61dabb8d04",
-      "bio": "https://www.mcguirewoods.com/people/d/arrion-n-dennis/",
-      "fields": {
-        "listing": {
-          "after": "https://www.mcguirewoods.com/people/d/arrion-n-dennis/"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "e44942200c95a355",
-      "bio": "https://www.allenmatkins.com/professionals/fernandez-lauren.html",
-      "fields": {
-        "listing": {
-          "after": "https://www.allenmatkins.com/professionals/fernandez-lauren.html"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "e1a9339d8464035e",
-      "bio": "https://www.allenmatkins.com/professionals/leipzig-scott.html",
-      "fields": {
-        "listing": {
-          "after": "https://www.allenmatkins.com/professionals/leipzig-scott.html"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "7277edf81bbde4a0",
-      "bio": "https://www.mofo.com/people/jeff-jaeckel",
-      "fields": {
-        "listing": {
-          "after": "https://www.mofo.com/people/jeff-jaeckel"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "807523b6003bdc39",
-      "bio": "https://www.mofo.com/people/daniel-farraye",
-      "fields": {
-        "listing": {
-          "after": "https://www.mofo.com/people/daniel-farraye"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "9b70834549093751",
-      "bio": "https://www.mofo.com/people/fitz-collings",
-      "fields": {
-        "listing": {
-          "after": "https://www.mofo.com/people/fitz-collings"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "9176ee1b648a5c75",
-      "bio": "https://www.velaw.com/people/milton-padilla/",
-      "fields": {
-        "listing": {
-          "after": "https://www.velaw.com/people/milton-padilla/"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "24d2c73118c0fe78",
-      "bio": "https://www.hunton.com/people/mark-dray",
-      "fields": {
-        "listing": {
-          "after": "https://www.hunton.com/people/mark-dray"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "07598d59348fb9c6",
-      "bio": "https://www.hunton.com/people/david-lowman-jr",
-      "fields": {
-        "listing": {
-          "after": "https://www.hunton.com/people/david-lowman-jr"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "71933f72ca2a07d3",
-      "bio": "https://www.pillsburylaw.com/en/lawyers/christina-pearson.html",
-      "fields": {
-        "listing": {
-          "after": "https://www.pillsburylaw.com/en/lawyers/christina-pearson.html"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "8d79906390ba81a5",
-      "bio": "https://www.goodwinlaw.com/en/people/a/alfred-candi",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/a/alfred-candi"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "ab6abe0160a2c9f7",
-      "bio": "https://www.goodwinlaw.com/en/people/b/basma-fatmeh",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/b/basma-fatmeh"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "2fa8313505e64585",
-      "bio": "https://www.goodwinlaw.com/en/people/h/hanlon-william",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/h/hanlon-william"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "c8e2513e97a3a381",
-      "bio": "https://www.goodwinlaw.com/en/people/d/douthitt-lee",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/d/douthitt-lee"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "8180f756d87c4574",
-      "bio": "https://www.goodwinlaw.com/en/people/y/yi-youngjun",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/y/yi-youngjun"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "cd6ba14dfda34bf4",
-      "bio": "https://www.goodwinlaw.com/en/people/n/nell-amelia",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/n/nell-amelia"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "7f9a6e07e127b0c9",
-      "bio": "https://www.goodwinlaw.com/en/people/k/klima-ryan",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/k/klima-ryan"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "05b648399977c8a4",
-      "bio": "https://www.goodwinlaw.com/en/people/g/grosshuesch-kelly",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/g/grosshuesch-kelly"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "9b1da14e708487b9",
-      "bio": "https://www.goodwinlaw.com/en/people/m/miller-carrie",
-      "fields": {
-        "listing": {
-          "after": "https://www.goodwinlaw.com/en/people/m/miller-carrie"
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "016b10af8c2b1b43",
@@ -51321,6 +51281,526 @@
       "fields": {
         "listing": {
           "after": "https://www.bhfs.com/people/geoffrey-burr/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "d496e95b88761cc9",
+      "bio": "https://www.kslaw.com/People/Adriana-Dunn",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2023
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "767760cb5c4cb6ab",
+      "bio": "https://www.mccarter.com/people/alexandra-j-jones-phd/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.S.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.S.",
+              1997
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "e8ce034b6f48c0c5",
+      "bio": "https://www.bsfllp.com/people/andrew-huntsinger.html",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2023
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "db8bb04e35cda37f",
+      "bio": "https://www.wiley.law/people-AdrienneKosak",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2009
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "51e780a4951cbcc4",
+      "bio": "https://katten.com/professionals/andrew-pecoraro",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2017
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "66c4ba7ba10e45f5",
+      "bio": "https://www.proskauer.com/professionals/andrew-monthey",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2017
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "c8b2b931ef739e81",
+      "bio": "https://www.steptoe.com/en/lawyers/colby-richardson.html",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2025
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "27860be3c57b4d57",
+      "bio": "https://www.paulweiss.com/professionals/partners-and-counsel/allison-muth",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.B.A.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.B.A.",
+              2006
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "e59fd5bf64816c0f",
+      "bio": "https://www.omm.com/professionals/alexander-ely/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              2009
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "fea17dba62f63792",
+      "bio": "https://www.friedfrank.com/our-people/aamina-shaikh",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.B.A.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.B.A.",
+              2014
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "5470415315ac7b0b",
+      "bio": "https://www.friedfrank.com/our-people/andrew-penman",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              2006
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "b64aec1f828eb821",
+      "bio": "https://www.blankrome.com/people/alyssa-n-glass/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.B.A.",
+              null
+            ],
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.B.A.",
+              2016
+            ],
+            [
+              "J.D.",
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "09d927ac2272dd52",
+      "bio": "https://www.michaelbest.com/people/amanda-wait/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2004
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "20977676528f2270",
+      "bio": "https://www.kelleydrye.com/people/aaron-j-gold",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2015
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "f48670ed4184d498",
+      "bio": "https://www.kutakrock.com/people/b/blumenthal-amy-j",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2007
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "341f40f7a7c9fea8",
+      "bio": "https://www.proskauer.com/professionals/adam-nowicki",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              2016
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "b1f50c0705b3ef64",
+      "bio": "https://www.fmglaw.com/lawyers/amy-hansell/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2003
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "6a89a303d63e36ba",
+      "bio": "https://www.hklaw.com/en/professionals/e/ellis-alison",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2007
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "d9632d55e1c367fb",
+      "bio": "https://www.mayerbrown.com/en/people/s/stephenson-amanda",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2018
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "61f1f7dbb103ef2c",
+      "bio": "https://ktslaw.com/people/m/millsandrewt",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2022
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "2f029fc18198552e",
+      "bio": "https://www.mcdermottlaw.com/people/andrew-b-lowy/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2018
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "5e2efd3a1a620678",
+      "bio": "https://www.wsgr.com/en/people/allie-zunski.html",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2023
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "20866ccfadfc9e5e",
+      "bio": "https://www.stblaw.com/our-team/counsel/amanda-lutick/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              null
+            ],
+            [
+              "B.B.A.",
+              2016
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              2016
+            ],
+            [
+              "B.B.A.",
+              2016
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "id": "f4977df22df52921",
+      "bio": "https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2015
+            ]
+          ]
         }
       }
     }
