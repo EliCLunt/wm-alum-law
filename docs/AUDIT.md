@@ -6,8 +6,8 @@ lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,599 people** published across **191** of **224** firms in scope.
-- **1,392** found and re-checked automatically from firm bios; **207** listed through manual verification.
+- **1,598 people** published across **191** of **224** firms in scope.
+- **1,391** found and re-checked automatically from firm bios; **207** listed through manual verification.
 - **200** people have at least one field set by hand (see *Manual overrides*).
 - **26** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
@@ -573,7 +573,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 
 </details>
 
-### Removed or blocked by hand (8)
+### Removed or blocked by hand (9)
 These bios are kept off the directory on purpose.
 
 - <https://www.bipc.com/people/gregory-t-lowen> — Old bio URL returns 404; the bio moved to https://www.bipc.com/gregory-t-lowen (re-added there).
@@ -584,6 +584,7 @@ These bios are kept off the directory on purpose.
 - <https://www.hlc.com/en/professionals/john-e-osborn> — The firm lists W&M as attendance only, with degrees from other schools.
 - <https://www.klgates.com/lawyers/David-R-Osipovich> — The firm bio describes teaching at W&M. It lists degrees from other schools.
 - <https://www.nelsonmullins.com/professionals/michael-pratt> — The firm lists legal study abroad at W&M. It lists degrees from other schools.
+- <https://www.troutman.com/professionals/brian-hamilton/> — Not a W&M graduate: the bio says he was a visiting third-year law student at Marshall-Wythe and earned his J.D. from the University of Maryland Carey School of Law (2013). The bare W&M law school line in his education list had been read as a J.D.
 
 ## Waiting for review
 
@@ -629,7 +630,7 @@ The pipeline held these entries for review. Possible alumni without a verified l
 
 ## Missing or vague details
 
-- **450** listings have no recorded graduation year (they sort last by year).
+- **449** listings have no recorded graduation year (they sort last by year).
 - **111** listings have no recorded office.
 - **396** listings have no recorded practice category.
 - **0** people have a degree without a specific type.

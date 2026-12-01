@@ -448,6 +448,29 @@ class EducationTests(unittest.TestCase):
                                     graduation_only=True)
         self.assertEqual(degrees, [])
 
+    def test_bare_wm_law_school_beside_another_jd_is_not_a_jd(self):
+        # Troutman's Brian Hamilton: a visiting student at W&M whose J.D. is from Maryland.
+        degrees, ambiguous = school_degrees([
+            "University of Maryland Francis King Carey School of Law, J.D., 2013",
+            "College of William & Mary Marshall-Wythe School of Law",
+            "The Pennsylvania State University, B.A., 2009",
+        ])
+        self.assertEqual(degrees, [])
+        self.assertTrue(ambiguous)
+        # Without another J.D., a bare W&M law school entry is still read as the J.D.
+        degrees, _ = school_degrees(["William & Mary Law School (2008)", "Duke University, B.A., 2005"])
+        self.assertEqual([(d["degree"], d["year"]) for d in degrees], [("J.D.", 2008)])
+        # Jackson Lewis puts the degree on its own line; that is not another school's J.D.
+        degrees, _ = school_degrees(["William & Mary Law School", "J.D.", "2014", "Ursinus College", "B.A.", "2011"])
+        self.assertEqual([d["degree"] for d in degrees], ["J.D."])
+
+    def test_visiting_law_student_is_not_a_degree(self):
+        degrees, _ = school_degrees([
+            "Brian was a visiting third year law student at the Marshall-Wythe School of Law at William & Mary "
+            "and graduated with his J.D. from the University of Maryland’s Carey School of Law."
+        ], graduation_only=True)
+        self.assertEqual(degrees, [])
+
     def test_study_abroad_at_william_and_mary_is_not_a_degree(self):
         degrees, _ = school_degrees(["University of South Carolina School of Law, JD",
                                      "William & Mary Law School, Legal study abroad"])

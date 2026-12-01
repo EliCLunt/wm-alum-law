@@ -9321,5 +9321,11 @@
         }
       ]
     }
+  },
+  {
+    "id": "degree-check-2026-11-30-visiting-brian-hamilton",
+    "action": "hide",
+    "bio": "https://www.troutman.com/professionals/brian-hamilton/",
+    "reason": "Not a W&M graduate: the bio says he was a visiting third-year law student at Marshall-Wythe and earned his J.D. from the University of Maryland Carey School of Law (2013). The bare W&M law school line in his education list had been read as a J.D."
   }
 ]

@@ -340,6 +340,14 @@ def school_degrees(lines, graduation_only=False, infer=True):
     # In an education list, another law school beside a bare W&M entry
     # indicates that the W&M entry is the undergraduate degree.
     other_law_school = any(LAW_SCHOOL.search(line) and not SCHOOL.search(line) for line in lines)
+    # A J.D. from another law school means a bare W&M law school entry was not the J.D.
+    # (e.g. a visiting student), so it is held for review instead of inferred.
+    other_jd = any(
+        re.search(r"\b(?:law school|school of law|law center|college of law|faculty of law)\b", line, re.I)
+        and not SCHOOL.search(line)
+        and any(match.lastgroup == "d0" for match in DEGREE_PATTERN.finditer(line))
+        for line in lines
+    )
     for line in lines:
         if len(line) > 650 or not SCHOOL.search(line):
             continue
@@ -462,6 +470,9 @@ def school_degrees(lines, graduation_only=False, infer=True):
                 ambiguous = True
             elif infer and not graduation_only and len(line) <= 200 and not DEGREE_PATTERN.search(line):
                 # Some firms list schools without degrees, e.g. "William & Mary Law School (2008)".
+                if (law_school or re.search(r"marshall", school.group(), re.I)) and other_jd:
+                    ambiguous = True
+                    continue
                 if law_school or re.search(r"marshall", school.group(), re.I):
                     label = "J.D."
                 elif other_law_school and not re.search(r"mason|business", school.group(), re.I):

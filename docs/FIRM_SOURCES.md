@@ -300,7 +300,7 @@ Find other firms and any browser steps below.
   - <https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=William+%26+Mary+Law+School>
   - Search Professionals > Law School field (despite the name it lists colleges too); type 'William'. 2026-11-30: 5 + 1 + 0 = 6. The filter misses Jessica Lynn Mattavi and Natalia Rezai, whose bios list 'William & Mary School of Law J.D.'; 8 alumni in total.
 
-## 33. Troutman Pepper Locke — 78 published
+## 33. Troutman Pepper Locke — 77 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 2157 candidate URLs, 2155 read, 0 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Partial access)
