@@ -6,10 +6,9 @@ the firm's own site. Re-run after each refresh:
 
     python -m pipeline.sources_report
 """
-import json
 from collections import Counter
-from pathlib import Path
 from typing import NamedTuple
+from urllib.parse import urlencode
 
 from .common import CACHE, CONFIG, DATA, PUBLIC, ROOT, load_firms, read_json
 
@@ -65,6 +64,15 @@ def method(firm, manual_count, discovered):
     return text + "."
 
 
+def format_check(item):
+    if isinstance(item, dict):
+        return f"[{item['label']}](<{item['url']}>)"
+    url, space, instructions = item.partition(" ")
+    if url.startswith("https://"):
+        return f"<{url}>{space}{instructions}"
+    return item
+
+
 def main():
     firms = load_firms()
     directory = read_json(PUBLIC, {})
@@ -79,8 +87,26 @@ def main():
         "*Read* counts pages assessed for eligibility. *Held* counts the pages with unclear degrees or titles.",
         "The verification notes point to firm search filters, rosters, or other firm sources when available.",
         "",
+        "## Daily checks",
+        "",
+        "1. Read the newest entries in the [change ledger](CHANGE_LEDGER.md) to see what the daily refresh found.",
+        "2. For a firm you want to spot-check, open its saved school searches and the matching W&M in BigLaw roster.",
+        "   Follow **Next** or **Load More** to the end of each search. Count someone once if they appear under multiple school names.",
+        "3. Compare names, even when the totals match. Open any discrepant bio to verify its current firm, role, and exact W&M degree.",
+        "   Some firm filters skip people whose bios name W&M. Check a listing's bio before treating it as a departure.",
+        "",
+        "| Firm | Saved school searches | W&M in BigLaw |",
+        "| --- | --- | --- |",
     ]
     ordered = sorted(firms.values(), key=lambda firm: (firm["rank"] or 999, firm["name"]))
+    for firm in ordered:
+        checks = firm.get("check") or []
+        links = [format_check(item) for item in checks if isinstance(item, dict)]
+        if links and not firm.get("merged_into"):
+            query = urlencode({"firm": firm["name"]})
+            roster = f"https://wmbiglaw.com/?{query}#directory"
+            lines.append(f"| {firm['name']} | {' · '.join(links)} | [View roster]({roster}) |")
+    lines.extend(["", "Find other firms and any browser steps below.", ""])
     for firm in ordered:
         scan = crawl_numbers(firm["id"])
         lines.append(f"## {firm['rank'] or 'Boutique'}. {firm['name']} — {published[firm['id']]} published")
@@ -98,7 +124,7 @@ def main():
             checks = [checks]
         if checks:
             lines.append("- **How to verify:**")
-            lines.extend(f"  - {item if not item.startswith('http') else f'<{item}>'}" for item in checks)
+            lines.extend(f"  - {format_check(item)}" for item in checks)
         elif not firm.get("merged_into"):
             lines.append("- **How to verify:** *not recorded yet*")
         if firm.get("note"):

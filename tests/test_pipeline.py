@@ -12,7 +12,7 @@ from pipeline.extract import extract, get_title, is_profile, school_degrees
 from pipeline.manual import degree_for
 from pipeline.model import PracticeNormalizer
 from pipeline.reports import ledger_entries
-from pipeline.sources_report import CrawlNumbers, crawl_numbers
+from pipeline.sources_report import CrawlNumbers, crawl_numbers, format_check
 from pipeline.tidy import tidy_name, tidy_offices, tidy_title
 
 
@@ -536,6 +536,13 @@ class EducationTests(unittest.TestCase):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_source_links_keep_browser_instructions_outside_the_url(self):
+        url = "https://example.com/people?school=123#results"
+        self.assertEqual(format_check({"label": "William & Mary Law School", "url": url}),
+                         f"[William & Mary Law School](<{url}>)")
+        self.assertEqual(format_check(url + " → Education"), f"<{url}> → Education")
+        self.assertEqual(format_check("Open the Education filter."), "Open the Education filter.")
+
     def test_crawl_counts_do_not_treat_redirects_and_missing_pages_as_read(self):
         pages = {str(index): {"status": status} for index, status in enumerate([
             "verified", "no_school", "other_affiliation", "inactive_title", "unclear_title",

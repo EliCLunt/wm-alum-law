@@ -14,7 +14,7 @@ A searchable directory of William & Mary graduates working at the largest U.S. l
 
 - **Crawling.** A Python pipeline finds each firm's public bios through its sitemaps and people pages, reads the education section, and keeps people with a W&M degree. It follows each site's robots.txt rules and crawl delays.
 - **Hand-verified firms.** Some firms block automated requests. Their alumni are checked by hand from the firm's own people search or bio and recorded in [`config/manual-alumni.json`](config/manual-alumni.json), with the evidence for each person.
-- **A documented route for every firm.** [`docs/FIRM_SOURCES.md`](docs/FIRM_SOURCES.md) explains how each firm's alumni are found and, where the firm's site allows, gives the exact search link that reproduces the count, so any number on the site can be rechecked.
+- **Firm verification routes.** [`docs/FIRM_SOURCES.md`](docs/FIRM_SOURCES.md) explains how each firm's alumni are found and gives search links or browser steps where available.
 - **Standardized fields.** Degrees use standard abbreviations, practice areas map to 36 shared categories, seniority is grouped into Partner, Counsel, Associate, and Support, and suburban offices are grouped with their metro area in the location filter.
 - **A change ledger and an audit.** [`docs/CHANGE_LEDGER.md`](docs/CHANGE_LEDGER.md) records every addition, removal, move, promotion, and correction with the reason for it. [`docs/AUDIT.md`](docs/AUDIT.md) lists where the directory may be incomplete or wrong: firms with gaps, people not re-checked automatically, inferred details, manual overrides, and the standing assumptions. Both are rebuilt after every refresh.
 - **Review before publishing.** Unclear degrees, possible duplicates, and bios that disappear go to a review list instead of publishing automatically. Every manual correction is recorded with its reason in [`data/decisions.json`](data/decisions.json).
@@ -22,6 +22,8 @@ A searchable directory of William & Mary graduates working at the largest U.S. l
 ## Updates
 
 A GitHub Actions workflow refreshes the directory every day at 09:23 UTC: it rechecks bios, picks up new hires, promotions, and office moves, and redeploys the site.
+
+Start with the [change ledger](docs/CHANGE_LEDGER.md) for the latest verified changes. For a browser check, bookmark [Daily checks](docs/FIRM_SOURCES.md#daily-checks). It pairs each saved firm school filter with the corresponding W&M in BigLaw roster. The [workflow run history](https://github.com/EliCLunt/wm-alum-law/actions/workflows/directory.yml) shows when the refresh last ran and provides the `directory-review` download for scheduled and manually triggered runs.
 
 ## Suggestions
 

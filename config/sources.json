@@ -13,7 +13,9 @@
       "#bioOffice a"
     ],
     "check": [
-      "https://www.hunton.com/people \u2192 school/education filter \u2192 select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names."
+      {"label": "The College of William & Mary", "url": "https://www.hunton.com/people?do_item_search=1&school=20067#form-search-results"},
+      {"label": "William & Mary Law School", "url": "https://www.hunton.com/people?do_item_search=1&school=20103#form-search-results"},
+      "People → School. Checked 2026-11-30: 21 and 39 results, 57 distinct people, all listed."
     ]
   },
   "latham": {
@@ -55,6 +57,12 @@
     ],
     "profile_paths": [
       "/people"
+    ],
+    "check": [
+      {"label": "William & Mary Law School", "url": "https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Law+School"},
+      {"label": "The College of William & Mary", "url": "https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=The+College+of+William+%26+Mary"},
+      {"label": "William & Mary Raymond A. Mason School of Business", "url": "https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Raymond+A.+Mason+School+of+Business"},
+      "People → School. Run each filter individually and follow the numbered pages. Checked 2026-11-30: 52, 37, and 1 results, 80 distinct people, all listed. The directory also includes Annabelle G. Glassman, whose bio confirms her W&M B.A."
     ]
   },
   "cooley.com": {
@@ -141,9 +149,9 @@
       ".people__hero__offices__office > div:first-child"
     ],
     "check": [
-      "https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary",
-      "https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law",
-      "https://www.williamsmullen.com/people \u2192 school/education filter \u2192 select each of: 'College of William & Mary'; 'College of William & Mary School of Law'. Compare the combined list with the published names."
+      {"label": "College of William & Mary", "url": "https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary"},
+      {"label": "College of William & Mary School of Law", "url": "https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law"},
+      "People → Education. Follow Next at the bottom of each search. Checked 2026-11-30: 19 and 33 results across two and four pages, respectively. All 45 distinct profiles match the directory."
     ]
   },
   "squirepattonboggs.com": {
@@ -244,6 +252,14 @@
   "venable.com": {
     "office": [
       ".hero__contact a[href*=\"/offices/\"]"
+    ],
+    "check": [
+      {"label": "College of William & Mary", "url": "https://www.venable.com/professionals?school=1e16a5d10b2d473190673c970350d3a3"},
+      {"label": "College of William & Mary, Marshall-Wythe School of Law", "url": "https://www.venable.com/professionals?school=36d4e104796043e3858006b1cdc8762c"},
+      {"label": "The College of William & Mary", "url": "https://www.venable.com/professionals?school=9c00896f40b949e0bcddf56612fcba3f"},
+      {"label": "William & Mary Marshall-Wythe School of Law", "url": "https://www.venable.com/professionals?school=f5e92440503e49b4965bf76ac7ea1c20"},
+      {"label": "William & Mary School of Law", "url": "https://www.venable.com/professionals?school=5d9b186490634eb5a50b16dbfdbdafa6"},
+      "Professionals → Advanced Search Options → Schools. The last filter needed Load More. Checked 2026-11-30: 6, 1, 4, 4, and 21 results, 36 distinct people, all listed."
     ]
   },
   "sidley.com": {
@@ -876,21 +892,21 @@
   "bclplaw.com": {
     "directories": ["/en-US/people/index.html"],
     "check": [
-      "https://www.bclplaw.com/en-US/people/index.html?sc=1000968",
+      {"label": "College of William and Mary", "url": "https://www.bclplaw.com/en-US/people/index.html?sc=1000968"},
       "Advanced Search → School → College of William and Mary. The two results are Lauren A. Ford and Kurt Steinhouse. Both bios were checked."
     ]
   },
   "seyfarth.com": {
     "check": [
-      "https://www.seyfarth.com/people/index.html?sc=23830",
-      "https://www.seyfarth.com/people/index.html?sc=23829",
-      "https://www.seyfarth.com/people/index.html?sc=18025",
+      {"label": "William and Mary Law School", "url": "https://www.seyfarth.com/people/index.html?sc=23830"},
+      {"label": "College of William and Mary", "url": "https://www.seyfarth.com/people/index.html?sc=23829"},
+      {"label": "College of William and Mary Marshall Wythe School of Law", "url": "https://www.seyfarth.com/people/index.html?sc=18025"},
       "The three school filters return 3 for William and Mary Law School, 6 for College of William and Mary, and 1 for College of William and Mary Marshall Wythe School of Law. Wendy Thomas Wendrowski appears in two filters and has both a W&M BA and JD. All nine distinct bios were checked."
     ]
   },
   "nixonpeabody.com": {
     "check": [
-      "https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School",
+      {"label": "William & Mary Law School", "url": "https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School"},
       "Open additional filters → Law School → William & Mary Law School. The two results are Kaitlyn B. Greene and Carmen Saab. Both bios were checked. The filter covers law schools."
     ]
   },
@@ -1170,12 +1186,12 @@
   },
   "troutman.com": {
     "check": [
-      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400",
-      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666",
-      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617",
-      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179",
-      "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748",
-      "Our People > More Filters > School, one W&M spelling at a time (click 'Load more' for the full list). 2026-11-30 counts: 30 + 3 + 2 + 4 + 45 = 84 listings; people with two W&M degrees appear under both, so the unique total is lower. 78 published. The keyword search (?_bio_keyword=) is not a school filter: it matches any bio that mentions W&M (132 results)."
+      {"label": "College of William & Mary", "url": "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400"},
+      {"label": "College of William & Mary, Marshall-Wythe School of Law", "url": "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666"},
+      {"label": "College of William & Mary, Raymond A. Mason School of Business", "url": "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617"},
+      {"label": "The College of William & Mary", "url": "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179"},
+      {"label": "William & Mary Law School", "url": "https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748"},
+      "Our People → More Filters → School. Open each filter separately and use Load More. Checked 2026-11-30: 30, 3, 2, 4, and 45 results, 77 distinct people, all listed. The directory also includes Bernice H. Cilley, whose bio confirms her W&M J.D."
     ]
   },
   "dechert.com": {

@@ -5,12 +5,33 @@ The crawl counts refer to candidate URLs, which can include duplicates, redirect
 *Read* counts pages assessed for eligibility. *Held* counts the pages with unclear degrees or titles.
 The verification notes point to firm search filters, rosters, or other firm sources when available.
 
+## Daily checks
+
+1. Read the newest entries in the [change ledger](CHANGE_LEDGER.md) to see what the daily refresh found.
+2. For a firm you want to spot-check, open its saved school searches and the matching W&M in BigLaw roster.
+   Follow **Next** or **Load More** to the end of each search. Count someone once if they appear under multiple school names.
+3. Compare names, even when the totals match. Open any discrepant bio to verify its current firm, role, and exact W&M degree.
+   Some firm filters skip people whose bios name W&M. Check a listing's bio before treating it as a departure.
+
+| Firm | Saved school searches | W&M in BigLaw |
+| --- | --- | --- |
+| Troutman Pepper Locke | [College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400>) · [College of William & Mary, Marshall-Wythe School of Law](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666>) · [College of William & Mary, Raymond A. Mason School of Business](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617>) · [The College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179>) · [William & Mary Law School](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748>) | [View roster](https://wmbiglaw.com/?firm=Troutman+Pepper+Locke#directory) |
+| McGuireWoods | [William & Mary Law School](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Law+School>) · [The College of William & Mary](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=The+College+of+William+%26+Mary>) · [William & Mary Raymond A. Mason School of Business](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Raymond+A.+Mason+School+of+Business>) | [View roster](https://wmbiglaw.com/?firm=McGuireWoods#directory) |
+| Seyfarth Shaw | [William and Mary Law School](<https://www.seyfarth.com/people/index.html?sc=23830>) · [College of William and Mary](<https://www.seyfarth.com/people/index.html?sc=23829>) · [College of William and Mary Marshall Wythe School of Law](<https://www.seyfarth.com/people/index.html?sc=18025>) | [View roster](https://wmbiglaw.com/?firm=Seyfarth+Shaw#directory) |
+| Hunton Andrews Kurth | [The College of William & Mary](<https://www.hunton.com/people?do_item_search=1&school=20067#form-search-results>) · [William & Mary Law School](<https://www.hunton.com/people?do_item_search=1&school=20103#form-search-results>) | [View roster](https://wmbiglaw.com/?firm=Hunton+Andrews+Kurth#directory) |
+| Bryan Cave Leighton Paisner | [College of William and Mary](<https://www.bclplaw.com/en-US/people/index.html?sc=1000968>) | [View roster](https://wmbiglaw.com/?firm=Bryan+Cave+Leighton+Paisner#directory) |
+| Venable | [College of William & Mary](<https://www.venable.com/professionals?school=1e16a5d10b2d473190673c970350d3a3>) · [College of William & Mary, Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=36d4e104796043e3858006b1cdc8762c>) · [The College of William & Mary](<https://www.venable.com/professionals?school=9c00896f40b949e0bcddf56612fcba3f>) · [William & Mary Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=f5e92440503e49b4965bf76ac7ea1c20>) · [William & Mary School of Law](<https://www.venable.com/professionals?school=5d9b186490634eb5a50b16dbfdbdafa6>) | [View roster](https://wmbiglaw.com/?firm=Venable#directory) |
+| Nixon Peabody | [William & Mary Law School](<https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School>) | [View roster](https://wmbiglaw.com/?firm=Nixon+Peabody#directory) |
+| Williams Mullen | [College of William & Mary](<https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary>) · [College of William & Mary School of Law](<https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law>) | [View roster](https://wmbiglaw.com/?firm=Williams+Mullen#directory) |
+
+Find other firms and any browser steps below.
+
 ## 1. Kirkland & Ellis — 23 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 4251 candidate URLs, 4249 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.kirkland.com/lawyers → School filter → 'William & Mary Law School' (the only W&M entry; undergraduate schools are not listed).>
+  - <https://www.kirkland.com/lawyers> → School filter → 'William & Mary Law School' (the only W&M entry; undergraduate schools are not listed).
 
 ## 2. Latham & Watkins — 22 published
 
@@ -33,21 +54,21 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 2321 candidate URLs, 2321 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.gibsondunn.com/people/ → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.gibsondunn.com/people/> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 5. Skadden — 11 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 2119 candidate URLs, 2119 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.skadden.com/professionals → education field ('Start Typing...') → type 'Mary' and pick each W&M entry.>
+  - <https://www.skadden.com/professionals> → education field ('Start Typing...') → type 'Mary' and pick each W&M entry.
 
 ## 6. Sidley Austin — 25 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 2066 candidate URLs, 2066 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.sidley.com/en/people → 'Search Education' field → type 'Mary' and pick each W&M entry.>
+  - <https://www.sidley.com/en/people> → 'Search Education' field → type 'Mary' and pick each W&M entry.
 
 ## 7. Ropes & Gray — 9 published
 
@@ -90,7 +111,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 2081 candidate URLs, 2080 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
-  - <https://www.morganlewis.com/our-people > More Search Options > School: type 'William' and pick each W&M entry in turn, then Search (the URL does not change): 'College of William & Mary', 'College of William & Mary, Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School', 'William and Mary School of Law'.>
+  - <https://www.morganlewis.com/our-people> > More Search Options > School: type 'William' and pick each W&M entry in turn, then Search (the URL does not change): 'College of William & Mary', 'College of William & Mary, Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School', 'William and Mary School of Law'.
   - 2026-11-30: the five searches return 17, 7, 17, 12 and 12 results (the spelling pairs are merged by the site) - 22 unique people = 22 published, same people.
 
 ## 12. Hogan Lovells Cadwalader — 35 published
@@ -98,7 +119,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** The firm's own people search, filtered by each W&M school name, is queried automatically; every bio it returns is fetched and checked.
 - **Crawl:** 51 candidate URLs, 51 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **How to verify:**
-  - <https://www.hlc.com/en/people → Expand search options → Education → 'College of William & Mary' and 'William & Mary Law School'. Automated through the same search's API.>
+  - <https://www.hlc.com/en/people> → Expand search options → Education → 'College of William & Mary' and 'William & Mary Law School'. Automated through the same search's API.
 
 ## 13. Paul, Weiss — 10 published
 
@@ -284,12 +305,12 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 2157 candidate URLs, 2155 read, 0 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
-  - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400>
-  - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666>
-  - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617>
-  - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179>
-  - <https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748>
-  - Our People > More Filters > School, one W&M spelling at a time (click 'Load more' for the full list). 2026-11-30 counts: 30 + 3 + 2 + 4 + 45 = 84 listings; people with two W&M degrees appear under both, so the unique total is lower. 78 published. The keyword search (?_bio_keyword=) is not a school filter: it matches any bio that mentions W&M (132 results).
+  - [College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400>)
+  - [College of William & Mary, Marshall-Wythe School of Law](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666>)
+  - [College of William & Mary, Raymond A. Mason School of Business](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-raymond-a-mason-school-of-business-43617>)
+  - [The College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=the-college-of-william-mary-554179>)
+  - [William & Mary Law School](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=william-mary-law-school-8748>)
+  - Our People → More Filters → School. Open each filter separately and use Load More. Checked 2026-11-30: 30, 3, 2, 4, and 45 results, 77 distinct people, all listed. The directory also includes Bernice H. Cilley, whose bio confirms her W&M J.D.
 
 ## 34. Orrick — 13 published
 
@@ -371,7 +392,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1076 candidate URLs, 1075 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.mofo.com/people > More Search Options > Education: 'College of William & Mary', then 'William & Mary School of Law' (the URL does not change). 2026-11-30: 3 + 2 = 5 (Fitz Collings, Jeff Jaeckel, Scott Lesmes, Daniel Farraye, Sam Habein). Three were missing from the site because a temporary connection failure marked their bios as errors; they are re-read before publishing.>
+  - <https://www.mofo.com/people> > More Search Options > Education: 'College of William & Mary', then 'William & Mary School of Law' (the URL does not change). 2026-11-30: 3 + 2 = 5 (Fitz Collings, Jeff Jaeckel, Scott Lesmes, Daniel Farraye, Sam Habein). Three were missing from the site because a temporary connection failure marked their bios as errors; they are re-read before publishing.
 
 ## 43. Foley & Lardner — 14 published
 
@@ -419,7 +440,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1610 candidate URLs, 1610 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **How to verify:**
-  - <https://www.klgates.com/People → school/education filter → select each of: 'College of William and Mary'; 'William and Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.klgates.com/People> → school/education filter → select each of: 'College of William and Mary'; 'William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 49. Winston & Strawn — 10 published
 
@@ -465,7 +486,11 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
 - **Crawl:** 1099 candidate URLs, 1099 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **Checked by hand:** 1 people
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [William & Mary Law School](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Law+School>)
+  - [The College of William & Mary](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=The+College+of+William+%26+Mary>)
+  - [William & Mary Raymond A. Mason School of Business](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Raymond+A.+Mason+School+of+Business>)
+  - People → School. Run each filter individually and follow the numbered pages. Checked 2026-11-30: 52, 37, and 1 results, 80 distinct people, all listed. The directory also includes Annabelle G. Glassman, whose bio confirms her W&M B.A.
 
 ## 55. Polsinelli — 8 published
 
@@ -493,7 +518,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 711 candidate URLs, 689 read, 0 queued, 0 failed, 22 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.velaw.com/people/ → school/education filter → select each of: 'William and Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.velaw.com/people/> → school/education filter → select each of: 'William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 59. BakerHostetler — 6 published
 
@@ -506,7 +531,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1117 candidate URLs, 923 read, 0 queued, 0 failed, 11 redirected or unconfirmed, 183 gone, 1 held (Discovery active)
 - **How to verify:**
-  - <https://www.nelsonmullins.com/professionals → school/education filter → select each of: 'College of William and Mary'; 'College of William and Mary School of Law'; 'Marshall-Wythe School of Law, College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.nelsonmullins.com/professionals> → school/education filter → select each of: 'College of William and Mary'; 'College of William and Mary School of Law'; 'Marshall-Wythe School of Law, College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 61. Taft — 15 published
 
@@ -525,9 +550,9 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1089 candidate URLs, 153 read, 934 queued, 2 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.seyfarth.com/people/index.html?sc=23830>
-  - <https://www.seyfarth.com/people/index.html?sc=23829>
-  - <https://www.seyfarth.com/people/index.html?sc=18025>
+  - [William and Mary Law School](<https://www.seyfarth.com/people/index.html?sc=23830>)
+  - [College of William and Mary](<https://www.seyfarth.com/people/index.html?sc=23829>)
+  - [College of William and Mary Marshall Wythe School of Law](<https://www.seyfarth.com/people/index.html?sc=18025>)
   - The three school filters return 3 for William and Mary Law School, 6 for College of William and Mary, and 1 for College of William and Mary Marshall Wythe School of Law. Wendy Thomas Wendrowski appears in two filters and has both a W&M BA and JD. All nine distinct bios were checked.
 
 ## 64. Hunton Andrews Kurth — 57 published
@@ -535,7 +560,9 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 817 candidate URLs, 814 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.hunton.com/people → school/education filter → select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - [The College of William & Mary](<https://www.hunton.com/people?do_item_search=1&school=20067#form-search-results>)
+  - [William & Mary Law School](<https://www.hunton.com/people?do_item_search=1&school=20103#form-search-results>)
+  - People → School. Checked 2026-11-30: 21 and 39 results, 57 distinct people, all listed.
 
 ## 65. Pillsbury — 7 published
 
@@ -549,21 +576,27 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 639 candidate URLs, 639 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://katten.com/professionals → school/education filter → select each of: 'College of William and Mary'; 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://katten.com/professionals> → school/education filter → select each of: 'College of William and Mary'; 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 67. Bryan Cave Leighton Paisner — 2 published
 
 - **Method:** Automated crawl uses site sitemaps and people directory pages.
 - **Crawl:** 1116 candidate URLs, 428 read, 686 queued, 2 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
-  - <https://www.bclplaw.com/en-US/people/index.html?sc=1000968>
+  - [College of William and Mary](<https://www.bclplaw.com/en-US/people/index.html?sc=1000968>)
   - Advanced Search → School → College of William and Mary. The two results are Lauren A. Ford and Kurt Steinhouse. Both bios were checked.
 
 ## 68. Venable — 36 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 849 candidate URLs, 849 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
-- **How to verify:** *not recorded yet*
+- **How to verify:**
+  - [College of William & Mary](<https://www.venable.com/professionals?school=1e16a5d10b2d473190673c970350d3a3>)
+  - [College of William & Mary, Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=36d4e104796043e3858006b1cdc8762c>)
+  - [The College of William & Mary](<https://www.venable.com/professionals?school=9c00896f40b949e0bcddf56612fcba3f>)
+  - [William & Mary Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=f5e92440503e49b4965bf76ac7ea1c20>)
+  - [William & Mary School of Law](<https://www.venable.com/professionals?school=5d9b186490634eb5a50b16dbfdbdafa6>)
+  - Professionals → Advanced Search Options → Schools. The last filter needed Load More. Checked 2026-11-30: 6, 1, 4, 4, and 21 results, 36 distinct people, all listed.
 
 ## 69. Fenwick — 1 published
 
@@ -649,7 +682,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Crawl:** 7 candidate URLs, 2 read, 5 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **Checked by hand:** 6 people
 - **How to verify:**
-  - <https://www.cozen.com/people → Law School filter → 'College of William and Mary', then 'William & Mary Law School' (the filter does not change the URL).>
+  - <https://www.cozen.com/people> → Law School filter → 'College of William and Mary', then 'William & Mary Law School' (the filter does not change the URL).
 - **Note:** People listing loads from /data, which robots.txt disallows; alumni come from the site's search page.
 
 ## 81. Jenner & Block — 5 published
@@ -666,7 +699,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1397 candidate URLs, 1386 read, 0 queued, 0 failed, 8 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.huschblackwell.com/people → school/education filter → select each of: 'College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.huschblackwell.com/people> → school/education filter → select each of: 'College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 83. Mintz — 5 published
 
@@ -680,7 +713,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Crawl:** 10 candidate URLs, 0 read, 10 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Source needs review)
 - **Checked by hand:** 10 people
 - **How to verify:**
-  - <https://www.duanemorris.com/site/listings/peoplesearch.html → Attorneys tab → type 'Mary' in Educational Institutions → pick 'College of William & Mary', submit; repeat with 'College of William and Mary, Marshall-Wythe School of Law' and 'William and Mary School of Law' (the filter does not change the URL).>
+  - <https://www.duanemorris.com/site/listings/peoplesearch.html> → Attorneys tab → type 'Mary' in Educational Institutions → pick 'College of William & Mary', submit; repeat with 'College of William and Mary, Marshall-Wythe School of Law' and 'William and Mary School of Law' (the filter does not change the URL).
 
 ## 85. Haynes Boone — 10 published
 
@@ -705,7 +738,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 831 candidate URLs, 288 read, 541 queued, 2 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School>
+  - [William & Mary Law School](<https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School>)
   - Open additional filters → Law School → William & Mary Law School. The two results are Kaitlyn B. Greene and Carmen Saab. Both bios were checked. The filter covers law schools.
 
 ## 89. Ballard Spahr — 10 published
@@ -713,14 +746,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 763 candidate URLs, 761 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.ballardspahr.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.ballardspahr.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 90. Davis Wright Tremaine — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 825 candidate URLs, 825 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.dwt.com/people → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
+  - <https://www.dwt.com/people> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 91. ArentFox Schiff — 8 published
 
@@ -823,7 +856,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 346 candidate URLs, 346 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.cahill.com/professionals → school/education filter → select each of: 'The College of William & Mary'; 'The College of William and Mary'. Compare the combined list with the published names.>
+  - <https://www.cahill.com/professionals> → school/education filter → select each of: 'The College of William & Mary'; 'The College of William and Mary'. Compare the combined list with the published names.
 
 ## 108. Loeb & Loeb — 2 published
 
@@ -836,7 +869,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 591 candidate URLs, 590 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.swlaw.com/people/ → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.swlaw.com/people/> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 110. Fisher Phillips — 9 published
 
@@ -849,7 +882,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 1087 candidate URLs, 702 read, 0 queued, 43 failed, 80 redirected or unconfirmed, 262 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.hollandhart.com/people → school/education filter → select each of: 'College of William and Mary'; 'William & Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.hollandhart.com/people> → school/education filter → select each of: 'College of William and Mary'; 'William & Mary School of Law'. Compare the combined list with the published names.
 
 ## 112. Dinsmore — 5 published
 
@@ -868,14 +901,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 521 candidate URLs, 517 read, 0 queued, 0 failed, 4 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.honigman.com/professionals → school/education filter → select each of: 'The College of William & Mary'. Compare the combined list with the published names.>
+  - <https://www.honigman.com/professionals> → school/education filter → select each of: 'The College of William & Mary'. Compare the combined list with the published names.
 
 ## 115. Quarles & Brady — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 659 candidate URLs, 634 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 25 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.quarles.com/people → school/education filter → select each of: 'William & Mary'; 'William & Mary Law School'; 'William & Mary Raymond A. Mason School of Business'. Compare the combined list with the published names.>
+  - <https://www.quarles.com/people> → school/education filter → select each of: 'William & Mary'; 'William & Mary Law School'; 'William & Mary Raymond A. Mason School of Business'. Compare the combined list with the published names.
 
 ## 116. Benesch — 1 published
 
@@ -911,7 +944,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 717 candidate URLs, 713 read, 0 queued, 0 failed, 4 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.maynardnexsen.com/professionals → school/education filter → select each of: 'College of William & Mary'; 'College of William & Mary Law School'; 'College of William and Mary'; 'The College of William & Mary'. Compare the combined list with the published names.>
+  - <https://www.maynardnexsen.com/professionals> → school/education filter → select each of: 'College of William & Mary'; 'College of William & Mary Law School'; 'College of William and Mary'; 'The College of William & Mary'. Compare the combined list with the published names.
 
 ## 121. Dickinson Wright — 0 published
 
@@ -939,7 +972,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 353 candidate URLs, 353 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.chapman.com/people → school/education filter → select each of: 'College of William and Mary'. Compare the combined list with the published names.>
+  - <https://www.chapman.com/people> → school/education filter → select each of: 'College of William and Mary'. Compare the combined list with the published names.
 
 ## 125. Bracewell — 5 published
 
@@ -952,7 +985,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 441 candidate URLs, 438 read, 0 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.vorys.com/professionals → school/education filter → select each of: 'College of William and Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.vorys.com/professionals> → school/education filter → select each of: 'College of William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 127. Finnegan — 9 published
 
@@ -971,14 +1004,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 627 candidate URLs, 627 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.kutakrock.com/people → school/education filter → select each of: 'College of William and Mary School of Law'; 'William and Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.kutakrock.com/people> → school/education filter → select each of: 'College of William and Mary School of Law'; 'William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 130. Stinson — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 530 candidate URLs, 527 read, 0 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.stinson.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.stinson.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 131. Buchanan Ingersoll & Rooney — 1 published
 
@@ -986,14 +1019,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Crawl:** 1 candidate URLs, 0 read, 1 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Source needs review)
 - **Checked by hand:** 1 people
 - **How to verify:**
-  - <https://www.bipc.com/people → Filter → Schools → each W&M spelling (8 variants; the filter does not change the URL). Owner confirmed 1 result.>
+  - <https://www.bipc.com/people> → Filter → Schools → each W&M spelling (8 variants; the filter does not change the URL). Owner confirmed 1 result.
 
 ## 132. McCarter & English — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 461 candidate URLs, 461 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.mccarter.com/people/ → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.mccarter.com/people/> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 133. Winstead — 3 published
 
@@ -1001,21 +1034,21 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Crawl:** 321 candidate URLs, 321 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:**
-  - <https://www.winstead.com/People → school/education filter → select each of: 'William & Mary Law School'; 'College of William and Mary'. Compare the combined list with the published names.>
+  - <https://www.winstead.com/People> → school/education filter → select each of: 'William & Mary Law School'; 'College of William and Mary'. Compare the combined list with the published names.
 
 ## 134. Foley Hoag — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 354 candidate URLs, 354 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://foleyhoag.com/people/ → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
+  - <https://foleyhoag.com/people/> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 135. Moore & Van Allen — 12 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 447 candidate URLs, 447 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.mvalaw.com/people → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
+  - <https://www.mvalaw.com/people> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 136. Saul Ewing — 6 published
 
@@ -1043,7 +1076,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 408 candidate URLs, 408 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.stoel.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.stoel.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 140. Brownstein Hyatt Farber Schreck — 0 published
 
@@ -1083,7 +1116,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 539 candidate URLs, 539 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.fredlaw.com/professionals → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.fredlaw.com/professionals> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 146. Kelley Drye & Warren — 6 published
 
@@ -1096,7 +1129,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 438 candidate URLs, 435 read, 0 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.burr.com/people → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.burr.com/people> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 148. Allen Matkins — 2 published
 
@@ -1109,7 +1142,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 330 candidate URLs, 329 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.ebglaw.com/people → school/education filter → select each of: 'College of William and Mary'; 'The College of William and Mary'. Compare the combined list with the published names.>
+  - <https://www.ebglaw.com/people> → school/education filter → select each of: 'College of William and Mary'; 'The College of William and Mary'. Compare the combined list with the published names.
 
 ## 150. Hinshaw & Culbertson — 1 published
 
@@ -1146,7 +1179,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 392 candidate URLs, 392 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.carltonfields.com/people → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.carltonfields.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 156. Butler Snow — 3 published
 
@@ -1178,14 +1211,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 229 candidate URLs, 229 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.wiley.law/people → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.wiley.law/people> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 161. Day Pitney — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 265 candidate URLs, 265 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.daypitney.com/attorneys → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'; 'William and Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.daypitney.com/attorneys> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'; 'William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 162. Goulston & Storrs — 0 published
 
@@ -1206,7 +1239,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 379 candidate URLs, 379 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **How to verify:**
-  - <https://www.sgrlaw.com/attorneys → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
+  - <https://www.sgrlaw.com/attorneys> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 165. Kobre & Kim — 0 published
 
@@ -1233,7 +1266,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 123 candidate URLs, 122 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.kasowitz.com/people → school/education filter → select each of: 'William & Mary'. Compare the combined list with the published names.>
+  - <https://www.kasowitz.com/people> → school/education filter → select each of: 'William & Mary'. Compare the combined list with the published names.
 
 ## 169. Pryor Cashman — 3 published
 
@@ -1246,14 +1279,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 300 candidate URLs, 299 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.shutts.com/professionals → school/education filter → select each of: 'College of William & Mary School of Law'. Compare the combined list with the published names.>
+  - <https://www.shutts.com/professionals> → school/education filter → select each of: 'College of William & Mary School of Law'. Compare the combined list with the published names.
 
 ## 171. Fennemore — 0 published
 
 - **Method:** Automated crawl uses people sitemap and people directory pages.
 - **Crawl:** 463 candidate URLs, 455 read, 0 queued, 6 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.fennemorelaw.com/people/ → school/education filter → select each of: 'The College of William and Mary'. Compare the combined list with the published names.>
+  - <https://www.fennemorelaw.com/people/> → school/education filter → select each of: 'The College of William and Mary'. Compare the combined list with the published names.
 
 ## 172. Freeman Mathis & Gary — 3 published
 
@@ -1274,9 +1307,9 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 287 candidate URLs, 286 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
-  - <https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary>
-  - <https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law>
-  - <https://www.williamsmullen.com/people → school/education filter → select each of: 'College of William & Mary'; 'College of William & Mary School of Law'. Compare the combined list with the published names.>
+  - [College of William & Mary](<https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary>)
+  - [College of William & Mary School of Law](<https://www.williamsmullen.com/people?f%5B0%5D=education_new%3ACollege%20of%20William%20%26%20Mary%20School%20of%20Law>)
+  - People → Education. Follow Next at the bottom of each search. Checked 2026-11-30: 19 and 33 results across two and four pages, respectively. All 45 distinct profiles match the directory.
 
 ## 175. Robinson+Cole — 4 published
 
@@ -1307,7 +1340,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses people sitemap and people directory pages.
 - **Crawl:** 217 candidate URLs, 217 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.gmlaw.com/our-people/ — compare the people directory with the bios in the firm's sitemap and check each bio's Education section.>
+  - <https://www.gmlaw.com/our-people/> — compare the people directory with the bios in the firm's sitemap and check each bio's Education section.
 
 ## 180. Offit Kurman — 4 published
 
@@ -1338,21 +1371,21 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 240 candidate URLs, 240 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.agg.com/professionals → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.agg.com/professionals> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 185. Hodgson Russ — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 286 candidate URLs, 286 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.hodgsonruss.com/professionals → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.hodgsonruss.com/professionals> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 186. Miles & Stockbridge — 11 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
 - **Crawl:** 229 candidate URLs, 229 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.mslaw.com/people — no school filter (Position, Service, Industry, Location, Bar admission); the keyword box searches names. Automated through the site's data feed (Great Jakes), which reads every bio.>
+  - <https://www.mslaw.com/people> — no school filter (Position, Service, Industry, Location, Bar admission); the keyword box searches names. Automated through the site's data feed (Great Jakes), which reads every bio.
 - **Note:** Domain moved from milesstockbridge.com to mslaw.com.
 
 ## 187. Stevens & Lee — 5 published
@@ -1367,7 +1400,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 383 candidate URLs, 383 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.bsk.com/people → school/education filter → select each of: 'College of William and Mary School of Law'; 'William & Mary'. Compare the combined list with the published names.>
+  - <https://www.bsk.com/people> → school/education filter → select each of: 'College of William and Mary School of Law'; 'William & Mary'. Compare the combined list with the published names.
 
 ## 189. Hanson Bridgett — 1 published
 
@@ -1401,7 +1434,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 311 candidate URLs, 310 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.eckertseamans.com/our-people → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.>
+  - <https://www.eckertseamans.com/our-people> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 194. Tucker Ellis — 0 published
 
@@ -1434,7 +1467,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 170 candidate URLs, 170 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.rutan.com/attorneys/ → school/education filter → select each of: 'College of William and Mary, Marshall-Wythe School of Law'. Compare the combined list with the published names.>
+  - <https://www.rutan.com/attorneys/> → school/education filter → select each of: 'College of William and Mary, Marshall-Wythe School of Law'. Compare the combined list with the published names.
 
 ## 199. Procopio — 0 published
 
@@ -1477,14 +1510,14 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 78 candidate URLs, 78 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.caplindrysdale.com/professionals → school/education filter → select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.>
+  - <https://www.caplindrysdale.com/professionals> → school/education filter → select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## Boutique. Desmarais — 0 published
 
 - **Method:** Automated crawl uses people directory pages.
 - **Crawl:** 103 candidate URLs, 103 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.desmaraisllp.com/professionals — the full roster links to the individual bios; check each bio's Education section.>
+  - <https://www.desmaraisllp.com/professionals> — the full roster links to the individual bios; check each bio's Education section.
 
 ## Boutique. Dovel & Luner — 0 published
 
@@ -1497,7 +1530,7 @@ The verification notes point to firm search filters, rosters, or other firm sour
 - **Method:** Automated crawl uses site sitemaps.
 - **Crawl:** 34 candidate URLs, 34 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
-  - <https://www.elsberglaw.com/trial-lawyers — no school filter; the crawler reads every bio listed in the site's sitemap.>
+  - <https://www.elsberglaw.com/trial-lawyers> — no school filter; the crawler reads every bio listed in the site's sitemap.
 - **Note:** Domain moved from ebmlaw.com to elsberglaw.com.
 
 ## Boutique. Gibbs & Bruns — 0 published
