@@ -44,14 +44,14 @@ Find other firms and any browser steps below.
 ## 1. Kirkland & Ellis — 23 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 4282 candidate URLs, 319 read, 3962 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 4287 candidate URLs, 345 read, 3941 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kirkland.com/lawyers> → School filter → 'William & Mary Law School' (the only W&M entry; undergraduate schools are not listed).
 
 ## 2. Latham & Watkins — 23 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 4190 candidate URLs, 331 read, 3856 queued, 1 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 4190 candidate URLs, 368 read, 3819 queued, 1 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.lw.com/en/people#f-peopleschools=William%20%26%20Mary,William%20%26%20Mary%20Law%20School&sortCriteria=%40peoplelastname%20ascending>
   - School filter (People > School) with both W&M options. 2026-11-30: 22 results = 21 current + Michael G. Egge (Retired Partner, excluded). The filter misses Laura C. Whitworth, whose bio lists 'BS in Chemistry, College of William & Mary'; the site lists 22 current alumni.
@@ -67,21 +67,21 @@ Find other firms and any browser steps below.
 ## 4. Gibson Dunn — 15 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2347 candidate URLs, 336 read, 2009 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 2349 candidate URLs, 373 read, 1974 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.gibsondunn.com/people/> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 5. Skadden — 11 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2140 candidate URLs, 338 read, 1802 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 2142 candidate URLs, 387 read, 1755 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.skadden.com/professionals> → education field ('Start Typing...') → type 'Mary' and pick each W&M entry.
 
 ## 6. Sidley Austin — 25 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2104 candidate URLs, 116 read, 1987 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Partial access)
+- **Crawl:** 2109 candidate URLs, 116 read, 1992 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.sidley.com/en/people> → 'Search Education' field → type 'Mary' and pick each W&M entry.
 
@@ -97,7 +97,7 @@ Find other firms and any browser steps below.
 ## 8. Baker McKenzie — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 3338 candidate URLs, 351 read, 2986 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 3338 candidate URLs, 405 read, 2932 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.bakermckenzie.com/en/people/?keyword=William%20%26%20Mary&sort=2>
   - <https://www.bakermckenzie.com/en/people/?keyword=William%20and%20Mary&sort=2>
@@ -116,7 +116,7 @@ Find other firms and any browser steps below.
 ## 10. Simpson Thacher & Bartlett — 11 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2443 candidate URLs, 60 read, 2383 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 2449 candidate URLs, 65 read, 2384 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.stblaw.com/our-team/?school=8258%2C8699>
   - Schools filter with 'College of William and Mary' and 'William and Mary School of Law' (type 'William' in the Schools box). 2026-11-30: 11 results = 11 published, same people.
@@ -124,7 +124,7 @@ Find other firms and any browser steps below.
 ## 11. Morgan, Lewis & Bockius — 22 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2089 candidate URLs, 334 read, 1755 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 2093 candidate URLs, 371 read, 1722 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.morganlewis.com/our-people> > More Search Options > School: type 'William' and pick each W&M entry in turn, then Search (the URL does not change): 'College of William & Mary', 'College of William & Mary, Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School', 'William and Mary School of Law'.
   - 2026-11-30: the five searches return 17, 7, 17, 12 and 12 results (the spelling pairs are merged by the site) - 22 unique people = 22 published, same people.
@@ -139,7 +139,7 @@ Find other firms and any browser steps below.
 ## 13. Paul, Weiss — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1508 candidate URLs, 349 read, 1159 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1514 candidate URLs, 399 read, 1115 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18124>
   - <https://www.paulweiss.com/professionals?pageId=1492&pageSize=100&pagingNumber=1&position=All&practices=All&industries=All&offices=All&lastname=All&searchText=All&schools=18316>
@@ -149,7 +149,7 @@ Find other firms and any browser steps below.
 ## 14. Davis Polk — 13 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1359 candidate URLs, 327 read, 1031 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 1 held (Partial access)
+- **Crawl:** 1359 candidate URLs, 374 read, 984 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 1 held (Partial access)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.davispolk.com/lawyers?lawyer_search_en%5BrefinementList%5D%5Bschool%5D%5B0%5D=College%20of%20William%20%26%20Mary&lawyer_search_en%5BrefinementList%5D%5Bschool%5D%5B1%5D=William%20%26%20Mary%20Law%20School>
@@ -158,7 +158,7 @@ Find other firms and any browser steps below.
 ## 15. Jones Day — 13 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2519 candidate URLs, 343 read, 2176 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 2521 candidate URLs, 385 read, 2134 queued, 0 failed, 0 redirected or unconfirmed, 2 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.jonesday.com/en/lawyers#sort=relevancy&f:@facetz95xschool=[William%20and%20Mary%20(College%20of)]>
   - Advanced Search > Schools: type 'William' and tick 'William and Mary (College of)' (the only W&M entry; the filter matches from the start of the name, so 'Mary' alone does not find it). 2026-11-30: 13 results = 13 published, same people. Ignore the 'Lawyer Spotlight' carousel links.
@@ -166,7 +166,7 @@ Find other firms and any browser steps below.
 ## 16. McDermott Will & Schulte — 14 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1650 candidate URLs, 343 read, 1307 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1652 candidate URLs, 388 read, 1264 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mcdermottlaw.com/people/?sch=William+%26+Mary+Law+School>
   - Filter > Law school only (no undergraduate filter). 2026-11-30: 6 results = the 6 published W&M J.D.s (ignore the promo cards above the results). The other 8 published alumni hold W&M undergraduate or master's degrees, which the site cannot filter; their bios were read in the full crawl.
@@ -174,7 +174,7 @@ Find other firms and any browser steps below.
 ## 17. Greenberg Traurig — 17 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 3204 candidate URLs, 321 read, 2868 queued, 0 failed, 15 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 3205 candidate URLs, 362 read, 2828 queued, 0 failed, 15 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.gtlaw.com/en/professionals?schools=097b5620-f28a-46ec-aa94-11438f83f3a1>
   - <https://www.gtlaw.com/en/professionals?schools=7810c645-53d3-4f4d-b11c-d47517a0e61c>
@@ -205,7 +205,7 @@ Find other firms and any browser steps below.
 ## 20. Quinn Emanuel — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1202 candidate URLs, 352 read, 849 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 1203 candidate URLs, 406 read, 796 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.quinnemanuel.com/attorneys (filters are country, office, practice area, profile type; the search box matches names only).
   - Full roster: all 1,200 bios are listed in https://www.quinnemanuel.com/sitemap and every one is read. Spot-check by opening the bios listed on the site; a browser scan of all 1,200 bios on 2026-11-30 found the same 4 alumni.
@@ -232,7 +232,7 @@ Find other firms and any browser steps below.
 ## 23. King & Spalding — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1520 candidate URLs, 341 read, 1179 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1520 candidate URLs, 389 read, 1131 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kslaw.com/people?pageSize=48&filter_LawSchool=William+%26+Mary+Law+School>
   - Law School filter only (no undergraduate filter). 2026-11-30: 4 results = the 4 published W&M J.D.s. The other 6 published alumni hold W&M undergraduate degrees, which the site cannot filter; their bios were read in the full crawl.
@@ -240,7 +240,7 @@ Find other firms and any browser steps below.
 ## 24. Cooley — 23 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1695 candidate URLs, 327 read, 1365 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
+- **Crawl:** 1710 candidate URLs, 361 read, 1346 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.cooley.com/people#t=cooley-coveo-tab-people-listing&sort=%40personsortname%20ascending&numberOfResults=50&f:cooley-schools-facet=[William%20%26%20Mary,William%20%26%20Mary%20Law%20School,College%20of%20William%20%26%20Mary]>
   - School facet: type 'William' (gives 'William & Mary' and 'William & Mary Law School') and 'College of W' (gives 'College of William & Mary'); the facet search matches from the start of the name. 2026-11-30: 23 results = every published alumnus. Two were added after this check: MaryBeth Shreiner, and Charles King, whose /in-depth page is missing (the crawler now falls back to the plain bio).
@@ -248,7 +248,7 @@ Find other firms and any browser steps below.
 ## 25. Sullivan & Cromwell — 12 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1066 candidate URLs, 338 read, 728 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 1067 candidate URLs, 386 read, 681 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.sullcrom.com/LawyerListing?custom_is_school=%281817016%29+%2832868%29>
   - Lawyers > Show All Filters > School: 'William & Mary' and 'William & Mary Law School', then Find Lawyers. (The plain text search matches first names, so do not use it.) 2026-11-30: 12 results = 12 published.
@@ -256,7 +256,7 @@ Find other firms and any browser steps below.
 ## 26. Holland & Knight — 29 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2275 candidate URLs, 328 read, 1947 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 2279 candidate URLs, 358 read, 1921 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.hklaw.com/en/professionals?school=eb52e697-6149-4793-a9e4-f359f5a7d9d5>
   - <https://www.hklaw.com/en/professionals?school=f1ba360f-4f29-469a-8cd8-b2ffc2c10404>
@@ -265,7 +265,7 @@ Find other firms and any browser steps below.
 ## 27. Mayer Brown — 18 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1985 candidate URLs, 339 read, 1646 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1986 candidate URLs, 381 read, 1605 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mayerbrown.com/en/people?q=William%20%26%20Mary&numberOfResults=32>
   - No school filter (Services, Industries, Positions, Offices, Regions). The people search reads bio text but matches the words loosely: 2026-11-30 it returned 23 results - 16 published alumni plus 7 people whose bios never mention W&M (name matches such as William Maddison). It misses A. Joseph Jay III, whose bio lists 'William and Mary School of Law, JD' and 'College of William & Mary, BA'. 17 published; every bio was read in the full crawl.
@@ -273,7 +273,7 @@ Find other firms and any browser steps below.
 ## 28. Milbank — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1018 candidate URLs, 349 read, 667 queued, 0 failed, 0 redirected or unconfirmed, 2 gone, 0 held (Partial access)
+- **Crawl:** 1018 candidate URLs, 401 read, 614 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=20404&20404_name=William%20%26%20Mary>
   - <https://www.milbank.com/en/professionals/index.html?v=attorney&q=William%20%26%20Mary&f=0&ls=95939&95939_name=College%20of%20William%20%26%20Mary>
@@ -283,14 +283,14 @@ Find other firms and any browser steps below.
 ## 29. Weil, Gotshal & Manges — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1267 candidate URLs, 336 read, 915 queued, 0 failed, 0 redirected or unconfirmed, 16 gone, 0 held (Discovery active)
+- **Crawl:** 1267 candidate URLs, 386 read, 860 queued, 0 failed, 0 redirected or unconfirmed, 21 gone, 0 held (Discovery active)
 - **How to verify:**
   - No school filter (Practice, Sector, Office, Title); the search box matches names only. All 1,272 bios on the site are read in the full crawl.
 
 ## 30. Covington & Burling — 34 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1583 candidate URLs, 313 read, 1268 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1583 candidate URLs, 339 read, 1242 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.cov.com/en/professionals#sort=%40titlesort%20descending&numberOfResults=60&f:Schools=[College%20of%20William%20and%20Mary,College%20of%20William%20and%20Mary%2C%20Marshall-Wythe%20School%20of%20Law,William%20%26%20Mary%20Law%20School]>
   - Schools facet with 'College of William and Mary' (19), 'College of William and Mary, Marshall-Wythe School of Law' (14), 'William & Mary Law School' (2). 2026-11-30: 34 unique = 34 published.
@@ -298,7 +298,7 @@ Find other firms and any browser steps below.
 ## 31. Willkie Farr & Gallagher — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1592 candidate URLs, 352 read, 1240 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1593 candidate URLs, 407 read, 1186 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.willkie.com/professionals?school=0d5906f7-49c4-43d9-8d86-cc4fe8d3a7c3>
   - <https://www.willkie.com/professionals?school=2da3c08c-12cb-4617-bd20-7dc17bb43331>
@@ -308,7 +308,7 @@ Find other firms and any browser steps below.
 ## 32. Cleary Gottlieb — 8 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1127 candidate URLs, 340 read, 780 queued, 0 failed, 7 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1128 candidate URLs, 378 read, 742 queued, 0 failed, 8 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=College+of+William+and+Mary>
   - <https://www.clearygottlieb.com/professionals?name=&location=0&position=0&experience=0&keyword=&start=0&num=50&lawSchool=College+of+William+%26+Mary>
@@ -318,7 +318,7 @@ Find other firms and any browser steps below.
 ## 33. Troutman Pepper Locke — 77 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2176 candidate URLs, 49 read, 2127 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 2179 candidate URLs, 49 read, 2130 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - [College of William & Mary](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-8400>)
   - [College of William & Mary, Marshall-Wythe School of Law](<https://www.troutman.com/our-people/?_bio_office_3_2_2_2=college-of-william-mary-marshall-wythe-school-of-law-47666>)
@@ -330,7 +330,7 @@ Find other firms and any browser steps below.
 ## 34. Orrick — 13 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1611 candidate URLs, 223 read, 1374 queued, 3 failed, 11 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 1611 candidate URLs, 253 read, 1343 queued, 4 failed, 11 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **Checked by hand:** 13 people
 - **How to verify:**
   - <https://www.orrick.com/People?s=William%2B%2526%2BMary%2BLaw%2BSchool&t=personnel>
@@ -340,7 +340,7 @@ Find other firms and any browser steps below.
 ## 35. Debevoise & Plimpton — 7 published
 
 - **Method:** Automated crawl uses people sitemap and people directory pages.
-- **Crawl:** 1137 candidate URLs, 357 read, 780 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 1140 candidate URLs, 416 read, 724 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - No school filter on https://www.debevoise.com/professionals (Capabilities, Title, Office); the keyword search does not return education matches. All 1,136 bios in the firm's people sitemap are read in the full crawl.
 
@@ -372,7 +372,7 @@ Find other firms and any browser steps below.
 ## 38. WilmerHale — 5 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1118 candidate URLs, 352 read, 765 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 1119 candidate URLs, 402 read, 716 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **Checked by hand:** 4 people
 - **How to verify:**
   - No school filter on wilmerhale.com/en/people (filters: Name, Solution, Position, Location, Experience). Found by web search for site:wilmerhale.com/en/people "William & Mary"; each bio opened and confirmed. Partial.
@@ -380,7 +380,7 @@ Find other firms and any browser steps below.
 ## 39. Dechert — 14 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 984 candidate URLs, 342 read, 642 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 984 candidate URLs, 386 read, 598 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.dechert.com/people-search.html#school=William+%26+Mary+Law+School>
   - <https://www.dechert.com/people-search.html#school=College+of+William+%26+Mary>
@@ -390,14 +390,14 @@ Find other firms and any browser steps below.
 ## 40. Reed Smith — 11 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1553 candidate URLs, 343 read, 1209 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 1554 candidate URLs, 392 read, 1161 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.reedsmith.com/our-people/ (Practices, Industries, Solutions, Title, Offices); the search box matches names only. All 1,552 bios are read in the full crawl.
 
 ## 41. Proskauer — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2443 candidate URLs, 165 read, 2088 queued, 4 failed, 2 redirected or unconfirmed, 184 gone, 0 held (Discovery active)
+- **Crawl:** 2443 candidate URLs, 191 read, 2033 queued, 5 failed, 2 redirected or unconfirmed, 212 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.proskauer.com/professionals?general=no&schools=190,246,699,819>
   - Filter by > Schools (open it, type 'William'): 'College of William and Mary', '... Marshall-Wythe School of Law', 'The College of William and Mary', 'William & Mary Law School'. 2026-11-30: 5 results = 5 published, same people. (Proskauer's sitemap still lists many departed lawyers; those bios return 404 and are skipped.)
@@ -405,29 +405,29 @@ Find other firms and any browser steps below.
 ## 42. Morrison Foerster — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1088 candidate URLs, 346 read, 742 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1089 candidate URLs, 398 read, 691 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mofo.com/people> > More Search Options > Education: 'College of William & Mary', then 'William & Mary School of Law' (the URL does not change). 2026-11-30: 3 + 2 = 5 (Fitz Collings, Jeff Jaeckel, Scott Lesmes, Daniel Farraye, Sam Habein). Three were missing from the site because a temporary connection failure marked their bios as errors; they are re-read before publishing.
 
 ## 43. Foley & Lardner — 14 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1493 candidate URLs, 346 read, 1147 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Crawl:** 1496 candidate URLs, 390 read, 1105 queued, 1 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.foley.com/people/ (Title, Sector, Practice Area, Location). The 'name or keyword' search matches the words loosely (for example everyone named William), so it cannot check alumni. All 1,488 bios are read in the full crawl.
 
 ## 44. Alston & Bird — 7 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1177 candidate URLs, 350 read, 827 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1177 candidate URLs, 402 read, 775 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.alston.com/en/professionals/?school=bdf4cd76-ba72-47f6-a904-e307b6fdf8d6>
   - Advanced Search > School: 'William & Mary' (the only W&M entry). 2026-11-30: 7 results = 7 published, same people.
 
-## 45. Squire Patton Boggs — 12 published
+## 45. Squire Patton Boggs — 13 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1469 candidate URLs, 346 read, 1121 queued, 0 failed, 0 redirected or unconfirmed, 2 gone, 0 held (Discovery active)
+- **Crawl:** 1470 candidate URLs, 394 read, 1074 queued, 0 failed, 0 redirected or unconfirmed, 2 gone, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.squirepattonboggs.com/our-people/ (Services, Industries, Hot topics, Locations); the search matches names (for example everyone named William or Mary). All 1,468 bios are read in the full crawl.
 
@@ -453,14 +453,14 @@ Find other firms and any browser steps below.
 ## 48. K&L Gates — 11 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1632 candidate URLs, 235 read, 1389 queued, 8 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1634 candidate URLs, 284 read, 1342 queued, 8 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.klgates.com/People> → school/education filter → select each of: 'College of William and Mary'; 'William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 49. Winston & Strawn — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1508 candidate URLs, 343 read, 1164 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1509 candidate URLs, 392 read, 1116 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - No school filter on https://www.winstontaylor.com/people (Practice Area, Role, Location, Sector); the search matches names. All 1,502 bios are read in the full crawl.
 
@@ -476,7 +476,7 @@ Find other firms and any browser steps below.
 ## 51. Perkins Coie — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 2280 candidate URLs, 255 read, 2022 queued, 3 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 2302 candidate URLs, 307 read, 1995 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 52. Fried Frank — 11 published
@@ -493,14 +493,14 @@ Find other firms and any browser steps below.
 ## 53. Arnold & Porter — 22 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1077 candidate URLs, 337 read, 739 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 1077 candidate URLs, 371 read, 705 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.arnoldporter.com/en/people> → Filters → Schools → 'College of William and Mary', then 'College of William and Mary Law School' (the filter does not change the URL). Checked 2026-11-30: 8 and 12 results, 19 distinct people, all listed. The directory also lists Natalie Beers and Kevin O'Neill, whose bios name W&M but who are not tagged in the filter.
 
 ## 54. McGuireWoods — 81 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1102 candidate URLs, 264 read, 830 queued, 8 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Crawl:** 1102 candidate URLs, 257 read, 830 queued, 15 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Partial access)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - [William & Mary Law School](<https://www.mcguirewoods.com/people/?wp_posts_people%5BrefinementList%5D%5Btaxonomies.school%5D%5B0%5D=William+%26+Mary+Law+School>)
@@ -521,7 +521,7 @@ Find other firms and any browser steps below.
 ## 56. Faegre Drinker — 19 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1282 candidate URLs, 334 read, 945 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
+- **Crawl:** 1283 candidate URLs, 373 read, 907 queued, 0 failed, 0 redirected or unconfirmed, 3 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.faegredrinker.com/en/professionals> → Advanced Search Filters → School → type 'William' → 'College of William & Mary', then 'William & Mary School of Law'. Checked 2026-12-01: 6 and 6 results, 12 distinct people, all listed; the directory lists 7 more whose bios name W&M.
 
@@ -537,7 +537,7 @@ Find other firms and any browser steps below.
 ## 58. Vinson & Elkins — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 711 candidate URLs, 340 read, 360 queued, 0 failed, 11 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 711 candidate URLs, 390 read, 309 queued, 0 failed, 12 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.velaw.com/people/> → school/education filter → select each of: 'William and Mary School of Law'. Compare the combined list with the published names.
 
@@ -551,14 +551,14 @@ Find other firms and any browser steps below.
 ## 60. Nelson Mullins — 11 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1117 candidate URLs, 277 read, 768 queued, 0 failed, 2 redirected or unconfirmed, 70 gone, 0 held (Discovery active)
+- **Crawl:** 1117 candidate URLs, 319 read, 719 queued, 0 failed, 3 redirected or unconfirmed, 76 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.nelsonmullins.com/professionals> → school/education filter → select each of: 'College of William and Mary'; 'College of William and Mary School of Law'; 'Marshall-Wythe School of Law, College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 61. Taft — 16 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 1592 candidate URLs, 341 read, 1251 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1592 candidate URLs, 385 read, 1207 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - [William & Mary Law School](<https://www.taftlaw.com/people?lawschool=21&perpage=100&page=1&peopletype=all>)
@@ -567,7 +567,7 @@ Find other firms and any browser steps below.
 ## 62. Littler — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1932 candidate URLs, 338 read, 1593 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 1932 candidate URLs, 387 read, 1543 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William & Mary](<https://www.littler.com/people?education%5B0%5D=College%20of%20William%20%26%20Mary>)
   - [William & Mary Law School](<https://www.littler.com/people?education%5B0%5D=William%20%26%20Mary%20Law%20School>)
@@ -577,7 +577,7 @@ Find other firms and any browser steps below.
 ## 63. Seyfarth Shaw — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1088 candidate URLs, 101 read, 981 queued, 5 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Partial access)
+- **Crawl:** 1088 candidate URLs, 108 read, 973 queued, 6 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:**
   - [William and Mary Law School](<https://www.seyfarth.com/people/index.html?sc=23830>)
   - [College of William and Mary](<https://www.seyfarth.com/people/index.html?sc=23829>)
@@ -587,7 +587,7 @@ Find other firms and any browser steps below.
 ## 64. Hunton Andrews Kurth — 58 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 824 candidate URLs, 296 read, 525 queued, 0 failed, 2 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 824 candidate URLs, 308 read, 513 queued, 0 failed, 2 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - [The College of William & Mary](<https://www.hunton.com/people?do_item_search=1&school=20067#form-search-results>)
   - [William & Mary Law School](<https://www.hunton.com/people?do_item_search=1&school=20103#form-search-results>)
@@ -596,7 +596,7 @@ Find other firms and any browser steps below.
 ## 65. Pillsbury — 7 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 874 candidate URLs, 349 read, 523 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Crawl:** 874 candidate URLs, 402 read, 470 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - [The College of William and Mary School of Law](<https://www.pillsburylaw.com/en/lawyers/?v=attorney&ls=1001101>)
@@ -606,14 +606,14 @@ Find other firms and any browser steps below.
 ## 66. Katten — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 639 candidate URLs, 354 read, 284 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 641 candidate URLs, 410 read, 230 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://katten.com/professionals> → school/education filter → select each of: 'College of William and Mary'; 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 67. Bryan Cave Leighton Paisner — 2 published
 
 - **Method:** Automated crawl uses site sitemaps and people directory pages.
-- **Crawl:** 1129 candidate URLs, 342 read, 784 queued, 3 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 1129 candidate URLs, 396 read, 729 queued, 4 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - [College of William and Mary](<https://www.bclplaw.com/en-US/people/index.html?sc=1000968>)
   - Advanced Search → School → College of William and Mary. The two results are Lauren A. Ford and Kurt Steinhouse. Both bios were checked.
@@ -621,7 +621,7 @@ Find other firms and any browser steps below.
 ## 68. Venable — 36 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 860 candidate URLs, 314 read, 546 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 860 candidate URLs, 338 read, 522 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William & Mary](<https://www.venable.com/professionals?school=1e16a5d10b2d473190673c970350d3a3>)
   - [College of William & Mary, Marshall-Wythe School of Law](<https://www.venable.com/professionals?school=36d4e104796043e3858006b1cdc8762c>)
@@ -641,7 +641,7 @@ Find other firms and any browser steps below.
 ## 70. Gordon Rees Scully Mansukhani — 10 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 246 candidate URLs, 245 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 247 candidate URLs, 246 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **Checked by hand:** 7 people
 - **How to verify:**
   - [William & Mary Law School](<https://www.grsm.com/our-people/?law_school=6909>)
@@ -658,7 +658,7 @@ Find other firms and any browser steps below.
 ## 72. Lewis Brisbois — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1576 candidate URLs, 350 read, 1226 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1576 candidate URLs, 407 read, 1169 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 73. Blank Rome — 9 published
@@ -674,13 +674,13 @@ Find other firms and any browser steps below.
 ## 74. Fragomen — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 949 candidate URLs, 356 read, 593 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 949 candidate URLs, 412 read, 537 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 75. Baker Botts — 13 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 680 candidate URLs, 342 read, 336 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 680 candidate URLs, 389 read, 289 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William and Mary](<https://www.bakerbotts.com/people/?schools=72ab7d15-165b-4a2f-9f11-71b8adc30a07>)
   - [William and Mary Law School](<https://www.bakerbotts.com/people/?schools=fe232ea5-24d6-4809-a193-0f2f1b2cdffb>)
@@ -689,25 +689,25 @@ Find other firms and any browser steps below.
 ## 76. Womble Bond Dickinson — 7 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 776 candidate URLs, 340 read, 430 queued, 0 failed, 6 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 776 candidate URLs, 391 read, 378 queued, 0 failed, 7 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 77. Ogletree Deakins — 14 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1252 candidate URLs, 341 read, 911 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 1255 candidate URLs, 385 read, 870 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 78. Barnes & Thornburg — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1274 candidate URLs, 351 read, 923 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1277 candidate URLs, 402 read, 875 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 79. Jackson Lewis — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1439 candidate URLs, 342 read, 1095 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1441 candidate URLs, 390 read, 1049 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.jacksonlewis.com/people?school=College+of+William+%26+Mary>
   - <https://www.jacksonlewis.com/people?school=College+of+William+%26+Mary+Law+School>
@@ -735,14 +735,14 @@ Find other firms and any browser steps below.
 ## 82. Husch Blackwell — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1392 candidate URLs, 349 read, 1043 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1392 candidate URLs, 399 read, 993 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.huschblackwell.com/people> → school/education filter → select each of: 'College of William and Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 83. Mintz — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 681 candidate URLs, 344 read, 328 queued, 0 failed, 9 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 681 candidate URLs, 397 read, 274 queued, 0 failed, 10 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 84. Duane Morris — 10 published
@@ -756,7 +756,7 @@ Find other firms and any browser steps below.
 ## 85. Haynes Boone — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 818 candidate URLs, 346 read, 471 queued, 1 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 818 candidate URLs, 394 read, 422 queued, 1 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William & Mary](<https://www.haynesboone.com/people?f.EducationSchools=College+of+William+%26+Mary>)
   - [William & Mary Law School](<https://www.haynesboone.com/people?f.EducationSchools=William+%26++Mary+Law+School>)
@@ -765,7 +765,7 @@ Find other firms and any browser steps below.
 ## 86. Crowell & Moring — 16 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 778 candidate URLs, 106 read, 672 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 778 candidate URLs, 109 read, 669 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - [College of William & Mary](<https://www.crowell.com/en/professionals?sc=59575>)
   - [College of William & Mary Marshall-Wythe School of Law](<https://www.crowell.com/en/professionals?sc=59547>)
@@ -774,13 +774,13 @@ Find other firms and any browser steps below.
 ## 87. Williams & Connolly — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 468 candidate URLs, 353 read, 114 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 468 candidate URLs, 408 read, 58 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 88. Nixon Peabody — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 835 candidate URLs, 350 read, 483 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 835 candidate URLs, 408 read, 425 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - [William & Mary Law School](<https://www.nixonpeabody.com/people?lawschool=William%20%26%20Mary%20Law%20School>)
   - Open additional filters → Law School → William & Mary Law School. The two results are Kaitlyn B. Greene and Carmen Saab. Both bios were checked. The filter covers law schools.
@@ -788,21 +788,21 @@ Find other firms and any browser steps below.
 ## 89. Ballard Spahr — 10 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 764 candidate URLs, 151 read, 613 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 764 candidate URLs, 164 read, 599 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.ballardspahr.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 90. Davis Wright Tremaine — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 829 candidate URLs, 351 read, 478 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 830 candidate URLs, 402 read, 428 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.dwt.com/people> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
-## 91. ArentFox Schiff — 8 published
+## 91. ArentFox Schiff — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 681 candidate URLs, 75 read, 605 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 683 candidate URLs, 79 read, 603 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 92. Susman Godfrey — 1 published
@@ -814,26 +814,26 @@ Find other firms and any browser steps below.
 ## 93. Shook, Hardy & Bacon — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 597 candidate URLs, 356 read, 241 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 597 candidate URLs, 414 read, 183 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 94. Wilson Elser — 12 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 1497 candidate URLs, 51 read, 1431 queued, 15 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 1497 candidate URLs, 48 read, 1431 queued, 18 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 95. Kilpatrick — 9 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 796 candidate URLs, 350 read, 446 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 798 candidate URLs, 399 read, 399 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:** *not recorded yet*
 
 ## 96. Akerman — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 675 candidate URLs, 354 read, 321 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 675 candidate URLs, 408 read, 267 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 97. Cadwalader — 0 published
@@ -844,13 +844,13 @@ Find other firms and any browser steps below.
 ## 98. Steptoe — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 519 candidate URLs, 353 read, 165 queued, 1 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 519 candidate URLs, 407 read, 111 queued, 1 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 99. Dorsey & Whitney — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 813 candidate URLs, 259 read, 545 queued, 0 failed, 8 redirected or unconfirmed, 1 gone, 0 held (Partial access)
+- **Crawl:** 813 candidate URLs, 294 read, 508 queued, 0 failed, 10 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:**
   - [College of William & Mary](<https://www.dorsey.com/people/search?filters[education]=1252>)
   - [William and Mary Law School](<https://www.dorsey.com/people/search?filters[education]=2200>)
@@ -859,7 +859,7 @@ Find other firms and any browser steps below.
 ## 100. Bradley — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 868 candidate URLs, 114 read, 754 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 869 candidate URLs, 114 read, 755 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - [College of William & Mary](<https://www.bradley.com/people?schools=2dda1377-f0c5-4a6b-aec7-0737ba49a977>)
   - [College of William & Mary, Marshall Wythe School of Law](<https://www.bradley.com/people?schools=a0cfdd10-1133-44eb-a894-617ac844abde>)
@@ -868,19 +868,19 @@ Find other firms and any browser steps below.
 ## 101. Gunderson Dettmer — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 400 candidate URLs, 118 read, 282 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 400 candidate URLs, 130 read, 270 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 102. Baker Donelson — 8 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1607 candidate URLs, 226 read, 1257 queued, 1 failed, 35 redirected or unconfirmed, 88 gone, 0 held (Partial access)
+- **Crawl:** 1607 candidate URLs, 245 read, 1206 queued, 1 failed, 38 redirected or unconfirmed, 117 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 103. Fish & Richardson — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 496 candidate URLs, 354 read, 139 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 496 candidate URLs, 410 read, 82 queued, 0 failed, 4 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William & Mary](<https://www.fr.com/our-people/?school_id=43>)
   - [William & Mary Law School](<https://www.fr.com/our-people/?school_id=379>)
@@ -889,19 +889,19 @@ Find other firms and any browser steps below.
 ## 104. Lowenstein Sandler — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 412 candidate URLs, 138 read, 274 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 412 candidate URLs, 159 read, 253 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 105. Jackson Walker — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 408 candidate URLs, 194 read, 118 queued, 3 failed, 87 redirected or unconfirmed, 6 gone, 0 held (Discovery active)
+- **Crawl:** 408 candidate URLs, 233 read, 58 queued, 3 failed, 108 redirected or unconfirmed, 6 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 106. Manatt — 4 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 536 candidate URLs, 348 read, 181 queued, 0 failed, 7 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 536 candidate URLs, 402 read, 124 queued, 1 failed, 9 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.manatt.com/people> → Law School → 'William & Mary Law School' (the filter does not change the URL; it also returns people whose W&M degree is undergraduate). Checked 2026-11-30: 3 results — Megan A. Christensen (missing, added), John Dalton, Shawn E. McDonald. The directory also lists Mac McDermott, whose bio names W&M but who is not tagged.
@@ -916,33 +916,33 @@ Find other firms and any browser steps below.
 ## 108. Loeb & Loeb — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 539 candidate URLs, 352 read, 183 queued, 0 failed, 4 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 539 candidate URLs, 410 read, 125 queued, 0 failed, 4 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 109. Snell & Wilmer — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 592 candidate URLs, 355 read, 235 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 592 candidate URLs, 412 read, 178 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.swlaw.com/people/> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 110. Fisher Phillips — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 978 candidate URLs, 103 read, 875 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 980 candidate URLs, 111 read, 869 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 111. Holland & Hart — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1091 candidate URLs, 236 read, 738 queued, 10 failed, 32 redirected or unconfirmed, 75 gone, 0 held (Discovery active)
+- **Crawl:** 1091 candidate URLs, 257 read, 680 queued, 15 failed, 36 redirected or unconfirmed, 103 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.hollandhart.com/people> → school/education filter → select each of: 'College of William and Mary'; 'William & Mary School of Law'. Compare the combined list with the published names.
 
 ## 112. Dinsmore — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 855 candidate URLs, 355 read, 500 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 856 candidate URLs, 414 read, 442 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William and Mary, Marshall-Wythe School of Law](<https://www.dinsmore.com/people/?_school=011ef8f214e9b57e960223d00c1c36f8>)
   - [Marshall-Wythe School of Law at the College of William & Mary](<https://www.dinsmore.com/people/?_school=9ae1fd4fe1d18359fbd796c58b5bee3b>)
@@ -952,33 +952,33 @@ Find other firms and any browser steps below.
 ## 113. Clark Hill — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 1024 candidate URLs, 351 read, 673 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 1025 candidate URLs, 404 read, 621 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 114. Honigman — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 521 candidate URLs, 356 read, 162 queued, 0 failed, 2 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 522 candidate URLs, 413 read, 104 queued, 0 failed, 4 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.honigman.com/professionals> → school/education filter → select each of: 'The College of William & Mary'. Compare the combined list with the published names.
 
 ## 115. Quarles & Brady — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 660 candidate URLs, 342 read, 305 queued, 0 failed, 0 redirected or unconfirmed, 13 gone, 0 held (Discovery active)
+- **Crawl:** 660 candidate URLs, 395 read, 250 queued, 0 failed, 0 redirected or unconfirmed, 15 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.quarles.com/people> → school/education filter → select each of: 'William & Mary'; 'William & Mary Law School'; 'William & Mary Raymond A. Mason School of Business'. Compare the combined list with the published names.
 
 ## 116. Benesch — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 457 candidate URLs, 358 read, 98 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 457 candidate URLs, 417 read, 39 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 117. Buchalter — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 648 candidate URLs, 355 read, 293 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Crawl:** 649 candidate URLs, 413 read, 236 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 118. Spencer Fane — 5 published
@@ -994,21 +994,21 @@ Find other firms and any browser steps below.
 ## 119. Frost Brown Todd — 8 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 850 candidate URLs, 346 read, 501 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Crawl:** 850 candidate URLs, 397 read, 450 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:** *not recorded yet*
 
 ## 120. Maynard Nexsen — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 719 candidate URLs, 347 read, 368 queued, 0 failed, 3 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 721 candidate URLs, 398 read, 319 queued, 0 failed, 3 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.maynardnexsen.com/professionals> → school/education filter → select each of: 'College of William & Mary'; 'College of William & Mary Law School'; 'College of William and Mary'; 'The College of William & Mary'. Compare the combined list with the published names.
 
 ## 121. Dickinson Wright — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 600 candidate URLs, 359 read, 241 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 600 candidate URLs, 419 read, 181 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 122. Choate, Hall & Stewart — 0 published
@@ -1036,20 +1036,20 @@ Find other firms and any browser steps below.
 ## 125. Bracewell — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 383 candidate URLs, 354 read, 29 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 387 candidate URLs, 387 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 126. Vorys — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 441 candidate URLs, 356 read, 82 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 441 candidate URLs, 415 read, 23 queued, 0 failed, 3 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.vorys.com/professionals> → school/education filter → select each of: 'College of William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 127. Finnegan — 9 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 399 candidate URLs, 131 read, 268 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 399 candidate URLs, 145 read, 254 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 128. Munger, Tolles & Olson — 1 published
@@ -1061,14 +1061,14 @@ Find other firms and any browser steps below.
 ## 129. Kutak Rock — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 626 candidate URLs, 357 read, 269 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 626 candidate URLs, 414 read, 212 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.kutakrock.com/people> → school/education filter → select each of: 'College of William and Mary School of Law'; 'William and Mary School of Law'. Compare the combined list with the published names.
 
 ## 130. Stinson — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 530 candidate URLs, 355 read, 173 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 530 candidate URLs, 413 read, 115 queued, 0 failed, 2 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.stinson.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
@@ -1083,7 +1083,7 @@ Find other firms and any browser steps below.
 ## 132. McCarter & English — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 463 candidate URLs, 354 read, 109 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 463 candidate URLs, 408 read, 55 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mccarter.com/people/> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
@@ -1098,21 +1098,21 @@ Find other firms and any browser steps below.
 ## 134. Foley Hoag — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 359 candidate URLs, 354 read, 5 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 360 candidate URLs, 360 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://foleyhoag.com/people/> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 135. Moore & Van Allen — 12 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 447 candidate URLs, 347 read, 99 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 447 candidate URLs, 395 read, 51 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.mvalaw.com/people> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
 
 ## 136. Saul Ewing — 7 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 504 candidate URLs, 340 read, 164 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 5 held (Discovery active)
+- **Crawl:** 504 candidate URLs, 393 read, 111 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 5 held (Discovery active)
 - **Checked by hand:** 5 people
 - **How to verify:**
   - [William and Mary School of Law](<https://www.saul.com/professionals?f%5B0%5D=law_school%3A197>)
@@ -1129,13 +1129,13 @@ Find other firms and any browser steps below.
 ## 138. Cole, Scott & Kissane — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 648 candidate URLs, 360 read, 288 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 648 candidate URLs, 417 read, 231 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 139. Stoel Rives — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 409 candidate URLs, 356 read, 52 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 410 candidate URLs, 408 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 2 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.stoel.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
@@ -1159,13 +1159,13 @@ Find other firms and any browser steps below.
 ## 142. Thompson Coburn — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 540 candidate URLs, 355 read, 184 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 540 candidate URLs, 411 read, 128 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 143. Marshall Dennehey — 4 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 495 candidate URLs, 262 read, 227 queued, 0 failed, 6 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 495 candidate URLs, 304 read, 185 queued, 0 failed, 6 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 144. Ice Miller — 4 published
@@ -1177,27 +1177,27 @@ Find other firms and any browser steps below.
 ## 145. Fredrikson & Byron — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 540 candidate URLs, 357 read, 183 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 540 candidate URLs, 415 read, 125 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.fredlaw.com/professionals> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 146. Kelley Drye & Warren — 6 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 355 candidate URLs, 291 read, 64 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 356 candidate URLs, 351 read, 5 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 147. Burr & Forman — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 439 candidate URLs, 353 read, 83 queued, 0 failed, 2 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 439 candidate URLs, 409 read, 26 queued, 0 failed, 2 redirected or unconfirmed, 2 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.burr.com/people> → school/education filter → select each of: 'College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 148. Allen Matkins — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 298 candidate URLs, 137 read, 161 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 298 candidate URLs, 158 read, 140 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 149. Epstein Becker Green — 4 published
@@ -1210,19 +1210,19 @@ Find other firms and any browser steps below.
 ## 150. Hinshaw & Culbertson — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 663 candidate URLs, 110 read, 552 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 664 candidate URLs, 128 read, 535 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 151. Dykema — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 430 candidate URLs, 124 read, 306 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 430 candidate URLs, 143 read, 287 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 152. Knobbe Martens — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 228 candidate URLs, 227 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 230 candidate URLs, 229 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - [College of William and Mary](<https://www.knobbe.com/professionals/?_education=college-of-william-and-mary>)
   - [William & Mary](<https://www.knobbe.com/professionals/?_education=william-mary>)
@@ -1238,20 +1238,20 @@ Find other firms and any browser steps below.
 ## 154. Lathrop GPM — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 432 candidate URLs, 352 read, 75 queued, 0 failed, 4 redirected or unconfirmed, 1 gone, 0 held (Partial access)
+- **Crawl:** 432 candidate URLs, 409 read, 17 queued, 0 failed, 5 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 155. Carlton Fields — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 392 candidate URLs, 358 read, 34 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 392 candidate URLs, 392 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.carltonfields.com/people> → school/education filter → select each of: 'William & Mary Law School'. Compare the combined list with the published names.
 
 ## 156. Butler Snow — 3 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 431 candidate URLs, 350 read, 81 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 3 held (Discovery active)
+- **Crawl:** 431 candidate URLs, 407 read, 24 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 3 held (Discovery active)
 - **Checked by hand:** 3 people
 - **How to verify:**
   - [College of William & Mary (College)](<https://www.butlersnow.com/professionals?collegeId=7E77AD12-DB86-4F6B-830F-06FB2223D961>)
@@ -1262,13 +1262,13 @@ Find other firms and any browser steps below.
 ## 157. Phelps Dunbar — 5 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 500 candidate URLs, 354 read, 145 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 500 candidate URLs, 408 read, 90 queued, 0 failed, 1 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 158. Patterson Belknap — 2 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 177 candidate URLs, 58 read, 106 queued, 13 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 177 candidate URLs, 58 read, 105 queued, 14 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 159. Hughes Hubbard & Reed — 2 published
@@ -1308,7 +1308,7 @@ Find other firms and any browser steps below.
 ## 164. Smith, Gambrell & Russell — 3 published
 
 - **Method:** Automated crawl uses site sitemaps; plus alumni checked by hand.
-- **Crawl:** 379 candidate URLs, 355 read, 24 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
+- **Crawl:** 379 candidate URLs, 379 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 1 held (Discovery active)
 - **Checked by hand:** 1 people
 - **How to verify:**
   - <https://www.sgrlaw.com/attorneys> → school/education filter → select each of: 'College of William & Mary'. Compare the combined list with the published names.
@@ -1322,7 +1322,7 @@ Find other firms and any browser steps below.
 ## 166. Cole Schotz — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 399 candidate URLs, 197 read, 39 queued, 0 failed, 163 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 399 candidate URLs, 222 read, 0 queued, 0 failed, 177 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 167. Goldberg Segalla — 4 published
@@ -1356,14 +1356,14 @@ Find other firms and any browser steps below.
 ## 171. Fennemore — 1 published
 
 - **Method:** Automated crawl uses people sitemap and people directory pages.
-- **Crawl:** 492 candidate URLs, 321 read, 170 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
+- **Crawl:** 492 candidate URLs, 381 read, 110 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.fennemorelaw.com/people/> → school/education filter → select each of: 'The College of William and Mary'. Compare the combined list with the published names.
 
 ## 172. Freeman Mathis & Gary — 3 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 669 candidate URLs, 331 read, 338 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 669 candidate URLs, 387 read, 282 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 173. Stradley Ronon — 3 published
@@ -1392,13 +1392,13 @@ Find other firms and any browser steps below.
 ## 176. Shumaker — 6 published
 
 - **Method:** Automated crawl uses people sitemap and people directory pages.
-- **Crawl:** 428 candidate URLs, 55 read, 372 queued, 1 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 428 candidate URLs, 54 read, 372 queued, 2 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 177. Adams and Reese — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 385 candidate URLs, 343 read, 27 queued, 0 failed, 0 redirected or unconfirmed, 15 gone, 0 held (Discovery active)
+- **Crawl:** 385 candidate URLs, 369 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 16 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 178. Seward & Kissel — 3 published
@@ -1410,7 +1410,7 @@ Find other firms and any browser steps below.
 ## 179. Greenspoon Marder — 0 published
 
 - **Method:** Automated crawl uses people sitemap and people directory pages.
-- **Crawl:** 217 candidate URLs, 21 read, 196 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 217 candidate URLs, 25 read, 192 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.gmlaw.com/our-people/> — compare the people directory with the bios in the firm's sitemap and check each bio's Education section.
 
@@ -1423,7 +1423,7 @@ Find other firms and any browser steps below.
 ## 181. Armstrong Teasdale — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 284 candidate URLs, 258 read, 5 queued, 0 failed, 21 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 284 candidate URLs, 263 read, 0 queued, 0 failed, 21 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## 182. Atkinson, Andelson, Loya, Ruud & Romo — 0 published
@@ -1456,7 +1456,7 @@ Find other firms and any browser steps below.
 ## 186. Miles & Stockbridge — 11 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 229 candidate URLs, 51 read, 163 queued, 15 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 229 candidate URLs, 49 read, 163 queued, 17 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.mslaw.com/people> — no school filter (Position, Service, Industry, Location, Bar admission); the keyword box searches names. Automated through the site's data feed (Great Jakes), which reads every bio.
 - **Note:** Domain moved from milesstockbridge.com to mslaw.com.
@@ -1471,7 +1471,7 @@ Find other firms and any browser steps below.
 ## 188. Bond, Schoeneck & King — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 382 candidate URLs, 358 read, 24 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 382 candidate URLs, 382 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.bsk.com/people> → school/education filter → select each of: 'College of William and Mary School of Law'; 'William & Mary'. Compare the combined list with the published names.
 
@@ -1518,13 +1518,13 @@ Find other firms and any browser steps below.
 ## 195. Sullivan & Worcester — 1 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 213 candidate URLs, 59 read, 140 queued, 14 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 213 candidate URLs, 59 read, 138 queued, 16 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 196. Herrick — 4 published
 
 - **Method:** Automated crawl uses site sitemaps and people directory pages.
-- **Crawl:** 210 candidate URLs, 63 read, 131 queued, 6 failed, 10 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 210 candidate URLs, 74 read, 117 queued, 7 failed, 12 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:**
   - <https://www.herrick.com/people/?search%5Bpeople-school%5D=William+%26+Mary+Law+School>
   - Advanced people search lists two results for William & Mary Law School on 2026-11-30. Check other degrees against the individual biographies in the people roster.
@@ -1532,7 +1532,7 @@ Find other firms and any browser steps below.
 ## 197. UB Greensfelder — 2 published
 
 - **Method:** Firm data feed (Great Jakes API) lists every person; each person's record is read and checked for a W&M degree.
-- **Crawl:** 274 candidate URLs, 58 read, 203 queued, 13 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 274 candidate URLs, 58 read, 202 queued, 14 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## 198. Rutan & Tucker — 0 published
@@ -1581,7 +1581,7 @@ Find other firms and any browser steps below.
 ## Boutique. Caplin & Drysdale — 2 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 78 candidate URLs, 78 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 79 candidate URLs, 79 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:**
   - <https://www.caplindrysdale.com/professionals> → school/education filter → select each of: 'The College of William & Mary'; 'William & Mary Law School'. Compare the combined list with the published names.
 
@@ -1621,7 +1621,7 @@ Find other firms and any browser steps below.
 ## Boutique. Hecker Fink — 1 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 95 candidate URLs, 95 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 96 candidate URLs, 96 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Hueston Hennigan — 0 published
@@ -1633,13 +1633,13 @@ Find other firms and any browser steps below.
 ## Boutique. Irell & Manella — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 93 candidate URLs, 92 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 95 candidate URLs, 94 read, 0 queued, 0 failed, 1 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Keker, Van Nest & Peters — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 182 candidate URLs, 182 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
+- **Crawl:** 190 candidate URLs, 190 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Discovery active)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Kellogg, Hansen, Todd, Figel & Frederick — 1 published
@@ -1697,7 +1697,7 @@ Find other firms and any browser steps below.
 ## Boutique. Wheeler Trigg O’Donnell — 0 published
 
 - **Method:** Automated crawl uses site sitemaps.
-- **Crawl:** 139 candidate URLs, 120 read, 19 queued, 0 failed, 0 redirected or unconfirmed, 0 gone, 0 held (Partial access)
+- **Crawl:** 139 candidate URLs, 138 read, 0 queued, 0 failed, 0 redirected or unconfirmed, 1 gone, 0 held (Partial access)
 - **How to verify:** *not recorded yet*
 
 ## Boutique. Wilkinson Stekloff — 1 published
