@@ -1148,7 +1148,7 @@
           "evidence": "JD, William & Mary Law School, magna cum laude, 2022"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1175,7 +1175,7 @@
           "evidence": "JD, William & Mary Law School, William & Mary Law Review , 2007"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-12-03"
     },
@@ -1203,7 +1203,7 @@
           "evidence": "BA, English and Economics, The College of William & Mary, 1988"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1229,7 +1229,7 @@
           "evidence": "JD, William & Mary Law School, Editor-in-Chief, Business Law Review ; Moot Court, 2011"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1255,7 +1255,7 @@
           "evidence": "JD, William & Mary Law School, Senior Articles Editor, William & Mary Environmental Law and Policy Review , 2004"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-12-06"
     },
@@ -1280,7 +1280,7 @@
           "evidence": "JD, William & Mary Law School, summa cum laude, Order of the Coif, Lead Articles Editor, William & Mary Law Review , 2015"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1307,7 +1307,7 @@
           "evidence": "JD, William & Mary Law School, 2016"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1328,7 +1328,7 @@
           "evidence": "BA, The College of William & Mary, 1984"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1356,7 +1356,7 @@
           "evidence": "BBA, Business Management, The College of William & Mary, Beta Gamma Sigma, 1982"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -1483,7 +1483,7 @@
           "evidence": "The College of William & Mary BA Government and Art History cum laude 2006"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -2673,7 +2673,7 @@
           "evidence": "William & Mary Law School JD magna cum laude, Articles Editor, William & Mary Law Review 2022"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -2694,7 +2694,7 @@
           "evidence": "William & Mary Law School JD 2021"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -2719,7 +2719,7 @@
           "evidence": "William & Mary Law School JD"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -3489,7 +3489,7 @@
           "evidence": "JD, William & Mary Law School, Articles Editor, William & Mary Law Review , 2000"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -3544,7 +3544,7 @@
           "evidence": "JD, William & Mary Law School, cum laude, William & Mary Law Review , 2017"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-12-03"
     },
@@ -3593,7 +3593,7 @@
           "evidence": "BA, The College of William & Mary, 2013"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-29"
     },
@@ -5680,7 +5680,7 @@
           "evidence": "William & Mary Law School JD Staff Member, Journal of Race, Gender and Social Justice 2020"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-29",
       "changed": "2026-11-30"
     },
@@ -11576,7 +11576,8 @@
         "San Francisco"
       ],
       "practices": [
-        "Commercial Litigation"
+        "Commercial Litigation",
+        "Privacy & Cybersecurity"
       ],
       "degrees": [
         {
@@ -11585,7 +11586,7 @@
           "evidence": "College of William & Mary, B.A., Government and English, 2011, summa cum laude"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "overrides": {
         "degrees": [
@@ -11596,7 +11597,7 @@
           }
         ]
       },
-      "changed": "2026-11-30"
+      "changed": "2026-12-09"
     },
     "497ca0761da315b3": {
       "name": "Eric Newman",
@@ -16562,6 +16563,7 @@
         "Richmond"
       ],
       "practices": [
+        "Banking & Finance",
         "Financial Regulation & Enforcement",
         "Healthcare & Life Sciences",
         "Project Finance & Infrastructure",
@@ -16574,9 +16576,9 @@
           "evidence": "William & Mary Law School JD Notes Editor, William and Mary Environmental Law and Policy Review 2008"
         }
       ],
-      "verified": "2026-12-04",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
-      "changed": "2026-11-30"
+      "changed": "2026-12-09"
     },
     "f7e91576fb77e659": {
       "name": "Cecil E. Martin, III",
@@ -25827,7 +25829,7 @@
           "evidence": "The College of William and Mary, 2022, B.A."
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "changed": "2026-11-30"
     },
@@ -34725,7 +34727,7 @@
           "evidence": "William & Mary, Bachelor of Business Administration, 2012 – 2016 (LinkedIn); confirmed by the project owner"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "overrides": {
         "degrees": [
@@ -34758,7 +34760,7 @@
           "evidence": "College of William and Mary, B.A., B.B.A."
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "changed": "2026-11-30"
     },
@@ -34787,7 +34789,7 @@
           "evidence": "College of William and Mary, B.A."
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "changed": "2026-12-03"
     },
@@ -34838,7 +34840,7 @@
           "evidence": "College of William and Mary, B.A."
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "changed": "2026-11-30"
     },
@@ -34891,7 +34893,7 @@
           "evidence": "William and Mary School of Law, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2012 – 2015"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-11-30",
       "overrides": {
         "degrees": [
@@ -40867,7 +40869,7 @@
           "evidence": "College of William & Mary, BS, summa cum laude"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-12-03",
       "changed": "2026-12-03"
     },
@@ -40890,7 +40892,7 @@
           "evidence": "College of William & Mary (B.S.), 2020 magna cum laude"
         }
       ],
-      "verified": "2026-12-06",
+      "verified": "2026-12-10",
       "added": "2026-12-03",
       "changed": "2026-12-03"
     },
@@ -41105,6 +41107,31 @@
       "verified": "2026-12-08",
       "added": "2026-12-08",
       "changed": "2026-12-08"
+    },
+    "a718f525add8b951": {
+      "name": "Zulekha Tasneem",
+      "firm": "cov.com",
+      "bio": "https://www.cov.com/en/professionals/t/zulekha-tasneem",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Government Relations & Public Policy",
+        "Healthcare & Life Sciences"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2025,
+          "evidence": "William & Mary Law School, J.D., 2025 cum laude William & Mary Law Review , Managing Editor"
+        }
+      ],
+      "verified": "2026-12-10",
+      "added": "2026-12-10",
+      "changed": "2026-12-09"
     }
   },
   "retired": [
@@ -41128,52 +41155,49 @@
     "herrick.com": {
       "coverage": "Partial access",
       "discovered": 210,
-      "parsed": 82,
-      "checked": 12,
+      "parsed": 100,
+      "checked": 19,
       "issues": []
     },
     "squirepattonboggs.com": {
       "coverage": "Discovery active",
-      "discovered": 1470,
-      "parsed": 452,
+      "discovered": 1472,
+      "parsed": 512,
       "checked": 60,
       "issues": []
     },
     "kirkland": {
       "coverage": "Discovery active",
-      "discovered": 4287,
-      "parsed": 382,
+      "discovered": 4342,
+      "parsed": 441,
       "checked": 60,
       "issues": []
     },
     "hunton": {
       "coverage": "Discovery active",
       "discovered": 824,
-      "parsed": 364,
+      "parsed": 411,
       "checked": 60,
       "issues": []
     },
     "mcguirewoods": {
-      "coverage": "Partial access",
-      "discovered": 1102,
-      "parsed": 272,
+      "coverage": "Discovery active",
+      "discovered": 1103,
+      "parsed": 327,
       "checked": 60,
-      "issues": [
-        "ReadTimeout",
-        "sitemap HTTP 520"
-      ]
+      "issues": []
     },
     "latham": {
       "coverage": "Discovery active",
       "discovered": 4190,
-      "parsed": 390,
+      "parsed": 449,
       "checked": 60,
       "issues": []
     },
     "mwe.com": {
       "coverage": "Discovery active",
-      "discovered": 1652,
-      "parsed": 444,
+      "discovered": 1655,
+      "parsed": 504,
       "checked": 60,
       "issues": []
     },
@@ -41189,9 +41213,9 @@
     },
     "sidley.com": {
       "coverage": "Partial access",
-      "discovered": 2109,
-      "parsed": 134,
-      "checked": 41,
+      "discovered": 2116,
+      "parsed": 150,
+      "checked": 23,
       "issues": [
         "firm time budget reached"
       ]
@@ -41200,7 +41224,7 @@
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "robots.txt unavailable"
       ]
@@ -41209,7 +41233,7 @@
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -41217,16 +41241,16 @@
     },
     "paulweiss.com": {
       "coverage": "Discovery active",
-      "discovered": 1514,
-      "parsed": 457,
+      "discovered": 1516,
+      "parsed": 517,
       "checked": 60,
       "issues": []
     },
     "stblaw.com": {
       "coverage": "Partial access",
-      "discovered": 2449,
-      "parsed": 102,
-      "checked": 40,
+      "discovered": 2470,
+      "parsed": 105,
+      "checked": 8,
       "issues": [
         "firm time budget reached"
       ]
@@ -41234,7 +41258,7 @@
     "bakermckenzie.com": {
       "coverage": "Discovery active",
       "discovered": 3338,
-      "parsed": 462,
+      "parsed": 521,
       "checked": 60,
       "issues": []
     },
@@ -41242,7 +41266,7 @@
       "coverage": "Source needs review",
       "discovered": 10,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "robots.txt unavailable"
       ]
@@ -41251,20 +41275,20 @@
       "coverage": "Discovery active",
       "discovered": 27,
       "parsed": 27,
-      "checked": 0,
+      "checked": 1,
       "issues": []
     },
     "skadden.com": {
       "coverage": "Discovery active",
       "discovered": 2142,
-      "parsed": 410,
+      "parsed": 461,
       "checked": 60,
       "issues": []
     },
     "quinnemanuel.com": {
       "coverage": "Discovery active",
-      "discovered": 1203,
-      "parsed": 464,
+      "discovered": 1210,
+      "parsed": 522,
       "checked": 60,
       "issues": []
     },
@@ -41279,17 +41303,17 @@
     },
     "goodwinlaw.com": {
       "coverage": "Partial access",
-      "discovered": 1877,
-      "parsed": 116,
-      "checked": 41,
+      "discovered": 1885,
+      "parsed": 131,
+      "checked": 17,
       "issues": [
         "firm time budget reached"
       ]
     },
     "gtlaw.com": {
       "coverage": "Partial access",
-      "discovered": 3205,
-      "parsed": 414,
+      "discovered": 3206,
+      "parsed": 471,
       "checked": 60,
       "issues": [
         "sitemap HTTP 500"
@@ -41297,8 +41321,8 @@
     },
     "sullcrom.com": {
       "coverage": "Partial access",
-      "discovered": 1067,
-      "parsed": 432,
+      "discovered": 1071,
+      "parsed": 491,
       "checked": 60,
       "issues": [
         "sitemap HTTP 500",
@@ -41307,15 +41331,15 @@
     },
     "jonesday.com": {
       "coverage": "Discovery active",
-      "discovered": 2521,
-      "parsed": 443,
+      "discovered": 2526,
+      "parsed": 501,
       "checked": 60,
       "issues": []
     },
     "debevoise.com": {
       "coverage": "Partial access",
-      "discovered": 1140,
-      "parsed": 445,
+      "discovered": 1142,
+      "parsed": 498,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -41323,23 +41347,25 @@
     },
     "cov.com": {
       "coverage": "Discovery active",
-      "discovered": 1583,
-      "parsed": 390,
+      "discovered": 1589,
+      "parsed": 437,
       "checked": 60,
       "issues": []
     },
     "willkie.com": {
-      "coverage": "Discovery active",
+      "coverage": "Partial access",
       "discovered": 1593,
-      "parsed": 463,
+      "parsed": 523,
       "checked": 60,
-      "issues": []
+      "issues": [
+        "ReadTimeout"
+      ]
     },
     "orrick.com": {
       "coverage": "Partial access",
       "discovered": 1611,
-      "parsed": 266,
-      "checked": 49,
+      "parsed": 267,
+      "checked": 48,
       "issues": [
         "disallowed by robots.txt",
         "firm time budget reached"
@@ -41347,15 +41373,15 @@
     },
     "mayerbrown.com": {
       "coverage": "Discovery active",
-      "discovered": 1986,
-      "parsed": 436,
+      "discovered": 1989,
+      "parsed": 495,
       "checked": 60,
       "issues": []
     },
     "weil.com": {
       "coverage": "Discovery active",
-      "discovered": 1267,
-      "parsed": 414,
+      "discovered": 1268,
+      "parsed": 464,
       "checked": 60,
       "issues": []
     },
@@ -41363,7 +41389,7 @@
       "coverage": "Source needs review",
       "discovered": 8,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -41371,31 +41397,29 @@
     },
     "hklaw.com": {
       "coverage": "Discovery active",
-      "discovered": 2279,
-      "parsed": 417,
+      "discovered": 2282,
+      "parsed": 475,
       "checked": 60,
       "issues": []
     },
     "wilmerhale.com": {
       "coverage": "Discovery active",
-      "discovered": 1119,
-      "parsed": 429,
+      "discovered": 1120,
+      "parsed": 479,
       "checked": 60,
       "issues": []
     },
     "clearygottlieb.com": {
-      "coverage": "Partial access",
+      "coverage": "Discovery active",
       "discovered": 1128,
-      "parsed": 399,
-      "checked": 48,
-      "issues": [
-        "firm time budget reached"
-      ]
+      "parsed": 450,
+      "checked": 60,
+      "issues": []
     },
     "milbank.com": {
       "coverage": "Partial access",
-      "discovered": 1018,
-      "parsed": 457,
+      "discovered": 1023,
+      "parsed": 515,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -41405,7 +41429,7 @@
       "coverage": "Partial access",
       "discovered": 1238,
       "parsed": 203,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -41413,8 +41437,8 @@
     },
     "dechert.com": {
       "coverage": "Discovery active",
-      "discovered": 984,
-      "parsed": 441,
+      "discovered": 986,
+      "parsed": 498,
       "checked": 60,
       "issues": []
     },
@@ -41422,29 +41446,29 @@
       "coverage": "Source needs review",
       "discovered": 11,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "robots.txt unavailable"
       ]
     },
     "mofo.com": {
       "coverage": "Discovery active",
-      "discovered": 1089,
-      "parsed": 450,
+      "discovered": 1092,
+      "parsed": 508,
       "checked": 60,
       "issues": []
     },
     "proskauer.com": {
       "coverage": "Discovery active",
       "discovered": 2443,
-      "parsed": 213,
+      "parsed": 239,
       "checked": 60,
       "issues": []
     },
     "foley.com": {
       "coverage": "Discovery active",
       "discovered": 1496,
-      "parsed": 358,
+      "parsed": 411,
       "checked": 60,
       "issues": []
     },
@@ -41452,7 +41476,7 @@
       "coverage": "Source needs review",
       "discovered": 5,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -41460,8 +41484,8 @@
     },
     "alston.com": {
       "coverage": "Discovery active",
-      "discovered": 1177,
-      "parsed": 440,
+      "discovered": 1181,
+      "parsed": 498,
       "checked": 60,
       "issues": []
     },
@@ -41477,15 +41501,15 @@
     },
     "perkinscoie.com": {
       "coverage": "Discovery active",
-      "discovered": 2302,
-      "parsed": 366,
+      "discovered": 2325,
+      "parsed": 397,
       "checked": 60,
       "issues": []
     },
     "winston.com": {
       "coverage": "Discovery active",
-      "discovered": 1509,
-      "parsed": 452,
+      "discovered": 1510,
+      "parsed": 504,
       "checked": 60,
       "issues": []
     },
@@ -41501,8 +41525,8 @@
     },
     "klgates.com": {
       "coverage": "Discovery active",
-      "discovered": 1634,
-      "parsed": 340,
+      "discovered": 1635,
+      "parsed": 394,
       "checked": 60,
       "issues": []
     },
@@ -41518,39 +41542,39 @@
     },
     "faegredrinker.com": {
       "coverage": "Discovery active",
-      "discovered": 1283,
-      "parsed": 432,
+      "discovered": 1284,
+      "parsed": 489,
       "checked": 60,
       "issues": []
     },
     "velaw.com": {
       "coverage": "Discovery active",
       "discovered": 711,
-      "parsed": 447,
+      "parsed": 505,
       "checked": 60,
       "issues": []
     },
     "cravath.com": {
       "coverage": "Partial access",
-      "discovered": 228,
-      "parsed": 177,
-      "checked": 0,
+      "discovered": 231,
+      "parsed": 180,
+      "checked": 6,
       "issues": [
         "HTTP 404"
       ]
     },
     "arnoldporter.com": {
       "coverage": "Discovery active",
-      "discovered": 1077,
-      "parsed": 427,
+      "discovered": 1079,
+      "parsed": 487,
       "checked": 60,
       "issues": []
     },
     "bakerlaw.com": {
       "coverage": "Partial access",
-      "discovered": 1110,
-      "parsed": 55,
-      "checked": 25,
+      "discovered": 1115,
+      "parsed": 58,
+      "checked": 4,
       "issues": [
         "firm time budget reached"
       ]
@@ -41558,36 +41582,36 @@
     "taftlaw.com": {
       "coverage": "Discovery active",
       "discovered": 1592,
-      "parsed": 437,
+      "parsed": 496,
       "checked": 60,
       "issues": []
     },
     "littler.com": {
       "coverage": "Discovery active",
       "discovered": 1932,
-      "parsed": 445,
+      "parsed": 493,
       "checked": 60,
       "issues": []
     },
     "bclplaw.com": {
-      "coverage": "Partial access",
-      "discovered": 1129,
-      "parsed": 443,
+      "coverage": "Discovery active",
+      "discovered": 1131,
+      "parsed": 501,
       "checked": 60,
       "issues": []
     },
     "seyfarth.com": {
       "coverage": "Partial access",
-      "discovered": 1088,
-      "parsed": 110,
-      "checked": 10,
+      "discovered": 1090,
+      "parsed": 116,
+      "checked": 7,
       "issues": []
     },
     "fenwick.com": {
       "coverage": "Source needs review",
       "discovered": 1,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "robots.txt unavailable"
       ]
@@ -41595,21 +41619,21 @@
     "katten.com": {
       "coverage": "Discovery active",
       "discovered": 641,
-      "parsed": 469,
+      "parsed": 529,
       "checked": 60,
       "issues": []
     },
     "lewisbrisbois.com": {
       "coverage": "Discovery active",
-      "discovered": 1576,
-      "parsed": 457,
+      "discovered": 1588,
+      "parsed": 517,
       "checked": 60,
       "issues": []
     },
     "pillsburylaw.com": {
       "coverage": "Discovery active",
-      "discovered": 874,
-      "parsed": 451,
+      "discovered": 875,
+      "parsed": 507,
       "checked": 60,
       "issues": []
     },
@@ -41627,7 +41651,7 @@
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 429",
         "origin throttled"
@@ -41635,22 +41659,22 @@
     },
     "grsm.com": {
       "coverage": "Discovery active",
-      "discovered": 247,
-      "parsed": 246,
-      "checked": 60,
+      "discovered": 269,
+      "parsed": 268,
+      "checked": 26,
       "issues": []
     },
     "btlaw.com": {
       "coverage": "Discovery active",
-      "discovered": 1277,
-      "parsed": 462,
+      "discovered": 1278,
+      "parsed": 522,
       "checked": 60,
       "issues": []
     },
     "jacksonlewis.com": {
       "coverage": "Discovery active",
-      "discovered": 1441,
-      "parsed": 447,
+      "discovered": 1446,
+      "parsed": 503,
       "checked": 60,
       "issues": []
     },
@@ -41665,7 +41689,7 @@
       "coverage": "Source needs review",
       "discovered": 5,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -41673,15 +41697,15 @@
     },
     "huschblackwell.com": {
       "coverage": "Discovery active",
-      "discovered": 1392,
-      "parsed": 458,
+      "discovered": 1393,
+      "parsed": 518,
       "checked": 60,
       "issues": []
     },
     "ogletree.com": {
       "coverage": "Partial access",
-      "discovered": 1255,
-      "parsed": 443,
+      "discovered": 1257,
+      "parsed": 499,
       "checked": 60,
       "issues": [
         "sitemap HTTP 403"
@@ -41698,29 +41722,29 @@
     },
     "haynesboone.com": {
       "coverage": "Discovery active",
-      "discovered": 818,
-      "parsed": 451,
+      "discovered": 819,
+      "parsed": 510,
       "checked": 60,
       "issues": []
     },
     "womblebonddickinson.com": {
       "coverage": "Discovery active",
-      "discovered": 776,
-      "parsed": 449,
+      "discovered": 777,
+      "parsed": 506,
       "checked": 60,
       "issues": []
     },
     "bakerbotts.com": {
       "coverage": "Discovery active",
-      "discovered": 680,
-      "parsed": 446,
+      "discovered": 682,
+      "parsed": 506,
       "checked": 60,
       "issues": []
     },
     "fragomen.com": {
       "coverage": "Partial access",
       "discovered": 949,
-      "parsed": 472,
+      "parsed": 532,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -41729,49 +41753,49 @@
     "ballardspahr.com": {
       "coverage": "Partial access",
       "discovered": 764,
-      "parsed": 204,
-      "checked": 41,
+      "parsed": 228,
+      "checked": 24,
       "issues": [
         "firm time budget reached"
       ]
     },
     "crowell.com": {
       "coverage": "Partial access",
-      "discovered": 778,
-      "parsed": 132,
-      "checked": 25,
+      "discovered": 779,
+      "parsed": 151,
+      "checked": 20,
       "issues": [
         "firm time budget reached"
       ]
     },
     "mintz.com": {
       "coverage": "Discovery active",
-      "discovered": 681,
-      "parsed": 452,
+      "discovered": 685,
+      "parsed": 506,
       "checked": 60,
       "issues": []
     },
     "afslaw.com": {
       "coverage": "Partial access",
       "discovered": 683,
-      "parsed": 104,
-      "checked": 25,
+      "parsed": 116,
+      "checked": 12,
       "issues": [
         "firm time budget reached"
       ]
     },
     "nixonpeabody.com": {
       "coverage": "Discovery active",
-      "discovered": 835,
-      "parsed": 458,
+      "discovered": 838,
+      "parsed": 518,
       "checked": 60,
       "issues": []
     },
     "susmangodfrey.com": {
       "coverage": "Discovery active",
-      "discovered": 244,
-      "parsed": 239,
-      "checked": 0,
+      "discovered": 245,
+      "parsed": 240,
+      "checked": 1,
       "issues": []
     },
     "wilsonelser.com": {
@@ -41787,7 +41811,7 @@
     "shb.com": {
       "coverage": "Discovery active",
       "discovered": 597,
-      "parsed": 473,
+      "parsed": 531,
       "checked": 60,
       "issues": []
     },
@@ -41802,9 +41826,9 @@
     },
     "steptoe.com": {
       "coverage": "Partial access",
-      "discovered": 519,
-      "parsed": 467,
-      "checked": 60,
+      "discovered": 521,
+      "parsed": 520,
+      "checked": 54,
       "issues": [
         "HTTP 404"
       ]
@@ -41812,7 +41836,7 @@
     "ktslaw.com": {
       "coverage": "Discovery active",
       "discovered": 798,
-      "parsed": 423,
+      "parsed": 475,
       "checked": 60,
       "issues": []
     },
@@ -41820,16 +41844,17 @@
       "coverage": "Partial access",
       "discovered": 869,
       "parsed": 162,
-      "checked": 60,
+      "checked": 0,
       "issues": [
-        "HTTP 429"
+        "HTTP 429",
+        "origin throttled"
       ]
     },
     "dorsey.com": {
       "coverage": "Partial access",
-      "discovered": 813,
-      "parsed": 336,
-      "checked": 49,
+      "discovered": 814,
+      "parsed": 380,
+      "checked": 45,
       "issues": [
         "firm time budget reached"
       ]
@@ -41837,7 +41862,7 @@
     "bakerdonelson.com": {
       "coverage": "Partial access",
       "discovered": 1607,
-      "parsed": 287,
+      "parsed": 295,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -41846,14 +41871,14 @@
     "fr.com": {
       "coverage": "Discovery active",
       "discovered": 496,
-      "parsed": 470,
-      "checked": 60,
+      "parsed": 492,
+      "checked": 25,
       "issues": []
     },
     "akerman.com": {
       "coverage": "Partial access",
       "discovered": 675,
-      "parsed": 467,
+      "parsed": 527,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -41861,9 +41886,9 @@
     },
     "gunder.com": {
       "coverage": "Partial access",
-      "discovered": 400,
-      "parsed": 151,
-      "checked": 25,
+      "discovered": 401,
+      "parsed": 168,
+      "checked": 20,
       "issues": [
         "firm time budget reached"
       ]
@@ -41872,15 +41897,16 @@
       "coverage": "Discovery active",
       "discovered": 51,
       "parsed": 51,
-      "checked": 8,
+      "checked": 1,
       "issues": []
     },
     "lowenstein.com": {
       "coverage": "Partial access",
-      "discovered": 412,
-      "parsed": 181,
-      "checked": 25,
+      "discovered": 414,
+      "parsed": 196,
+      "checked": 16,
       "issues": [
+        "ReadTimeout",
         "disallowed by robots.txt",
         "firm time budget reached"
       ]
@@ -41888,22 +41914,22 @@
     "manatt.com": {
       "coverage": "Discovery active",
       "discovered": 536,
-      "parsed": 458,
+      "parsed": 515,
       "checked": 60,
       "issues": []
     },
     "loeb.com": {
       "coverage": "Discovery active",
-      "discovered": 539,
-      "parsed": 467,
+      "discovered": 541,
+      "parsed": 527,
       "checked": 60,
       "issues": []
     },
     "jw.com": {
       "coverage": "Discovery active",
       "discovered": 408,
-      "parsed": 248,
-      "checked": 60,
+      "parsed": 258,
+      "checked": 20,
       "issues": []
     },
     "cahill.com": {
@@ -41915,38 +41941,38 @@
     },
     "fisherphillips.com": {
       "coverage": "Partial access",
-      "discovered": 980,
-      "parsed": 123,
-      "checked": 25,
+      "discovered": 983,
+      "parsed": 141,
+      "checked": 20,
       "issues": [
         "firm time budget reached"
       ]
     },
     "dinsmore.com": {
       "coverage": "Discovery active",
-      "discovered": 856,
-      "parsed": 470,
+      "discovered": 859,
+      "parsed": 530,
       "checked": 60,
       "issues": []
     },
     "honigman.com": {
       "coverage": "Discovery active",
-      "discovered": 522,
-      "parsed": 473,
-      "checked": 60,
+      "discovered": 523,
+      "parsed": 518,
+      "checked": 50,
       "issues": []
     },
     "clarkhill.com": {
       "coverage": "Discovery active",
       "discovered": 1025,
-      "parsed": 459,
+      "parsed": 519,
       "checked": 60,
       "issues": []
     },
     "hollandhart.com": {
       "coverage": "Discovery active",
-      "discovered": 1091,
-      "parsed": 283,
+      "discovered": 1092,
+      "parsed": 327,
       "checked": 60,
       "issues": []
     },
@@ -41954,14 +41980,14 @@
       "coverage": "Discovery active",
       "discovered": 457,
       "parsed": 454,
-      "checked": 39,
+      "checked": 0,
       "issues": []
     },
     "spencerfane.com": {
       "coverage": "Source needs review",
       "discovered": 5,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -41969,36 +41995,36 @@
     },
     "frostbrowntodd.com": {
       "coverage": "Discovery active",
-      "discovered": 850,
-      "parsed": 444,
+      "discovered": 851,
+      "parsed": 502,
       "checked": 60,
       "issues": []
     },
     "quarles.com": {
       "coverage": "Discovery active",
       "discovered": 660,
-      "parsed": 427,
+      "parsed": 480,
       "checked": 60,
       "issues": []
     },
     "buchalter.com": {
       "coverage": "Discovery active",
-      "discovered": 649,
-      "parsed": 466,
+      "discovered": 651,
+      "parsed": 522,
       "checked": 60,
       "issues": []
     },
     "maynardnexsen.com": {
       "coverage": "Discovery active",
       "discovered": 721,
-      "parsed": 457,
+      "parsed": 517,
       "checked": 60,
       "issues": []
     },
     "dickinson-wright.com": {
       "coverage": "Discovery active",
       "discovered": 600,
-      "parsed": 478,
+      "parsed": 538,
       "checked": 60,
       "issues": []
     },
@@ -42006,7 +42032,7 @@
       "coverage": "Partial access",
       "discovered": 315,
       "parsed": 303,
-      "checked": 0,
+      "checked": 5,
       "issues": [
         "HTTP 404"
       ]
@@ -42015,7 +42041,7 @@
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 429",
         "origin throttled"
@@ -42025,14 +42051,14 @@
       "coverage": "Discovery active",
       "discovered": 441,
       "parsed": 438,
-      "checked": 26,
+      "checked": 3,
       "issues": []
     },
     "finnegan.com": {
       "coverage": "Partial access",
       "discovered": 399,
-      "parsed": 170,
-      "checked": 25,
+      "parsed": 192,
+      "checked": 23,
       "issues": [
         "HTTP 404",
         "firm time budget reached"
@@ -42047,22 +42073,22 @@
     },
     "mto.com": {
       "coverage": "Discovery active",
-      "discovered": 214,
-      "parsed": 214,
-      "checked": 2,
+      "discovered": 215,
+      "parsed": 215,
+      "checked": 1,
       "issues": []
     },
     "stinson.com": {
       "coverage": "Discovery active",
       "discovered": 530,
-      "parsed": 471,
+      "parsed": 526,
       "checked": 60,
       "issues": []
     },
     "kutakrock.com": {
       "coverage": "Discovery active",
       "discovered": 626,
-      "parsed": 473,
+      "parsed": 533,
       "checked": 60,
       "issues": []
     },
@@ -42080,27 +42106,27 @@
       "coverage": "Discovery active",
       "discovered": 387,
       "parsed": 382,
-      "checked": 0,
+      "checked": 1,
       "issues": []
     },
     "winstead.com": {
       "coverage": "Discovery active",
       "discovered": 323,
       "parsed": 323,
-      "checked": 2,
+      "checked": 1,
       "issues": []
     },
     "mvalaw.com": {
       "coverage": "Discovery active",
-      "discovered": 447,
-      "parsed": 446,
-      "checked": 52,
+      "discovered": 450,
+      "parsed": 449,
+      "checked": 4,
       "issues": []
     },
     "saul.com": {
       "coverage": "Discovery active",
-      "discovered": 504,
-      "parsed": 451,
+      "discovered": 505,
+      "parsed": 505,
       "checked": 60,
       "issues": []
     },
@@ -42108,14 +42134,14 @@
       "coverage": "Discovery active",
       "discovered": 360,
       "parsed": 360,
-      "checked": 0,
+      "checked": 3,
       "issues": []
     },
     "thompsonhine.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 429",
         "origin throttled"
@@ -42123,8 +42149,8 @@
     },
     "csklegal.com": {
       "coverage": "Discovery active",
-      "discovered": 648,
-      "parsed": 477,
+      "discovered": 649,
+      "parsed": 537,
       "checked": 60,
       "issues": []
     },
@@ -42132,30 +42158,31 @@
       "coverage": "Discovery active",
       "discovered": 410,
       "parsed": 393,
-      "checked": 0,
+      "checked": 2,
       "issues": []
     },
     "brownrudnick.com": {
       "coverage": "Source needs review",
       "discovered": 3,
       "parsed": 0,
-      "checked": 0,
+      "checked": 3,
       "issues": [
-        "disallowed by robots.txt"
+        "disallowed by robots.txt",
+        "repeated request errors"
       ]
     },
     "bhfs.com": {
       "coverage": "Discovery active",
-      "discovered": 78,
-      "parsed": 78,
-      "checked": 2,
+      "discovered": 82,
+      "parsed": 82,
+      "checked": 4,
       "issues": []
     },
     "marshalldennehey.com": {
       "coverage": "Partial access",
-      "discovered": 495,
-      "parsed": 348,
-      "checked": 49,
+      "discovered": 496,
+      "parsed": 391,
+      "checked": 46,
       "issues": [
         "HTTP 404",
         "firm time budget reached"
@@ -42163,15 +42190,15 @@
     },
     "thompsoncoburn.com": {
       "coverage": "Discovery active",
-      "discovered": 540,
-      "parsed": 470,
+      "discovered": 541,
+      "parsed": 530,
       "checked": 60,
       "issues": []
     },
     "fredlaw.com": {
       "coverage": "Discovery active",
       "discovered": 540,
-      "parsed": 474,
+      "parsed": 534,
       "checked": 60,
       "issues": []
     },
@@ -42179,7 +42206,7 @@
       "coverage": "Discovery active",
       "discovered": 356,
       "parsed": 347,
-      "checked": 60,
+      "checked": 0,
       "issues": []
     },
     "icemiller.com": {
@@ -42196,14 +42223,14 @@
       "coverage": "Discovery active",
       "discovered": 439,
       "parsed": 434,
-      "checked": 29,
+      "checked": 5,
       "issues": []
     },
     "allenmatkins.com": {
       "coverage": "Partial access",
-      "discovered": 298,
-      "parsed": 182,
-      "checked": 25,
+      "discovered": 302,
+      "parsed": 205,
+      "checked": 23,
       "issues": [
         "HTTP 404",
         "firm time budget reached"
@@ -42211,9 +42238,9 @@
     },
     "hinshawlaw.com": {
       "coverage": "Partial access",
-      "discovered": 664,
-      "parsed": 144,
-      "checked": 25,
+      "discovered": 667,
+      "parsed": 163,
+      "checked": 19,
       "issues": [
         "firm time budget reached"
       ]
@@ -42221,8 +42248,8 @@
     "dykema.com": {
       "coverage": "Partial access",
       "discovered": 430,
-      "parsed": 168,
-      "checked": 25,
+      "parsed": 188,
+      "checked": 20,
       "issues": [
         "HTTP 404",
         "firm time budget reached"
@@ -42230,8 +42257,8 @@
     },
     "morganlewis.com": {
       "coverage": "Discovery active",
-      "discovered": 2093,
-      "parsed": 425,
+      "discovered": 2103,
+      "parsed": 485,
       "checked": 60,
       "issues": []
     },
@@ -42239,33 +42266,31 @@
       "coverage": "Discovery active",
       "discovered": 330,
       "parsed": 329,
-      "checked": 0,
+      "checked": 1,
       "issues": []
     },
     "lathropgpm.com": {
       "coverage": "Partial access",
-      "discovered": 432,
-      "parsed": 426,
-      "checked": 22,
+      "discovered": 433,
+      "parsed": 427,
+      "checked": 8,
       "issues": [
         "HTTP 404"
       ]
     },
     "kslaw.com": {
       "coverage": "Discovery active",
-      "discovered": 1520,
-      "parsed": 440,
+      "discovered": 1524,
+      "parsed": 499,
       "checked": 60,
       "issues": []
     },
     "dwt.com": {
-      "coverage": "Partial access",
-      "discovered": 830,
-      "parsed": 460,
+      "coverage": "Discovery active",
+      "discovered": 831,
+      "parsed": 520,
       "checked": 60,
-      "issues": [
-        "ReadTimeout"
-      ]
+      "issues": []
     },
     "carltonfields.com": {
       "coverage": "Discovery active",
@@ -42278,7 +42303,7 @@
       "coverage": "Discovery active",
       "discovered": 431,
       "parsed": 431,
-      "checked": 25,
+      "checked": 3,
       "issues": []
     },
     "pbwt.com": {
@@ -42295,13 +42320,13 @@
       "coverage": "Discovery active",
       "discovered": 230,
       "parsed": 229,
-      "checked": 1,
+      "checked": 3,
       "issues": []
     },
     "gibsondunn.com": {
       "coverage": "Discovery active",
-      "discovered": 2349,
-      "parsed": 428,
+      "discovered": 2360,
+      "parsed": 485,
       "checked": 60,
       "issues": []
     },
@@ -42309,14 +42334,14 @@
       "coverage": "Discovery active",
       "discovered": 273,
       "parsed": 268,
-      "checked": 0,
+      "checked": 5,
       "issues": []
     },
     "michaelbest.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 429",
         "origin throttled"
@@ -42326,14 +42351,14 @@
       "coverage": "Discovery active",
       "discovered": 287,
       "parsed": 285,
-      "checked": 0,
+      "checked": 2,
       "issues": []
     },
     "sgrlaw.com": {
       "coverage": "Discovery active",
-      "discovered": 379,
-      "parsed": 377,
-      "checked": 0,
+      "discovered": 380,
+      "parsed": 378,
+      "checked": 2,
       "issues": []
     },
     "kobrekim.com": {
@@ -42345,16 +42370,16 @@
     },
     "coleschotz.com": {
       "coverage": "Discovery active",
-      "discovered": 399,
+      "discovered": 400,
       "parsed": 222,
-      "checked": 0,
+      "checked": 2,
       "issues": []
     },
     "goldbergsegalla.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -42364,14 +42389,14 @@
       "coverage": "Discovery active",
       "discovered": 122,
       "parsed": 121,
-      "checked": 0,
+      "checked": 1,
       "issues": []
     },
     "shutts.com": {
       "coverage": "Discovery active",
       "discovered": 302,
       "parsed": 301,
-      "checked": 1,
+      "checked": 2,
       "issues": []
     },
     "pryorcashman.com": {
@@ -42386,8 +42411,8 @@
     },
     "fennemorelaw.com": {
       "coverage": "Discovery active",
-      "discovered": 492,
-      "parsed": 404,
+      "discovered": 495,
+      "parsed": 463,
       "checked": 60,
       "issues": []
     },
@@ -42403,8 +42428,8 @@
     },
     "fmglaw.com": {
       "coverage": "Discovery active",
-      "discovered": 669,
-      "parsed": 440,
+      "discovered": 672,
+      "parsed": 481,
       "checked": 60,
       "issues": []
     },
@@ -42420,32 +42445,32 @@
     },
     "shumaker.com": {
       "coverage": "Partial access",
-      "discovered": 428,
-      "parsed": 68,
-      "checked": 23,
+      "discovered": 429,
+      "parsed": 76,
+      "checked": 8,
       "issues": [
         "firm time budget reached"
       ]
     },
     "adamsandreese.com": {
       "coverage": "Discovery active",
-      "discovered": 385,
-      "parsed": 369,
-      "checked": 1,
+      "discovered": 386,
+      "parsed": 370,
+      "checked": 17,
       "issues": []
     },
     "sewkis.com": {
       "coverage": "Discovery active",
       "discovered": 189,
       "parsed": 189,
-      "checked": 1,
+      "checked": 0,
       "issues": []
     },
     "gmlaw.com": {
       "coverage": "Partial access",
       "discovered": 217,
-      "parsed": 30,
-      "checked": 5,
+      "parsed": 34,
+      "checked": 4,
       "issues": [
         "firm time budget reached"
       ]
@@ -42464,14 +42489,14 @@
       "coverage": "Discovery active",
       "discovered": 284,
       "parsed": 263,
-      "checked": 0,
+      "checked": 21,
       "issues": []
     },
     "aalrr.com": {
       "coverage": "Partial access",
       "discovered": 323,
       "parsed": 323,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ]
@@ -42480,21 +42505,21 @@
       "coverage": "Discovery active",
       "discovered": 313,
       "parsed": 312,
-      "checked": 60,
+      "checked": 1,
       "issues": []
     },
     "agg.com": {
       "coverage": "Discovery active",
       "discovered": 242,
       "parsed": 239,
-      "checked": 1,
+      "checked": 0,
       "issues": []
     },
     "hodgsonruss.com": {
       "coverage": "Discovery active",
       "discovered": 290,
       "parsed": 285,
-      "checked": 0,
+      "checked": 4,
       "issues": []
     },
     "milesstockbridge.com": {
@@ -42511,7 +42536,7 @@
       "coverage": "Discovery active",
       "discovered": 259,
       "parsed": 257,
-      "checked": 0,
+      "checked": 2,
       "issues": []
     },
     "bsk.com": {
@@ -42527,7 +42552,7 @@
       "coverage": "Source needs review",
       "discovered": 1,
       "parsed": 0,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -42537,7 +42562,7 @@
       "coverage": "Discovery active",
       "discovered": 162,
       "parsed": 160,
-      "checked": 1,
+      "checked": 0,
       "issues": []
     },
     "robinskaplan.com": {
@@ -42549,23 +42574,23 @@
     },
     "porterwright.com": {
       "coverage": "Discovery active",
-      "discovered": 191,
-      "parsed": 184,
-      "checked": 1,
+      "discovered": 192,
+      "parsed": 185,
+      "checked": 8,
       "issues": []
     },
     "eckertseamans.com": {
       "coverage": "Discovery active",
       "discovered": 312,
       "parsed": 310,
-      "checked": 0,
+      "checked": 2,
       "issues": []
     },
     "tuckerellis.com": {
       "coverage": "Discovery active",
-      "discovered": 249,
-      "parsed": 249,
-      "checked": 0,
+      "discovered": 251,
+      "parsed": 251,
+      "checked": 3,
       "issues": []
     },
     "sullivanlaw.com": {
@@ -42580,9 +42605,9 @@
     },
     "mccarter.com": {
       "coverage": "Discovery active",
-      "discovered": 463,
-      "parsed": 463,
-      "checked": 56,
+      "discovered": 464,
+      "parsed": 464,
+      "checked": 1,
       "issues": []
     },
     "ubglaw.com": {
@@ -42599,7 +42624,7 @@
       "coverage": "Discovery active",
       "discovered": 180,
       "parsed": 169,
-      "checked": 0,
+      "checked": 11,
       "issues": []
     },
     "procopio.com": {
@@ -42620,8 +42645,8 @@
     },
     "reedsmith.com": {
       "coverage": "Discovery active",
-      "discovered": 1554,
-      "parsed": 447,
+      "discovered": 1557,
+      "parsed": 507,
       "checked": 60,
       "issues": []
     },
@@ -42645,7 +42670,7 @@
       "coverage": "Partial access",
       "discovered": 45,
       "parsed": 44,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "HTTP 404"
       ]
@@ -42659,8 +42684,8 @@
     },
     "groom.com": {
       "coverage": "Partial access",
-      "discovered": 103,
-      "parsed": 102,
+      "discovered": 104,
+      "parsed": 103,
       "checked": 2,
       "issues": [
         "HTTP 404"
@@ -42670,14 +42695,14 @@
       "coverage": "Discovery active",
       "discovered": 103,
       "parsed": 103,
-      "checked": 60,
+      "checked": 0,
       "issues": []
     },
     "dovel.com": {
       "coverage": "Partial access",
       "discovered": 38,
       "parsed": 38,
-      "checked": 0,
+      "checked": 2,
       "issues": [
         "HTTP 404"
       ]
@@ -42700,30 +42725,30 @@
       "coverage": "Discovery active",
       "discovered": 104,
       "parsed": 103,
-      "checked": 1,
+      "checked": 0,
       "issues": []
     },
     "irell.com": {
       "coverage": "Discovery active",
       "discovered": 95,
       "parsed": 79,
-      "checked": 0,
+      "checked": 1,
       "issues": []
     },
     "kellogghansen.com": {
       "coverage": "Partial access",
-      "discovered": 153,
-      "parsed": 153,
-      "checked": 1,
+      "discovered": 155,
+      "parsed": 155,
+      "checked": 3,
       "issues": [
         "HTTP 404"
       ]
     },
     "keker.com": {
       "coverage": "Discovery active",
-      "discovered": 190,
-      "parsed": 190,
-      "checked": 28,
+      "discovered": 200,
+      "parsed": 200,
+      "checked": 23,
       "issues": []
     },
     "heckerfink.com": {
@@ -42737,7 +42762,7 @@
       "coverage": "Partial access",
       "discovered": 49,
       "parsed": 42,
-      "checked": 0,
+      "checked": 6,
       "issues": [
         "HTTP 404"
       ]
@@ -42753,7 +42778,7 @@
       "coverage": "Discovery active",
       "discovered": 61,
       "parsed": 61,
-      "checked": 0,
+      "checked": 1,
       "issues": []
     },
     "reidcollins.com": {
@@ -42776,7 +42801,7 @@
       "coverage": "Source needs review",
       "discovered": 7,
       "parsed": 0,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403",
         "origin throttled"
@@ -42786,7 +42811,7 @@
       "coverage": "Partial access",
       "discovered": 283,
       "parsed": 283,
-      "checked": 6,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ]
@@ -42802,45 +42827,45 @@
     },
     "wtotrial.com": {
       "coverage": "Discovery active",
-      "discovered": 139,
-      "parsed": 138,
-      "checked": 0,
+      "discovered": 140,
+      "parsed": 139,
+      "checked": 2,
       "issues": []
     },
     "zuckerman.com": {
       "coverage": "Discovery active",
       "discovered": 98,
       "parsed": 96,
-      "checked": 0,
+      "checked": 2,
       "issues": []
     },
     "wc.com": {
       "coverage": "Partial access",
-      "discovered": 468,
-      "parsed": 463,
-      "checked": 60,
+      "discovered": 471,
+      "parsed": 469,
+      "checked": 8,
       "issues": [
         "HTTP 404"
       ]
     },
     "swlaw.com": {
       "coverage": "Discovery active",
-      "discovered": 592,
-      "parsed": 472,
+      "discovered": 593,
+      "parsed": 532,
       "checked": 60,
       "issues": []
     },
     "hugheshubbard.com": {
       "coverage": "Discovery active",
-      "discovered": 169,
-      "parsed": 169,
-      "checked": 0,
+      "discovered": 170,
+      "parsed": 170,
+      "checked": 1,
       "issues": []
     },
     "nelsonmullins.com": {
       "coverage": "Discovery active",
       "discovered": 1117,
-      "parsed": 368,
+      "parsed": 420,
       "checked": 60,
       "issues": []
     },
@@ -42853,8 +42878,8 @@
     },
     "davispolk.com": {
       "coverage": "Partial access",
-      "discovered": 1359,
-      "parsed": 420,
+      "discovered": 1362,
+      "parsed": 474,
       "checked": 60,
       "issues": [
         "disallowed by robots.txt"
@@ -42862,15 +42887,15 @@
     },
     "axinn.com": {
       "coverage": "Discovery active",
-      "discovered": 112,
-      "parsed": 111,
-      "checked": 0,
+      "discovered": 113,
+      "parsed": 112,
+      "checked": 2,
       "issues": []
     },
     "venable.com": {
       "coverage": "Discovery active",
       "discovered": 860,
-      "parsed": 392,
+      "parsed": 448,
       "checked": 60,
       "issues": []
     },
@@ -42878,14 +42903,14 @@
       "coverage": "Discovery active",
       "discovered": 230,
       "parsed": 230,
-      "checked": 1,
+      "checked": 0,
       "issues": []
     },
     "phelps.com": {
       "coverage": "Partial access",
       "discovered": 500,
-      "parsed": 466,
-      "checked": 60,
+      "parsed": 497,
+      "checked": 34,
       "issues": [
         "HTTP 404"
       ]
@@ -42893,7 +42918,7 @@
     "cooley.com": {
       "coverage": "Discovery active",
       "discovered": 1710,
-      "parsed": 421,
+      "parsed": 474,
       "checked": 60,
       "issues": []
     },
@@ -42901,17 +42926,18 @@
       "coverage": "Partial access",
       "discovered": 288,
       "parsed": 287,
-      "checked": 0,
+      "checked": 2,
       "issues": [
         "disallowed by robots.txt"
       ]
     },
     "troutman.com": {
       "coverage": "Partial access",
-      "discovered": 2179,
+      "discovered": 2180,
       "parsed": 96,
-      "checked": 48,
+      "checked": 0,
       "issues": [
+        "ReadTimeout",
         "firm time budget reached"
       ]
     }
@@ -43472,48 +43498,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "c0cb9f01a8c84c57",
-      "bio": "https://www.orrick.com/en/People/0/5/7/Hillary-Dang",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Commercial Litigation",
-            "Products Liability & Mass Torts"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "ddddeb49781e1831",
-      "bio": "https://www.orrick.com/en/People/D/F/5/Andrew-R-Livingston",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Employee Benefits & Executive Compensation",
-            "Intellectual Property",
-            "Labor & Employment"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "77e9cabba84e716b",
-      "bio": "https://www.orrick.com/en/People/A/5/7/Allison-Lofgren",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "International Trade & Sanctions"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "7312a4d3dc79bafa",
@@ -52136,6 +52120,54 @@
       "fields": {
         "listing": {
           "after": "https://www.troutman.com/professionals/paulette-hall/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "id": "047697dc2fff938f",
+      "bio": "https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie",
+      "fields": {
+        "practices": {
+          "before": [
+            "Commercial Litigation"
+          ],
+          "after": [
+            "Commercial Litigation",
+            "Privacy & Cybersecurity"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "id": "a54d07a77de46dd5",
+      "bio": "https://www.mcguirewoods.com/people/b/thomas-william-bruno/",
+      "fields": {
+        "practices": {
+          "before": [
+            "Financial Regulation & Enforcement",
+            "Healthcare & Life Sciences",
+            "Project Finance & Infrastructure",
+            "Tax"
+          ],
+          "after": [
+            "Banking & Finance",
+            "Financial Regulation & Enforcement",
+            "Healthcare & Life Sciences",
+            "Project Finance & Infrastructure",
+            "Tax"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "id": "a718f525add8b951",
+      "bio": "https://www.cov.com/en/professionals/t/zulekha-tasneem",
+      "fields": {
+        "listing": {
+          "after": "https://www.cov.com/en/professionals/t/zulekha-tasneem"
         }
       }
     }
