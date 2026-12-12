@@ -10096,5 +10096,170 @@
         }
       ]
     }
+  },
+  {
+    "id": "search-year-1743a279d597",
+    "action": "correct",
+    "bio": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1990,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: Areas of Focus: <strong>J.D., William &amp; Mary School of Law, 1990</strong> · M.A., University of Virginia, 1987 · A.B., Kenyon College, with honors, 1985"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-7c37ddb9b821",
+    "action": "correct",
+    "bio": "https://www.burr.com/people/david-tigges",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "LL.M.",
+          "year": 1992,
+          "evidence": "LL.M., William & Mary Law School; year per public search result: Education: <strong>LL.M., William &amp; Mary Marshall</strong> - Wythe School of Law (1992) · J.D., Capital University Law School (1990)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-87a2ee1cf6c2",
+    "action": "correct",
+    "bio": "https://www.burr.com/people/paul-harrill",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1990,
+          "evidence": "B.A., College of William & Mary; year per public search result: Education: J.D., University of South Carolina (1990) · <strong>B.A., College of William &amp; Mary (1986)</strong>"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-bc8ca6c43ca0",
+    "action": "correct",
+    "bio": "https://www.carltonfields.com/people/scott-p-pence",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2005,
+          "evidence": "J.D., William & Mary Law School; year per public search result: Education: <strong>William &amp; Mary Law School (J.D., 2005)</strong> · William and Mary Environmental Law and Policy Review · George Mason University (B.A., 1993)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-c550bbc36b43",
+    "action": "correct",
+    "bio": "https://www.clarkhill.com/people/jackson-c-pai/",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2000,
+          "evidence": "J.D., College of William and Mary, Williamsburg, Virginia, 2000, Marshall-Wythe School of Law; year per public search result: J.D., College of William and Mary, Williamsburg, Virginia, 2000, <strong>Marshall-Wythe School of Law</strong>"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-64d7487727a0",
+    "action": "correct",
+    "bio": "https://www.cooley.com/people/cullen-drescher-speckhart/in-depth",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2009,
+          "evidence": "William & Mary Law School JD; year per public search result: …Creditor Debtor Rights / Insolvency and Reorganization Law · <strong>Current Firm: Cooley LLP · Education: William &amp; Mary Law School, J.D</strong>., graduated 2009 ·"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-e3fd57d46a20",
+    "action": "correct",
+    "bio": "https://www.crowell.com/en/professionals/daniel-t-campbell",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1997,
+          "evidence": "College of William & Mary, A.B.; year per public search result: Career &amp; Education: Education · <strong>College of William &amp; Mary, A.B</strong>. Washington and Lee University School of Law, J.D., 1997"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-e1f3274023b1",
+    "action": "correct",
+    "bio": "https://www.davispolk.com/lawyers/daniel-stipano",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1983,
+          "evidence": "J.D., William & Mary Law School; year per public search result: …of conferences and industry events. He received his J.D. from <strong>William &amp; Mary Law School in 1983</strong> and B.A. from Union College in 1980."
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-390b5ad5160a",
+    "action": "correct",
+    "bio": "https://www.davispolk.com/lawyers/michael-testa",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "B.A., Public Policy and Finance, College of William & Mary; year per public search result: <strong>William &amp; Mary Graphic The College of William and Mary Bachelor of Arts - BA Public Policy, Finance Summa Cum Laude 2013 - 2017</strong> Activities and…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-3d2fe6e3f9c7",
+    "action": "correct",
+    "bio": "https://www.davispolk.com/lawyers/quentin-ullrich",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2013,
+          "evidence": "B.A., Economics and Linguistics, College of William & Mary; year per public search result: William &amp; Mary Graphic <strong>William &amp; Mary B.A</strong>. Economics and Linguistics 2013 - 2017 Summa Cum Laude Phi Beta Kappa Honors for Thesis in Linguistics"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-8511e569d499",
+    "action": "correct",
+    "bio": "https://www.dykema.com/people/eric-c-tew.html",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1998,
+          "evidence": "William & Mary Law School; year per public search result: …cum laude, in 1998, and his J.D. from <strong>William &amp; Mary School of Law in 2001</strong>, where he was a member of the Order of the Coif honor society."
+        }
+      ]
+    }
   }
 ]
