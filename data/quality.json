@@ -4,7 +4,7 @@
     "profiles": 1631,
     "firms": 224,
     "firms_with_profiles": 193,
-    "missing_years": 434,
+    "missing_years": 424,
     "missing_practices": 363,
     "missing_offices": 113,
     "manual_profiles": 220
@@ -15,13 +15,13 @@
       "removed": 3,
       "role_changes": 21,
       "office_changes": 4,
-      "degree_change": 308,
+      "degree_change": 324,
       "practice_areas": 322,
       "name_change": 8
     },
     "new_recent": 95,
     "removed_recent": 3,
-    "rechecked_7d": 1389,
+    "rechecked_7d": 1391,
     "rechecked_30d": 1631,
     "review_items": 23,
     "review_reasons": {
@@ -29,7 +29,7 @@
       "practices_evidence_changed": 9
     },
     "manual_stale_30d": 0,
-    "tests_defined": 109
+    "tests_defined": 111
   },
   "source_health": {
     "Discovery active": 133,
@@ -142,8 +142,8 @@
       "id": "omm.com",
       "name": "David N. Kelley",
       "bio": "https://www.omm.com/professionals/david-n-kelley/",
-      "archive_age_days": null,
-      "archive_confirms_wm": false,
+      "archive_age_days": 242,
+      "archive_confirms_wm": true,
       "search_results": 0,
       "search_urls": []
     },
@@ -162,8 +162,8 @@
       "id": "omm.com",
       "name": "Benjamin D. Singer",
       "bio": "https://www.omm.com/professionals/ben-singer/",
-      "archive_age_days": null,
-      "archive_confirms_wm": false,
+      "archive_age_days": 211,
+      "archive_confirms_wm": true,
       "search_results": 0,
       "search_urls": []
     },
@@ -254,7 +254,7 @@
         ]
       }
     },
-    "archive_sources": 1,
+    "archive_sources": 2,
     "mismatches": [
       {
         "name": "Clarence D. Long IV",

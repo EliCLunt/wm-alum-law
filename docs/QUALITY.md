@@ -53,7 +53,7 @@ A firm is included in the strict rate only when its saved filter returned profil
 ## Catalog snapshot
 
 - Profiles: **1,631** across **193** firms.
-- Missing at least one graduation year: **434**
+- Missing at least one graduation year: **424**
 - No practice tags: **363**; no office: **113**
 - Hand-verified profiles: **220**
 
@@ -71,7 +71,7 @@ A firm is included in the strict rate only when its saved filter returned profil
 - Exact profile agreement: **68/95 = 71.6%** (95% CI 61.8%–79.7%).
 - Core-field agreement (name, title, degrees, years): **92/95 = 96.8%** (95% CI 91.1%–98.9%).
 - Practices agreement when the current bio lists practices: **74.3%** (74 profiles); offices: **100.0%** (85 profiles).
-- Archive sources used: **1**
+- Archive sources used: **2**
 - Per-profile review sheet: [`data/quality-sample.csv`](data/quality-sample.csv)
 
 | Field | Agreement | 95% CI |
@@ -126,19 +126,19 @@ These firms block automated direct access. The table records the latest Internet
 | Katie Falcone | O’Melveny & Myers | — days | no | 0 |
 | Trevor T. Garmey | O’Melveny & Myers | — days | no | 0 |
 | Eleanor Gilbert Dunn | O’Melveny & Myers | 242 days | yes | 0 |
-| David N. Kelley | O’Melveny & Myers | — days | no | 0 |
+| David N. Kelley | O’Melveny & Myers | 242 days | yes | 0 |
 | Jessica L. Lu | O’Melveny & Myers | — days | no | 0 |
-| Benjamin D. Singer | O’Melveny & Myers | — days | no | 0 |
+| Benjamin D. Singer | O’Melveny & Myers | 211 days | yes | 0 |
 | Colin Stanton | O’Melveny & Myers | — days | no | 0 |
 
 ## Change handling
 
-- Profiles rechecked in the last 7 days: **1,389**
+- Profiles rechecked in the last 7 days: **1,391**
 - Profiles rechecked in the last 30 days: **1,631**
 - Changes in the last 30 days: **95 added**, **3 removed**, **21 role changes**, **4 office changes**.
 - Review queue: **23** items (existing_bio_unclear_title: 14, practices_evidence_changed: 9).
 - Manual-only profiles not rechecked in 30 days: **0**
-- Test scenarios defined: **109**
+- Test scenarios defined: **111**
 
 ## What this does not measure
 
