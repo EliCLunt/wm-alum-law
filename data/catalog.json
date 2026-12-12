@@ -11949,8 +11949,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 2013,
-          "evidence": "B.A., Public Policy and Finance, College of William & Mary; year per public search result: <strong>William &amp; Mary Graphic The College of William and Mary Bachelor of Arts - BA Public Policy, Finance Summa Cum Laude 2013 - 2017</strong> Activities and…"
+          "year": 2017,
+          "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start."
         }
       ],
       "verified": "2026-12-12",
@@ -11959,8 +11959,8 @@
         "degrees": [
           {
             "degree": "B.A.",
-            "year": 2013,
-            "evidence": "B.A., Public Policy and Finance, College of William & Mary; year per public search result: <strong>William &amp; Mary Graphic The College of William and Mary Bachelor of Arts - BA Public Policy, Finance Summa Cum Laude 2013 - 2017</strong> Activities and…"
+            "year": 2017,
+            "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start."
           }
         ]
       },
@@ -12050,8 +12050,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 2013,
-          "evidence": "B.A., Economics and Linguistics, College of William & Mary; year per public search result: William &amp; Mary Graphic <strong>William &amp; Mary B.A</strong>. Economics and Linguistics 2013 - 2017 Summa Cum Laude Phi Beta Kappa Honors for Thesis in Linguistics"
+          "year": 2017,
+          "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start."
         }
       ],
       "verified": "2026-12-12",
@@ -12060,8 +12060,8 @@
         "degrees": [
           {
             "degree": "B.A.",
-            "year": 2013,
-            "evidence": "B.A., Economics and Linguistics, College of William & Mary; year per public search result: William &amp; Mary Graphic <strong>William &amp; Mary B.A</strong>. Economics and Linguistics 2013 - 2017 Summa Cum Laude Phi Beta Kappa Honors for Thesis in Linguistics"
+            "year": 2017,
+            "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start."
           }
         ]
       },
@@ -15864,8 +15864,8 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": 1998,
-          "evidence": "William & Mary Law School; year per public search result: …cum laude, in 1998, and his J.D. from <strong>William &amp; Mary School of Law in 2001</strong>, where he was a member of the Order of the Coif honor society."
+          "year": 2001,
+          "evidence": "The Dykema announcement says his J.D. is from William & Mary School of Law in 2001; 1998 belongs to the preceding honors phrase."
         }
       ],
       "verified": "2026-12-12",
@@ -15874,8 +15874,8 @@
         "degrees": [
           {
             "degree": "J.D.",
-            "year": 1998,
-            "evidence": "William & Mary Law School; year per public search result: …cum laude, in 1998, and his J.D. from <strong>William &amp; Mary School of Law in 2001</strong>, where he was a member of the Order of the Coif honor society."
+            "year": 2001,
+            "evidence": "The Dykema announcement says his J.D. is from William & Mary School of Law in 2001; 1998 belongs to the preceding honors phrase."
           }
         ]
       },
@@ -20179,8 +20179,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 1990,
-          "evidence": "B.A., College of William & Mary; year per public search result: Education: J.D., University of South Carolina (1990) · <strong>B.A., College of William &amp; Mary (1986)</strong>"
+          "year": 1986,
+          "evidence": "The Burr bio lists B.A., College of William & Mary (1986). The first search pass attached the nearby University of South Carolina J.D. year instead."
         }
       ],
       "verified": "2026-12-12",
@@ -20189,8 +20189,8 @@
         "degrees": [
           {
             "degree": "B.A.",
-            "year": 1990,
-            "evidence": "B.A., College of William & Mary; year per public search result: Education: J.D., University of South Carolina (1990) · <strong>B.A., College of William &amp; Mary (1986)</strong>"
+            "year": 1986,
+            "evidence": "The Burr bio lists B.A., College of William & Mary (1986). The first search pass attached the nearby University of South Carolina J.D. year instead."
           }
         ]
       },
@@ -36866,8 +36866,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 1997,
-          "evidence": "College of William & Mary, A.B.; year per public search result: Career &amp; Education: Education · <strong>College of William &amp; Mary, A.B</strong>. Washington and Lee University School of Law, J.D., 1997"
+          "year": null,
+          "evidence": "The Crowell bio lists College of William & Mary, A.B. without a year. The search snippet's 1997 belongs to the Washington and Lee J.D.; no W&M year is supported."
         }
       ],
       "verified": "2026-12-12",
@@ -36876,8 +36876,8 @@
         "degrees": [
           {
             "degree": "B.A.",
-            "year": 1997,
-            "evidence": "College of William & Mary, A.B.; year per public search result: Career &amp; Education: Education · <strong>College of William &amp; Mary, A.B</strong>. Washington and Lee University School of Law, J.D., 1997"
+            "year": null,
+            "evidence": "The Crowell bio lists College of William & Mary, A.B. without a year. The search snippet's 1997 belongs to the Washington and Lee J.D.; no W&M year is supported."
           }
         ]
       },
@@ -43491,6 +43491,11 @@
     "filter-2026-12-12-cov-madeleine-yi-thomas",
     "filter-2026-12-12-ropes-nina-i-vanwormer",
     "fix-jason-huff-ba-1991",
+    "fix-search-year-campbell-remove-ab-year",
+    "fix-search-year-harrill-ba-1986",
+    "fix-search-year-testa-ba-2017",
+    "fix-search-year-tew-jd-2001",
+    "fix-search-year-ullrich-ba-2017",
     "gibson-dunn-judith-alison-lee-in-memoriam",
     "kilpatrick-kristin-adams-locale-alias",
     "linkedin-year-09f6daa518a5",
@@ -43803,115 +43808,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "dee4bf9b6cc872e0",
-      "bio": "https://www.kslaw.com/People/Paul-Lee",
-      "fields": {
-        "practices": {
-          "before": [
-            "Antitrust & Competition",
-            "Mergers & Acquisitions"
-          ],
-          "after": [
-            "Mergers & Acquisitions"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "323dbcc0eefce9f4",
-      "bio": "https://www.morganlewis.com/bios/benanger",
-      "fields": {
-        "practices": {
-          "before": [
-            "Energy & Natural Resources",
-            "Healthcare & Life Sciences",
-            "Intellectual Property",
-            "Media, Entertainment & Sports",
-            "Technology Transactions"
-          ],
-          "after": [
-            "Energy & Natural Resources",
-            "Healthcare & Life Sciences",
-            "Intellectual Property",
-            "Media, Entertainment & Sports"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "bb3e5487a5df5313",
-      "bio": "https://www.morganlewis.com/bios/bnovak",
-      "fields": {
-        "practices": {
-          "before": [
-            "Banking & Finance",
-            "Healthcare & Life Sciences",
-            "Investment Funds & Asset Management",
-            "Media, Entertainment & Sports",
-            "Mergers & Acquisitions",
-            "Private Equity",
-            "Technology Transactions",
-            "Venture Capital & Emerging Companies"
-          ],
-          "after": [
-            "Healthcare & Life Sciences",
-            "Investment Funds & Asset Management",
-            "Media, Entertainment & Sports",
-            "Mergers & Acquisitions",
-            "Private Equity",
-            "Technology Transactions",
-            "Venture Capital & Emerging Companies"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "59ebf9b1ab07f7ef",
-      "bio": "https://www.morganlewis.com/bios/jamiehuffman",
-      "fields": {
-        "practices": {
-          "before": [
-            "Environmental & Land Use",
-            "Products Liability & Mass Torts",
-            "White Collar & Investigations"
-          ],
-          "after": [
-            "Products Liability & Mass Torts"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "2483e391a6969425",
-      "bio": "https://www.morganlewis.com/bios/jaredwilkerson",
-      "fields": {
-        "practices": {
-          "before": [
-            "Appellate & Supreme Court",
-            "Banking & Finance",
-            "Commercial Litigation",
-            "Energy & Natural Resources",
-            "Healthcare & Life Sciences",
-            "Intellectual Property",
-            "Labor & Employment"
-          ],
-          "after": [
-            "Appellate & Supreme Court",
-            "Banking & Finance",
-            "Commercial Litigation",
-            "Energy & Natural Resources",
-            "Healthcare & Life Sciences",
-            "Intellectual Property"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "012e334018c54f0a",
@@ -52622,6 +52518,111 @@
             [
               "J.D.",
               1983
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "dfc09ec231e7b14d",
+      "bio": "https://www.davispolk.com/lawyers/michael-testa",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              2013
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              2017
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "198af6387134a065",
+      "bio": "https://www.davispolk.com/lawyers/quentin-ullrich",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              2013
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              2017
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "b36403c3249d65b7",
+      "bio": "https://www.dykema.com/people/eric-c-tew.html",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "J.D.",
+              1998
+            ]
+          ],
+          "after": [
+            [
+              "J.D.",
+              2001
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "4738cde681c3ed3a",
+      "bio": "https://www.burr.com/people/paul-harrill",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              1990
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              1986
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "3569fbf073268c36",
+      "bio": "https://www.crowell.com/en/professionals/daniel-t-campbell",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "B.A.",
+              1997
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              null
             ]
           ]
         }

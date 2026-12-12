@@ -27,13 +27,24 @@ from .search import providers, web_results
 LOG = DATA / "search-years.jsonl"
 SCHOOL = re.compile(r"(?:College of\s+)?William\s*(?:&|and)\s*Mary|Marshall-Wythe", re.I)
 DEGREE = re.compile(
-    r"\b(B\.?\s?A\.?|B\.?\s?S\.?|B\.?\s?B\.?\s?A\.?|J\.?\s?D\.?|LL\.?\s?M\.?|"
-    r"M\.?\s?B\.?\s?A\.?|M\.?\s?A\.?|M\.?\s?P\.?\s?P\.?|M\.?\s?S\.?|M\.?\s?Ed\.?|Ph\.?\s?D\.?)\b",
+    r"\b("
+    r"Bachelor(?:'s)? of (?:Arts|Science|Business Administration)|"
+    r"Master of (?:Laws|Business Administration|Arts|Public Policy|Science|Education)|"
+    r"Juris Doctor|Doctor of (?:Philosophy|Law)|"
+    r"A\.?\s?B\.?|B\.?\s?A\.?|B\.?\s?S\.?|B\.?\s?B\.?\s?A\.?|J\.?\s?D\.?|LL\.?\s?M\.?|"
+    r"M\.?\s?B\.?\s?A\.?|M\.?\s?A\.?|M\.?\s?P\.?\s?P\.?|M\.?\s?S\.?|M\.?\s?Ed\.?|Ph\.?\s?D\.?"
+    r")\b",
     re.I,
 )
+YEAR_RANGE = re.compile(r"\b(19\d{2}|20\d{2})\b(?:\s*[-–—]\s*(19\d{2}|20\d{2})\b)?")
 LABELS = {
-    "BA": "BA", "BS": "BS", "BBA": "BBA", "JD": "JD", "LLM": "LLM", "MBA": "MBA",
+    "AB": "BA", "BA": "BA", "BS": "BS", "BBA": "BBA", "JD": "JD", "LLM": "LLM", "MBA": "MBA",
     "MA": "MA", "MPP": "MPP", "MS": "MS", "MED": "MEd", "PHD": "PhD",
+    "BACHELOROFARTS": "BA", "BACHELOROFSCIENCE": "BS",
+    "BACHELOROFBUSINESSADMINISTRATION": "BBA", "MASTEROFlAWS": "LLM",
+    "MASTEROFBUSINESSADMINISTRATION": "MBA", "MASTEROFARTS": "MA",
+    "MASTEROFPUBLICPOLICY": "MPP", "MASTEROFSCIENCE": "MS", "MASTEROFEDUCATION": "MEd",
+    "DOCTOROFPHILOSOPHY": "PhD", "JURISDOCTOR": "JD", "DOCTOROFLAW": "JD",
 }
 TRUSTED = (
     "best-us-lawyers.com", "lawyers.com", "martindale.com", "avvo.com", "justia.com",
@@ -66,14 +77,32 @@ def parse_evidence(text):
         if distance > 105:
             continue
         years = []
-        for match in re.finditer(r"\b(19\d{2}|20\d{2})\b", window):
-            year = int(match.group(1))
+        for match in YEAR_RANGE.finditer(window):
+            year = int(match.group(2) or match.group(1))
             if 1940 <= year <= date.today().year:
                 midpoint = (match.start() + match.end()) / 2
-                years.append((abs(midpoint - (degree.start() + degree.end()) / 2), year))
+                years.append((midpoint, year))
         if not years:
             continue
-        _, year = min(years)
+        # The year after the school belongs to the degree nearest the school;
+        # a year before it often belongs to the previous school's degree.
+        after = [item for item in years if item[0] > center]
+        candidates = after or years
+        degree_center = (degree.start() + degree.end()) / 2
+        chosen = min(candidates, key=lambda item: abs(item[0] - degree_center))
+        year = chosen[1]
+        if abs(chosen[0] - center) > 90:
+            continue
+        # Do not attach a year that belongs to another school listed next to W&M.
+        year_match = min(
+            (match for match in YEAR_RANGE.finditer(window)
+             if int(match.group(2) or match.group(1)) == year),
+            key=lambda match: abs((match.start() + match.end()) / 2 - center),
+        )
+        start, end = sorted((center, (year_match.start() + year_match.end()) / 2))
+        segment = window[int(start):int(end)]
+        if re.search(r"\b(?:University|College)\b", segment, re.I) and "William" not in segment:
+            continue
         found.setdefault(label, year)
     return found
 

@@ -10261,5 +10261,80 @@
         }
       ]
     }
+  },
+  {
+    "id": "fix-search-year-harrill-ba-1986",
+    "action": "correct",
+    "bio": "https://www.burr.com/people/paul-harrill",
+    "reason": "The Burr bio lists B.A., College of William & Mary (1986). The first search pass attached the nearby University of South Carolina J.D. year instead.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1986,
+          "evidence": "The Burr bio lists B.A., College of William & Mary (1986). The first search pass attached the nearby University of South Carolina J.D. year instead."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fix-search-year-campbell-remove-ab-year",
+    "action": "correct",
+    "bio": "https://www.crowell.com/en/professionals/daniel-t-campbell",
+    "reason": "The Crowell bio lists College of William & Mary, A.B. without a year. The search snippet's 1997 belongs to the Washington and Lee J.D.; no W&M year is supported.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": null,
+          "evidence": "The Crowell bio lists College of William & Mary, A.B. without a year. The search snippet's 1997 belongs to the Washington and Lee J.D.; no W&M year is supported."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fix-search-year-testa-ba-2017",
+    "action": "correct",
+    "bio": "https://www.davispolk.com/lawyers/michael-testa",
+    "reason": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2017,
+          "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fix-search-year-ullrich-ba-2017",
+    "action": "correct",
+    "bio": "https://www.davispolk.com/lawyers/quentin-ullrich",
+    "reason": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2017,
+          "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fix-search-year-tew-jd-2001",
+    "action": "correct",
+    "bio": "https://www.dykema.com/people/eric-c-tew.html",
+    "reason": "The Dykema announcement says his J.D. is from William & Mary School of Law in 2001; 1998 belongs to the preceding honors phrase.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2001,
+          "evidence": "The Dykema announcement says his J.D. is from William & Mary School of Law in 2001; 1998 belongs to the preceding honors phrase."
+        }
+      ]
+    }
   }
 ]

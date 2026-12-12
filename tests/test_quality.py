@@ -60,6 +60,15 @@ class SearchYearTests(unittest.TestCase):
         checks, _, _ = compare(person, result)
         self.assertTrue(checks["title"])
 
+    def test_year_must_be_near_wm_not_a_nearby_other_school(self):
+        self.assertEqual(parse_evidence("B.A., College of William & Mary (1986) · J.D., University of South Carolina (1990)"),
+                         {"BA": 1986})
+        self.assertEqual(parse_evidence("College of William & Mary, A.B. Washington and Lee University School of Law, J.D., 1997"), {})
+
+    def test_year_range_uses_graduation_year(self):
+        self.assertEqual(parse_evidence("William & Mary Bachelor of Arts 2013 - 2017"), {"BA": 2017})
+        self.assertEqual(parse_evidence("J.D. from William & Mary School of Law in 2001"), {"JD": 2001})
+
 
 class QualityMathTests(unittest.TestCase):
     def test_wilson_bounds(self):
