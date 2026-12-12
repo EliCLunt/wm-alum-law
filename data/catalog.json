@@ -40843,14 +40843,23 @@
       "practices": [],
       "degrees": [
         {
-          "degree": "Degree",
-          "year": null,
-          "evidence": "College of William & Mary"
+          "degree": "B.A.",
+          "year": 1991,
+          "evidence": "Best US Lawyers profile: William & Mary, B.A., 1991 (https://www.best-us-lawyers.com/listing/jason-p-huff/)"
         }
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-12",
       "added": "2026-12-01",
-      "changed": "2026-12-01"
+      "overrides": {
+        "degrees": [
+          {
+            "degree": "B.A.",
+            "year": 1991,
+            "evidence": "Best US Lawyers profile: William & Mary, B.A., 1991 (https://www.best-us-lawyers.com/listing/jason-p-huff/)"
+          }
+        ]
+      },
+      "changed": "2026-12-12"
     },
     "b7aeca48f020a16e": {
       "name": "Geoffrey G. Burr",
@@ -41275,6 +41284,54 @@
       "verified": "2026-12-12",
       "added": "2026-12-12",
       "changed": "2026-12-11"
+    },
+    "be69b191342cb5c6": {
+      "name": "Madeleine Yi-Thomas",
+      "firm": "cov.com",
+      "bio": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Government Relations & Public Policy",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2020,
+          "evidence": "College of William and Mary, B.A., 2020 summa cum laude"
+        }
+      ],
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "changed": "2026-12-12"
+    },
+    "7d46738b91f4eeee": {
+      "name": "Nina I. VanWormer",
+      "firm": "ropesgray.com",
+      "bio": "https://www.ropesgray.com/en/people/v/nina-i-vanwormer",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "London"
+      ],
+      "practices": [
+        "Investment Funds & Asset Management"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2004,
+          "evidence": "BA, summa cum laude, William & Mary, 2004"
+        }
+      ],
+      "verified": "2026-12-12",
+      "added": "2026-12-12",
+      "changed": "2026-12-12"
     }
   },
   "retired": [
@@ -43343,6 +43400,9 @@
     "degree-check-2026-11-30-wsgr.com-en-people-nicholas-r-miller-html",
     "degree-check-2026-11-30-wsgr.com-en-people-reese-waters-html",
     "degree-check-2026-11-30-wsgr.com-en-people-tim-broas-html",
+    "filter-2026-12-12-cov-madeleine-yi-thomas",
+    "filter-2026-12-12-ropes-nina-i-vanwormer",
+    "fix-jason-huff-ba-1991",
     "gibson-dunn-judith-alison-lee-in-memoriam",
     "kilpatrick-kristin-adams-locale-alias",
     "linkedin-year-09f6daa518a5",
@@ -43644,47 +43704,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-11-30",
-      "id": "600cb5b71fedc9db",
-      "bio": "https://www.duanemorris.com/attorneys/jmanlyparks.html",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Antitrust & Competition",
-            "Commercial Litigation",
-            "Intellectual Property"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "e808b53cc3715ce4",
-      "bio": "https://www.duanemorris.com/attorneys/elissasanford.html",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Intellectual Property"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "id": "c43f1fdb5436f1cf",
-      "bio": "https://www.duanemorris.com/attorneys/elizabethmincer.html",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Labor & Employment"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-11-30",
       "id": "f7e54bbdeb6a840b",
@@ -52444,6 +52463,47 @@
       "fields": {
         "listing": {
           "after": "https://www.bakerlaw.com/professionals/allison-d-tuck/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "a393b1bff4f3d918",
+      "bio": "https://www.sgrlaw.com/attorneys/huff-jason",
+      "fields": {
+        "degrees": {
+          "before": [
+            [
+              "Degree",
+              null
+            ]
+          ],
+          "after": [
+            [
+              "B.A.",
+              1991
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "be69b191342cb5c6",
+      "bio": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas",
+      "fields": {
+        "listing": {
+          "after": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas"
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "7d46738b91f4eeee",
+      "bio": "https://www.ropesgray.com/en/people/v/nina-i-vanwormer",
+      "fields": {
+        "listing": {
+          "after": "https://www.ropesgray.com/en/people/v/nina-i-vanwormer"
         }
       }
     }

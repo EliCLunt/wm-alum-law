@@ -28,7 +28,7 @@ def read_log(path=LOG):
     return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
 
 
-def fill_years(degrees, found, evidence):
+def fill_years(degrees, found, evidence, source="LinkedIn"):
     """Return the degrees with missing years filled from `found`, or None if nothing changes."""
     filled = [dict(degree) for degree in degrees]
     changed = False
@@ -42,7 +42,7 @@ def fill_years(degrees, found, evidence):
         if len(match) != 1:
             continue
         match[0]["year"] = int(year)
-        match[0]["evidence"] = f"{match[0].get('evidence', '')}; year per LinkedIn: {evidence}".lstrip("; ")
+        match[0]["evidence"] = f"{match[0].get('evidence', '')}; year per {source}: {evidence}".lstrip("; ")
         changed = True
     years = {display_degree(d["degree"]): d["year"] for d in filled if d.get("year")}
     for undergrad in ("BA", "BS", "BBA"):

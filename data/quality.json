@@ -1,0 +1,1443 @@
+{
+  "generated": "2026-12-12",
+  "catalog": {
+    "profiles": 1631,
+    "firms": 224,
+    "firms_with_profiles": 193,
+    "missing_years": 434,
+    "missing_practices": 363,
+    "missing_offices": 113,
+    "manual_profiles": 220
+  },
+  "changes": {
+    "ledger_30d": {
+      "added": 95,
+      "removed": 3,
+      "role_changes": 21,
+      "office_changes": 4,
+      "degree_change": 308,
+      "practice_areas": 322,
+      "name_change": 8
+    },
+    "new_recent": 95,
+    "removed_recent": 3,
+    "rechecked_7d": 1389,
+    "rechecked_30d": 1631,
+    "review_items": 23,
+    "review_reasons": {
+      "existing_bio_unclear_title": 14,
+      "practices_evidence_changed": 9
+    },
+    "manual_stale_30d": 0,
+    "tests_defined": 109
+  },
+  "source_health": {
+    "Discovery active": 133,
+    "Partial access": 70,
+    "Source needs review": 21
+  },
+  "blocked": [
+    {
+      "firm": "Brown Rudnick",
+      "id": "brownrudnick.com",
+      "name": "Peter Farrell",
+      "bio": "https://brownrudnick.com/people/peter-farrell/",
+      "archive_age_days": 421,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "Brown Rudnick",
+      "id": "brownrudnick.com",
+      "name": "Tammy Hopkins",
+      "bio": "https://brownrudnick.com/people/tammy-hopkins/",
+      "archive_age_days": 422,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "Brown Rudnick",
+      "id": "brownrudnick.com",
+      "name": "Susan Sieger-Grimm",
+      "bio": "https://brownrudnick.com/people/susan-sieger-grimm/",
+      "archive_age_days": 306,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "Fenwick",
+      "id": "fenwick.com",
+      "name": "Carrie Schroll",
+      "bio": "https://www.fenwick.com/people/carrie-schroll",
+      "archive_age_days": 125,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Billy Abbott",
+      "bio": "https://www.omm.com/professionals/william-bryant-abbott/",
+      "archive_age_days": 211,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "David Cartwright",
+      "bio": "https://www.omm.com/professionals/david-w-cartwright/",
+      "archive_age_days": 1162,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Alexander N. Ely",
+      "bio": "https://www.omm.com/professionals/alexander-ely/",
+      "archive_age_days": 213,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Katie Falcone",
+      "bio": "https://www.omm.com/professionals/kathryn-falcone/",
+      "archive_age_days": null,
+      "archive_confirms_wm": false,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Trevor T. Garmey",
+      "bio": "https://www.omm.com/professionals/trevor-garmey/",
+      "archive_age_days": null,
+      "archive_confirms_wm": false,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Eleanor Gilbert Dunn",
+      "bio": "https://www.omm.com/professionals/eleanor-gilbert-dunn/",
+      "archive_age_days": 242,
+      "archive_confirms_wm": true,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "David N. Kelley",
+      "bio": "https://www.omm.com/professionals/david-n-kelley/",
+      "archive_age_days": null,
+      "archive_confirms_wm": false,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Jessica L. Lu",
+      "bio": "https://www.omm.com/professionals/jessica-l-lu/",
+      "archive_age_days": null,
+      "archive_confirms_wm": false,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Benjamin D. Singer",
+      "bio": "https://www.omm.com/professionals/ben-singer/",
+      "archive_age_days": null,
+      "archive_confirms_wm": false,
+      "search_results": 0,
+      "search_urls": []
+    },
+    {
+      "firm": "O\u2019Melveny & Myers",
+      "id": "omm.com",
+      "name": "Colin Stanton",
+      "bio": "https://www.omm.com/professionals/colin-stanton/",
+      "archive_age_days": null,
+      "archive_confirms_wm": false,
+      "search_results": 0,
+      "search_urls": []
+    }
+  ],
+  "accuracy": {
+    "sample_size": 100,
+    "available": 95,
+    "unavailable": 5,
+    "exact": 68,
+    "exact_rate": 0.7157894736842105,
+    "exact_ci95": [
+      0.6180880088754301,
+      0.7967170934296721
+    ],
+    "core": 92,
+    "core_rate": 0.968421052631579,
+    "core_ci95": [
+      0.9112275317602905,
+      0.9892030561702976
+    ],
+    "practices_available": 74,
+    "practices_rate_when_available": 0.7432432432432432,
+    "offices_available": 85,
+    "offices_rate_when_available": 1.0,
+    "fields": {
+      "name": {
+        "success": 94,
+        "total": 95,
+        "rate": 0.9894736842105263,
+        "ci95": [
+          0.9427599067633495,
+          0.9981394716360291
+        ]
+      },
+      "title": {
+        "success": 93,
+        "total": 95,
+        "rate": 0.9789473684210527,
+        "ci95": [
+          0.9264573686165072,
+          0.9942076145484762
+        ]
+      },
+      "offices": {
+        "success": 90,
+        "total": 95,
+        "rate": 0.9473684210526315,
+        "ci95": [
+          0.8826495759419216,
+          0.9773122215198758
+        ]
+      },
+      "practices": {
+        "success": 73,
+        "total": 95,
+        "rate": 0.7684210526315789,
+        "ci95": [
+          0.6741727429904585,
+          0.84180433548662
+        ]
+      },
+      "degrees": {
+        "success": 94,
+        "total": 95,
+        "rate": 0.9894736842105263,
+        "ci95": [
+          0.9427599067633495,
+          0.9981394716360291
+        ]
+      },
+      "years": {
+        "success": 95,
+        "total": 95,
+        "rate": 1.0,
+        "ci95": [
+          0.9611337736337738,
+          1
+        ]
+      }
+    },
+    "archive_sources": 1,
+    "mismatches": [
+      {
+        "name": "Clarence D. Long IV",
+        "firm": "mayerbrown.com",
+        "bio": "https://www.mayerbrown.com/en/people/l/long-iv-clarence-d",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Commercial Litigation"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Kaylie Raber Wilkinson",
+        "firm": "clearygottlieb.com",
+        "bio": "https://www.clearygottlieb.com/professionals/kaylie-wilkinson",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Antitrust & Competition",
+              "Appellate & Supreme Court",
+              "Banking & Finance",
+              "Bankruptcy & Restructuring",
+              "Capital Markets & Securities",
+              "Commercial Litigation",
+              "Corporate & Governance",
+              "Employee Benefits & Executive Compensation",
+              "Energy & Natural Resources",
+              "Environmental & Land Use",
+              "International Trade & Sanctions",
+              "Privacy & Cybersecurity",
+              "White Collar & Investigations"
+            ],
+            "current": [
+              "Antitrust & Competition",
+              "Banking & Finance",
+              "Capital Markets & Securities",
+              "Corporate & Governance",
+              "Employee Benefits & Executive Compensation",
+              "Energy & Natural Resources",
+              "International Trade & Sanctions",
+              "White Collar & Investigations"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Lubna Alamri",
+        "firm": "whitecase.com",
+        "bio": "https://www.whitecase.com/people/lubna-alamri",
+        "source": "live",
+        "fields": [
+          "offices"
+        ],
+        "details": {
+          "offices": {
+            "published": [
+              "Riyadh"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Anne K. Dailey",
+        "firm": "troutman.com",
+        "bio": "https://www.troutman.com/professionals/anne-k-dailey/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Energy & Natural Resources",
+              "Privacy & Cybersecurity"
+            ],
+            "current": [
+              "Energy & Natural Resources"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Christopher B. Ghio",
+        "firm": "dinsmore.com",
+        "bio": "https://www.dinsmore.com/people/christopher-b-ghio/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Appellate & Supreme Court",
+              "Banking & Finance",
+              "Bankruptcy & Restructuring",
+              "Commercial Litigation",
+              "Real Estate"
+            ],
+            "current": [
+              "Banking & Finance",
+              "Bankruptcy & Restructuring",
+              "Real Estate"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Jordon S. Pollard",
+        "firm": "stblaw.com",
+        "bio": "https://www.stblaw.com/our-team/associates/jordon-s-pollard/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Banking & Finance",
+              "Corporate & Governance"
+            ],
+            "current": [
+              "Corporate & Governance"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Matthew R. Keehn",
+        "firm": "vedder.com",
+        "bio": "https://www.vedder.com/people/matthew-r-keehn/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [],
+            "current": [
+              "Banking & Finance",
+              "Private Equity",
+              "Venture Capital & Emerging Companies"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Maryia Y. Jones",
+        "firm": "troutman.com",
+        "bio": "https://www.troutman.com/professionals/maryia-y-jones/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Banking & Finance",
+              "Commercial Litigation",
+              "Privacy & Cybersecurity",
+              "Products Liability & Mass Torts"
+            ],
+            "current": [
+              "Banking & Finance",
+              "Commercial Litigation",
+              "Products Liability & Mass Torts"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Dr. Zolt\u00e1n Hegymegi-Barakonyi LL.M.",
+        "firm": "bakermckenzie.com",
+        "bio": "https://www.bakermckenzie.com/en/people/h/hegymegibarakonyi-zoltan",
+        "source": "live",
+        "fields": [
+          "offices"
+        ],
+        "details": {
+          "offices": {
+            "published": [
+              "Budapest"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Sarah E. Spencer",
+        "firm": "paulhastings.com",
+        "bio": "https://www.paulhastings.com/professionals/sarahspencer",
+        "source": "live",
+        "fields": [
+          "name",
+          "title",
+          "practices"
+        ],
+        "details": {
+          "title": {
+            "published": "of counsel",
+            "current": "of counsel intellectual property"
+          },
+          "practices": {
+            "published": [],
+            "current": [
+              "Intellectual Property"
+            ]
+          },
+          "name": {
+            "published": "Sarah E. Spencer",
+            "current": "Sarah E. Spencer Sarah E. Spencer"
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Heidi M. Brown",
+        "firm": "dentons.com",
+        "bio": "https://www.dentons.com/en/heidi-brown",
+        "source": "live",
+        "fields": [
+          "offices"
+        ],
+        "details": {
+          "offices": {
+            "published": [
+              "Naples"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Sergio F. Oehninger",
+        "firm": "morganlewis.com",
+        "bio": "https://www.morganlewis.com/bios/sergiooehninger",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Commercial Litigation",
+              "Energy & Natural Resources",
+              "Insurance",
+              "White Collar & Investigations"
+            ],
+            "current": [
+              "Commercial Litigation",
+              "Energy & Natural Resources",
+              "Insurance"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Ethan Heben",
+        "firm": "kirkland",
+        "bio": "https://www.kirkland.com/lawyers/h/heben-ethan",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Antitrust & Competition",
+              "Corporate & Governance",
+              "International Trade & Sanctions",
+              "Mergers & Acquisitions",
+              "Private Equity",
+              "Technology Transactions",
+              "Venture Capital & Emerging Companies"
+            ],
+            "current": [
+              "Corporate & Governance",
+              "International Trade & Sanctions",
+              "Mergers & Acquisitions",
+              "Private Equity",
+              "Venture Capital & Emerging Companies"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Catherine E. Medvene",
+        "firm": "mayerbrown.com",
+        "bio": "https://www.mayerbrown.com/en/people/m/catherine-medvene",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Antitrust & Competition",
+              "Banking & Finance",
+              "Commercial Litigation",
+              "Healthcare & Life Sciences",
+              "Intellectual Property"
+            ],
+            "current": [
+              "Antitrust & Competition",
+              "Banking & Finance",
+              "Healthcare & Life Sciences",
+              "Intellectual Property"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Christine Daya",
+        "firm": "dlapiper.com",
+        "bio": "https://www.dlapiper.com/en/people/d/daya-christine",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [],
+            "current": [
+              "Government Relations & Public Policy",
+              "International Trade & Sanctions"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Haydn J. Richards Jr.",
+        "firm": "bradley.com",
+        "bio": "https://www.bradley.com/people/r/richards-haydn-j",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Banking & Finance",
+              "Financial Regulation & Enforcement",
+              "Government Relations & Public Policy",
+              "Healthcare & Life Sciences"
+            ],
+            "current": [
+              "Banking & Finance",
+              "Healthcare & Life Sciences"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Ravi P. Patel",
+        "firm": "troutman.com",
+        "bio": "https://www.troutman.com/professionals/ravi-p-patel/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Banking & Finance"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Maxim (Max) A. Miroff",
+        "firm": "wlrk.com",
+        "bio": "https://www.wlrk.com/attorney/mamiroff/",
+        "source": "live",
+        "fields": [
+          "title",
+          "offices"
+        ],
+        "details": {
+          "title": {
+            "published": "associate",
+            "current": "associate intellectual property"
+          },
+          "offices": {
+            "published": [
+              "New York"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Abigail Hylton",
+        "firm": "troutman.com",
+        "bio": "https://www.troutman.com/professionals/abigail-hylton/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Environmental & Land Use",
+              "White Collar & Investigations"
+            ],
+            "current": []
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Jiacheng (Jason) Xi",
+        "firm": "latham",
+        "bio": "https://www.lw.com/en/people/jason-xi",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Energy & Natural Resources",
+              "Investment Funds & Asset Management",
+              "Private Equity"
+            ],
+            "current": [
+              "Investment Funds & Asset Management",
+              "Private Equity"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Keith B. Letourneau",
+        "firm": "blankrome.com",
+        "bio": "https://www.blankrome.com/people/keith-b-letourneau/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [],
+            "current": [
+              "Commercial Litigation",
+              "Energy & Natural Resources"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Michael F. Guzzano",
+        "firm": "sternekessler.com",
+        "bio": "https://www.sternekessler.com/professionals/michael-f-guzzano/",
+        "source": "live",
+        "fields": [
+          "offices",
+          "practices"
+        ],
+        "details": {
+          "offices": {
+            "published": [
+              "Washington, DC"
+            ],
+            "current": []
+          },
+          "practices": {
+            "published": [],
+            "current": [
+              "Healthcare & Life Sciences",
+              "Intellectual Property"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Daniel Kirkpatrick",
+        "firm": "bakerlaw.com",
+        "bio": "https://www.bakerlaw.com/professionals/daniel-kirkpatrick/",
+        "source": "live",
+        "fields": [
+          "degrees"
+        ],
+        "details": {
+          "degrees": {
+            "published": [
+              "BA"
+            ],
+            "current": [
+              "Bachelor\u2019s"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Emily R. Little",
+        "firm": "dentons.com",
+        "bio": "https://www.dentons.com/en/emily-little",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [],
+            "current": [
+              "Corporate & Governance"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "George E. Rudebusch",
+        "firm": "mcguirewoods",
+        "bio": "https://www.mcguirewoods.com/people/r/george-e-rudebusch/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Antitrust & Competition",
+              "Banking & Finance",
+              "White Collar & Investigations"
+            ],
+            "current": [
+              "Banking & Finance",
+              "White Collar & Investigations"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Joseph S. Sheerin",
+        "firm": "mcguirewoods",
+        "bio": "https://www.mcguirewoods.com/people/s/joseph-s-sheerin/",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [
+              "Bankruptcy & Restructuring",
+              "Energy & Natural Resources"
+            ],
+            "current": [
+              "Energy & Natural Resources"
+            ]
+          }
+        },
+        "year_mismatches": []
+      },
+      {
+        "name": "Michele Slachetka",
+        "firm": "jenner.com",
+        "bio": "https://www.jenner.com/en/people/michele-l-slachetka",
+        "source": "live",
+        "fields": [
+          "practices"
+        ],
+        "details": {
+          "practices": {
+            "published": [],
+            "current": [
+              "Commercial Litigation"
+            ]
+          }
+        },
+        "year_mismatches": []
+      }
+    ]
+  },
+  "coverage": {
+    "measured_firms": 31,
+    "matched": 257,
+    "missing": 0,
+    "unverified": 18,
+    "rate": 1.0,
+    "lower_rate": 0.9345454545454546,
+    "ci95": [
+      0.9852722878559248,
+      1
+    ],
+    "firms": [
+      {
+        "firm": "Akin",
+        "id": "akingump.com",
+        "status": "filter returned non-W&M",
+        "found": 1,
+        "matched": 0,
+        "missing": 0,
+        "extra": 8,
+        "unverified": 0,
+        "rejected": 1,
+        "rate": null
+      },
+      {
+        "firm": "Alston & Bird",
+        "id": "alston.com",
+        "status": "measured",
+        "found": 7,
+        "matched": 7,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Baker McKenzie",
+        "id": "bakermckenzie.com",
+        "status": "filter returned non-W&M",
+        "found": 35,
+        "matched": 0,
+        "missing": 0,
+        "extra": 5,
+        "unverified": 32,
+        "rejected": 3,
+        "rate": null
+      },
+      {
+        "firm": "Blank Rome",
+        "id": "blankrome.com",
+        "status": "measured",
+        "found": 9,
+        "matched": 9,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Brown Rudnick",
+        "id": "brownrudnick.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Cleary Gottlieb",
+        "id": "clearygottlieb.com",
+        "status": "measured",
+        "found": 6,
+        "matched": 6,
+        "missing": 0,
+        "extra": 2,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Cooley",
+        "id": "cooley.com",
+        "status": "measured",
+        "found": 23,
+        "matched": 22,
+        "missing": 0,
+        "extra": 1,
+        "unverified": 1,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Covington & Burling",
+        "id": "cov.com",
+        "status": "measured",
+        "found": 36,
+        "matched": 36,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Cravath, Swaine & Moore",
+        "id": "cravath.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Davis Polk",
+        "id": "davispolk.com",
+        "status": "measured",
+        "found": 13,
+        "matched": 13,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Dechert",
+        "id": "dechert.com",
+        "status": "filter returned non-W&M",
+        "found": 1,
+        "matched": 0,
+        "missing": 0,
+        "extra": 14,
+        "unverified": 0,
+        "rejected": 1,
+        "rate": null
+      },
+      {
+        "firm": "Dentons",
+        "id": "dentons.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Fenwick",
+        "id": "fenwick.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Fox Rothschild",
+        "id": "foxrothschild.com",
+        "status": "measured",
+        "found": 13,
+        "matched": 4,
+        "missing": 0,
+        "extra": 4,
+        "unverified": 9,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Fried Frank",
+        "id": "friedfrank.com",
+        "status": "measured",
+        "found": 11,
+        "matched": 11,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Goodwin",
+        "id": "goodwinlaw.com",
+        "status": "measured",
+        "found": 10,
+        "matched": 10,
+        "missing": 0,
+        "extra": 9,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Greenberg Traurig",
+        "id": "gtlaw.com",
+        "status": "measured",
+        "found": 17,
+        "matched": 17,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Hanson Bridgett",
+        "id": "hansonbridgett.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Herrick",
+        "id": "herrick.com",
+        "status": "measured",
+        "found": 2,
+        "matched": 2,
+        "missing": 0,
+        "extra": 2,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Holland & Knight",
+        "id": "hklaw.com",
+        "status": "filter returned non-W&M",
+        "found": 32,
+        "matched": 29,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 3,
+        "rate": 1.0
+      },
+      {
+        "firm": "Jackson Lewis",
+        "id": "jacksonlewis.com",
+        "status": "measured",
+        "found": 10,
+        "matched": 10,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Jenner & Block",
+        "id": "jenner.com",
+        "status": "measured",
+        "found": 3,
+        "matched": 3,
+        "missing": 0,
+        "extra": 2,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Jones Day",
+        "id": "jonesday.com",
+        "status": "filter returned non-W&M",
+        "found": 23,
+        "matched": 13,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 7,
+        "rejected": 3,
+        "rate": 1.0
+      },
+      {
+        "firm": "King & Spalding",
+        "id": "kslaw.com",
+        "status": "measured",
+        "found": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 6,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Latham & Watkins",
+        "id": "latham",
+        "status": "filter returned non-W&M",
+        "found": 20,
+        "matched": 0,
+        "missing": 0,
+        "extra": 23,
+        "unverified": 17,
+        "rejected": 3,
+        "rate": null
+      },
+      {
+        "firm": "Mayer Brown",
+        "id": "mayerbrown.com",
+        "status": "filter returned non-W&M",
+        "found": 19,
+        "matched": 16,
+        "missing": 0,
+        "extra": 2,
+        "unverified": 0,
+        "rejected": 3,
+        "rate": 1.0
+      },
+      {
+        "firm": "Michael Best",
+        "id": "michaelbest.com",
+        "status": "measured",
+        "found": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Milbank",
+        "id": "milbank.com",
+        "status": "measured",
+        "found": 3,
+        "matched": 3,
+        "missing": 0,
+        "extra": 1,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "McDermott Will & Schulte",
+        "id": "mwe.com",
+        "status": "measured",
+        "found": 6,
+        "matched": 6,
+        "missing": 0,
+        "extra": 8,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Norton Rose Fulbright",
+        "id": "nortonrosefulbright.com",
+        "status": "filter returned non-W&M",
+        "found": 10,
+        "matched": 4,
+        "missing": 0,
+        "extra": 2,
+        "unverified": 3,
+        "rejected": 3,
+        "rate": 1.0
+      },
+      {
+        "firm": "O\u2019Melveny & Myers",
+        "id": "omm.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Orrick",
+        "id": "orrick.com",
+        "status": "no filter result",
+        "found": 0,
+        "matched": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      {
+        "firm": "Paul Hastings",
+        "id": "paulhastings.com",
+        "status": "measured",
+        "found": 10,
+        "matched": 10,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Paul, Weiss",
+        "id": "paulweiss.com",
+        "status": "measured",
+        "found": 10,
+        "matched": 10,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Proskauer",
+        "id": "proskauer.com",
+        "status": "measured",
+        "found": 5,
+        "matched": 5,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Ropes & Gray",
+        "id": "ropesgray.com",
+        "status": "measured",
+        "found": 10,
+        "matched": 10,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Sheppard",
+        "id": "sheppard.com",
+        "status": "filter returned non-W&M",
+        "found": 18,
+        "matched": 11,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 4,
+        "rejected": 3,
+        "rate": 1.0
+      },
+      {
+        "firm": "Spencer Fane",
+        "id": "spencerfane.com",
+        "status": "measured",
+        "found": 5,
+        "matched": 5,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Simpson Thacher & Bartlett",
+        "id": "stblaw.com",
+        "status": "measured",
+        "found": 12,
+        "matched": 12,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Sterne, Kessler, Goldstein & Fox",
+        "id": "sternekessler.com",
+        "status": "measured",
+        "found": 7,
+        "matched": 7,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Stradley Ronon",
+        "id": "stradley.com",
+        "status": "measured",
+        "found": 8,
+        "matched": 1,
+        "missing": 0,
+        "extra": 2,
+        "unverified": 7,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Sullivan & Cromwell",
+        "id": "sullcrom.com",
+        "status": "filter returned non-W&M",
+        "found": 12,
+        "matched": 0,
+        "missing": 0,
+        "extra": 12,
+        "unverified": 9,
+        "rejected": 3,
+        "rate": null
+      },
+      {
+        "firm": "Thompson Hine",
+        "id": "thompsonhine.com",
+        "status": "measured",
+        "found": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Vedder Price",
+        "id": "vedder.com",
+        "status": "measured",
+        "found": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "White & Case",
+        "id": "whitecase.com",
+        "status": "measured",
+        "found": 7,
+        "matched": 7,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Willkie Farr & Gallagher",
+        "id": "willkie.com",
+        "status": "measured",
+        "found": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Wachtell, Lipton, Rosen & Katz",
+        "id": "wlrk.com",
+        "status": "measured",
+        "found": 1,
+        "matched": 1,
+        "missing": 0,
+        "extra": 4,
+        "unverified": 0,
+        "rejected": 0,
+        "rate": 1.0
+      },
+      {
+        "firm": "Wilson Sonsini",
+        "id": "wsgr.com",
+        "status": "measured",
+        "found": 11,
+        "matched": 10,
+        "missing": 0,
+        "extra": 7,
+        "unverified": 1,
+        "rejected": 0,
+        "rate": 1.0
+      }
+    ],
+    "excluded_filters": 10,
+    "broad_firms": 36,
+    "broad_matched": 330,
+    "broad_missing": 0,
+    "broad_unverified": 32,
+    "broad_rate": 1.0,
+    "broad_lower_rate": 0.9116022099447514,
+    "filters_with_non_wm": 10
+  }
+}

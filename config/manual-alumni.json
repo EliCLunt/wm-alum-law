@@ -2589,10 +2589,11 @@
    "Charlotte",
    "Atlanta"
   ],
-  "evidence": "College of William & Mary",
-  "degree": "Degree",
+  "evidence": "Best US Lawyers profile lists William & Mary, B.A., 1991; the firm bio lists the school without a degree.",
+  "degree": "B.A.",
   "source": "bio",
-  "note": "Held in the review queue (unclear degree): the bio's Education section lists 'College of William & Mary' and 'Wake Forest University' without degree types (checked 2026-12-01)."
+  "note": "Degree and year from the Best US Lawyers profile; the firm bio lists the school without a degree.",
+  "year": 1991
  },
  {
   "firm": "bhfs.com",

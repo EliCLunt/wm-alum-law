@@ -10027,5 +10027,74 @@
         }
       ]
     }
+  },
+  {
+    "id": "fix-jason-huff-ba-1991",
+    "action": "correct",
+    "bio": "https://www.sgrlaw.com/attorneys/huff-jason",
+    "reason": "The firm bio lists 'College of William & Mary' without a degree. The Best US Lawyers profile lists William & Mary, B.A., 1991.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 1991,
+          "evidence": "Best US Lawyers profile: William & Mary, B.A., 1991 (https://www.best-us-lawyers.com/listing/jason-p-huff/)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "filter-2026-12-12-cov-madeleine-yi-thomas",
+    "action": "approve",
+    "bio": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas",
+    "reason": "Found by Covington's W&M school filter on 2026-12-12 and verified in the firm bio.",
+    "fields": {
+      "name": "Madeleine Yi-Thomas",
+      "firm": "cov.com",
+      "bio": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Corporate & Governance",
+        "Government Relations & Public Policy",
+        "Tax"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2020,
+          "evidence": "College of William and Mary, B.A., 2020 summa cum laude"
+        }
+      ]
+    }
+  },
+  {
+    "id": "filter-2026-12-12-ropes-nina-i-vanwormer",
+    "action": "approve",
+    "bio": "https://www.ropesgray.com/en/people/v/nina-i-vanwormer",
+    "reason": "Found by Ropes & Gray's W&M school filter on 2026-12-12 and verified in the firm bio.",
+    "fields": {
+      "name": "Nina I. VanWormer",
+      "firm": "ropesgray.com",
+      "bio": "https://www.ropesgray.com/en/people/v/nina-i-vanwormer",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "London"
+      ],
+      "practices": [
+        "Investment Funds & Asset Management"
+      ],
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2004,
+          "evidence": "BA, summa cum laude, William & Mary, 2004"
+        }
+      ]
+    }
   }
 ]

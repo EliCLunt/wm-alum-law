@@ -1,3 +1,4 @@
 beautifulsoup4==4.15.0
+curl-cffi==0.17.1
 Protego==0.6.0
 requests==2.34.2

@@ -1,0 +1,134 @@
+"""Check the saved school-filter pages in a real browser.
+
+A few firms build their people search with JavaScript, so the lightweight
+crawler sees an empty page. This module loads the saved ``check`` URLs from
+config/sources.json with Playwright, extracts profile links, verifies the
+W&M degree in the firm bio, and writes any people not already in the catalog
+to config/filter-candidates.txt. The next daily refresh treats those as
+priority candidates and rechecks them.
+
+Run manually with:
+    python -m pipeline.browser_filters
+
+This is deliberately separate from the daily crawler: Playwright and Chromium
+are only needed for this periodic filter audit.
+"""
+
+import argparse
+import re
+import time
+from collections import defaultdict
+from urllib.parse import urlsplit
+
+from .catalog import active_data
+from .common import CONFIG, load_firms
+from .discover import BOT, FirmClient, profile_key, unique_profiles
+from .extract import extract, is_profile
+
+CANDIDATES = CONFIG / "filter-candidates.txt"
+NOISE = re.compile(
+    r"(?:attorney-advertising|advertising|disclaimer|privacy|cookie|terms|about|contact|"
+    r"pro-bono|sitemap|/people-search/?$|/people/?$|/professionals/?$)", re.I
+)
+
+
+def filter_links(page, firm):
+    found = {}
+    for href in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)"):
+        href = href.split("#", 1)[0]
+        if not is_profile(href, firm) or NOISE.search(urlsplit(href).path):
+            continue
+        for key, url in unique_profiles([href], firm).items():
+            found.setdefault(key, url)
+    return found
+
+
+def collect_filters(firm, page, timeout=20):
+    """Load a firm's saved filter URLs and return every profile link seen."""
+    checks = [item for item in firm.get("check", [])
+              if isinstance(item, str) and item.startswith("https://") and " " not in item]
+    if not checks:
+        return {}
+    client = FirmClient(firm, budget=60)
+    found = {}
+    deadline = time.monotonic() + 75
+    for url in checks:
+        if time.monotonic() >= deadline:
+            break
+        rules = client.policy(url)
+        if rules is None or not rules.can_fetch(url, BOT):
+            continue
+        try:
+            response = page.goto(url, wait_until="domcontentloaded", timeout=timeout * 1000)
+            if not response or response.status != 200:
+                continue
+            try:
+                page.wait_for_load_state("networkidle", timeout=4000)
+            except Exception:
+                pass
+            page.wait_for_timeout(1000)
+            found.update(filter_links(page, firm))
+        except Exception:
+            continue
+    return found
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--firm", action="append", default=[], help="Firm ID or hostname, repeatable.")
+    parser.add_argument("--limit", type=int, default=30, help="Maximum new links per firm.")
+    parser.add_argument("--timeout", type=int, default=20, help="Page timeout in seconds.")
+    args = parser.parse_args()
+
+    firms = load_firms()
+    catalog = active_data()
+    existing = {profile_key(person["bio"]) for person in catalog["people"].values()}
+    retired = set(catalog["retired"])
+
+    from playwright.sync_api import sync_playwright
+
+    results = defaultdict(list)
+    with sync_playwright() as playwright:
+        try:
+            browser = playwright.chromium.launch(channel="chrome", headless=True)
+        except Exception:
+            browser = playwright.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                       "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 "
+                       + BOT + "/1.0"
+        )
+        page = context.new_page()
+        for firm_id, firm in sorted(firms.items()):
+            if firm.get("merged_into") or (args.firm and firm_id not in args.firm):
+                continue
+            if not any(isinstance(item, str) and item.startswith("https://") and " " not in item
+                       for item in firm.get("check", [])):
+                continue
+            found = collect_filters(firm, page, args.timeout)
+            fresh = {key: url for key, url in found.items()
+                     if key not in existing and key not in retired}
+            client = FirmClient(firm, budget=60)
+            verified = {}
+            for key, url in list(fresh.items())[:args.limit]:
+                response = client.get(url)
+                if response.status != 200:
+                    continue
+                result, _ = extract(response.body, response.url, firm)
+                if result:
+                    verified[key] = url
+            if verified:
+                results[firm_id] = sorted(verified.values())[:args.limit]
+                print(f"{firm_id}: {len(results[firm_id])} new verified candidates")
+        browser.close()
+
+    lines = ["# Generated by python -m pipeline.browser_filters; do not edit by hand.", ""]
+    for firm_id in sorted(results):
+        for url in sorted(set(results[firm_id])):
+            lines.append(f"{firm_id}\t{url}")
+    CANDIDATES.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Wrote {sum(len(urls) for urls in results.values())} candidates to {CANDIDATES}.")
+
+
+if __name__ == "__main__":
+    main()

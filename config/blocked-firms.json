@@ -1,0 +1,14 @@
+{
+  "omm.com": {
+    "name": "O’Melveny & Myers",
+    "reason": "The live site returns an anti-bot challenge; robots.txt is also unavailable to the crawler."
+  },
+  "fenwick.com": {
+    "name": "Fenwick",
+    "reason": "The live site returns an access-denied response for bios; robots.txt is unavailable to the crawler."
+  },
+  "brownrudnick.com": {
+    "name": "Brown Rudnick",
+    "reason": "The firm's robots.txt disallows the directory crawler."
+  }
+}

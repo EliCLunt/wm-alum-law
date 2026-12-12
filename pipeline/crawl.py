@@ -2,12 +2,27 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .common import CACHE, read_json, write_json
+from .common import CACHE, CONFIG, read_json, write_json
 from .discover import FirmClient, discover, profile_key, unique_profiles
 from .extract import extract, is_profile
 
 DAY = 86_400
 CACHE_VERSION = 2
+
+
+def filter_candidates():
+    """Links found by the browser and quality audits, grouped by firm."""
+    result = {}
+    for name in ("filter-candidates.txt", "quality-candidates.txt"):
+        try:
+            lines = (CONFIG / name).read_text(encoding="utf-8").splitlines()
+        except FileNotFoundError:
+            continue
+        for line in lines:
+            if line and not line.startswith("#") and "\t" in line:
+                firm_id, url = line.split("\t", 1)
+                result.setdefault(firm_id, []).append(url.strip())
+    return result
 
 
 def fetch_bio(client, url, firm, conditional=None):
@@ -40,9 +55,15 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
     tracked = set(originals)
     for key, url in {**seeds, **originals}.items():
         pages.setdefault(key, {"url": url, "seen": now})
+    for url in filter_candidates().get(firm["id"], []):
+        key = profile_key(url)
+        page = pages.setdefault(key, {"url": url, "first_seen": now})
+        page["search"] = now
     if not options.known_only and (options.discover or now - state.get("indexed_at", 0) >= DAY):
         run_search = search_key and now - state.get("searched_at", 0) >= 7 * DAY
-        found, prioritized, errors = discover(client, search_key, bool(run_search))
+        run_filters = (getattr(options, "discover", False) or getattr(options, "force", False)
+                       or now - state.get("filters_at", 0) >= 7 * DAY)
+        found, prioritized, errors = discover(client, search_key, bool(run_search), run_filters)
         for key, url in {**found, **prioritized}.items():
             page = pages.setdefault(key, {"url": url, "first_seen": now})
             if state.get("indexed_at") and page.get("first_seen") == now:
@@ -50,11 +71,15 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
             page["seen"] = now
             if key in prioritized:
                 page["search"] = now
+            if date := getattr(client, "lastmods", {}).get(key):
+                page["lastmod"] = date
         state["indexed_at"] = now
         state["discovery_errors"] = errors
         state["indexed_profiles"] = len(found)
         if run_search:
             state["searched_at"] = now
+        if run_filters:
+            state["filters_at"] = now
 
     for key, page in list(pages.items()):
         if key not in tracked and key not in seeds and now - page.get("seen", now) > 120 * DAY:
@@ -78,12 +103,14 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
             interval = DAY
         if options.force or now - page.get("checked", 0) >= interval:
             priority = 0 if key in tracked else 1 if chosen else 2
-            ready.append((priority, page.get("checked", 0), key))
+            lastmod = page.get("lastmod", "")
+            recency = int(lastmod.replace("-", "")) if lastmod else 0
+            ready.append((priority, page.get("checked", 0), -recency, key))
     ready.sort()
 
     observations = {}
     transient = 0
-    for _, _, key in ready[:options.per_firm]:
+    for _, _, _, key in ready[:options.per_firm]:
         if client.throttled or time.monotonic() >= client.deadline or transient >= 3:
             break
         page = pages[key]

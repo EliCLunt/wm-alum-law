@@ -7,7 +7,7 @@ from unittest.mock import patch
 from pipeline.crawl import fetch_bio
 from pipeline.catalog import apply_decisions, display_degree, new_id, reconcile, record_changes
 from pipeline.common import load_firms
-from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_urls, unique_profiles
+from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_entries, sitemap_urls, unique_profiles
 from pipeline.extract import extract, get_title, is_profile, school_degrees
 from pipeline.manual import degree_for
 from pipeline.linkedin_years import fill_years
@@ -603,6 +603,17 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(sitemap_urls(Response(200, "https://example.com/sitemap.xml", xml)),
                          ([], ["https://example.com/people/avery-harper"]))
 
+    def test_sitemap_entries_carry_lastmodified_dates(self):
+        xml = b"""<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+          <url><loc>https://example.com/people/avery-harper</loc><lastmod>2026-12-01</lastmod></url>
+          <url><loc>https://example.com/people/blake-lee</loc></url>
+        </urlset>"""
+        index, pages, dates = sitemap_entries(Response(200, "https://example.com/sitemap.xml", xml))
+        self.assertEqual(index, [])
+        self.assertEqual(pages, ["https://example.com/people/avery-harper",
+                                 "https://example.com/people/blake-lee"])
+        self.assertEqual(dates, {"https://example.com/people/avery-harper": "2026-12-01"})
+
     def test_robots_and_external_redirect(self):
         firm = {"url": "https://example.com"}
         client = FirmClient(firm)
@@ -685,6 +696,53 @@ class DiscoveryTests(unittest.TestCase):
         with patch.object(client, "raw", side_effect=lambda url, *a, **k: replies.get(url, Response(404, url))):
             found, _, _ = discover(client)
         self.assertEqual(list(found.values()), ["https://example.com/aaronwest"])
+
+    def test_browser_fallback_retries_blocked_origin_once(self):
+        firm = {"url": "https://example.com", "people_path": "/people"}
+        client = FirmClient(firm)
+        client.browser = object()
+        calls = []
+
+        def reply(session, url, headers, delay, limit, method):
+            calls.append(session)
+            return Response(403 if len(calls) == 1 else 200, url, b"bio")
+
+        with patch.object(client, "request", side_effect=reply):
+            outcome = client.raw("https://example.com/people/avery-harper")
+            self.assertEqual(outcome.status, 200)
+            self.assertIn("example.com", client.browser_origins)
+            # The origin now goes straight to the browser transport.
+            second = client.raw("https://example.com/people/blake-lee")
+            self.assertEqual(second.status, 200)
+            self.assertEqual(len(calls), 3)
+
+    def test_saved_filter_pages_are_read_and_noise_is_ignored(self):
+        firm = {
+            "id": "alpha", "url": "https://example.com", "people_path": "/people",
+            "skip_sitemaps": True, "directories": ["/people"],
+            "check": ["https://example.com/people?school=w%26m&page=1"],
+        }
+        client = FirmClient(firm)
+
+        def reply(url, *args, **kwargs):
+            if url.endswith("/robots.txt"):
+                return Response(200, url, b"User-agent: *")
+            if url.rstrip("/") == "https://example.com/people":
+                return Response(404, url)
+            page = "2" if "page=2" in url else "1"
+            body = {
+                "1": '<a href="/people/avery-harper">Avery</a>'
+                     '<a href="/attorney-advertising">Advertising</a>',
+                "2": '<a href="/people/blake-lee">Blake</a>',
+            }[page]
+            return Response(200, url, body.encode())
+
+        with patch.object(client, "raw", side_effect=reply):
+            found, prioritized, _ = discover(client, use_filters=True)
+        self.assertEqual(sorted(prioritized.values()),
+                         ["https://example.com/people/avery-harper",
+                          "https://example.com/people/blake-lee"])
+        self.assertNotIn("https://example.com/attorney-advertising", prioritized.values())
 
     def test_school_search_pages_through_firm_filter(self):
         firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people", "skip_sitemaps": True,

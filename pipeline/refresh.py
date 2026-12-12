@@ -12,6 +12,7 @@ from .crawl import crawl_firm
 from .discover import profile_key
 from .extract import CONTACT_DETAIL
 from .model import PracticeNormalizer
+from .search import providers
 from . import reports, sources_report
 
 
@@ -75,7 +76,7 @@ def main():
     events = Counter()
     model = PracticeNormalizer(0 if options.publish_only else options.model_calls)
     if not options.publish_only:
-        key = os.getenv("BRAVE_SEARCH_API_KEY", "")
+        key = ",".join(providers())
         with ThreadPoolExecutor(max_workers=options.workers) as pool:
             jobs = {
                 pool.submit(crawl_firm, firms[firm_id], by_firm[firm_id], seeds[firm_id], options, model, key): firm_id
@@ -143,6 +144,24 @@ def main():
         repository = os.getenv("GITHUB_REPOSITORY") or old_directory.get("repository", "")
         payload = publish(catalog, firms, repository, updated)
         print(f"Published {len(payload['people'])} profiles across {sum(bool(f['profiles']) for f in payload['firms'])} firms.")
+        # A small heartbeat file gives the next run a visible success record and
+        # keeps the repository active, so GitHub does not disable the schedule
+        # after 60 quiet days. Editorial-only runs do not touch it, so a
+        # push-triggered deployment cannot create a commit loop.
+        if not options.publish_only:
+            status = {
+                "refreshed": day,
+                "profiles": len(payload["people"]),
+                "firms": len(payload["firms"]),
+                "firms_with_profiles": sum(bool(f["profiles"]) for f in payload["firms"]),
+                "review_items": len(unique),
+                "failures": failures,
+                "coverage": dict(Counter(f["coverage"] for f in payload["firms"])),
+                "repository": repository,
+                "run": os.getenv("GITHUB_RUN_ID", ""),
+                "search_discovery": bool(providers()),
+            }
+            write_json(DATA / "refresh-status.json", status)
         # Back-end reports (never on the website): the change ledger, the audit, and firm sources.
         reports.append_ledger(ledger)
         reports.write_ledger_doc()
