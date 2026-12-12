@@ -245,7 +245,7 @@ async function load() {
     });
     const offices = rows.flatMap((person) => person.areas);
     const date = formatDate(directory.updated);
-    byId("freshness").textContent = date ? "Refreshed " + date : "Initial coverage in progress";
+    byId("freshness").textContent = date ? "Last Updated " + date : "Initial coverage in progress";
 
     renderRankings();
     setOptions("firm", directory.firms.filter(({ profiles }) => profiles > 0).map((firm) => firm.name));
