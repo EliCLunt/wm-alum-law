@@ -10136,8 +10136,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 1990,
-          "evidence": "B.A., College of William & Mary; year per public search result: Education: J.D., University of South Carolina (1990) · <strong>B.A., College of William &amp; Mary (1986)</strong>"
+          "year": 1986,
+          "evidence": "The Burr bio lists B.A., College of William & Mary (1986); the first search pass used a nearby University of South Carolina J.D. year."
         }
       ]
     }
@@ -10196,8 +10196,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 1997,
-          "evidence": "College of William & Mary, A.B.; year per public search result: Career &amp; Education: Education · <strong>College of William &amp; Mary, A.B</strong>. Washington and Lee University School of Law, J.D., 1997"
+          "year": null,
+          "evidence": "The Crowell bio lists College of William & Mary, A.B. without a year; the 1997 year belongs to the Washington and Lee J.D."
         }
       ]
     }
@@ -10226,8 +10226,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 2013,
-          "evidence": "B.A., Public Policy and Finance, College of William & Mary; year per public search result: <strong>William &amp; Mary Graphic The College of William and Mary Bachelor of Arts - BA Public Policy, Finance Summa Cum Laude 2013 - 2017</strong> Activities and…"
+          "year": 2017,
+          "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017."
         }
       ]
     }
@@ -10241,8 +10241,8 @@
       "degrees": [
         {
           "degree": "B.A.",
-          "year": 2013,
-          "evidence": "B.A., Economics and Linguistics, College of William & Mary; year per public search result: William &amp; Mary Graphic <strong>William &amp; Mary B.A</strong>. Economics and Linguistics 2013 - 2017 Summa Cum Laude Phi Beta Kappa Honors for Thesis in Linguistics"
+          "year": 2017,
+          "evidence": "The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017."
         }
       ]
     }
@@ -10256,8 +10256,8 @@
       "degrees": [
         {
           "degree": "J.D.",
-          "year": 1998,
-          "evidence": "William & Mary Law School; year per public search result: …cum laude, in 1998, and his J.D. from <strong>William &amp; Mary School of Law in 2001</strong>, where he was a member of the Order of the Coif honor society."
+          "year": 2001,
+          "evidence": "The Dykema announcement says his J.D. is from William & Mary School of Law in 2001."
         }
       ]
     }
@@ -10333,6 +10333,396 @@
           "degree": "J.D.",
           "year": 2001,
           "evidence": "The Dykema announcement says his J.D. is from William & Mary School of Law in 2001; 1998 belongs to the preceding honors phrase."
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-965122537b1e",
+    "action": "correct",
+    "bio": "https://www.fr.com/team/jack-wilson/",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "William & Mary Law School; year per public search result: J.D. <strong>magna cum laude, William &amp; Mary Law School (2016)</strong> William &amp; Mary Law Review B.S., Computer Engineering, University of Virginia (2009) Copyright © 2025 Fish &amp; Richardson P.C."
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-4fcb90c9499f",
+    "action": "correct",
+    "bio": "https://www.fr.com/team/mohammad-reza-kameli/",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2022,
+          "evidence": "William & Mary Law School; year per public search result: J.D. summa cum laude, <strong>William &amp; Mary Law School</strong> (2022) William &amp; Mary Law Review, Lead Online Editor, Vol. 63 · B.E. summa cum laude, Electrical Engineering, City College of New York…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-12f37d5d4bb9",
+    "action": "correct",
+    "bio": "https://www.gunder.com/en/people/ben-buckwalter",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2003,
+          "evidence": "William & Mary, B.A., International Relations; year per public search result: · Buckwalter is a graduate of University of Virginia School of Law (J.D., 2007) and <strong>William &amp; Mary (B.A., 2003)</strong>."
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-cdc1d959a6ad",
+    "action": "correct",
+    "bio": "https://www.hugheshubbard.com/people/javad-husain",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2000,
+          "evidence": "William & Mary, B.A.; year per public search result: Partner: Georgetown University Law Center, J.D., 2004 · <strong>William &amp; Mary, B.A., 2000</strong>"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-f5b2d0f7b637",
+    "action": "correct",
+    "bio": "https://www.jacksonlewis.com/people/erik-b-derr",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2014,
+          "evidence": "William & Mary Law School; year per public search result: Credentials: <strong>William &amp; Mary Law School</strong> · J.D. 2014 · cum laude · Ursinus College"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-abdae999af61",
+    "action": "correct",
+    "bio": "https://www.jenner.com/en/people/michele-l-slachetka",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2008,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: Education: <strong>College of William &amp; Mary School of Law, JD, Order of the Coif, 2008</strong> · National Immigrant Justice Center, Rising Star Award, 2014"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-f442bdb19638",
+    "action": "correct",
+    "bio": "https://www.mcdermottlaw.com/people/mimi-alexandre/",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "B.A.",
+          "year": 2007,
+          "evidence": "College of William & Mary, BA, summa cum laude; year per public search result: Education Duke University School of Law, JD, cum laude, 2012 <strong>College of William &amp; Mary</strong>, BA, summa cum laude, 2007"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-dcb3d580890f",
+    "action": "correct",
+    "bio": "https://www.mcdermottlaw.com/people/robert-c-louthian/",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1987,
+          "evidence": "William & Mary Law School, JD; year per public search result: Education <strong>William &amp; Mary Law School, JD</strong>, 1987 Wake Forest University, BA, 1984"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-1a1eb51588ca",
+    "action": "correct",
+    "bio": "https://www.nelsonmullins.com/professionals/david-heavener",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2024,
+          "evidence": "William & Mary Law School, JD; year per public search result: JD Candidate William and Mary Law School 2024 · <strong>Experience: Nelson Mullins Riley &amp; Scarborough</strong> · Education: William &amp; Mary Law School · Location…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-2dafefc235ab",
+    "action": "correct",
+    "bio": "https://offitkurman.com/joyce-kuhns",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1984,
+          "evidence": "J.D., William & Mary School of Law; year per public search result: …and Reorganization Law · Litigation - Bankruptcy · <strong>Current Firm: Offit Kurman · Education: William &amp; Mary Law School, J.D</strong>., graduated 1984 ·"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-879687a34ef4",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/clarencehawkes",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: <strong>William &amp; Mary Law School, J.D</strong>. 2018 · Clarence R. Hawkes III is an energy attorney in the Energy &amp; Infrastructure practice of Paul Hastings and is…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-cef12355abe3",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/lynnmehler",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1997,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: Education: <strong>William &amp; Mary Law School, J.D., Order of the Coif, 1997</strong> · The College of Wooster, B.A., Phi Beta Kappa, 1994"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-a701f918f2a4",
+    "action": "correct",
+    "bio": "https://www.paulhastings.com/professionals/sarahspencer",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2018,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: <strong>Sarah received her J.D., cum laude, from William &amp; Mary Law School in 2018</strong>, where she served as senior notes editor of the William &amp; Mary…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-aee6e93b4891",
+    "action": "correct",
+    "bio": "https://www.ropesgray.com/en/people/o/anthony-onuoha",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "J.D., William & Mary Law School, 2019"
+        },
+        {
+          "degree": "M.B.A.",
+          "year": 2019,
+          "evidence": "M.B.A., The College of William & Mary, Raymond A. Mason School of Business; year per public search result: Education: <strong>J.D., William &amp; Mary Law School, 2019</strong> · M.B.A., The College of William &amp; Mary, Raymond A. Mason School of Business, 2019"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-2a8a0444e85f",
+    "action": "correct",
+    "bio": "https://www.ropesgray.com/en/people/b/megan-bisk",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2006,
+          "evidence": "JD, William & Mary Law School; year per public search result: Law School Attended: <strong>College of William &amp; Mary, J.D., 2006</strong> · Megan Bisk: <strong>Partner at Ropes &amp; Gray LLP</strong> Boston, MA Prudential Tower , 800 Boylston St. Boston, MA 02199-3600"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-90ed0693fecf",
+    "action": "correct",
+    "bio": "https://www.seyfarth.com/people/erin-a-murray.html",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "JD, William and Mary Law School William & Mary Law Review , articles editor; year per public search result: …Law - Management · Litigation - Labor and Employment · <strong>Current Firm: Seyfarth Shaw LLP · Education: William &amp; Mary Law School, J.D</strong>., graduated 2016 ·"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-18e9a68e1815",
+    "action": "correct",
+    "bio": "https://www.shb.com/professionals/h/haase-david",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 1994,
+          "evidence": "J.D., The College of William and Mary's Marshall-Wythe School of Law; year per public search result: <strong>J.D., The College of William and Mary&#x27;s Marshall-Wythe School of Law, 1994</strong> · B.A., Amherst College, 1991 · Awards · Pennsylvania Super Lawyers · Memberships · Philadelphia Bar Association"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-4f947cafdf27",
+    "action": "correct",
+    "bio": "https://www.shb.com/professionals/p/paine-kate",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2011,
+          "evidence": "J.D., William & Mary Law School; year per public search result: Publications: Languages · French · Spanish · Education · <strong>J.D., William &amp; Mary Law School, 2011</strong> · William and Mary Journal of Women and the Law, Senior Notes Editor · National Moot Court Team"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-c87409ed9eb1",
+    "action": "correct",
+    "bio": "https://www.skadden.com/professionals/s/somani-anisa-a",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2013,
+          "evidence": "J.D., William and Mary School of Law ( magna cum laude ; Order of the Coif; Articles Editor, William and Mary Law Review ); year per public search result: Education: <strong>William &amp; Mary Law School, J.D., graduated 2013</strong> · Firm Location · Anisa A. Somani is a Antitrust Law and Litigation - Antitrust attorney in…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-bdeb0f164ff5",
+    "action": "correct",
+    "bio": "https://www.spencerfane.com/professionals/valentine-uduebor/",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2012,
+          "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: Education: <strong>William &amp; Mary Law School, 2012 (J.D.)</strong> University of North Texas, 2008 (B.A.)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-1c6f17ed6a5a",
+    "action": "correct",
+    "bio": "https://www.williamsmullen.com/people/anne-e-domozick",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2004,
+          "evidence": "College of William & Mary School of Law (J.D.) Order of the Coif William & Mary Law Review; year per public search result: <strong>She received her Juris Doctor degree from the College of William &amp; Mary School of Law in 2004</strong>, where she served as a graduate research…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-f8982dd792ad",
+    "action": "correct",
+    "bio": "https://www.williamsmullen.com/people/eileen-setien-jackson",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2014,
+          "evidence": "College of William & Mary School of Law (J.D.) magna cum laude William & Mary Business Law Review - Editor-in-Chief; year per public search result: Eileen graduated with her Juris Doctor degree, magna cum laude, from the <strong>College of William &amp; Mary School of Law in 2014</strong>, where she…"
+        },
+        {
+          "degree": "B.B.A.",
+          "year": null,
+          "evidence": "College of William & Mary (B.B.A.) summa cum laude Development Ambassadors - Executive Director Gamma Phi Beta - Financial Vice President"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-ade4a1319918",
+    "action": "correct",
+    "bio": "https://www.williamsmullen.com/people/tyler-j-rosa",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2016,
+          "evidence": "College of William & Mary School of Law (J.D.) William & Mary Law Review – Member; year per public search result: …Virginia · Land Use and Zoning Law · Real Estate Law · <strong>Current Firm: Williams Mullen · Education: William &amp; Mary Law School, J.D</strong>., graduated 2016 ·"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-fc0a1b6f6ea9",
+    "action": "correct",
+    "bio": "https://www.wilsonelser.com/john-w-palenski",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2015,
+          "evidence": "J.D., The College of William and Mary Marshall Wythe Law School, checked, Notes Editor, William & Mary Bill of Rights Journal, 2015; year per public search result: <strong>Notes Editor, William &amp; Mary Bill</strong> of Rights Journal · <strong>The College of William and Mary Marshall Wythe Law School (J.D., 2015)</strong>"
+        },
+        {
+          "degree": "B.A.",
+          "year": 2010,
+          "evidence": "B.A., The College of William and Mary, 2010"
+        }
+      ]
+    }
+  },
+  {
+    "id": "search-year-bd1950dbb190",
+    "action": "correct",
+    "bio": "https://www.wilsonelser.com/lauren-stadler",
+    "reason": "Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year.",
+    "fields": {
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": 2019,
+          "evidence": "J.D., The College of William and Mary Marshall Wythe Law School, checked, magna cum laude; Executive Editor, William & Mary Law School Journal of Race, Gender, & Social Justice; Student Advocate, Parents Engaged for Learning Equality Special Education Clinic, 2019; year per public search result: <strong>The College of William and Mary Marshall Wythe Law School</strong> (J.D., 2019)"
         }
       ]
     }

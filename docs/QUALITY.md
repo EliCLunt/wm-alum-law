@@ -53,7 +53,7 @@ A firm is included in the strict rate only when its saved filter returned profil
 ## Catalog snapshot
 
 - Profiles: **1,631** across **193** firms.
-- Missing at least one graduation year: **424**
+- Missing at least one graduation year: **400**
 - No practice tags: **363**; no office: **113**
 - Hand-verified profiles: **220**
 

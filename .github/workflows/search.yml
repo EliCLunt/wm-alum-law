@@ -36,7 +36,7 @@ jobs:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           GOOGLE_CSE_API_KEY: ${{ secrets.GOOGLE_CSE_API_KEY }}
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
-        run: python -m pipeline.search_years --limit 100 --apply
+        run: python -m pipeline.search_years --limit 500 --apply
       - name: Apply decisions and publish
         run: |
           mkdir -p /tmp/empty-cache

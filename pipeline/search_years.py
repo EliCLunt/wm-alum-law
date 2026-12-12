@@ -28,7 +28,7 @@ LOG = DATA / "search-years.jsonl"
 SCHOOL = re.compile(r"(?:College of\s+)?William\s*(?:&|and)\s*Mary|Marshall-Wythe", re.I)
 DEGREE = re.compile(
     r"\b("
-    r"Bachelor(?:'s)? of (?:Arts|Science|Business Administration)|"
+    r"Bachelor(?:['’]s)? of (?:Arts|Science|Business Administration)|"
     r"Master of (?:Laws|Business Administration|Arts|Public Policy|Science|Education)|"
     r"Juris Doctor|Doctor of (?:Philosophy|Law)|"
     r"A\.?\s?B\.?|B\.?\s?A\.?|B\.?\s?S\.?|B\.?\s?B\.?\s?A\.?|J\.?\s?D\.?|LL\.?\s?M\.?|"
@@ -41,7 +41,7 @@ LABELS = {
     "AB": "BA", "BA": "BA", "BS": "BS", "BBA": "BBA", "JD": "JD", "LLM": "LLM", "MBA": "MBA",
     "MA": "MA", "MPP": "MPP", "MS": "MS", "MED": "MEd", "PHD": "PhD",
     "BACHELOROFARTS": "BA", "BACHELOROFSCIENCE": "BS",
-    "BACHELOROFBUSINESSADMINISTRATION": "BBA", "MASTEROFlAWS": "LLM",
+    "BACHELOROFBUSINESSADMINISTRATION": "BBA", "MASTEROFLAWS": "LLM",
     "MASTEROFBUSINESSADMINISTRATION": "MBA", "MASTEROFARTS": "MA",
     "MASTEROFPUBLICPOLICY": "MPP", "MASTEROFSCIENCE": "MS", "MASTEROFEDUCATION": "MEd",
     "DOCTOROFPHILOSOPHY": "PhD", "JURISDOCTOR": "JD", "DOCTOROFLAW": "JD",
@@ -53,7 +53,7 @@ TRUSTED = (
 
 
 def normalize_degree(text):
-    key = re.sub(r"[^A-Za-z]", "", text).upper()
+    key = re.sub(r"[^A-Za-z]", "", text).upper().replace("BACHELORSOF", "BACHELOROF")
     return LABELS.get(key)
 
 
@@ -73,7 +73,7 @@ def parse_evidence(text):
                 degrees.append((abs((match.start() + match.end()) / 2 - center), match, label))
         if not degrees:
             continue
-        distance, degree, label = min(degrees)
+        distance, degree, label = min(degrees, key=lambda item: item[0])
         if distance > 105:
             continue
         years = []
@@ -219,6 +219,9 @@ def main():
     print(f"Looking up {len(due)} people with missing years.")
 
     new_entries = []
+    by_bio = {entry["bio"]: entry for entry in old}
+    def write_log():
+        LOG.write_text("\n".join(json.dumps(entry, ensure_ascii=False) for entry in by_bio.values()) + "\n", encoding="utf-8")
     for person_id, person in due:
         firm = firms[person["firm"]]
         results = search_person(person, firm["name"])
@@ -244,7 +247,7 @@ def main():
             else:
                 ambiguous = True
                 evidence = "Conflicting years in search results."
-        new_entries.append({
+        entry = {
             "id": person_id,
             "bio": person["bio"],
             "name": person["name"],
@@ -257,13 +260,13 @@ def main():
             "result": result_url,
             "queries": sorted({result.get("query", "") for result in results}),
             "reason": "; ".join(sorted(set(reasons)))[:300],
-        })
+        }
+        new_entries.append(entry)
+        by_bio[person["bio"]] = entry
         print(f"{person['name']}: {found or ('ambiguous' if ambiguous else 'nothing found')}")
-
-    by_bio = {entry["bio"]: entry for entry in old}
-    for entry in new_entries:
-        by_bio[entry["bio"]] = entry
-    LOG.write_text("\n".join(json.dumps(entry, ensure_ascii=False) for entry in by_bio.values()) + "\n", encoding="utf-8")
+        if len(new_entries) % 20 == 0:
+            write_log()
+    write_log()
 
     if args.apply:
         decisions = read_json(DATA / "decisions.json", [])
