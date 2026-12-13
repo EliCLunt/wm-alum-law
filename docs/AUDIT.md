@@ -1,15 +1,15 @@
 # Audit: where the directory may be wrong or incomplete
 
-Rebuilt after every refresh; last rebuilt 2026-12-12. Not shown on the website.
+Rebuilt after every refresh; last rebuilt 2026-12-13. Not shown on the website.
 Use this page to decide what to double-check. Each section says what the risk is and
 lists the exact firms, people, or rules involved.
 
 ## At a glance
 
-- **1,629 people** published across **193** of **224** firms in scope.
-- **1,409** found and re-checked automatically from firm bios; **220** listed through manual verification.
-- **219** people have at least one field set by hand (see *Manual overrides*).
-- **30** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
+- **1,637 people** published across **193** of **224** firms in scope.
+- **1,417** found and re-checked automatically from firm bios; **220** listed through manual verification.
+- **246** people have at least one field set by hand (see *Manual overrides*).
+- **48** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Manual spot-check (2026-11-30)
 
@@ -24,7 +24,7 @@ Checked 22 listings from the 1,596-profile working copy against firm bios. The s
 
 ## Firms with gaps
 
-The crawl cache has **157,509** candidate URLs outside the hand-only firms. It records **72,789** assessed pages, **82,672** queued URLs, **327** fetch failures, **784** redirects or unconfirmed bios, and **937** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
+The crawl cache has **162,601** candidate URLs outside the hand-only firms. It records **77,235** assessed pages, **83,089** queued URLs, **352** fetch failures, **859** redirects or unconfirmed bios, and **1,066** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
 
 ### Not covered at all
 No alumni can be listed for these firms until a way to read their bios is found. Any W&M alumni there are missing.
@@ -35,35 +35,25 @@ No alumni can be listed for these firms until a way to read their bios is found.
 These firms have manually verified listings and no assessed bios in the current crawl cache. Use the firm sources to recheck their rosters.
 
 - **3. DLA Piper** — 9 people, all checked by hand; site issue: robots.txt unavailable
-- **7. Ropes & Gray** — 9 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **18. Dentons** — 13 people, all checked by hand; site issue: robots.txt unavailable
+- **18. Dentons** — 13 people, all checked by hand; site issue: disallowed by robots.txt
 - **22. Paul Hastings** — 10 people, all checked by hand; site issue: robots.txt unavailable
-- **36. Akin** — 8 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **46. Wachtell, Lipton, Rosen & Katz** — 5 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **47. Sheppard** — 11 people, all checked by hand; site issue: robots.txt unavailable
-- **52. Fried Frank** — 11 people, all checked by hand; site issue: robots.txt unavailable, repeated request errors
 - **57. O’Melveny & Myers** — 10 people, all checked by hand; site issue: robots.txt unavailable, repeated request errors
 - **69. Fenwick** — 1 person, all checked by hand; site issue: robots.txt unavailable
 - **73. Blank Rome** — 9 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **81. Jenner & Block** — 5 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **118. Spencer Fane** — 5 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **123. Vedder Price** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **131. Buchanan Ingersoll & Rooney** — 1 person, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 - **137. Thompson Hine** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **141. Brown Rudnick** — 3 people, all checked by hand; site issue: disallowed by robots.txt
+- **141. Brown Rudnick** — 3 people, all checked by hand; site issue: disallowed by robots.txt, repeated request errors
 - **163. Michael Best** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **167. Goldberg Segalla** — 4 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **189. Hanson Bridgett** — 1 person, all checked by hand; site issue: sitemap HTTP 403, origin throttled
-- **Boutique. Sterne, Kessler, Goldstein & Fox** — 7 people, all checked by hand; site issue: sitemap HTTP 403, origin throttled
 
 ### Discovery warnings
-For 68 firms, the cache records an error during discovery or a limited crawl. A failed directory or sitemap can leave current bios outside the cache entirely.
+For 70 firms, the cache records an error during discovery or a limited crawl. A failed directory or sitemap can leave current bios outside the cache entirely.
 
 <details><summary>Show the firms</summary>
 
 - Sidley Austin (firm time budget reached)
+- Ropes & Gray (Timeout)
 - Baker McKenzie (robots.txt unavailable)
-- White & Case (robots.txt unavailable, repeated request errors)
 - Simpson Thacher & Bartlett (firm time budget reached)
 - Morgan, Lewis & Bockius (sitemap HTTP 500)
 - Davis Polk (disallowed by robots.txt)
@@ -74,8 +64,10 @@ For 68 firms, the cache records an error during discovery or a limited crawl. A 
 - Troutman Pepper Locke (firm time budget reached)
 - Orrick (disallowed by robots.txt, firm time budget reached)
 - Debevoise & Plimpton (HTTP 404)
-- Wilson Sonsini (sitemap HTTP 403, origin throttled)
-- Cravath, Swaine & Moore (HTTP 404)
+- Wilson Sonsini (HTTP 404, firm time budget reached)
+- Cravath, Swaine & Moore (HTTP 404, disallowed by robots.txt)
+- Fried Frank (HTTP 404)
+- McGuireWoods (sitemap HTTP 502)
 - Polsinelli (ConnectionError, repeated request errors)
 - BakerHostetler (firm time budget reached)
 - Fox Rothschild (ConnectionError, repeated request errors)
@@ -95,11 +87,11 @@ For 68 firms, the cache records an error during discovery or a limited crawl. A 
 - Baker Donelson (HTTP 404)
 - Lowenstein Sandler (disallowed by robots.txt, firm time budget reached)
 - Fisher Phillips (firm time budget reached)
+- Holland & Hart (repeated request errors)
 - Choate, Hall & Stewart (HTTP 404)
 - Finnegan (HTTP 404, firm time budget reached)
-- Marshall Dennehey (HTTP 404, firm time budget reached)
+- Marshall Dennehey (HTTP 404)
 - Ice Miller (ConnectionError, repeated request errors)
-- Kelley Drye & Warren (ReadTimeout)
 - Allen Matkins (HTTP 404, firm time budget reached)
 - Hinshaw & Culbertson (firm time budget reached)
 - Dykema (HTTP 404, firm time budget reached)
@@ -114,10 +106,9 @@ For 68 firms, the cache records an error during discovery or a limited crawl. A 
 - Shumaker (firm time budget reached)
 - Greenspoon Marder (firm time budget reached)
 - Offit Kurman (ConnectionError, repeated request errors)
-- Armstrong Teasdale (robots.txt unavailable)
 - Atkinson, Andelson, Loya, Ruud & Romo (HTTP 404)
 - Miles & Stockbridge (ConnectionError, repeated request errors)
-- Bond, Schoeneck & King (ReadTimeout)
+- Hanson Bridgett (disallowed by robots.txt)
 - Sullivan & Worcester (ConnectionError, repeated request errors)
 - UB Greensfelder (ConnectionError, repeated request errors)
 - Hinckley Allen (HTTP 404)
@@ -128,6 +119,7 @@ For 68 firms, the cache records an error during discovery or a limited crawl. A 
 - Kellogg, Hansen, Todd, Figel & Frederick (HTTP 404)
 - Lewis & Llewellyn (HTTP 404)
 - Reid Collins & Tsai (HTTP 404)
+- Sterne, Kessler, Goldstein & Fox (HTTP 404)
 - Wilkinson Stekloff (HTTP 404)
 
 </details>
@@ -137,112 +129,117 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 
 | Firm | Candidate URLs | Queued | Fetch failures | Redirected or unconfirmed |
 | --- | ---: | ---: | ---: | ---: |
-| 1. Kirkland & Ellis | 4,344 | 3,821 | 0 | 0 |
-| 2. Latham & Watkins | 4,190 | 3,641 | 1 | 1 |
+| 1. Kirkland & Ellis | 4,347 | 3,820 | 0 | 0 |
+| 2. Latham & Watkins | 4,190 | 3,582 | 1 | 1 |
 | 8. Baker McKenzie | 3,338 | 2,815 | 1 | 0 |
-| 9. White & Case | 2,856 | 2,677 | 7 | 1 |
-| 17. Greenberg Traurig | 3,208 | 2,620 | 0 | 21 |
-| 10. Simpson Thacher & Bartlett | 2,473 | 2,327 | 0 | 1 |
+| 9. White & Case | 2,874 | 2,639 | 3 | 1 |
+| 17. Greenberg Traurig | 3,211 | 2,564 | 0 | 27 |
+| 10. Simpson Thacher & Bartlett | 2,473 | 2,325 | 0 | 1 |
 | 33. Troutman Pepper Locke | 2,182 | 2,085 | 0 | 1 |
-| 6. Sidley Austin | 2,118 | 1,939 | 0 | 0 |
-| 15. Jones Day | 2,529 | 1,924 | 0 | 0 |
-| 41. Proskauer | 2,490 | 1,845 | 10 | 5 |
-| 51. Perkins Coie | 2,344 | 1,855 | 0 | 0 |
-| 4. Gibson Dunn | 2,363 | 1,782 | 0 | 2 |
-| 26. Holland & Knight | 2,286 | 1,725 | 0 | 0 |
-| 21. Goodwin | 1,885 | 1,707 | 0 | 0 |
-| 5. Skadden | 2,142 | 1,539 | 0 | 2 |
-| 11. Morgan, Lewis & Bockius | 2,106 | 1,530 | 0 | 0 |
+| 6. Sidley Austin | 2,123 | 1,928 | 0 | 0 |
+| 15. Jones Day | 2,532 | 1,872 | 0 | 0 |
+| 51. Perkins Coie | 2,356 | 1,830 | 0 | 0 |
+| 41. Proskauer | 2,491 | 1,793 | 8 | 7 |
+| 4. Gibson Dunn | 2,368 | 1,738 | 0 | 2 |
+| 21. Goodwin | 1,891 | 1,707 | 0 | 2 |
+| 26. Holland & Knight | 2,288 | 1,670 | 0 | 0 |
+| 5. Skadden | 2,144 | 1,481 | 0 | 4 |
+| 11. Morgan, Lewis & Bockius | 2,106 | 1,480 | 0 | 0 |
 | 94. Wilson Elser | 1,497 | 1,431 | 18 | 0 |
-| 27. Mayer Brown | 1,990 | 1,396 | 0 | 0 |
-| 62. Littler | 1,945 | 1,337 | 0 | 1 |
-| 34. Orrick | 1,628 | 1,266 | 2 | 14 |
-| 55. Polsinelli | 1,237 | 1,171 | 14 | 0 |
-| 24. Cooley | 1,710 | 1,154 | 0 | 0 |
-| 48. K&L Gates | 1,635 | 1,127 | 8 | 0 |
-| 102. Baker Donelson | 1,607 | 977 | 1 | 91 |
-| 30. Covington & Burling | 1,592 | 1,056 | 0 | 3 |
-| 16. McDermott Will & Schulte | 1,656 | 1,050 | 0 | 2 |
-| 59. BakerHostetler | 1,116 | 1,037 | 0 | 0 |
-| 37. Wilson Sonsini | 1,238 | 1,023 | 6 | 0 |
-| 61. Taft | 1,592 | 988 | 0 | 0 |
-| 63. Seyfarth Shaw | 1,090 | 954 | 10 | 0 |
+| 27. Mayer Brown | 1,993 | 1,343 | 0 | 0 |
+| 62. Littler | 1,945 | 1,277 | 0 | 1 |
+| 34. Orrick | 1,628 | 1,221 | 2 | 14 |
+| 55. Polsinelli | 1,238 | 1,172 | 14 | 0 |
+| 36. Akin | 1,203 | 1,140 | 3 | 0 |
+| 24. Cooley | 1,715 | 1,099 | 0 | 0 |
+| 48. K&L Gates | 1,636 | 1,069 | 8 | 0 |
+| 59. BakerHostetler | 1,117 | 1,037 | 0 | 0 |
+| 37. Wilson Sonsini | 1,240 | 1,009 | 3 | 0 |
+| 30. Covington & Burling | 1,597 | 1,007 | 0 | 5 |
+| 102. Baker Donelson | 1,607 | 917 | 1 | 94 |
+| 16. McDermott Will & Schulte | 1,661 | 998 | 0 | 3 |
 | 71. Fox Rothschild | 1,015 | 949 | 14 | 0 |
-| 72. Lewis Brisbois | 1,590 | 960 | 0 | 0 |
-| 31. Willkie Farr & Gallagher | 1,593 | 956 | 0 | 0 |
-| 40. Reed Smith | 1,558 | 942 | 0 | 0 |
-| 23. King & Spalding | 1,527 | 921 | 0 | 2 |
-| 49. Winston & Strawn | 1,512 | 897 | 0 | 3 |
-| 13. Paul, Weiss | 1,516 | 894 | 0 | 0 |
-| 43. Foley & Lardner | 1,498 | 887 | 1 | 3 |
-| 45. Squire Patton Boggs | 1,475 | 852 | 0 | 0 |
-| 79. Jackson Lewis | 1,449 | 839 | 0 | 3 |
-| 110. Fisher Phillips | 986 | 814 | 0 | 0 |
-| 14. Davis Polk | 1,363 | 784 | 0 | 1 |
-| 82. Husch Blackwell | 1,393 | 765 | 0 | 0 |
-| 54. McGuireWoods | 1,103 | 723 | 7 | 1 |
-| 56. Faegre Drinker | 1,284 | 694 | 0 | 0 |
-| 77. Ogletree Deakins | 1,257 | 656 | 0 | 0 |
-| 78. Barnes & Thornburg | 1,278 | 648 | 0 | 0 |
+| 63. Seyfarth Shaw | 1,090 | 920 | 11 | 0 |
+| 61. Taft | 1,592 | 928 | 0 | 0 |
+| 72. Lewis Brisbois | 1,590 | 912 | 0 | 0 |
+| 31. Willkie Farr & Gallagher | 1,594 | 897 | 0 | 1 |
+| 40. Reed Smith | 1,560 | 887 | 0 | 0 |
+| 23. King & Spalding | 1,531 | 869 | 0 | 3 |
+| 52. Fried Frank | 908 | 845 | 3 | 13 |
+| 43. Foley & Lardner | 1,506 | 836 | 1 | 7 |
+| 49. Winston & Strawn | 1,512 | 838 | 0 | 4 |
+| 13. Paul, Weiss | 1,518 | 838 | 0 | 0 |
+| 110. Fisher Phillips | 988 | 801 | 0 | 0 |
+| 45. Squire Patton Boggs | 1,480 | 799 | 0 | 0 |
+| 79. Jackson Lewis | 1,450 | 785 | 0 | 3 |
+| 118. Spencer Fane | 819 | 756 | 3 | 0 |
+| 14. Davis Polk | 1,366 | 731 | 0 | 2 |
+| 82. Husch Blackwell | 1,395 | 708 | 0 | 0 |
+| 54. McGuireWoods | 1,103 | 671 | 8 | 1 |
 | 100. Bradley | 869 | 642 | 0 | 0 |
-| 29. Weil, Gotshal & Manges | 1,268 | 629 | 0 | 1 |
-| 86. Crowell & Moring | 780 | 601 | 0 | 0 |
-| 32. Cleary Gottlieb | 1,130 | 543 | 5 | 33 |
-| 20. Quinn Emanuel | 1,210 | 573 | 0 | 1 |
-| 44. Alston & Bird | 1,181 | 552 | 0 | 1 |
-| 91. ArentFox Schiff | 684 | 540 | 0 | 1 |
-| 111. Holland & Hart | 1,092 | 449 | 25 | 51 |
-| 67. Bryan Cave Leighton Paisner | 1,132 | 512 | 5 | 0 |
-| 53. Arnold & Porter | 1,081 | 498 | 0 | 1 |
-| 60. Nelson Mullins | 1,117 | 490 | 0 | 6 |
-| 38. WilmerHale | 1,122 | 494 | 0 | 2 |
-| 35. Debevoise & Plimpton | 1,142 | 494 | 0 | 0 |
-| 89. Ballard Spahr | 771 | 486 | 0 | 1 |
-| 42. Morrison Foerster | 1,093 | 473 | 0 | 0 |
-| 25. Sullivan & Cromwell | 1,076 | 473 | 0 | 0 |
-| 150. Hinshaw & Culbertson | 668 | 463 | 0 | 1 |
+| 56. Faegre Drinker | 1,284 | 635 | 0 | 0 |
+| 77. Ogletree Deakins | 1,258 | 599 | 0 | 0 |
+| 78. Barnes & Thornburg | 1,280 | 591 | 0 | 0 |
+| 86. Crowell & Moring | 781 | 585 | 0 | 0 |
+| 29. Weil, Gotshal & Manges | 1,270 | 572 | 0 | 1 |
+| 81. Jenner & Block | 604 | 541 | 3 | 1 |
+| 91. ArentFox Schiff | 685 | 530 | 0 | 1 |
+| 32. Cleary Gottlieb | 1,130 | 484 | 5 | 35 |
+| 20. Quinn Emanuel | 1,211 | 521 | 0 | 1 |
+| 111. Holland & Hart | 1,092 | 443 | 28 | 51 |
+| 44. Alston & Bird | 1,182 | 497 | 0 | 2 |
+| 167. Goldberg Segalla | 546 | 483 | 3 | 0 |
+| 89. Ballard Spahr | 771 | 464 | 0 | 1 |
+| 67. Bryan Cave Leighton Paisner | 1,132 | 454 | 5 | 0 |
+| 150. Hinshaw & Culbertson | 668 | 448 | 0 | 1 |
+| 53. Arnold & Porter | 1,082 | 441 | 0 | 1 |
+| 38. WilmerHale | 1,123 | 436 | 1 | 2 |
+| 60. Nelson Mullins | 1,117 | 430 | 0 | 7 |
+| 35. Debevoise & Plimpton | 1,142 | 437 | 0 | 0 |
+| 42. Morrison Foerster | 1,098 | 421 | 0 | 0 |
+| 25. Sullivan & Cromwell | 1,078 | 419 | 2 | 0 |
 | 144. Ice Miller | 458 | 386 | 16 | 0 |
-| 28. Milbank | 1,030 | 398 | 0 | 0 |
-| 113. Clark Hill | 1,025 | 393 | 0 | 0 |
-| 39. Dechert | 986 | 386 | 0 | 2 |
 | 180. Offit Kurman | 429 | 357 | 16 | 0 |
-| 99. Dorsey & Whitney | 814 | 332 | 0 | 14 |
-| 64. Hunton Andrews Kurth | 824 | 337 | 0 | 3 |
-| 68. Venable | 864 | 332 | 0 | 0 |
-| 176. Shumaker | 430 | 327 | 1 | 0 |
-| 74. Fragomen | 951 | 303 | 0 | 0 |
+| 28. Milbank | 1,032 | 345 | 0 | 0 |
+| 39. Dechert | 989 | 331 | 0 | 3 |
+| 113. Clark Hill | 1,025 | 333 | 0 | 0 |
+| 176. Shumaker | 430 | 321 | 1 | 0 |
+| 99. Dorsey & Whitney | 815 | 288 | 0 | 14 |
+| 64. Hunton Andrews Kurth | 824 | 289 | 0 | 3 |
+| 68. Venable | 867 | 275 | 0 | 0 |
 | 175. Robinson+Cole | 316 | 244 | 16 | 0 |
-| 65. Pillsbury | 875 | 241 | 0 | 4 |
-| 119. Frost Brown Todd | 854 | 225 | 0 | 3 |
-| 197. UB Greensfelder | 274 | 194 | 22 | 0 |
-| 112. Dinsmore | 859 | 215 | 0 | 0 |
-| 88. Nixon Peabody | 840 | 206 | 0 | 1 |
-| 90. Davis Wright Tremaine | 831 | 203 | 0 | 0 |
-| 85. Haynes Boone | 819 | 199 | 1 | 0 |
-| 151. Dykema | 430 | 199 | 0 | 1 |
+| 74. Fragomen | 953 | 245 | 0 | 0 |
+| 197. UB Greensfelder | 274 | 193 | 23 | 0 |
 | 169. Pryor Cashman | 255 | 180 | 18 | 0 |
-| 101. Gunderson Dettmer | 401 | 193 | 0 | 0 |
+| 46. Wachtell, Lipton, Rosen & Katz | 254 | 191 | 3 | 0 |
+| 189. Hanson Bridgett | 251 | 190 | 1 | 0 |
+| 65. Pillsbury | 875 | 183 | 0 | 5 |
+| Boutique. Sterne, Kessler, Goldstein & Fox | 247 | 184 | 3 | 0 |
 | 173. Stradley Ronon | 243 | 168 | 18 | 0 |
 | 186. Miles & Stockbridge | 229 | 163 | 17 | 0 |
-| 166. Cole Schotz | 400 | 0 | 0 | 178 |
-| 179. Greenspoon Marder | 217 | 174 | 0 | 0 |
-| 95. Kilpatrick | 798 | 172 | 0 | 0 |
-| 104. Lowenstein Sandler | 414 | 168 | 1 | 1 |
-| 127. Finnegan | 399 | 167 | 0 | 0 |
-| 76. Womble Bond Dickinson | 777 | 150 | 0 | 12 |
-| 195. Sullivan & Worcester | 213 | 128 | 26 | 0 |
-| 105. Jackson Walker | 408 | 0 | 0 | 131 |
-| 158. Patterson Belknap | 177 | 97 | 22 | 0 |
-| 58. Vinson & Elkins | 711 | 78 | 0 | 18 |
-| 120. Maynard Nexsen | 721 | 90 | 0 | 4 |
-| 196. Herrick | 210 | 67 | 11 | 15 |
-| 172. Freeman Mathis & Gary | 672 | 75 | 0 | 0 |
-| 75. Baker Botts | 683 | 68 | 0 | 4 |
-| 83. Mintz | 685 | 48 | 0 | 22 |
-| 148. Allen Matkins | 305 | 55 | 0 | 0 |
-| 96. Akerman | 675 | 35 | 0 | 1 |
-| 181. Armstrong Teasdale | 284 | 0 | 3 | 18 |
+| 151. Dykema | 430 | 179 | 0 | 1 |
+| 166. Cole Schotz | 401 | 0 | 0 | 179 |
+| 119. Frost Brown Todd | 858 | 171 | 0 | 3 |
+| 101. Gunderson Dettmer | 401 | 174 | 0 | 0 |
+| 179. Greenspoon Marder | 217 | 170 | 0 | 0 |
+| 112. Dinsmore | 860 | 159 | 0 | 0 |
+| 195. Sullivan & Worcester | 213 | 126 | 28 | 0 |
+| 88. Nixon Peabody | 841 | 150 | 0 | 1 |
+| 104. Lowenstein Sandler | 414 | 147 | 1 | 2 |
+| 127. Finnegan | 399 | 145 | 0 | 0 |
+| 90. Davis Wright Tremaine | 831 | 144 | 0 | 0 |
+| 85. Haynes Boone | 819 | 140 | 1 | 0 |
+| 105. Jackson Walker | 409 | 0 | 0 | 131 |
+| 158. Patterson Belknap | 177 | 96 | 23 | 0 |
+| 95. Kilpatrick | 798 | 112 | 0 | 0 |
+| 76. Womble Bond Dickinson | 777 | 91 | 0 | 16 |
+| 58. Vinson & Elkins | 711 | 18 | 0 | 22 |
+| 196. Herrick | 210 | 7 | 11 | 22 |
+| 148. Allen Matkins | 305 | 36 | 0 | 0 |
+| 181. Armstrong Teasdale | 284 | 0 | 0 | 21 |
+| 131. Buchanan Ingersoll & Rooney | 68 | 8 | 0 | 6 |
 | 198. Rutan & Tucker | 180 | 0 | 0 | 11 |
+| 7. Ropes & Gray | 12 | 0 | 3 | 1 |
 
 ### Firms without a recorded verification route
 87 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, BakerHostetler, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
@@ -256,7 +253,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 
 - [Anna Rhoads](https://www.akingump.com/en/lawyers-advisors/anna-rhoads) — Akin, JD
 - [Elizabeth A. Miller](https://www.akingump.com/en/lawyers-advisors/elizabeth-a-miller) — Akin, BA 1992
-- [Eugene E. Elder](https://www.akingump.com/en/lawyers-advisors/eugene-e-elder) — Akin, JD
+- [Eugene E. Elder](https://www.akingump.com/en/lawyers-advisors/eugene-e-elder) — Akin, JD 1990
 - [Francine E. Friedman](https://www.akingump.com/en/lawyers-advisors/francine-e-friedman) — Akin, JD
 - [Hannah H. Sherman](https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman) — Akin, JD
 - [Sean T. Conway](https://www.akingump.com/en/lawyers-advisors/sean-t-conway) — Akin, BA 2003
@@ -295,7 +292,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Peter H. Kyle](https://www.dlapiper.com/en/people/k/kyle-peter) — DLA Piper, JD, MPP
 - [Suraj P. Singh](https://www.dlapiper.com/en/people/s/singh-suraj) — DLA Piper, JD
 - [Tim Kozlowski](https://www.dlapiper.com/en/people/k/kozlowski-timothy) — DLA Piper, JD
-- [Daniel P. Stipano](https://www.davispolk.com/lawyers/daniel-stipano) — Davis Polk, JD
+- [Daniel P. Stipano](https://www.davispolk.com/lawyers/daniel-stipano) — Davis Polk, JD 1983
 - [Bailey Roese](https://www.dentons.com/en/bailey-roese) — Dentons, JD 2013
 - [Brett C. Morgan](https://www.dentons.com/en/brett-morgan) — Dentons, JD 2019
 - [Connor Webb](https://www.dentons.com/en/connor-webb) — Dentons, JD 2021
@@ -347,7 +344,7 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Colleen M. Reddan](https://www.jenner.com/en/people/colleen-marie-reddan) — Jenner & Block, BA 1996
 - [Jon Skladany](https://www.jenner.com/en/people/jon-skladany) — Jenner & Block, BA 2001
 - [Megan Bodenhamer](https://www.jenner.com/en/people/megan-bodenhamer) — Jenner & Block, JD
-- [Michele Slachetka](https://www.jenner.com/en/people/michele-l-slachetka) — Jenner & Block, JD
+- [Michele Slachetka](https://www.jenner.com/en/people/michele-l-slachetka) — Jenner & Block, JD 2008
 - [Sam Feder](https://www.jenner.com/en/people/samuel-l-feder) — Jenner & Block, BA 1992
 - [Kristin M. Adams](https://ktslaw.com/people/a/adamskristinm) — Kilpatrick, JD 2017
 - [Megan A. Christensen](https://www.manatt.com/people/megan-a-christensen) — Manatt, BA 1996
@@ -384,22 +381,22 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Brennan O. McCray](https://www.paulhastings.com/professionals/brennanmccray) — Paul Hastings, BA 2020
 - [Bruce S. DePaola](https://www.paulhastings.com/professionals/brucedepaola) — Paul Hastings, BA 1988
 - [Christopher A. Sickles](https://www.paulhastings.com/professionals/christophersickles) — Paul Hastings, JD
-- [Clarence R. Hawkes III](https://www.paulhastings.com/professionals/clarencehawkes) — Paul Hastings, JD
+- [Clarence R. Hawkes III](https://www.paulhastings.com/professionals/clarencehawkes) — Paul Hastings, JD 2018
 - [David Brigleb](https://www.paulhastings.com/professionals/davidbrigleb) — Paul Hastings, BBA
 - [Emily Fruchterman](https://www.paulhastings.com/professionals/emilyfruchterman) — Paul Hastings, BS 2015
-- [Lynn Mehler](https://www.paulhastings.com/professionals/lynnmehler) — Paul Hastings, JD
+- [Lynn Mehler](https://www.paulhastings.com/professionals/lynnmehler) — Paul Hastings, JD 1997
 - [Melissa C. Schwartz](https://www.paulhastings.com/professionals/melissaschwartz) — Paul Hastings, BA 1992
 - [Nora Logsdon](https://www.paulhastings.com/professionals/noralogsdon) — Paul Hastings, BA 2019
-- [Sarah E. Spencer](https://www.paulhastings.com/professionals/sarahspencer) — Paul Hastings, JD
+- [Sarah E. Spencer](https://www.paulhastings.com/professionals/sarahspencer) — Paul Hastings, JD 2018
 - [Roger C. Roy Jr.](https://www.pillsburylaw.com/en/lawyers/roger-roy.html) — Pillsbury, BBA 1985
 - [Ani-Rae Lovell](https://www.ropesgray.com/en/people/l/ani-rae-lovell) — Ropes & Gray, BA 2013
-- [Anthony K. Onuoha](https://www.ropesgray.com/en/people/o/anthony-onuoha) — Ropes & Gray, JD 2019, MBA
+- [Anthony K. Onuoha](https://www.ropesgray.com/en/people/o/anthony-onuoha) — Ropes & Gray, JD 2019, MBA 2019
 - [Eli Avila](https://www.ropesgray.com/en/people/a/eli-avila) — Ropes & Gray, JD 2025
 - [Elise Heaton](https://www.ropesgray.com/en/people/h/elise-heaton) — Ropes & Gray, BA 2015
 - [John Burns](https://www.ropesgray.com/en/people/b/john-burns) — Ropes & Gray, MS 2021, BBA 2020
 - [Justin Kliger](https://www.ropesgray.com/en/people/k/justin-kliger) — Ropes & Gray, MS, BA
 - [Katherine (Katie) Rogers](https://www.ropesgray.com/en/people/r/katherine-rogers) — Ropes & Gray, BA 2012
-- [Megan Bisk](https://www.ropesgray.com/en/people/b/megan-bisk) — Ropes & Gray, JD
+- [Megan Bisk](https://www.ropesgray.com/en/people/b/megan-bisk) — Ropes & Gray, JD 2006
 - [Vanessa Bateau Smyth](https://www.ropesgray.com/en/people/b/vanessa-bateau-smyth) — Ropes & Gray, JD 2020
 - [Elizabeth U. Witmer](https://www.saul.com/professionals/elizabeth-u-witmer) — Saul Ewing, BBA 1985
 - [Garry R. Boehlert](https://www.saul.com/professionals/garry-r-boehlert) — Saul Ewing, JD 1981
@@ -417,12 +414,12 @@ Verified once from the firm's people search or bio; not re-checked automatically
 - [Patrick C. Diaz](https://www.sheppard.com/people/patrick-diaz) — Sheppard, BA 2013
 - [Ram Reddy](https://www.sheppard.com/people/ram-reddy) — Sheppard, JD 2023
 - [Reid Whitten](https://www.sheppard.com/people/reid-whitten) — Sheppard, BA 2002
-- [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason) — Smith, Gambrell & Russell, Degree
+- [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason) — Smith, Gambrell & Russell, BA 1991
 - [Christopher K. Ralston](https://www.spencerfane.com/professionals/chris-ralston/) — Spencer Fane, BA 1992
 - [John P. Cunningham](https://www.spencerfane.com/professionals/john-cunningham/) — Spencer Fane, BA
 - [Terry Cipoletti](https://www.spencerfane.com/professionals/terry-cipoletti/) — Spencer Fane, BA
 - [Troy Rackham](https://www.spencerfane.com/professionals/troy-rackham/) — Spencer Fane, JD
-- [Valentine Uduebor](https://www.spencerfane.com/professionals/valentine-uduebor/) — Spencer Fane, JD
+- [Valentine Uduebor](https://www.spencerfane.com/professionals/valentine-uduebor/) — Spencer Fane, JD 2012
 - [Cristen A. Corry](https://www.sternekessler.com/professionals/cristen-a-corry/) — Sterne, Kessler, Goldstein & Fox, BS
 - [Julia Seeley-Hall](https://www.sternekessler.com/professionals/julia-seeley-hall/) — Sterne, Kessler, Goldstein & Fox, BA
 - [Michael F. Guzzano](https://www.sternekessler.com/professionals/michael-f-guzzano/) — Sterne, Kessler, Goldstein & Fox, BS
@@ -492,7 +489,7 @@ A firm's school filter matched W&M for these listings. Their degree type and yea
 
 </details>
 
-### Manual overrides (219)
+### Manual overrides (246)
 Fields set by hand that the crawler will not change while the bio stays the same. The reason is the one recorded in `data/decisions.json`.
 
 <details><summary>Show the list</summary>
@@ -500,7 +497,7 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | Person | Firm | Fields set by hand | Why |
 | --- | --- | --- | --- |
 | [Anna Rhoads](https://www.akingump.com/en/lawyers-advisors/anna-rhoads) | Akin | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
-| [Eugene E. Elder](https://www.akingump.com/en/lawyers-advisors/eugene-e-elder) | Akin | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Eugene E. Elder](https://www.akingump.com/en/lawyers-advisors/eugene-e-elder) | Akin | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Francine E. Friedman](https://www.akingump.com/en/lawyers-advisors/francine-e-friedman) | Akin | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Hannah H. Sherman](https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman) | Akin | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Spencer S. Daus-Haberle](https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle) | Akin | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
@@ -527,8 +524,13 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Peter Farrell](https://brownrudnick.com/people/peter-farrell/) | Brown Rudnick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Susan Sieger-Grimm](https://brownrudnick.com/people/susan-sieger-grimm/) | Brown Rudnick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Tammy Hopkins](https://brownrudnick.com/people/tammy-hopkins/) | Brown Rudnick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [David J. Tigges](https://www.burr.com/people/david-tigges) | Burr & Forman | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Paul D. Harrill](https://www.burr.com/people/paul-harrill) | Burr & Forman | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. / The Burr bio lists B.A., College of William & Mary (1986). The first search pass attached the nearby University of South Carolina J.D. year instead. |
+| [Scott P. Pence](https://www.carltonfields.com/people/scott-p-pence) | Carlton Fields | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Jackson C. Pai](https://www.clarkhill.com/people/jackson-c-pai/) | Clark Hill | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Gwendolyn M. Washington](https://www.clearygottlieb.com/professionals/gwendolyn-sydney-mcdowell-washington) | Cleary Gottlieb | degrees | Parser fix: her J.D. is from George Washington University Law School; only the B.A. is from W&M. |
 | [Natalia Rezai](https://www.clearygottlieb.com/professionals/natalia-rezai) | Cleary Gottlieb | offices | Cleary labels the office 'California'; it is the San Francisco office (415 number). |
+| [Cullen Drescher Speckhart](https://www.cooley.com/people/cullen-drescher-speckhart/in-depth) | Cooley | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [David Fletcher](https://www.cooley.com/people/david-fletcher/in-depth) | Cooley | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Howard D. Maycon](https://www.cozen.com/people/bios/maycon-howard) | Cozen O’Connor | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [James Bedi](https://www.cozen.com/people/bios/bedi-james) | Cozen O’Connor | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
@@ -536,7 +538,10 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Maggie Garborg](https://www.cozen.com/people/bios/garborg-maggie) | Cozen O’Connor | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Sean P. Carter](https://www.cozen.com/people/bios/carter-sean) | Cozen O’Connor | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Steven K. Gerber](https://www.cozen.com/people/bios/gerber-steven) | Cozen O’Connor | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
-| [Daniel P. Stipano](https://www.davispolk.com/lawyers/daniel-stipano) | Davis Polk | title | Davis Polk identifies him as Head of AML/CFT in its November 20, 2026 announcement. |
+| [Daniel T. Campbell](https://www.crowell.com/en/professionals/daniel-t-campbell) | Crowell & Moring | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. / The Crowell bio lists College of William & Mary, A.B. without a year. The search snippet's 1997 belongs to the Washington and Lee J.D.; no W&M year is supported. |
+| [Daniel P. Stipano](https://www.davispolk.com/lawyers/daniel-stipano) | Davis Polk | degrees, title | Davis Polk identifies him as Head of AML/CFT in its November 20, 2026 announcement. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Michael Testa](https://www.davispolk.com/lawyers/michael-testa) | Davis Polk | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. / The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start. |
+| [Quentin J. Ullrich](https://www.davispolk.com/lawyers/quentin-ullrich) | Davis Polk | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. / The LinkedIn education entry shows William & Mary 2013-2017; the graduation year is 2017, not the range start. |
 | [Mary Jo White](https://www.debevoise.com/maryjowhite) | Debevoise & Plimpton | degrees | Parser fix: the honorific 'Ms.' was read as an M.S. degree. The bio lists her W&M degree as a B.A. |
 | [Andrew P. Pontano](https://www.dechert.com/people/p/andrew-pontano.html) | Dechert | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Gregory T. Chuebon](https://www.dechert.com/people/c/gregory-t--chuebon-.html) | Dechert | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
@@ -555,10 +560,13 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [N. Gordon Knox](https://www.duanemorris.com/attorneys/ngordonknox.html) | Duane Morris | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, A.B., 1990". |
 | [Patrick C. Muldoon](https://www.duanemorris.com/attorneys/patrickcmuldoon.html) | Duane Morris | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William and Mary, Marshall-Wythe School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Zeke Van Keuren](https://www.duanemorris.com/attorneys/zekevankeuren.html) | Duane Morris | degrees | Inferred as J.D.: the firm's school filter lists this person under "William and Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
+| [Eric C. Tew](https://www.dykema.com/people/eric-c-tew.html) | Dykema | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. / The Dykema announcement says his J.D. is from William & Mary School of Law in 2001; 1998 belongs to the preceding honors phrase. |
 | [Carrie Schroll](https://www.fenwick.com/people/carrie-schroll) | Fenwick | degrees | Degree read from the firm bio on 2026-11-30: "B.A., College of William and Mary". |
 | [Michele C. Bosch](https://www.finnegan.com/en/professionals/michele-c-bosch.html) | Finnegan | degrees | Rechecked the degree and year in the firm’s Education section. |
 | [Taylor L. Stark](https://www.finnegan.com/en/professionals/taylor-l-stark.html) | Finnegan | degrees | Rechecked the degree and year in the firm’s Education section. |
 | [Benjamin Halkowski](https://www.fr.com/team/benjamin-halkowski/) | Fish & Richardson | degrees | Degree confirmed from the firm bio on 2026-11-30 (shown in an expandable section the parser missed). |
+| [Jack R. Wilson IV](https://www.fr.com/team/jack-wilson/) | Fish & Richardson | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Mohammad Kameli](https://www.fr.com/team/mohammad-reza-kameli/) | Fish & Richardson | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Arthur M. Wolfson](https://www.fisherphillips.com/en/people/arthur-m-wolfson) | Fisher Phillips | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Lisa Chinai](https://www.fisherphillips.com/en/people/lisa-chinai) | Fisher Phillips | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Robert E. Dezort](https://www.fisherphillips.com/en/people/robert-e-dezort) | Fisher Phillips | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
@@ -580,15 +588,17 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [David Bales](https://www.goodwinlaw.com/en/people/b/bales-david) | Goodwin | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Rebecca Hudson](https://www.gtlaw.com/en/professionals/h/hudson-rebecca) | Greenberg Traurig | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Robert L. Crewdson](https://www.gtlaw.com/en/professionals/c/crewdson-robert-l) | Greenberg Traurig | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
+| [Ben Buckwalter](https://www.gunder.com/en/people/ben-buckwalter) | Gunderson Dettmer | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Ryan Cunningham](https://www.hansonbridgett.com/Our-Attorneys/ryan-cunningham) | Hanson Bridgett | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William and Mary, 2007". |
 | [George W. Ingham](https://www.hlc.com/en/professionals/george-w-ingham) | Hogan Lovells Cadwalader | degrees | The bio names W&M without a degree type; W&M awards Economics as a B.A. |
 | [Liz Forro](https://www.hlc.com/en/professionals/forro-liz) | Hogan Lovells Cadwalader | degrees | The bio names W&M without a degree type; B.A. per the site owner. |
 | [Alison Ross Ellis](https://www.hklaw.com/en/professionals/e/ellis-alison) | Holland & Knight | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
-| [Javad Husain](https://www.hugheshubbard.com/people/javad-husain) | Hughes Hubbard & Reed | degrees | Rechecked the degree in the firm bio’s Education section. |
+| [Javad Husain](https://www.hugheshubbard.com/people/javad-husain) | Hughes Hubbard & Reed | degrees | Rechecked the degree in the firm bio’s Education section. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Erik B. Derr](https://www.jacksonlewis.com/people/erik-b-derr) | Jackson Lewis | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Colleen M. Reddan](https://www.jenner.com/en/people/colleen-marie-reddan) | Jenner & Block | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, High honors, 1996". |
 | [Jon Skladany](https://www.jenner.com/en/people/jon-skladany) | Jenner & Block | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, 2001". |
 | [Megan Bodenhamer](https://www.jenner.com/en/people/megan-bodenhamer) | Jenner & Block | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
-| [Michele Slachetka](https://www.jenner.com/en/people/michele-l-slachetka) | Jenner & Block | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Michele Slachetka](https://www.jenner.com/en/people/michele-l-slachetka) | Jenner & Block | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Sam Feder](https://www.jenner.com/en/people/samuel-l-feder) | Jenner & Block | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, BA, cum laude, 1992". |
 | [Andrew J. Pecoraro](https://katten.com/professionals/andrew-pecoraro) | Katten | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Aaron J. Gold](https://www.kelleydrye.com/people/aaron-j-gold) | Kelley Drye & Warren | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
@@ -601,10 +611,14 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Amanda Stephenson](https://www.mayerbrown.com/en/people/s/stephenson-amanda) | Mayer Brown | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Alexandra J. Jones](https://www.mccarter.com/people/alexandra-j-jones-phd/) | McCarter & English | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Andrew B. Lowy](https://www.mcdermottlaw.com/people/andrew-b-lowy/) | McDermott Will & Schulte | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Mimi Alexandre](https://www.mcdermottlaw.com/people/mimi-alexandre/) | McDermott Will & Schulte | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Robert C. Louthian III](https://www.mcdermottlaw.com/people/robert-c-louthian/) | McDermott Will & Schulte | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Amanda L. Wait](https://www.michaelbest.com/people/amanda-wait/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Daniel R. Borchert](https://www.michaelbest.com/people/daniel-borchert/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Evan Lonergan](https://www.michaelbest.com/people/evan-lonergan/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Richard F. Ensor](https://www.michaelbest.com/people/richard-ensor/) | Michael Best | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [David Heavener](https://www.nelsonmullins.com/professionals/david-heavener) | Nelson Mullins | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Joyce A. Kuhns](https://offitkurman.com/joyce-kuhns) | Offit Kurman | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Alison Harmes](https://www.orrick.com/en/People/7/B/C/Alison-Harmes) | Orrick | degrees | Degree read from the firm bio on 2026-11-30: "William & Mary Law School, J.D., 2018, magna cum laude; College of William & Mary, B.A., Sociology, 2011". |
 | [Allison Lofgren Bradham](https://www.orrick.com/en/People/A/5/7/Allison-Lofgren) | Orrick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Her current firm bio dates the W&M JD to 2023. |
 | [Andrew R. Livingston](https://www.orrick.com/en/People/D/F/5/Andrew-R-Livingston) | Orrick | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
@@ -623,13 +637,13 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Brennan O. McCray](https://www.paulhastings.com/professionals/brennanmccray) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 2020". |
 | [Bruce S. DePaola](https://www.paulhastings.com/professionals/brucedepaola) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 1988". |
 | [Christopher A. Sickles](https://www.paulhastings.com/professionals/christophersickles) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
-| [Clarence R. Hawkes III](https://www.paulhastings.com/professionals/clarencehawkes) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Clarence R. Hawkes III](https://www.paulhastings.com/professionals/clarencehawkes) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [David Brigleb](https://www.paulhastings.com/professionals/davidbrigleb) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.B.A.". |
 | [Emily Fruchterman](https://www.paulhastings.com/professionals/emilyfruchterman) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.S., 2015". |
-| [Lynn Mehler](https://www.paulhastings.com/professionals/lynnmehler) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Lynn Mehler](https://www.paulhastings.com/professionals/lynnmehler) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Melissa C. Schwartz](https://www.paulhastings.com/professionals/melissaschwartz) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 1992". |
 | [Nora Logsdon](https://www.paulhastings.com/professionals/noralogsdon) | Paul Hastings | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, B.A., 2019". |
-| [Sarah E. Spencer](https://www.paulhastings.com/professionals/sarahspencer) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary, Marshall-Wythe School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Sarah E. Spencer](https://www.paulhastings.com/professionals/sarahspencer) | Paul Hastings | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary, Marshall-Wythe School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Allison Muth](https://www.paulweiss.com/professionals/partners-and-counsel/allison-muth) | Paul, Weiss | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Lesley Sun](https://www.paulweiss.com/professionals/associates/lesley-sun) | Paul, Weiss | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Jeff J. Ross](https://www.pillsburylaw.com/en/lawyers/jeff-ross.html) | Pillsbury | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
@@ -640,15 +654,16 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [J. Tyler Butts](https://www.rc.com/j-tyler-butts) | Robinson+Cole | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Victor Carlo Carreno](https://www.rc.com/victor-carlo-carreno) | Robinson+Cole | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Ani-Rae Lovell](https://www.ropesgray.com/en/people/l/ani-rae-lovell) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "BA (Government), summa cum laude, William & Mary, 2013". |
-| [Anthony K. Onuoha](https://www.ropesgray.com/en/people/o/anthony-onuoha) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "J.D., William & Mary Law School, 2019; M.B.A., The College of William & Mary, Raymond A. Mason School of Business". |
+| [Anthony K. Onuoha](https://www.ropesgray.com/en/people/o/anthony-onuoha) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "J.D., William & Mary Law School, 2019; M.B.A., The College of William & Mary, Raymond A. Mason School of Business". / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Eli Avila](https://www.ropesgray.com/en/people/a/eli-avila) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "JD, William & Mary Law School, 2025". |
 | [Elise Heaton](https://www.ropesgray.com/en/people/h/elise-heaton) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "BA, magna cum laude, William & Mary, 2015". |
 | [John Burns](https://www.ropesgray.com/en/people/b/john-burns) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "MS (Business Analytics), College of William and Mary, 2021; BBA (Finance), cum laude, College of William and Mary, 2020". |
 | [Justin Kliger](https://www.ropesgray.com/en/people/k/justin-kliger) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "MS (Computer Science), William & Mary; BA (Government and Psychology), summa cum laude, William & Mary". |
 | [Katherine (Katie) Rogers](https://www.ropesgray.com/en/people/r/katherine-rogers) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "BA (Public Policy), William & Mary, 2012". |
-| [Megan Bisk](https://www.ropesgray.com/en/people/b/megan-bisk) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "JD, William & Mary Law School". |
+| [Megan Bisk](https://www.ropesgray.com/en/people/b/megan-bisk) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "JD, William & Mary Law School". / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Vanessa Bateau Smyth](https://www.ropesgray.com/en/people/b/vanessa-bateau-smyth) | Ropes & Gray | degrees | Degree read from the firm bio on 2026-11-30: "JD, William & Mary Law School, 2020". |
 | [Emily Bernhard](https://www.saul.com/professionals/emily-bernhard) | Saul Ewing | degrees | Degree confirmed from the firm bio on 2026-11-30 (shown in an expandable section the parser missed). |
+| [Erin A. Murray](https://www.seyfarth.com/people/erin-a-murray.html) | Seyfarth Shaw | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Ashley Wheelock](https://www.sheppard.com/people/ashley-wheelock) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., Psychology and American Studies, The College of William & Mary". |
 | [Imad S. Matini](https://www.sheppard.com/people/imad-matini) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., College of William and Mary, 2011". |
 | [Jeffery Bowling](https://www.sheppard.com/people/jeffery-bowling) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.B.A., College of William and Mary, 2012, magna cum laude". |
@@ -660,15 +675,19 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Patrick C. Diaz](https://www.sheppard.com/people/patrick-diaz) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., College of William & Mary, 2013". |
 | [Ram Reddy](https://www.sheppard.com/people/ram-reddy) | Sheppard | degrees | Inferred as J.D. from a law-school-only school filter (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
 | [Reid Whitten](https://www.sheppard.com/people/reid-whitten) | Sheppard | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William & Mary, 2002, cum laude". |
+| [David S. Haase](https://www.shb.com/professionals/h/haase-david) | Shook, Hardy & Bacon | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Kate Paine](https://www.shb.com/professionals/p/paine-kate) | Shook, Hardy & Bacon | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Amanda Lutick](https://www.stblaw.com/our-team/counsel/amanda-lutick/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. / Owner decision (2026-12-01): her W&M undergraduate degree is a B.B.A. (LinkedIn: Bachelor of Business Administration, 2012 – 2016); the bio's 'B.A.' was read too loosely. |
 | [Debra Wong Sutter](https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/) | Simpson Thacher & Bartlett | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Anisa A. Somani](https://www.skadden.com/professionals/s/somani-anisa-a) | Skadden | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Ian Stapleton](https://www.skadden.com/professionals/s/stapleton-ian) | Skadden | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
 | [Kaitlyn Ferguson](https://www.skadden.com/professionals/f/ferguson-kaitlyn) | Skadden | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
+| [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason) | Smith, Gambrell & Russell | degrees | The firm bio lists 'College of William & Mary' without a degree. The Best US Lawyers profile lists William & Mary, B.A., 1991. |
 | [Christopher K. Ralston](https://www.spencerfane.com/professionals/chris-ralston/) | Spencer Fane | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary, 1992 (B.A.)". |
 | [John P. Cunningham](https://www.spencerfane.com/professionals/john-cunningham/) | Spencer Fane | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary (B.A.)". |
 | [Terry Cipoletti](https://www.spencerfane.com/professionals/terry-cipoletti/) | Spencer Fane | degrees | Degree read from the firm bio on 2026-11-30: "College of William & Mary (B.A.)". |
 | [Troy Rackham](https://www.spencerfane.com/professionals/troy-rackham/) | Spencer Fane | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
-| [Valentine Uduebor](https://www.spencerfane.com/professionals/valentine-uduebor/) | Spencer Fane | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
+| [Valentine Uduebor](https://www.spencerfane.com/professionals/valentine-uduebor/) | Spencer Fane | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Christopher W. Adams](https://www.squirepattonboggs.com/our-people/christopher-adams/) | Squire Patton Boggs | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
 | [Colby Richardson](https://www.steptoe.com/en/lawyers/colby-richardson.html) | Steptoe | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Cristen A. Corry](https://www.sternekessler.com/professionals/cristen-a-corry/) | Sterne, Kessler, Goldstein & Fox | degrees | Degree read from the firm bio on 2026-11-30: "B.S., Chemistry, College of William and Mary". |
@@ -700,8 +719,13 @@ Fields set by hand that the crawler will not change while the bio stays the same
 | [Lubna Alamri](https://www.whitecase.com/people/lubna-alamri) | White & Case | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. |
 | [Thomas MacWright](https://www.whitecase.com/people/thomas-macwright) | White & Case | degrees | Degree read from the firm bio on 2026-11-30: "BS, College of William & Mary". |
 | [Adrienne J. Kosak](https://www.wiley.law/people-AdrienneKosak) | Wiley Rein | degrees | Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
+| [Anne E. Domozick](https://www.williamsmullen.com/people/anne-e-domozick) | Williams Mullen | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Eileen Setien Jackson](https://www.williamsmullen.com/people/eileen-setien-jackson) | Williams Mullen | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Thomas R. Frantz](https://www.williamsmullen.com/people/thomas-r-frantz) | Williams Mullen | degrees | Re-read the firm bio on 2026-11-30 with the fixed parser; the bio names the specific W&M degree. |
+| [Tyler J. Rosá](https://www.williamsmullen.com/people/tyler-j-rosa) | Williams Mullen | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Drake T. Cave](https://www.willkie.com/professionals/c/cave-drake) | Willkie Farr & Gallagher | seniority | BigLaw 'law clerks' are law graduates working as associates pending bar admission. |
+| [John W. Palenski](https://www.wilsonelser.com/john-w-palenski) | Wilson Elser | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
+| [Lauren Stadler](https://www.wilsonelser.com/lauren-stadler) | Wilson Elser | degrees | Graduation year found in a public search result (brave, checked 2026-12-12); the firm bio gives no year. |
 | [Adam Enochs](https://www.wsgr.com/en/people/adam-enochs.html) | Wilson Sonsini | degrees | Degree read from the firm bio on 2026-11-30: "B.A., The College of William and Mary, 2015". |
 | [Allie Zunski](https://www.wsgr.com/en/people/allie-zunski.html) | Wilson Sonsini | degrees | Inferred as J.D.: the firm's school filter lists this person under "William & Mary Law School" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / The firm school filter supports the school listing. Its label does not establish the degree type. / The project owner individually confirmed this person's William & Mary J.D. / Graduation year from the person's LinkedIn education section (checked 2026-12-01); the firm bio gives no year. |
 | [Betty C. Rowe](https://www.wsgr.com/en/people/betty-c-rowe.html) | Wilson Sonsini | degrees | Inferred as J.D.: the firm's school filter lists this person under "College of William & Mary, Marshall-Wythe School of Law" (law-school listings spot-checked on 2026-11-30 were all J.D.s). / Rechecked the degree in the firm bio’s Education section. |
@@ -738,11 +762,19 @@ These bios are kept off the directory on purpose.
 
 The pipeline held these entries for review. Possible alumni without a verified listing remain unpublished. Reviewed corrections are recorded in `data/decisions.json`.
 
-### A listed person's bio no longer shows a clear title. (15)
+### A listed person's bio no longer shows a clear title. (23)
 
 - Butler Snow: <https://www.butlersnow.com/professionals/bryony-harris>
 - Butler Snow: <https://www.butlersnow.com/professionals/diana-miller>
 - Butler Snow: <https://www.butlersnow.com/professionals/john-alford>
+- Fried Frank: <https://www.friedfrank.com/our-people/aamina-shaikh>
+- Fried Frank: <https://www.friedfrank.com/our-people/bella-guan>
+- Fried Frank: <https://www.friedfrank.com/our-people/clara-farraye>
+- Fried Frank: <https://www.friedfrank.com/our-people/conor-j-rooney>
+- Fried Frank: <https://www.friedfrank.com/our-people/isaac-cohen>
+- Fried Frank: <https://www.friedfrank.com/our-people/josh-la-grange>
+- Fried Frank: <https://www.friedfrank.com/our-people/renuka-santhanagopalan>
+- Fried Frank: <https://www.friedfrank.com/our-people/tristan-schmidt>
 - Frost Brown Todd: <https://fbtgibbons.com/people/gus-herbert/>
 - McGuireWoods: <https://www.mcguirewoods.com/people/b/tracy-m-baynard/>
 - MoloLamken: <https://www.mololamken.com/professionals-christian-bale>
@@ -756,7 +788,7 @@ The pipeline held these entries for review. Possible alumni without a verified l
 - Stevens & Lee: <https://www.stevenslee.com/professional/ernie-choquette/>
 - Winstead: <https://www.winstead.com/People/Alex-Allemann>
 
-### The bio no longer lists an office; the published office was kept pending a check. (10)
+### The bio no longer lists an office; the published office was kept pending a check. (20)
 
 - Duane Morris: <https://www.duanemorris.com/attorneys/amandakita.html>
 - Duane Morris: <https://www.duanemorris.com/attorneys/elissasanford.html>
@@ -768,6 +800,16 @@ The pipeline held these entries for review. Possible alumni without a verified l
 - Duane Morris: <https://www.duanemorris.com/attorneys/ngordonknox.html>
 - Duane Morris: <https://www.duanemorris.com/attorneys/patrickcmuldoon.html>
 - Duane Morris: <https://www.duanemorris.com/attorneys/zekevankeuren.html>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/michael-f-guzzano/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/nirav-n-desai/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/paige-e-cloud/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/paul-ainsworth/>
+- White & Case: <https://www.whitecase.com/people/arianna-talaie>
+- White & Case: <https://www.whitecase.com/people/david-johansen>
+- White & Case: <https://www.whitecase.com/people/kenneth-barr>
+- White & Case: <https://www.whitecase.com/people/thomas-macwright>
+- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mbabbar/>
+- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mjschobel/>
 
 ### A listed person's bio no longer shows a clear W&M degree. (2)
 
@@ -788,10 +830,10 @@ The pipeline held these entries for review. Possible alumni without a verified l
 
 ## Missing or vague details
 
-- **430** listings have no recorded graduation year (they sort last by year).
-- **113** listings have no recorded office.
-- **363** listings have no recorded practice category.
-- **1** people have a degree without a specific type: [Jason P. Huff](https://www.sgrlaw.com/attorneys/huff-jason).
+- **399** listings have no recorded graduation year (they sort last by year).
+- **115** listings have no recorded office.
+- **350** listings have no recorded practice category.
+- **0** people have a degree without a specific type.
 
 ## Standing assumptions
 
