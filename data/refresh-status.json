@@ -1,16 +1,16 @@
 {
-  "refreshed": "2026-12-13",
+  "refreshed": "2026-12-15",
   "profiles": 1637,
   "firms": 224,
   "firms_with_profiles": 193,
-  "review_items": 61,
+  "review_items": 66,
   "failures": [],
   "coverage": {
-    "Discovery active": 143,
-    "Partial access": 70,
+    "Discovery active": 142,
+    "Partial access": 71,
     "Source needs review": 11
   },
   "repository": "EliCLunt/wm-alum-law",
-  "run": "49189185736",
+  "run": "49482184509",
   "search_discovery": true
 }
