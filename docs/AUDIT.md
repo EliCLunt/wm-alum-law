@@ -9,7 +9,7 @@ lists the exact firms, people, or rules involved.
 - **1,637 people** published across **193** of **224** firms in scope.
 - **1,417** found and re-checked automatically from firm bios; **220** listed through manual verification.
 - **246** people have at least one field set by hand (see *Manual overrides*).
-- **66** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
+- **67** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Manual spot-check (2026-11-30)
 
@@ -24,7 +24,7 @@ Checked 22 listings from the 1,596-profile working copy against firm bios. The s
 
 ## Firms with gaps
 
-The crawl cache has **164,441** candidate URLs outside the hand-only firms. It records **89,153** assessed pages, **72,819** queued URLs, **372** fetch failures, **904** redirects or unconfirmed bios, and **1,193** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
+The crawl cache has **164,662** candidate URLs outside the hand-only firms. It records **92,865** assessed pages, **69,235** queued URLs, **380** fetch failures, **979** redirects or unconfirmed bios, and **1,203** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
 
 ### Not covered at all
 No alumni can be listed for these firms until a way to read their bios is found. Any W&M alumni there are missing.
@@ -43,15 +43,16 @@ These firms have manually verified listings and no assessed bios in the current 
 - **73. Blank Rome** — 9 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
 - **123. Vedder Price** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
 - **137. Thompson Hine** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
-- **141. Brown Rudnick** — 3 people, all checked by hand; site issue: disallowed by robots.txt
+- **141. Brown Rudnick** — 3 people, all checked by hand; site issue: disallowed by robots.txt, repeated request errors
 - **163. Michael Best** — 4 people, all checked by hand; site issue: sitemap HTTP 429, origin throttled
 
 ### Discovery warnings
-For 69 firms, the cache records an error during discovery or a limited crawl. A failed directory or sitemap can leave current bios outside the cache entirely.
+For 71 firms, the cache records an error during discovery or a limited crawl. A failed directory or sitemap can leave current bios outside the cache entirely.
 
 <details><summary>Show the firms</summary>
 
 - Sidley Austin (firm time budget reached)
+- Ropes & Gray (Timeout)
 - Baker McKenzie (robots.txt unavailable)
 - Simpson Thacher & Bartlett (firm time budget reached)
 - Morgan, Lewis & Bockius (sitemap HTTP 500)
@@ -67,7 +68,6 @@ For 69 firms, the cache records an error during discovery or a limited crawl. A 
 - Wilson Sonsini (HTTP 404, firm time budget reached)
 - Cravath, Swaine & Moore (HTTP 404)
 - Fried Frank (HTTP 404)
-- McGuireWoods (ReadTimeout)
 - Polsinelli (ConnectionError, repeated request errors)
 - BakerHostetler (firm time budget reached)
 - Fox Rothschild (ConnectionError, repeated request errors)
@@ -82,11 +82,12 @@ For 69 firms, the cache records an error during discovery or a limited crawl. A 
 - Akerman (HTTP 404)
 - Steptoe (HTTP 404)
 - Dorsey & Whitney (firm time budget reached)
-- Bradley (HTTP 429)
+- Bradley (HTTP 429, origin throttled)
 - Gunderson Dettmer (firm time budget reached)
 - Baker Donelson (HTTP 404)
 - Lowenstein Sandler (disallowed by robots.txt, firm time budget reached)
 - Fisher Phillips (firm time budget reached)
+- Spencer Fane (sitemap HTTP 403, origin throttled)
 - Choate, Hall & Stewart (HTTP 404)
 - Finnegan (HTTP 404, firm time budget reached)
 - Marshall Dennehey (HTTP 404)
@@ -98,11 +99,12 @@ For 69 firms, the cache records an error during discovery or a limited crawl. A 
 - Lathrop GPM (HTTP 404)
 - Phelps Dunbar (HTTP 404)
 - Patterson Belknap (ConnectionError, repeated request errors)
+- Goldberg Segalla (sitemap HTTP 403, origin throttled)
 - Pryor Cashman (ConnectionError, repeated request errors)
 - Stradley Ronon (ConnectionError, repeated request errors)
 - Williams Mullen (disallowed by robots.txt)
 - Robinson+Cole (ConnectionError, repeated request errors)
-- Shumaker (firm time budget reached)
+- Shumaker (HTTP 504, firm time budget reached)
 - Greenspoon Marder (firm time budget reached)
 - Offit Kurman (ConnectionError, repeated request errors)
 - Atkinson, Andelson, Loya, Ruud & Romo (HTTP 404)
@@ -112,6 +114,7 @@ For 69 firms, the cache records an error during discovery or a limited crawl. A 
 - UB Greensfelder (ConnectionError, repeated request errors)
 - Hinckley Allen (HTTP 404)
 - Bartlit Beck (HTTP 404)
+- Bird Marella (robots.txt unavailable)
 - Bookoff McAndrews (HTTP 404)
 - Dovel & Luner (HTTP 404)
 - Groom Law Group (HTTP 404)
@@ -119,7 +122,6 @@ For 69 firms, the cache records an error during discovery or a limited crawl. A 
 - Lewis & Llewellyn (HTTP 404)
 - Reid Collins & Tsai (HTTP 404)
 - Sterne, Kessler, Goldstein & Fox (HTTP 404)
-- Wilkinson Stekloff (HTTP 404)
 
 </details>
 
@@ -128,106 +130,103 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 
 | Firm | Candidate URLs | Queued | Fetch failures | Redirected or unconfirmed |
 | --- | ---: | ---: | ---: | ---: |
-| 1. Kirkland & Ellis | 4,358 | 3,735 | 0 | 0 |
-| 2. Latham & Watkins | 4,190 | 3,426 | 1 | 1 |
+| 1. Kirkland & Ellis | 4,383 | 3,702 | 0 | 0 |
+| 2. Latham & Watkins | 4,190 | 3,367 | 1 | 1 |
 | 8. Baker McKenzie | 3,338 | 2,815 | 3 | 0 |
-| 9. White & Case | 2,876 | 2,486 | 0 | 1 |
-| 17. Greenberg Traurig | 3,212 | 2,408 | 0 | 31 |
-| 10. Simpson Thacher & Bartlett | 2,479 | 2,281 | 0 | 1 |
-| 33. Troutman Pepper Locke | 2,184 | 2,073 | 0 | 1 |
-| 6. Sidley Austin | 2,130 | 1,870 | 0 | 0 |
-| 51. Perkins Coie | 2,368 | 1,723 | 0 | 0 |
-| 15. Jones Day | 2,534 | 1,718 | 0 | 0 |
-| 41. Proskauer | 2,491 | 1,667 | 8 | 7 |
-| 21. Goodwin | 1,893 | 1,650 | 0 | 5 |
-| 4. Gibson Dunn | 2,372 | 1,597 | 0 | 2 |
-| 7. Ropes & Gray | 1,703 | 1,578 | 0 | 1 |
-| 26. Holland & Knight | 2,290 | 1,533 | 0 | 0 |
+| 9. White & Case | 2,879 | 2,429 | 0 | 1 |
+| 17. Greenberg Traurig | 3,213 | 2,349 | 0 | 34 |
+| 10. Simpson Thacher & Bartlett | 2,482 | 2,276 | 0 | 1 |
+| 33. Troutman Pepper Locke | 2,188 | 2,077 | 0 | 1 |
+| 6. Sidley Austin | 2,135 | 1,852 | 0 | 0 |
+| 51. Perkins Coie | 2,387 | 1,683 | 0 | 0 |
+| 15. Jones Day | 2,535 | 1,659 | 0 | 0 |
+| 21. Goodwin | 1,900 | 1,640 | 0 | 5 |
+| 41. Proskauer | 2,491 | 1,612 | 8 | 9 |
+| 4. Gibson Dunn | 2,377 | 1,543 | 0 | 2 |
+| 7. Ropes & Gray | 1,703 | 1,518 | 0 | 1 |
+| 26. Holland & Knight | 2,291 | 1,474 | 0 | 0 |
 | 94. Wilson Elser | 1,497 | 1,431 | 18 | 0 |
-| 11. Morgan, Lewis & Bockius | 2,107 | 1,336 | 0 | 0 |
-| 5. Skadden | 2,147 | 1,320 | 0 | 5 |
-| 27. Mayer Brown | 1,994 | 1,189 | 0 | 0 |
+| 11. Morgan, Lewis & Bockius | 2,111 | 1,280 | 0 | 0 |
+| 5. Skadden | 2,149 | 1,263 | 0 | 6 |
 | 55. Polsinelli | 1,238 | 1,172 | 14 | 0 |
-| 34. Orrick | 1,634 | 1,157 | 5 | 14 |
-| 62. Littler | 1,945 | 1,120 | 0 | 1 |
-| 59. BakerHostetler | 1,117 | 1,001 | 0 | 0 |
-| 36. Akin | 1,205 | 971 | 1 | 0 |
+| 27. Mayer Brown | 1,994 | 1,130 | 0 | 0 |
+| 34. Orrick | 1,634 | 1,109 | 5 | 14 |
+| 62. Littler | 1,945 | 1,060 | 0 | 1 |
+| 59. BakerHostetler | 1,117 | 997 | 0 | 0 |
 | 71. Fox Rothschild | 1,015 | 949 | 14 | 0 |
-| 24. Cooley | 1,718 | 950 | 0 | 0 |
-| 37. Wilson Sonsini | 1,241 | 927 | 0 | 0 |
-| 63. Seyfarth Shaw | 1,090 | 902 | 14 | 0 |
-| 48. K&L Gates | 1,637 | 903 | 8 | 0 |
-| 30. Covington & Burling | 1,597 | 875 | 0 | 5 |
-| 16. McDermott Will & Schulte | 1,663 | 843 | 0 | 4 |
-| 102. Baker Donelson | 1,607 | 745 | 1 | 97 |
-| 61. Taft | 1,593 | 765 | 0 | 0 |
-| 72. Lewis Brisbois | 1,590 | 750 | 0 | 0 |
-| 110. Fisher Phillips | 989 | 749 | 0 | 1 |
-| 40. Reed Smith | 1,560 | 724 | 0 | 0 |
-| 31. Willkie Farr & Gallagher | 1,594 | 722 | 0 | 1 |
-| 23. King & Spalding | 1,532 | 712 | 0 | 3 |
-| 52. Fried Frank | 909 | 680 | 0 | 14 |
-| 43. Foley & Lardner | 1,507 | 682 | 1 | 7 |
-| 13. Paul, Weiss | 1,525 | 679 | 0 | 0 |
-| 49. Winston & Strawn | 1,512 | 671 | 0 | 7 |
-| 45. Squire Patton Boggs | 1,481 | 643 | 0 | 0 |
+| 36. Akin | 1,206 | 912 | 2 | 1 |
+| 63. Seyfarth Shaw | 1,090 | 896 | 14 | 0 |
+| 24. Cooley | 1,720 | 892 | 0 | 1 |
+| 37. Wilson Sonsini | 1,241 | 889 | 0 | 0 |
+| 48. K&L Gates | 1,639 | 845 | 8 | 0 |
+| 30. Covington & Burling | 1,599 | 819 | 0 | 5 |
+| 16. McDermott Will & Schulte | 1,665 | 785 | 0 | 7 |
+| 102. Baker Donelson | 1,608 | 686 | 1 | 100 |
+| 110. Fisher Phillips | 990 | 730 | 0 | 1 |
+| 61. Taft | 1,593 | 706 | 0 | 0 |
+| 72. Lewis Brisbois | 1,591 | 691 | 0 | 0 |
+| 40. Reed Smith | 1,566 | 671 | 0 | 0 |
+| 31. Willkie Farr & Gallagher | 1,595 | 663 | 0 | 1 |
+| 23. King & Spalding | 1,536 | 656 | 0 | 3 |
+| 52. Fried Frank | 910 | 632 | 0 | 14 |
 | 118. Spencer Fane | 819 | 639 | 2 | 0 |
-| 79. Jackson Lewis | 1,451 | 625 | 0 | 3 |
-| 54. McGuireWoods | 1,103 | 611 | 9 | 1 |
-| 14. Davis Polk | 1,368 | 573 | 0 | 2 |
-| 82. Husch Blackwell | 1,396 | 542 | 0 | 0 |
-| 86. Crowell & Moring | 782 | 535 | 0 | 0 |
-| 100. Bradley | 869 | 528 | 0 | 0 |
-| 91. ArentFox Schiff | 685 | 479 | 0 | 1 |
-| 56. Faegre Drinker | 1,284 | 475 | 0 | 0 |
-| 77. Ogletree Deakins | 1,258 | 436 | 0 | 0 |
-| 78. Barnes & Thornburg | 1,285 | 428 | 0 | 0 |
+| 43. Foley & Lardner | 1,509 | 625 | 1 | 7 |
+| 13. Paul, Weiss | 1,526 | 622 | 0 | 0 |
+| 49. Winston & Strawn | 1,514 | 613 | 0 | 7 |
+| 45. Squire Patton Boggs | 1,482 | 586 | 0 | 0 |
+| 54. McGuireWoods | 1,105 | 574 | 9 | 1 |
+| 79. Jackson Lewis | 1,454 | 568 | 0 | 3 |
+| 100. Bradley | 870 | 529 | 0 | 0 |
+| 14. Davis Polk | 1,376 | 522 | 0 | 2 |
+| 86. Crowell & Moring | 782 | 515 | 0 | 0 |
+| 82. Husch Blackwell | 1,396 | 482 | 0 | 0 |
+| 91. ArentFox Schiff | 685 | 467 | 0 | 1 |
+| 56. Faegre Drinker | 1,284 | 415 | 0 | 0 |
 | 144. Ice Miller | 458 | 382 | 20 | 0 |
-| 29. Weil, Gotshal & Manges | 1,270 | 400 | 0 | 1 |
-| 150. Hinshaw & Culbertson | 668 | 384 | 0 | 1 |
-| 89. Ballard Spahr | 771 | 375 | 0 | 1 |
+| 77. Ogletree Deakins | 1,258 | 376 | 0 | 0 |
 | 180. Offit Kurman | 429 | 353 | 20 | 0 |
-| 81. Jenner & Block | 605 | 367 | 0 | 1 |
+| 78. Barnes & Thornburg | 1,286 | 369 | 0 | 0 |
 | 167. Goldberg Segalla | 547 | 366 | 2 | 0 |
-| 32. Cleary Gottlieb | 1,130 | 314 | 5 | 42 |
-| 20. Quinn Emanuel | 1,214 | 356 | 0 | 2 |
-| 111. Holland & Hart | 1,092 | 267 | 30 | 55 |
-| 44. Alston & Bird | 1,182 | 329 | 0 | 2 |
-| 53. Arnold & Porter | 1,082 | 288 | 0 | 1 |
-| 67. Bryan Cave Leighton Paisner | 1,133 | 280 | 6 | 0 |
-| 176. Shumaker | 430 | 277 | 1 | 0 |
-| 38. WilmerHale | 1,124 | 270 | 1 | 2 |
-| 60. Nelson Mullins | 1,117 | 261 | 0 | 9 |
-| 35. Debevoise & Plimpton | 1,144 | 265 | 0 | 0 |
-| 25. Sullivan & Cromwell | 1,078 | 262 | 2 | 0 |
+| 150. Hinshaw & Culbertson | 668 | 365 | 0 | 1 |
+| 89. Ballard Spahr | 771 | 351 | 0 | 1 |
+| 29. Weil, Gotshal & Manges | 1,271 | 344 | 0 | 1 |
+| 81. Jenner & Block | 605 | 307 | 0 | 1 |
+| 32. Cleary Gottlieb | 1,130 | 255 | 5 | 46 |
+| 20. Quinn Emanuel | 1,221 | 304 | 0 | 2 |
+| 111. Holland & Hart | 1,092 | 207 | 32 | 55 |
+| 44. Alston & Bird | 1,186 | 274 | 0 | 2 |
+| 176. Shumaker | 430 | 270 | 1 | 0 |
 | 175. Robinson+Cole | 316 | 240 | 20 | 0 |
-| 42. Morrison Foerster | 1,098 | 255 | 0 | 0 |
-| 197. UB Greensfelder | 274 | 186 | 30 | 0 |
+| 53. Arnold & Porter | 1,083 | 230 | 0 | 1 |
+| 67. Bryan Cave Leighton Paisner | 1,133 | 222 | 7 | 1 |
+| 38. WilmerHale | 1,127 | 214 | 1 | 2 |
+| 197. UB Greensfelder | 274 | 185 | 31 | 0 |
+| 60. Nelson Mullins | 1,117 | 201 | 0 | 9 |
+| 35. Debevoise & Plimpton | 1,145 | 206 | 0 | 0 |
+| 25. Sullivan & Cromwell | 1,078 | 204 | 2 | 0 |
 | 169. Pryor Cashman | 255 | 174 | 24 | 0 |
+| 42. Morrison Foerster | 1,098 | 197 | 0 | 0 |
 | 173. Stradley Ronon | 243 | 162 | 24 | 0 |
-| 28. Milbank | 1,032 | 183 | 0 | 0 |
 | 186. Miles & Stockbridge | 229 | 163 | 17 | 0 |
 | 166. Cole Schotz | 401 | 0 | 0 | 179 |
-| 39. Dechert | 990 | 171 | 0 | 3 |
-| 64. Hunton Andrews Kurth | 826 | 169 | 0 | 3 |
-| 99. Dorsey & Whitney | 817 | 151 | 0 | 16 |
-| 113. Clark Hill | 1,026 | 159 | 0 | 0 |
-| 179. Greenspoon Marder | 217 | 156 | 0 | 0 |
-| 195. Sullivan & Worcester | 213 | 118 | 36 | 0 |
-| 68. Venable | 867 | 138 | 0 | 0 |
+| 195. Sullivan & Worcester | 213 | 116 | 38 | 0 |
+| 179. Greenspoon Marder | 217 | 152 | 0 | 0 |
 | 105. Jackson Walker | 409 | 0 | 0 | 131 |
-| 158. Patterson Belknap | 177 | 89 | 30 | 0 |
-| 151. Dykema | 430 | 110 | 0 | 1 |
-| 101. Gunderson Dettmer | 401 | 108 | 0 | 0 |
-| 104. Lowenstein Sandler | 415 | 80 | 1 | 2 |
-| 127. Finnegan | 399 | 81 | 0 | 0 |
-| 74. Fragomen | 953 | 73 | 0 | 0 |
+| 28. Milbank | 1,034 | 126 | 0 | 0 |
+| 99. Dorsey & Whitney | 818 | 106 | 0 | 16 |
+| 158. Patterson Belknap | 177 | 88 | 31 | 0 |
+| 39. Dechert | 991 | 113 | 0 | 3 |
+| 64. Hunton Andrews Kurth | 828 | 111 | 0 | 3 |
+| 113. Clark Hill | 1,026 | 99 | 0 | 0 |
+| 151. Dykema | 432 | 92 | 0 | 1 |
+| 101. Gunderson Dettmer | 401 | 88 | 0 | 0 |
+| 68. Venable | 867 | 78 | 0 | 0 |
+| 131. Buchanan Ingersoll & Rooney | 71 | 0 | 0 | 61 |
+| 104. Lowenstein Sandler | 415 | 57 | 1 | 3 |
+| 127. Finnegan | 399 | 58 | 0 | 0 |
 | 196. Herrick | 210 | 0 | 0 | 24 |
-| 181. Armstrong Teasdale | 284 | 0 | 0 | 21 |
-| 46. Wachtell, Lipton, Rosen & Katz | 254 | 16 | 0 | 1 |
-| 189. Hanson Bridgett | 253 | 13 | 0 | 0 |
+| 181. Armstrong Teasdale | 285 | 0 | 0 | 21 |
 | 198. Rutan & Tucker | 180 | 0 | 0 | 11 |
-| 131. Buchanan Ingersoll & Rooney | 71 | 0 | 0 | 8 |
 
 ### Firms without a recorded verification route
 87 firms have no recorded link for checking the count against the firm's own site: Perkins Coie, BakerHostetler, Lewis Brisbois, Fragomen, Womble Bond Dickinson, Ogletree Deakins, Barnes & Thornburg, Mintz, Williams & Connolly, ArentFox Schiff, Susman Godfrey, Shook, Hardy & Bacon, Wilson Elser, Kilpatrick, Akerman, Steptoe, Gunderson Dettmer, Baker Donelson, Lowenstein Sandler, Jackson Walker, Loeb & Loeb, Fisher Phillips, Clark Hill, Benesch, Buchalter, Frost Brown Todd, Dickinson Wright, Choate, Hall & Stewart, Bracewell, Finnegan, Munger, Tolles & Olson, Cole, Scott & Kissane, Thompson Coburn, Marshall Dennehey, Ice Miller, Kelley Drye & Warren, Allen Matkins, Hinshaw & Culbertson, Dykema, Boies Schiller Flexner, Lathrop GPM, Phelps Dunbar, Patterson Belknap, Hughes Hubbard & Reed, Goulston & Storrs, Kobre & Kim, Cole Schotz, Pryor Cashman, Freeman Mathis & Gary, Robinson+Cole, Shumaker, Adams and Reese, Seward & Kissel, Offit Kurman, Armstrong Teasdale, Atkinson, Andelson, Loya, Ruud & Romo, GrayRobinson, Stevens & Lee, Cox, Castle & Nicholson, Robins Kaplan, Porter Wright, Tucker Ellis, Sullivan & Worcester, UB Greensfelder, Procopio, Hinckley Allen, Axinn, Veltrop & Harkrider, Bartlit Beck, Bird Marella, Bookoff McAndrews, Dovel & Luner, Gibbs & Bruns, Groom Law Group, Hecker Fink, Hueston Hennigan, Irell & Manella, Keker, Van Nest & Peters, Kellogg, Hansen, Todd, Figel & Frederick, Lewis & Llewellyn, McKool Smith, MoloLamken, Reid Collins & Tsai, Rogers Joseph O’Donnell, Selendy Gay, Wheeler Trigg O’Donnell, Wilkinson Stekloff, Zuckerman Spaeder.
@@ -823,8 +822,9 @@ The pipeline held these entries for review. Possible alumni without a verified l
 - BakerHostetler: <https://www.bakerlaw.com/professionals/ayumi-t-somers/>
 - Smith, Gambrell & Russell: <https://www.sgrlaw.com/attorneys/huff-jason>
 
-### A new bio has the same name as someone already listed (a move or a namesake?). (1)
+### Several new bios share one name; needs a person to sort out. (2)
 
+- Davis Polk: <https://www.davispolk.com/lawyers/trent-j-benishek>
 - Davis Polk: <https://www.davispolk.com/lawyers/trent-trent-j-benishek>
 
 ### Bio mentions W&M but the degree could not be read with confidence. (1)
