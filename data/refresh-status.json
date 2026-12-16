@@ -6,11 +6,11 @@
   "review_items": 66,
   "failures": [],
   "coverage": {
-    "Discovery active": 142,
-    "Partial access": 71,
+    "Discovery active": 140,
+    "Partial access": 73,
     "Source needs review": 11
   },
   "repository": "EliCLunt/wm-alum-law",
-  "run": "49482184509",
+  "run": "49717874674",
   "search_discovery": true
 }
