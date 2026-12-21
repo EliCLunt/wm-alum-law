@@ -94,6 +94,10 @@ Run it locally with `.venv/bin/python -m pipeline.quality --sample-size 100`. Th
 
 The 2026-12-12 baseline: **31** strict filters / **36** broad filters, with **257** strict / **330** broad filter-returned profiles matched, **0** verified missing profiles, and a coverage lower bound of **93.5%** strict / **91.2%** broad. The 100-profile accuracy sample had **95** readable sources, **96.8%** core-field agreement, and **74.3%** practice agreement when the current bio lists practices. Details and confidence intervals are in [`docs/QUALITY.md`](docs/QUALITY.md).
 
+## Monitoring
+
+A daily `Daily directory health check` workflow verifies the refresh heartbeat, public JSON schema, count reconciliation, live deployment consistency, and coverage trends, and emails a daily OK/ALERT digest when SMTP secrets are configured. Setup and the meaning of the coverage numbers are in [`docs/MONITORING.md`](docs/MONITORING.md).
+
 ## Suggestions
 
 Spot an error or a missing alum? Email [elunt@wm.edu](mailto:elunt@wm.edu).
