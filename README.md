@@ -96,7 +96,7 @@ The 2026-12-12 baseline: **31** strict filters / **36** broad filters, with **25
 
 ## Monitoring
 
-A daily `Daily directory health check` workflow verifies the refresh heartbeat, public JSON schema, count reconciliation, live deployment consistency, and coverage trends, and emails a daily OK/ALERT digest when SMTP secrets are configured. Setup and the meaning of the coverage numbers are in [`docs/MONITORING.md`](docs/MONITORING.md).
+A daily `Daily directory health check` workflow verifies the refresh heartbeat, public JSON schema, count reconciliation, live deployment consistency, aggregate trends, and per-firm coverage/profile transitions. It emails only on failure/ALERT, plus a monthly all-clear on the 1st when every check in the previous month passed. A weekly `Audit zero-profile firms with web search` workflow feeds external-search candidates for zero-profile firms into the next refresh. Setup and the meaning of the coverage numbers are in [`docs/MONITORING.md`](docs/MONITORING.md).
 
 ## Suggestions
 
@@ -151,6 +151,8 @@ The live evasion stack is optional too: `pip install -r requirements-evasion.txt
 .venv/bin/python -m pipeline.linkedin --build-queue              # rebuild data/linkedin-queue.json
 .venv/bin/python -m pipeline.linkedin --limit 120 --apply        # multi-account LinkedIn lookups
 .venv/bin/python -m pipeline.quality --sample-size 100          # write docs/QUALITY.md and data/quality.json
+.venv/bin/python -m pipeline.healthcheck --no-email              # run the daily health check locally
+.venv/bin/python -m pipeline.zero_profile_audit --limit 5        # search a few zero-profile firms
 ```
 
 To fix a record, append an entry with a unique `id` and a `reason` to `data/decisions.json`, then publish:

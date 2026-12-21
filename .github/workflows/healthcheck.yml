@@ -4,9 +4,15 @@ on:
   schedule:
     - cron: '30 11 * * *'
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: Send a test OK email even if the date is not the 1st
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: directory-pages
@@ -19,16 +25,22 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 40
+          fetch-depth: 90
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
       - name: Check directory health
         env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           ALERT_FROM: ${{ secrets.ALERT_FROM }}
           ALERT_TO: ${{ secrets.ALERT_TO }}
-        run: python -m pipeline.healthcheck
+          TEST_EMAIL: ${{ inputs.test_email }}
+        run: |
+          args=()
+          if [ "$TEST_EMAIL" = "true" ]; then args+=(--test-email); fi
+          python -m pipeline.healthcheck "${args[@]}"

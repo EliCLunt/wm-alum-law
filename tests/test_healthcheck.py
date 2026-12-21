@@ -3,7 +3,10 @@ from copy import deepcopy
 from datetime import datetime, timezone
 from unittest.mock import patch
 
-from pipeline.healthcheck import check_live, evaluate, render_email, send_email, zero_profile_summary
+from pipeline.healthcheck import (
+    check_live, evaluate, monthly_ok, notification_decision, previous_month_window,
+    render_email, send_email, zero_profile_summary,
+)
 
 NOW = datetime(2026, 12, 21, 11, 30, tzinfo=timezone.utc)
 
@@ -135,6 +138,52 @@ class HealthcheckTests(unittest.TestCase):
         codes = {item["code"] for item in check_live(live, directory)}
         self.assertEqual(codes, {"live_count", "live_updated"})
 
+    def test_firm_coverage_transitions_and_parse_drops_fail(self):
+        previous_catalog = sample_catalog()
+        current_catalog = sample_catalog()
+        current_catalog["coverage"]["a.com"] = {
+            "coverage": "Source needs review", "discovered": 10, "parsed": 6, "issues": ["HTTP 404"],
+        }
+        current_catalog["coverage"]["b.com"]["parsed"] = 60
+        report = evaluate(sample_status(), sample_directory(), current_catalog, now=NOW,
+                          previous_catalog=previous_catalog, previous_directory=sample_directory(),
+                          min_profiles=1, min_firms_with_profiles=1)
+        codes = {item["code"] for item in report["issues"]}
+        self.assertFalse(report["ok"])
+        self.assertIn("coverage_regression", codes)
+        self.assertIn("parse_ratio_drop", codes)
+        self.assertEqual(len(report["firm_changes"]["coverage_worse"]), 2)
+
+    def test_firm_profile_drop_and_zeroed_fail(self):
+        previous = sample_directory()
+        previous["firms"][0]["profiles"] = 10
+        report = evaluate(sample_status(), sample_directory(), now=NOW,
+                          previous_directory=previous, previous_catalog=sample_catalog(),
+                          min_profiles=1, min_firms_with_profiles=1)
+        codes = {item["code"] for item in report["issues"]}
+        self.assertIn("firm_profile_drop", codes)
+        self.assertEqual(len(report["firm_changes"]["profile_drops"]), 1)
+
+    def test_monthly_window_and_run_eligibility(self):
+        start, end = previous_month_window(datetime(2026, 1, 1, 11, 30, tzinfo=timezone.utc))
+        self.assertEqual((start.isoformat(), end.isoformat()), ("2025-12-01", "2025-12-31"))
+        start, end = previous_month_window(datetime(2026, 3, 1, 11, 30, tzinfo=timezone.utc))
+        self.assertEqual((start.isoformat(), end.isoformat()), ("2026-02-01", "2026-02-28"))
+        good = [{"status": "completed", "conclusion": "success"}] * 25
+        self.assertTrue(monthly_ok(good))
+        self.assertFalse(monthly_ok(good[:24]))
+        self.assertFalse(monthly_ok(good + [{"status": "completed", "conclusion": "failure"}]))
+        self.assertFalse(monthly_ok(None))
+
+    def test_notification_decision_only_sends_alerts_and_monthly_or_test_ok(self):
+        first = datetime(2026, 1, 1, 11, 30, tzinfo=timezone.utc)
+        middle = datetime(2026, 1, 15, 11, 30, tzinfo=timezone.utc)
+        self.assertEqual(notification_decision(False, middle), "alert")
+        self.assertIsNone(notification_decision(True, middle))
+        self.assertIsNone(notification_decision(True, first, monthly_all_ok=False))
+        self.assertEqual(notification_decision(True, first, monthly_all_ok=True), "monthly")
+        self.assertEqual(notification_decision(True, middle, test_email=True), "test")
+
     def test_email_report_contains_alert_and_watchlist(self):
         status = sample_status()
         status["failures"] = [{"firm": "broken.com", "error": "timeout"}]
@@ -144,6 +193,11 @@ class HealthcheckTests(unittest.TestCase):
         self.assertIn("crawl_failures", body)
         self.assertIn("Zero-profile firms", body)
         self.assertIn("coverage", body.lower())
+        subject, body = render_email(report, kind="monthly", monthly_runs={"total": 31, "successful": 31})
+        self.assertIn("Monthly health OK", subject)
+        self.assertIn("31/31 health-check runs succeeded", body)
+        subject, body = render_email(report, kind="test")
+        self.assertIn("Test", subject)
 
     def test_email_skipped_without_secrets(self):
         with patch.dict("os.environ", {}, clear=True):

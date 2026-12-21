@@ -1,10 +1,12 @@
 """Daily health check for the published directory.
 
 Run with ``python -m pipeline.healthcheck``.  The check verifies the refresh
-heartbeat, the public data schema, live deployment consistency, and count
-trends against the previous refresh.  When SMTP secrets are configured it
-emails a daily OK or ALERT digest; any error also gives the workflow a failing
-exit code so GitHub can notify the repository owner.
+heartbeat, the public data schema, live deployment consistency, aggregate
+trends, and per-firm coverage/profile transitions against the previous commit.
+It emails immediately on ALERT and sends a monthly OK digest on the 1st only
+when every check in the previous month succeeded; healthy daily runs send no
+email. Any error also gives the workflow a failing exit code so GitHub can
+notify the repository owner.
 """
 
 from __future__ import annotations
@@ -21,6 +23,7 @@ from datetime import date, datetime, timedelta, timezone
 from email.message import EmailMessage
 from pathlib import Path
 from urllib.error import URLError
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,6 +34,11 @@ LIVE_URL = "https://wmbiglaw.com/"
 PROVENANCE_FIELDS = ("fetched_at", "source_url", "http_status", "final_url", "via", "proxy_asn")
 PUBLIC_KEYS = {"version", "updated", "seniorities", "practices", "metros", "firms", "people"}
 PROFILE_KEYS = {"name", "firm", "bio", "title", "seniority", "offices", "practices", "degrees"}
+COVERAGE_SEVERITY = {
+    "Discovery active": 0, "Profiles queued": 1, "Profile parsing needs review": 1,
+    "Partial access": 2, "Source needs review": 3, "Discovery needs review": 3,
+}
+WORKFLOW_FILE = "healthcheck.yml"
 
 
 def read_json(path, default=None):
@@ -81,7 +89,31 @@ def zero_profile_summary(directory, catalog):
     }
 
 
+def coverage_snapshot(catalog):
+    raw = (catalog or {}).get("coverage") or {}
+    result = {}
+    for firm_id, value in raw.items():
+        if isinstance(value, dict):
+            result[firm_id] = {
+                "coverage": value.get("coverage", ""),
+                "discovered": int(value.get("discovered") or 0),
+                "parsed": int(value.get("parsed") or 0),
+                "issues": list(value.get("issues") or []),
+            }
+    return result
+
+
+def firm_profile_counts(directory=None, catalog=None):
+    if isinstance(directory, dict) and directory.get("firms"):
+        return {firm["id"]: int(firm.get("profiles") or 0) for firm in directory["firms"]}
+    counts = Counter()
+    for person in (catalog or {}).get("people", {}).values():
+        counts[person.get("firm", "")] += 1
+    return dict(counts)
+
+
 def evaluate(status, directory, catalog=None, previous=None, now=None,
+             previous_catalog=None, previous_directory=None,
              min_profiles=1500, min_firms_with_profiles=180, max_age_hours=36):
     """Return a report dict.  ``issues`` cause a failing exit code; ``warnings`` do not."""
     now = now or datetime.now(timezone.utc)
@@ -190,6 +222,59 @@ def evaluate(status, directory, catalog=None, previous=None, now=None,
             if cur_review_sources > prev_review_sources + 10 or cur_review_sources > 30:
                 problem("blocked_spike", f"Firms needing source review rose {prev_review_sources} -> {cur_review_sources}")
 
+    # Per-firm transitions against the previous committed catalog/directory.
+    firm_changes = {"coverage_worse": [], "coverage_improved": [], "profile_drops": []}
+    prev_cov = coverage_snapshot(previous_catalog)
+    cur_cov = coverage_snapshot(catalog)
+    names = {firm.get("id"): firm.get("name", firm.get("id")) for firm in firms}
+    if prev_cov and cur_cov:
+        for firm_id, current in cur_cov.items():
+            before = prev_cov.get(firm_id)
+            if not before:
+                continue
+            name = names.get(firm_id, firm_id)
+            old_label, new_label = before["coverage"], current["coverage"]
+            old_rank = COVERAGE_SEVERITY.get(old_label, 1)
+            new_rank = COVERAGE_SEVERITY.get(new_label, 1)
+            new_issues = [item for item in current["issues"] if item not in before["issues"]]
+            if new_rank > old_rank:
+                detail = f"{name}: {old_label} -> {new_label}"
+                if new_issues:
+                    detail += " (" + ", ".join(new_issues[:3]) + ")"
+                firm_changes["coverage_worse"].append(detail)
+                problem("coverage_regression", detail)
+            elif new_rank < old_rank:
+                firm_changes["coverage_improved"].append(f"{name}: {old_label} -> {new_label}")
+            elif new_issues:
+                detail = f"{name}: new crawl issue(s): " + ", ".join(new_issues[:3])
+                firm_changes["coverage_worse"].append(detail)
+                problem("new_crawl_issue", detail)
+            if before["discovered"] >= 20:
+                old_ratio = before["parsed"] / before["discovered"]
+                new_ratio = current["parsed"] / current["discovered"] if current["discovered"] else 0
+                if old_ratio - new_ratio >= 0.10:
+                    detail = (f"{name}: parsed coverage fell {int(old_ratio * 100)}% -> "
+                              f"{int(new_ratio * 100)}% ({before['parsed']}/{before['discovered']} -> "
+                              f"{current['parsed']}/{current['discovered']})")
+                    firm_changes["coverage_worse"].append(detail)
+                    problem("parse_ratio_drop", detail)
+
+    old_counts = firm_profile_counts(previous_directory, previous_catalog if previous_catalog else None)
+    new_counts = firm_profile_counts(directory)
+    if old_counts and previous_directory is not None:
+        for firm_id, before_count in old_counts.items():
+            after_count = new_counts.get(firm_id)
+            if after_count is None:
+                continue
+            if before_count > 0 and after_count == 0:
+                detail = f"{names.get(firm_id, firm_id)}: profiles {before_count} -> 0"
+                firm_changes["profile_drops"].append(detail)
+                problem("firm_zeroed", detail)
+            elif before_count >= 5 and after_count < before_count * 0.85 and before_count - after_count >= 2:
+                detail = f"{names.get(firm_id, firm_id)}: profiles {before_count} -> {after_count}"
+                firm_changes["profile_drops"].append(detail)
+                problem("firm_profile_drop", detail)
+
     zero = zero_profile_summary(directory, catalog)
     if zero["counts"].get("unparsed_gap"):
         warn("zero_profile_gaps",
@@ -219,6 +304,7 @@ def evaluate(status, directory, catalog=None, previous=None, now=None,
             "deltas": deltas,
             "oldest_verified": min((p.get("verified") for p in people if p.get("verified")), default=None),
         },
+        "firm_changes": firm_changes,
         "zero_profiles": zero,
     }
 
@@ -260,14 +346,23 @@ def check_live(live_result, directory):
     return issues
 
 
-def render_email(report, live_checked=True):
+def render_email(report, live_checked=True, kind="alert", monthly_runs=None):
     metrics = report["metrics"]
     cov = metrics["coverage"]
     zero = report["zero_profiles"]
+    changes = report.get("firm_changes") or {}
     lines = []
-    state = "OK" if report["ok"] else "ALERT"
-    lines.append(f"wmbiglaw.com health check: {state}")
+    labels = {
+        "alert": ("ALERT", "wmbiglaw.com health check: ALERT"),
+        "monthly": ("Monthly health OK", "wmbiglaw.com monthly health check: OK"),
+        "test": ("Test — Health OK", "wmbiglaw.com health check: TEST (OK)"),
+        "ok": ("OK", "wmbiglaw.com health check: OK"),
+    }
+    label, heading = labels.get(kind, labels["alert"])
+    lines.append(heading)
     lines.append(f"Generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}")
+    if kind == "monthly" and monthly_runs:
+        lines.append(f"Previous month: {monthly_runs['successful']}/{monthly_runs['total']} health-check runs succeeded.")
     lines.append("")
     lines.append(f"Refresh heartbeat: {metrics.get('refreshed')}")
     lines.append(f"Public directory: {metrics.get('profiles')} profiles across {metrics.get('firms')} firms "
@@ -288,6 +383,15 @@ def render_email(report, live_checked=True):
         lines.extend(f"- [{item['code']}] {item['message']}" for item in report["issues"])
     else:
         lines.append("Issues: none")
+    if changes.get("coverage_worse") or changes.get("profile_drops"):
+        lines.append("")
+        lines.append("PER-FIRM REGRESSIONS:")
+        lines.extend(f"- {item}" for item in (changes.get("coverage_worse") or [])[:25])
+        lines.extend(f"- {item}" for item in (changes.get("profile_drops") or [])[:25])
+    if changes.get("coverage_improved"):
+        lines.append("")
+        lines.append("RECOVERED / IMPROVED:")
+        lines.extend(f"- {item}" for item in changes["coverage_improved"][:20])
     if report["warnings"]:
         lines.append("")
         lines.append("WATCHLIST (not failing):")
@@ -307,16 +411,18 @@ def render_email(report, live_checked=True):
         lines.append("")
         lines.append("Live site checked: yes")
     lines.append("")
-    lines.append("Note: a green check means the pipeline and deployment are healthy, not that every profile is accurate. "
-                 "Use the monthly quality report and manual spot checks for truth.")
-    return f"[wmbiglaw] Health {state} — {metrics.get('profiles')} profiles, updated {metrics.get('updated')}", "\n".join(lines) + "\n"
+    lines.append("This email is sent only for alerts or the monthly all-clear. A green check means the pipeline and "
+                 "deployment are healthy, not that every profile is accurate. Use the monthly quality report and "
+                 "manual spot checks for truth.")
+    subject = f"[wmbiglaw] {label} — {metrics.get('profiles')} profiles, updated {metrics.get('updated')}"
+    return subject, "\n".join(lines) + "\n"
 
 
 def send_email(subject, body):
     host = os.getenv("SMTP_HOST", "").strip()
     to = [item.strip() for item in os.getenv("ALERT_TO", "").replace(";", ",").split(",") if item.strip()]
     if not host or not to:
-        print("Email skipped: set SMTP_HOST and ALERT_TO secrets to enable the daily email digest.", file=sys.stderr)
+        print("Email skipped: set SMTP_HOST and ALERT_TO secrets to enable health alert emails.", file=sys.stderr)
         return False
     port = int(os.getenv("SMTP_PORT", "587"))
     username = os.getenv("SMTP_USERNAME", "").strip()
@@ -347,17 +453,28 @@ def send_email(subject, body):
     return True
 
 
-def previous_status(root=ROOT):
-    """Return the refresh-status from the previous commit that changed it, if available."""
+def previous_file(relative, root=ROOT, head_only=False):
+    """Return a JSON file from the previous commit that changed it, if available.
+
+    With ``head_only`` the diff is only returned when HEAD itself changed the
+    file, so a manual run after a code push does not re-alert yesterday's data
+    changes against an older snapshot.
+    """
     try:
         commits = subprocess.check_output(
-            ["git", "log", "--format=%H", "-n", "4", "--", "data/refresh-status.json"],
+            ["git", "log", "--format=%H", "-n", "4", "--", relative],
             cwd=root, text=True, stderr=subprocess.DEVNULL,
         ).split()
         if len(commits) < 2:
             return None
+        if head_only:
+            head = subprocess.check_output(
+                ["git", "rev-parse", "HEAD"], cwd=root, text=True, stderr=subprocess.DEVNULL,
+            ).strip()
+            if commits[0] != head:
+                return None
         raw = subprocess.check_output(
-            ["git", "show", f"{commits[1]}:data/refresh-status.json"],
+            ["git", "show", f"{commits[1]}:{relative}"],
             cwd=root, text=True, stderr=subprocess.DEVNULL,
         )
         return json.loads(raw)
@@ -365,20 +482,64 @@ def previous_status(root=ROOT):
         return None
 
 
+def previous_status(root=ROOT):
+    return previous_file("data/refresh-status.json", root)
+
+
+def previous_month_window(now):
+    first_this_month = now.date().replace(day=1)
+    last_previous = first_this_month - timedelta(days=1)
+    return last_previous.replace(day=1), last_previous
+
+
+def fetch_workflow_runs(repo, token, since, until, timeout=25):
+    query = urlencode({
+        "created": f"{since.isoformat()}T00:00:00Z..{until.isoformat()}T23:59:59Z",
+        "per_page": 100,
+    })
+    url = f"https://api.github.com/repos/{repo}/actions/workflows/{WORKFLOW_FILE}/runs?{query}"
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "wmbiglaw-healthcheck/1.0"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    with urlopen(Request(url, headers=headers), timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8")).get("workflow_runs") or []
+
+
+def monthly_ok(runs, min_runs=25):
+    if runs is None:
+        return False
+    return (len(runs) >= min_runs
+            and all(run.get("status") == "completed" and run.get("conclusion") == "success" for run in runs))
+
+
+def notification_decision(ok, now, monthly_all_ok=False, test_email=False):
+    if not ok:
+        return "alert"
+    if test_email:
+        return "test"
+    if now.day == 1 and monthly_all_ok:
+        return "monthly"
+    return None
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--live-url", default=LIVE_URL)
     parser.add_argument("--skip-live", action="store_true", help="Skip the live website fetch.")
     parser.add_argument("--no-email", action="store_true", help="Print the report without sending email.")
+    parser.add_argument("--test-email", action="store_true", help="Send a test OK digest regardless of the date.")
     parser.add_argument("--min-profiles", type=int, default=1500)
     parser.add_argument("--min-firms-with-profiles", type=int, default=180)
     parser.add_argument("--max-age-hours", type=int, default=36)
     args = parser.parse_args(argv)
 
+    now = datetime.now(timezone.utc)
     status = read_json(STATUS, {})
     directory = read_json(PUBLIC, {})
     catalog = read_json(CATALOG, {})
-    report = evaluate(status, directory, catalog, previous_status(), now=datetime.now(timezone.utc),
+    report = evaluate(status, directory, catalog, previous_status(), now=now,
+                      previous_catalog=previous_file("data/catalog.json", head_only=True),
+                      previous_directory=previous_file("site/data/directory.json", head_only=True),
                       min_profiles=args.min_profiles,
                       min_firms_with_profiles=args.min_firms_with_profiles,
                       max_age_hours=args.max_age_hours)
@@ -391,16 +552,38 @@ def main(argv=None):
             report["issues"].append({"code": "live_fetch", "message": f"Live site check failed: {type(error).__name__}: {error}"})
             report["ok"] = False
 
-    subject, body = render_email(report, live_checked=not args.skip_live)
+    monthly_runs = None
+    monthly_all_ok = False
+    if report["ok"] and now.day == 1 and not args.test_email:
+        repo = os.getenv("GITHUB_REPOSITORY", "").strip()
+        token = os.getenv("GITHUB_TOKEN", "").strip()
+        if repo and token:
+            try:
+                since, until = previous_month_window(now)
+                runs = fetch_workflow_runs(repo, token, since, until)
+                monthly_runs = {"total": len(runs),
+                                "successful": sum(run.get("conclusion") == "success" for run in runs)}
+                monthly_all_ok = monthly_ok(runs)
+            except (URLError, TimeoutError, OSError, ValueError) as error:
+                print(f"Monthly digest skipped: run history unavailable ({type(error).__name__}: {error})", file=sys.stderr)
+        else:
+            print("Monthly digest skipped: GITHUB_REPOSITORY/GITHUB_TOKEN not set.", file=sys.stderr)
+
+    decision = notification_decision(report["ok"], now, monthly_all_ok, args.test_email)
+    subject, body = render_email(report, live_checked=not args.skip_live,
+                                 kind=decision or "ok", monthly_runs=monthly_runs)
     print(subject)
     print(body)
     exit_code = 0 if report["ok"] else 1
-    if not args.no_email:
-        try:
-            send_email(subject, body)
-        except Exception as error:  # noqa: BLE001 - report any SMTP failure as a failed check
-            print(f"Email delivery failed: {type(error).__name__}: {error}", file=sys.stderr)
-            exit_code = 1
+    if decision:
+        if not args.no_email:
+            try:
+                send_email(subject, body)
+            except Exception as error:  # noqa: BLE001 - report any SMTP failure as a failed check
+                print(f"Email delivery failed: {type(error).__name__}: {error}", file=sys.stderr)
+                exit_code = 1
+    else:
+        print("No email sent (healthy; next OK email is the monthly all-clear on the 1st).")
     return exit_code
 
 

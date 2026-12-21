@@ -1,0 +1,53 @@
+[
+  {
+    "name": "hunton-standard",
+    "firm": "hunton",
+    "path": "/people/avery-harper",
+    "file": "hunton_standard.html",
+    "status": "verified",
+    "title": "Managing Partner",
+    "seniority": "Partner",
+    "offices": ["Washington, DC"],
+    "degrees": [["J.D.", 2016], ["M.B.A.", 2016]]
+  },
+  {
+    "name": "goodwin-education-headings",
+    "firm": "hunton",
+    "path": "/people/avery-harper",
+    "file": "goodwin_education_headings.html",
+    "status": "verified",
+    "degrees": [["J.D.", 2016]]
+  },
+  {
+    "name": "dinsmore-historical-name",
+    "firm": "dinsmore.com",
+    "path": "/people/avery-harper/",
+    "file": "dinsmore_historical_name.html",
+    "status": "verified",
+    "degrees": [["J.D.", 1980]]
+  },
+  {
+    "name": "finnegan-description-list",
+    "firm": "finnegan.com",
+    "path": "/en/professionals/avery-harper.html",
+    "file": "finnegan_description_list.html",
+    "status": "verified",
+    "degrees": [["J.D.", 1993]]
+  },
+  {
+    "name": "seward-paragraph-list",
+    "firm": "hunton",
+    "path": "/people/avery-harper",
+    "file": "seward_paragraph_list.html",
+    "status": "verified",
+    "degrees": [["B.A.", 2014]]
+  },
+  {
+    "name": "gibsondunn-colon-heading",
+    "firm": "hunton",
+    "path": "/people/avery-harper",
+    "file": "gibsondunn_colon_heading.html",
+    "status": "verified",
+    "degrees": [["B.S.", 2012]]
+  }
+]

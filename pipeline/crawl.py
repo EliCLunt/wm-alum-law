@@ -13,9 +13,9 @@ CACHE_VERSION = 2
 
 
 def filter_candidates():
-    """Links found by the browser and quality audits, grouped by firm."""
+    """Links found by the browser, quality, and zero-profile audits, grouped by firm."""
     result = {}
-    for name in ("filter-candidates.txt", "quality-candidates.txt"):
+    for name in ("filter-candidates.txt", "quality-candidates.txt", "zero-profile-candidates.txt"):
         try:
             lines = (CONFIG / name).read_text(encoding="utf-8").splitlines()
         except FileNotFoundError:

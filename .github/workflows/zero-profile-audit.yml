@@ -1,0 +1,56 @@
+name: Audit zero-profile firms with web search
+
+on:
+  schedule:
+    - cron: '23 7 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: directory-pages
+  cancel-in-progress: false
+
+jobs:
+  zero-profiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Search zero-profile firms
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          GOOGLE_CSE_API_KEY: ${{ secrets.GOOGLE_CSE_API_KEY }}
+          GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
+        run: python -m pipeline.zero_profile_audit
+      - name: Save audit report and candidates
+        env:
+          DEFAULT_BRANCH: main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for path in config/zero-profile-candidates.txt data/zero-profile-audit.json docs/ZERO_PROFILE_AUDIT.md; do
+            if [ -e "$path" ]; then git add -- "$path"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Audit zero-profile firms with web search'
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+                break
+              fi
+              git pull --rebase origin "$DEFAULT_BRANCH"
+            done
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
