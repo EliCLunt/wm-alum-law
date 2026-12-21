@@ -25,22 +25,29 @@ QUERIES = ('"William & Mary"', '"William and Mary"', '"Marshall-Wythe" OR "Mason
 
 def audit_firm(firm, search=web_results, pause=0.0):
     host = site_host(firm["url"])
-    results, seen = [], set()
+    results, seen, errors = [], set(), []
     for index, suffix in enumerate(QUERIES):
         if pause and index:
             time.sleep(pause)
         query = f"site:{host} {suffix}"
-        for item in search(query, 20):
-            url = (item or {}).get("url", "")
-            if not url or url in seen:
+        try:
+            items = search(query, 20)
+        except Exception as error:  # noqa: BLE001 - one provider error must not abort the audit
+            errors.append(f"{type(error).__name__}: {error}")
+            continue
+        for item in items or []:
+            if not isinstance(item, dict):
+                continue
+            url = str(item.get("url", "")).strip()
+            if not url or any(char in url for char in "\r\n\t") or url in seen:
                 continue
             seen.add(url)
-            results.append({"url": url, "title": (item or {}).get("title", ""),
-                            "snippet": (item or {}).get("snippet", "")})
-    profiles = unique_profiles([item["url"] for item in results], firm)
+            results.append({"url": url, "title": str(item.get("title", "")),
+                            "snippet": str(item.get("snippet", ""))})
+    profiles = unique_profiles([item["url"] for item in results], firm) if host else {}
     return {
         "firm": firm["id"], "name": firm["name"], "queries": [f"site:{host} {suffix}" for suffix in QUERIES],
-        "results": results, "candidates": sorted(profiles.values()),
+        "results": results, "candidates": sorted(profiles.values()), "errors": errors,
     }
 
 
@@ -83,8 +90,11 @@ def markdown_report(report):
         "| Firm | Search results | Candidate bio URLs |", "| --- | ---: | --- |",
     ]
     for row in rows:
-        links = "<br>".join(row.get("candidates", [])) or "—"
-        lines.append(f"| {row['name']} | {len(row.get('results', []))} | {links} |")
+        links = "<br>".join(url.replace("|", "%7C") for url in row.get("candidates", [])) or "—"
+        name = str(row["name"]).replace("|", "\\|").replace("\n", " ")
+        errors = row.get("errors") or []
+        note = f" ({len(errors)} query error(s))" if errors else ""
+        lines.append(f"| {name}{note} | {len(row.get('results', []))} | {links} |")
     lines.append("")
     return "\n".join(lines)
 

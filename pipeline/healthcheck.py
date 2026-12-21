@@ -446,6 +446,8 @@ def send_email(subject, body):
             if smtp.has_extn("starttls"):
                 smtp.starttls(context=context)
                 smtp.ehlo()
+            elif username and os.getenv("SMTP_ALLOW_INSECURE", "").lower() not in {"1", "true", "yes"}:
+                raise RuntimeError("SMTP server does not advertise STARTTLS; refusing to send credentials in clear text")
             if username:
                 smtp.login(username, password)
             smtp.send_message(message)
@@ -453,12 +455,13 @@ def send_email(subject, body):
     return True
 
 
-def previous_file(relative, root=ROOT, head_only=False):
+def previous_file(relative, root=ROOT, head_only=False, now=None, max_head_age_hours=24):
     """Return a JSON file from the previous commit that changed it, if available.
 
     With ``head_only`` the diff is only returned when HEAD itself changed the
-    file, so a manual run after a code push does not re-alert yesterday's data
-    changes against an older snapshot.
+    file within the last ``max_head_age_hours``. That prevents both a manual run
+    after a code push and a day with no new data commit from re-alerting the
+    same old transition against an older snapshot.
     """
     try:
         commits = subprocess.check_output(
@@ -472,6 +475,12 @@ def previous_file(relative, root=ROOT, head_only=False):
                 ["git", "rev-parse", "HEAD"], cwd=root, text=True, stderr=subprocess.DEVNULL,
             ).strip()
             if commits[0] != head:
+                return None
+            stamp = int(subprocess.check_output(
+                ["git", "show", "-s", "--format=%ct", head], cwd=root, text=True, stderr=subprocess.DEVNULL,
+            ).strip())
+            current = (now or datetime.now(timezone.utc)).timestamp()
+            if current - stamp > max_head_age_hours * 3600:
                 return None
         raw = subprocess.check_output(
             ["git", "show", f"{commits[1]}:{relative}"],
@@ -538,8 +547,8 @@ def main(argv=None):
     directory = read_json(PUBLIC, {})
     catalog = read_json(CATALOG, {})
     report = evaluate(status, directory, catalog, previous_status(), now=now,
-                      previous_catalog=previous_file("data/catalog.json", head_only=True),
-                      previous_directory=previous_file("site/data/directory.json", head_only=True),
+                      previous_catalog=previous_file("data/catalog.json", head_only=True, now=now),
+                      previous_directory=previous_file("site/data/directory.json", head_only=True, now=now),
                       min_profiles=args.min_profiles,
                       min_firms_with_profiles=args.min_firms_with_profiles,
                       max_age_hours=args.max_age_hours)
