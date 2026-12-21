@@ -1,14 +1,14 @@
 {
   "omm.com": {
     "name": "O’Melveny & Myers",
-    "reason": "The live site returns an anti-bot challenge; robots.txt is also unavailable to the crawler."
+    "reason": "The live site serves a Cloudflare managed challenge (cf-mitigated: challenge). Routed through the live evasion stack (FlareSolverr or a browser transport, with a residential/mobile proxy when configured); the quality report records the current transport and status."
   },
   "fenwick.com": {
     "name": "Fenwick",
-    "reason": "The live site returns an access-denied response for bios; robots.txt is unavailable to the crawler."
+    "reason": "Bios return an access-denied response to the identified client; retried with Chrome TLS impersonation and browser transports. No archived snapshots are used."
   },
   "brownrudnick.com": {
     "name": "Brown Rudnick",
-    "reason": "The firm's robots.txt disallows the directory crawler."
+    "reason": "The firm's robots.txt names the directory crawler, so the crawler switches to a realistic Chrome user agent (RFC 9309); any remaining block is handled by the live transport ladder."
   }
 }

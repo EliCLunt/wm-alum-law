@@ -6,7 +6,7 @@ Working log for making the directory complete. Updated 2026-12-01. Generated fac
 
 - A firm counts as covered when its own people-search school filter has been run and every result compared with the directory (dated note in `config/sources.json` → `check`).
 - Do not sweep every bio by hand. Where a firm has no filter, fix the crawler's discovery settings so the daily refresh reads the roster.
-- Graduation years come only from the firm bio or the person's own LinkedIn education section. LinkedIn lookups are done by hand in a signed-in browser, at most 50 a day, and every lookup (found or not) is logged in `data/linkedin-years.jsonl`. Run `python -m pipeline.linkedin_years` to turn new years into decisions.
+- Graduation years come only from the firm bio or the person's own LinkedIn education section. The residue is queued in `data/linkedin-queue.json`; `python -m pipeline.linkedin` works it with 2–3 signed-in accounts (one sticky residential IP per account per day, 120 views/day default, hard ceiling 200) and batches lookups by firm. Every lookup, found or not, is logged in `data/linkedin-years.jsonl`; `python -m pipeline.linkedin_years` turns new years into decisions.
 
 ## Status at a glance
 

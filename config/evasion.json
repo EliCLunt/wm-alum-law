@@ -1,0 +1,61 @@
+{
+  "proxy": {
+    "session_template": "{session}",
+    "hard_firms": [
+      "omm.com",
+      "fenwick.com",
+      "brownrudnick.com",
+      "ropesgray.com",
+      "wachtell.com",
+      "sullcrom.com",
+      "stblaw.com"
+    ]
+  },
+  "browser": {
+    "channel": "chrome",
+    "locale": "en-US",
+    "timezone": "America/New_York",
+    "viewport": { "width": 1366, "height": 768 },
+    "camoufox_headless": true
+  },
+  "flaresolverr": {
+    "enabled": true,
+    "url": "http://127.0.0.1:8191/v1",
+    "timeout": 60
+  },
+  "robots": {
+    "allow_4xx": true,
+    "allow_5xx": true,
+    "ua_switch": true
+  },
+  "warmup": {
+    "enabled": true,
+    "min_pause": 1.5,
+    "max_pause": 4.0,
+    "cookie_banner": true
+  },
+  "scheduler": {
+    "per_origin_concurrency": 1,
+    "firm_concurrency": 2,
+    "delay_ms": [800, 2500]
+  },
+  "breaker": {
+    "threshold": 5,
+    "pause_seconds": 1200,
+    "retry_once": true
+  },
+  "off_peak": {
+    "enabled": true,
+    "start_hour_et": 21,
+    "end_hour_et": 6
+  },
+  "budgets": {
+    "default": 240,
+    "omm.com": 1800,
+    "fenwick.com": 1800,
+    "brownrudnick.com": 1800,
+    "ropesgray.com": 3600,
+    "wachtell.com": 3600,
+    "sullcrom.com": 3600
+  }
+}

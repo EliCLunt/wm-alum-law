@@ -55,6 +55,19 @@ jobs:
           python -m pip install -r requirements.txt
           python -m unittest discover -s tests
           node --check site/directory.js
+          node --check site/site.js
+          node --check site/analytics.js
+      - name: Install optional evasion stack
+        if: vars.EVASION_ENABLED == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python -m pip install -r requirements-evasion.txt
+          python -m patchright install chromium || true
+          python -m camoufox fetch || true
+      - name: Start FlareSolverr
+        if: vars.EVASION_ENABLED == 'true'
+        run: docker run -d --name flaresolverr -p 8191:8191 flaresolverr/flaresolverr
       - name: Restore crawl state
         if: github.event_name != 'push'
         uses: actions/cache/restore@v6
@@ -75,6 +88,15 @@ jobs:
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           LLM_MAX_CALLS: ${{ vars.LLM_MAX_CALLS || '60' }}
+          WM_PROXY_POOL: ${{ secrets.WM_PROXY_POOL }}
+          WM_RESIDENTIAL_PROXY: ${{ secrets.WM_RESIDENTIAL_PROXY }}
+          WM_MOBILE_PROXY: ${{ secrets.WM_MOBILE_PROXY }}
+          FLARESOLVERR_URL: ${{ vars.EVASION_ENABLED == 'true' && 'http://127.0.0.1:8191/v1' || '' }}
+          TWOCAPTCHA_API_KEY: ${{ secrets.TWOCAPTCHA_API_KEY }}
+          CAPSOLVER_API_KEY: ${{ secrets.CAPSOLVER_API_KEY }}
+          ZYTE_API_KEY: ${{ secrets.ZYTE_API_KEY }}
+          WM_UNBLOCKER_PROXY: ${{ secrets.WM_UNBLOCKER_PROXY }}
+          WM_HEADLESS: '1'
           FIRM: ${{ inputs.firm }}
           FORCE_REFRESH: ${{ inputs.discover }}
           BIO_LIMIT: ${{ inputs.per_firm }}
@@ -108,8 +130,15 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- data/catalog.json data/ledger.jsonl site/data/directory.json docs/
           if [ -f data/refresh-status.json ]; then git add -- data/refresh-status.json; fi
+          if [ -f data/linkedin-queue.json ]; then git add -- data/linkedin-queue.json; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh verified directory data'
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+                break
+              fi
+              git pull --rebase origin "$DEFAULT_BRANCH"
+            done
             git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
           else
             git fetch origin "$DEFAULT_BRANCH"
@@ -117,6 +146,17 @@ jobs:
           fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Stamp sitemap date
+        run: |
+          python - <<'PY'
+          import json, pathlib, re
+          site = pathlib.Path("site")
+          updated = json.loads((site / "data" / "directory.json").read_text(encoding="utf-8"))["updated"]
+          path = site / "sitemap.xml"
+          text = path.read_text(encoding="utf-8")
+          text = re.sub(r"(<loc>https://wmbiglaw\.com/</loc>)(?:<lastmod>[^<]*</lastmod>)?", rf"\g<1><lastmod>{updated}</lastmod>", text, count=1)
+          path.write_text(text, encoding="utf-8")
+          PY
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:

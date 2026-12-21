@@ -2,7 +2,7 @@ import argparse
 import os
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -11,6 +11,7 @@ from .common import CACHE, CONFIG, DATA, PUBLIC, read_json, site_host, write_jso
 from .crawl import crawl_firm
 from .discover import profile_key
 from .extract import CONTACT_DETAIL
+from .linkedin import build_queue
 from .model import PracticeNormalizer
 from .search import providers
 from . import reports, sources_report
@@ -27,6 +28,7 @@ def get_args():
     parser.add_argument("--discover", action="store_true", help="Rescan firm discovery sources.")
     parser.add_argument("--known-only", action="store_true", help="Skip discovery and revisit published, cached, and manually seeded candidates.")
     parser.add_argument("--force", action="store_true", help="Recheck profiles before their cache expires.")
+    parser.add_argument("--recon", action="store_true", help="Force a fresh blocker recon for each firm.")
     parser.add_argument("--recheck", default="", help="Comma-separated statuses to recheck now, e.g. after a parser fix.")
     parser.add_argument("--publish-only", action="store_true", help="Apply editorial decisions with no network traffic.")
     parser.add_argument("--dry-run", action="store_true", help="Update the crawl cache and report only.")
@@ -142,13 +144,21 @@ def main():
         fresh = any(person["verified"] == day for person in catalog["people"].values())
         updated = day if catalog["applied"] != sorted(previous) or fresh else old_directory.get("updated")
         repository = os.getenv("GITHUB_REPOSITORY") or old_directory.get("repository", "")
-        payload = publish(catalog, firms, repository, updated)
+        payload = publish(catalog, firms, updated)
         print(f"Published {len(payload['people'])} profiles across {sum(bool(f['profiles']) for f in payload['firms'])} firms.")
+        # Residue for the LinkedIn year queue: people whose bio omits a year.
+        try:
+            queued = build_queue()
+            print(f"LinkedIn queue: {len(queued)} people with a missing year.")
+        except Exception as error:
+            print(f"LinkedIn queue skipped ({type(error).__name__}: {error}).")
         # A small heartbeat file gives the next run a visible success record and
         # keeps the repository active, so GitHub does not disable the schedule
         # after 60 quiet days. Editorial-only runs do not touch it, so a
         # push-triggered deployment cannot create a commit loop.
         if not options.publish_only:
+            utc_day = datetime.now(timezone.utc).date().isoformat()
+            records = list(catalog["people"].values())
             status = {
                 "refreshed": day,
                 "profiles": len(payload["people"]),
@@ -157,6 +167,18 @@ def main():
                 "review_items": len(unique),
                 "failures": failures,
                 "coverage": dict(Counter(f["coverage"] for f in payload["firms"])),
+                "freshness": {
+                    "fetched_today": sum(person.get("fetched_at", "")[:10] == utc_day for person in records),
+                    "identified": sum(person.get("via") == "identified" for person in records),
+                    "curl_cffi": sum(person.get("via") == "curl_cffi" for person in records),
+                    "browser": sum(person.get("via") == "browser" for person in records),
+                    "patchright": sum(person.get("via") == "patchright" for person in records),
+                    "camoufox": sum(person.get("via") == "camoufox" for person in records),
+                    "flaresolverr": sum(person.get("via") == "flaresolverr" for person in records),
+                    "unblocker": sum(person.get("via") == "unblocker" for person in records),
+                    "transports": dict(Counter(person.get("via") or "unknown" for person in records)),
+                    "without_timestamp": sum(not person.get("fetched_at") for person in records),
+                },
                 "repository": repository,
                 "run": os.getenv("GITHUB_RUN_ID", ""),
                 "search_discovery": bool(providers()),

@@ -10,11 +10,51 @@ const dates = new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: "UT
 let directory;
 let rows = [];
 let page = 1;
+const QUERY_KEYS = { q: "q", firm: "f", practice: "p", office: "o", seniority: "s" };
+const SORTS = ["firm", "newest", "oldest"];
+document.body.classList.add("is-loading");
 
 function fold(value) {
   return value.toLowerCase().normalize("NFKD").replace(/\p{Diacritic}/gu, "")
     .replace(/&/g, " and ").replace(/[^\p{Letter}\p{Number}]+/gu, " ").trim();
 }
+
+function compactFold(value) {
+  return value.toLowerCase().normalize("NFKD").replace(/\p{Diacritic}/gu, "")
+    .replace(/[^\p{Letter}\p{Number}]+/gu, "");
+}
+
+function searchTokens(value) {
+  return value.split(/\s+/u).map((raw) => {
+    const compact = compactFold(raw);
+    return compact ? { compact, punctuated: /[^\p{Letter}\p{Number}]/u.test(raw) } : null;
+  }).filter(Boolean);
+}
+
+function profileMatchesSearch(person, tokens) {
+  if (!tokens.length) return false;
+  return tokens.every(({ compact, punctuated }) => {
+    if (compact.length === 1) return person.search.words.has(compact);
+    if (person.search.acronyms.some((acronym) => acronym.startsWith(compact))) return true;
+    if (person.search.words.has(compact)) return true;
+    if (compact.length >= 4 && person.search.compact.includes(compact)) return true;
+    if (punctuated) return false;
+    for (const word of person.search.words) {
+      if (word.startsWith(compact) || (compact.length >= 3 && word.includes(compact))) return true;
+    }
+    return false;
+  });
+}
+
+const storage = {
+  get(key) { try { return sessionStorage.getItem(key) || ""; } catch { return ""; } },
+  remove(key) { try { sessionStorage.removeItem(key); } catch { /* storage unavailable */ } },
+};
+
+const safeHistory = {
+  replace(state, url) { try { history.replaceState(state, "", url); } catch { /* history unavailable */ } },
+  push(state, url) { try { history.pushState(state, "", url); } catch { /* history unavailable */ } },
+};
 
 function element(tag, content, className) {
   const node = document.createElement(tag);
@@ -43,8 +83,8 @@ function setOptions(id, options) {
   for (const option of sorted) byId(id).add(new Option(option, option));
 }
 
-// Filters live in the browser history, not the address bar, so the URL stays the
-// plain site address while Back and Reload still restore what was on screen.
+// Filters are stored in the shortest possible query string (and in history.state
+// for Back/Reload), so a filtered view can be copied and shared. A cleared view is "/".
 function filterState() {
   const state = {};
   for (const { name, value } of controls) if (value.trim()) state[name] = value.trim();
@@ -53,23 +93,53 @@ function filterState() {
   return state;
 }
 
+function queryState(params) {
+  const state = {};
+  for (const { name } of controls) {
+    const shortKey = QUERY_KEYS[name] || name;
+    const value = params.get(shortKey) ?? params.get(name);
+    if (value != null) state[name] = value;
+  }
+  for (const key of ["sort", "page"]) {
+    const value = params.get(key);
+    if (value != null) state[key] = value;
+  }
+  return state;
+}
+
+function hasQueryState(params) {
+  return controls.some(({ name }) => params.has(QUERY_KEYS[name] || name) || params.has(name))
+    || params.has("sort") || params.has("page");
+}
+
+function queryString(state) {
+  const params = new URLSearchParams();
+  for (const { name } of controls) if (state[name]) params.set(QUERY_KEYS[name] || name, state[name]);
+  if (state.sort) params.set("sort", state.sort);
+  if (state.page) params.set("page", String(state.page));
+  return params.toString();
+}
+
 function restoreFilters(state = {}) {
   for (const control of controls) control.value = state[control.name] || "";
-  sort.value = ["firm", "newest", "oldest"].includes(state.sort) ? state.sort : "name";
+  sort.value = SORTS.includes(state.sort) ? state.sort : "name";
   const requestedPage = Number(state.page);
   page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
 }
 
 function saveFilters() {
-  history.replaceState(filterState(), "", location.pathname);
+  const state = filterState();
+  const query = queryString(state);
+  safeHistory.replace(state, location.pathname + (query ? "?" + query : ""));
 }
 
-// Older links carried filters as "?firm=…" and a "#directory" target.
+// Current short query links and older "?firm=…" links are both accepted.
 function initialState() {
-  const fromLink = Object.fromEntries(new URLSearchParams(location.search));
-  const target = location.hash.slice(1) || sessionStorage.getItem("scrollTo") || "";
-  sessionStorage.removeItem("scrollTo");
-  const state = history.state && !location.search ? history.state : fromLink;
+  const params = new URLSearchParams(location.search);
+  const target = location.hash.slice(1) || storage.get("scrollTo") || "";
+  storage.remove("scrollTo");
+  const state = hasQueryState(params) ? queryState(params)
+    : (history.state && typeof history.state === "object" ? history.state : {});
   return { state, target };
 }
 
@@ -116,10 +186,11 @@ function profileRow(person) {
 }
 
 function render() {
-  const query = fold(byId("search").value).split(" ").filter(Boolean);
+  const rawQuery = byId("search").value.trim();
+  const query = searchTokens(rawQuery);
   const { firm, practice, office, seniority } = filters.elements;
   const results = rows.filter((person) =>
-    query.every((word) => person.search.includes(word)) &&
+    (!rawQuery || profileMatchesSearch(person, query)) &&
     (!firm.value || person.firmName === firm.value) &&
     (!practice.value || person.practices.includes(practice.value)) &&
     (!office.value || person.areas.includes(office.value)) &&
@@ -179,7 +250,7 @@ function renderRankings() {
     const position = element("span", number.format(rank), "ranking-position");
     position.setAttribute("aria-label", "Rank " + rank);
     const name = element("a", firm.name, "ranking-name");
-    name.href = "?" + new URLSearchParams({ firm: firm.name }) + "#directory";
+    name.href = "?" + new URLSearchParams({ f: firm.name }) + "#directory";
     name.addEventListener("click", (event) => showFirm(event, firm.name));
     const count = element("span", number.format(firm.profiles), "ranking-count");
     count.setAttribute("aria-label", number.format(firm.profiles) + (firm.profiles === 1 ? " verified alumnus" : " verified alumni"));
@@ -207,7 +278,7 @@ function renderRankings() {
 function showFirm(event, firmName) {
   if (!directory || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  history.pushState(null, "", location.pathname);
+  safeHistory.push(null, location.pathname);
   for (const control of controls) control.value = "";
   filters.elements.firm.value = firmName;
   page = 1;
@@ -236,12 +307,22 @@ async function load() {
         person.name, firmName, person.title, person.seniority, ...person.offices, ...person.practices,
         ...person.degrees.flatMap(({ degree, year }) => [degree, degree.replaceAll(".", ""), year || ""]),
       ];
+      const words = new Set();
+      let compact = "";
+      for (const term of terms) {
+        const folded = fold(String(term ?? ""));
+        if (!folded) continue;
+        for (const word of folded.split(" ")) words.add(word);
+        compact += folded.replaceAll(" ", "");
+      }
+      const firmWords = fold(firmName).split(" ").filter((word) => word && word !== "and");
+      const acronyms = firmWords.length > 1 ? [firmWords.map((word) => word[0]).join("")] : [];
       // Suburban offices are grouped with their metro area in the location filter.
       const areas = [...new Set(person.offices.map((office) => metros[office] || office))];
       // Sort by the most recent W&M graduation year the bio gives.
       const years = person.degrees.map(({ year }) => year).filter(Boolean);
       const year = years.length ? Math.max(...years) : 0;
-      return { ...person, areas, year, firmName, search: fold(terms.join(" ")) };
+      return { ...person, areas, year, firmName, search: { words, compact, acronyms } };
     });
     const offices = rows.flatMap((person) => person.areas);
     const date = formatDate(directory.updated);
@@ -256,11 +337,13 @@ async function load() {
     const { state, target } = initialState();
     restoreFilters(state);
     render();
+    document.body.classList.remove("is-loading");
     // Jump to a requested section once the list has its final height.
     if (target === "directory") scrollToDirectory("auto");
     else if (byId(target)) byId(target).scrollIntoView({ block: "start" });
   } catch (error) {
     console.error(error);
+    document.body.classList.remove("is-loading");
     byId("freshness").textContent = "Directory unavailable";
     byId("ranking-message").textContent = "Firm rankings could not load.";
     byId("result-count").textContent = "Profiles could not load";
@@ -307,7 +390,17 @@ byId("previous").addEventListener("click", () => turnPage(-1));
 byId("next").addEventListener("click", () => turnPage(1));
 window.addEventListener("popstate", (event) => {
   if (!directory) return;
-  restoreFilters(event.state || {});
+  const params = new URLSearchParams(location.search);
+  const fallback = event.state && typeof event.state === "object" ? event.state : {};
+  restoreFilters(hasQueryState(params) ? queryState(params) : fallback);
   render();
+});
+const brand = document.querySelector(".brand");
+brand?.addEventListener("click", (event) => {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  const home = new URL(brand.getAttribute("href"), location.href);
+  safeHistory.replace(null, home.pathname + home.search);
+  location.assign(home.href);
 });
 load();

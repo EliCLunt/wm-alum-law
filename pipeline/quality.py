@@ -6,8 +6,8 @@ Two different questions need two different measurements:
   filter returns are in the directory? This is recall against the firm's own
   list, not a measure of every alum in the world.
 * Accuracy: a seeded sample of published profiles is re-read from the live bio
-  (or the Internet Archive when the site blocks us) and compared field by
-  field with what the site publishes.
+  (using the evasion stack when the site blocks direct access) and compared
+  field by field with what the site publishes.
 
 The report also summarizes real changes from the ledger and the review queue,
 so the change-handling trend is visible over time.
@@ -28,10 +28,10 @@ from pathlib import Path
 from statistics import NormalDist
 from urllib.parse import urlsplit
 
-from .archive import age_days, fetch as archive_fetch
 from .catalog import active_data, display_degree
 from .common import CONFIG, DATA, PUBLIC, ROOT, folded, load_firms, read_json, site_host, write_json
 from .discover import FirmClient, profile_key
+from .evasion import CHROME_UA
 from .extract import extract
 from .tidy import tidy_name, tidy_offices, tidy_title
 
@@ -122,11 +122,7 @@ def filter_coverage(timeout=20, verify_limit=8, selected=None):
             browser = playwright.chromium.launch(channel="chrome", headless=True)
         except Exception:
             browser = playwright.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                       "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 "
-                       "WMAlumniDirectory/1.0"
-        )
+        context = browser.new_context(user_agent=CHROME_UA)
         page = context.new_page()
         for firm_id, firm in sorted(firms.items()):
             if firm.get("merged_into") or (selected and firm_id not in selected):
@@ -151,9 +147,17 @@ def filter_coverage(timeout=20, verify_limit=8, selected=None):
             missing_keys = sorted(found_keys - current)
             verified, rejected, unverified = [], [], []
             client = FirmClient(firm, budget=60) if missing_keys[:verify_limit] else None
+            if client:
+                try:
+                    client.recon()
+                except Exception:
+                    pass
             for key in missing_keys[:verify_limit]:
                 url = found[key]
                 response = client.get(url)
+                if response.status != 200:
+                    client.recon(force=True)
+                    response = client.get(url)
                 if response.status != 200:
                     unverified.append(url)
                     continue
@@ -215,25 +219,25 @@ def accuracy_sample(sample_size=100, seed=20261212):
         firm = firms[person["firm"]]
         client = FirmClient(firm, budget=60)
         response = client.get(person["bio"])
+        if response.status != 200:
+            try:
+                client.recon()
+            except Exception:
+                pass
+            response = client.get(person["bio"])
         source = "live"
         if response.status != 200:
-            snapshot = archive_fetch(person["bio"])
-            if not snapshot or snapshot.status != 200:
-                return {"person": person, "source": "unavailable", "status": response.issue or f"HTTP {response.status}",
-                        "checks": {}, "years": [], "result": None, "snapshot_age": None}
-            response_body, response_url = snapshot.body, person["bio"]
-            source = "archive"
-            snapshot_age = age_days(snapshot.timestamp)
-        else:
-            response_body, response_url = response.body, response.url
-            snapshot_age = None
+            return {"person": person, "source": "unavailable",
+                    "status": response.issue or f"HTTP {response.status}",
+                    "checks": {}, "years": [], "result": None, "via": response.via}
+        response_body, response_url = response.body, response.url
         result, status = extract(response_body, response_url, firm)
         if not result:
             return {"person": person, "source": source, "status": status, "checks": {},
-                    "years": [], "result": None, "snapshot_age": snapshot_age}
+                    "years": [], "result": None, "via": response.via}
         checks, years, details = compare(person, result)
         return {"person": person, "source": source, "status": status, "checks": checks,
-                "years": years, "details": details, "result": result, "snapshot_age": snapshot_age}
+                "years": years, "details": details, "result": result, "via": response.via}
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         rows = list(pool.map(check, sample))
@@ -261,7 +265,7 @@ def accuracy_sample(sample_size=100, seed=20261212):
         "offices_available": len(office_rows),
         "offices_rate_when_available": office_ok / len(office_rows) if office_rows else None,
         "fields": rates,
-        "archive_sources": sum(1 for row in rows if row["source"] == "archive"),
+        "transports": dict(Counter(row.get("via") or "unknown" for row in rows)),
         "mismatches": [
             {"name": row["person"]["name"], "firm": row["person"]["firm"], "bio": row["person"]["bio"],
              "source": row["source"], "fields": [key for key, value in row["checks"].items() if not value],
@@ -289,7 +293,7 @@ def promote_missing(missing):
 
 
 def blocked_audit():
-    """Evidence for firms that block direct access: archive age and search hits."""
+    """Live evidence for firms that historically blocked direct access."""
     from .search import web_results
 
     firms = load_firms()
@@ -305,19 +309,28 @@ def blocked_audit():
         firm = firms[firm_id]
         host = site_host(firm["url"]).removeprefix("www.")
         results = web_results(f'site:{host} "William & Mary"', 5)
-        for entry in entries:
-            snapshot = archive_fetch(entry["bio"])
-            age = age_days(snapshot.timestamp) if snapshot else None
-            confirmed = False
-            if snapshot and snapshot.status == 200:
-                result, _ = extract(snapshot.body, entry["bio"], firm)
-                confirmed = bool(result)
-            rows.append({
-                "firm": firm["name"], "id": firm_id, "name": entry["name"], "bio": entry["bio"],
-                "archive_age_days": age, "archive_confirms_wm": confirmed,
-                "search_results": len(results),
-                "search_urls": [item["url"] for item in results[:3]],
-            })
+        client = FirmClient(firm, budget=90)
+        try:
+            try:
+                client.recon()
+                client.warmup()
+            except Exception:
+                pass
+            for entry in entries:
+                response = client.get(entry["bio"])
+                confirmed = False
+                if response.status == 200:
+                    result, _ = extract(response.body, response.url, firm)
+                    confirmed = bool(result)
+                rows.append({
+                    "firm": firm["name"], "id": firm_id, "name": entry["name"], "bio": entry["bio"],
+                    "live_status": response.status, "live_via": response.via or "identified",
+                    "live_confirms_wm": confirmed,
+                    "search_results": len(results),
+                    "search_urls": [item["url"] for item in results[:3]],
+                })
+        finally:
+            client.close()
     return rows
 
 
@@ -437,7 +450,7 @@ def write_report(quality):
             f"- Practices agreement when the current bio lists practices: **{percent(accuracy['practices_rate_when_available'])}** "
             f"({accuracy['practices_available']} profiles); offices: **{percent(accuracy['offices_rate_when_available'])}** "
             f"({accuracy['offices_available']} profiles).",
-            f"- Archive sources used: **{accuracy['archive_sources']}**",
+            f"- Transports used: **{', '.join(f'{name}: {count}' for name, count in (accuracy.get('transports') or {}).items()) or '—'}**",
             f"- Per-profile review sheet: [`data/quality-sample.csv`](data/quality-sample.csv)",
             "",
             "| Field | Agreement | 95% CI |",
@@ -461,15 +474,16 @@ def write_report(quality):
     lines += ["", "## Blocked-firm evidence", ""]
     if blocked:
         lines += [
-            "These firms block automated direct access. The table records the latest Internet Archive snapshot and whether it still supports the W&M degree. "
-            "An archived page is evidence for review, never proof of a current role.",
+            "These firms historically blocked automated direct access. The table records the latest live result through the evasion stack and whether it still supports the W&M degree. "
+            "Search hits are a secondary, live-only check.",
             "",
-            "| Person | Firm | Archive age | Archive confirms W&M | Search hits |",
-            "| --- | --- | ---: | --- | ---: |",
+            "| Person | Firm | Live HTTP | Transport | Live confirms W&M | Search hits |",
+            "| --- | --- | ---: | --- | --- | ---: |",
         ]
         for item in blocked:
-            lines.append(f"| {item['name']} | {item['firm']} | {item['archive_age_days'] or '—'} days | "
-                         f"{'yes' if item['archive_confirms_wm'] else 'no'} | {item['search_results']} |")
+            lines.append(f"| {item['name']} | {item['firm']} | {item.get('live_status') or '—'} | "
+                         f"{item.get('live_via') or '—'} | {'yes' if item.get('live_confirms_wm') else 'no'} | "
+                         f"{item.get('search_results', 0)} |")
     else:
         lines += ["No manually maintained profile is currently blocked from direct access."]
     changes = quality.get("changes", {})
@@ -489,9 +503,9 @@ def write_report(quality):
         "## What this does not measure",
         "",
         "- Firms with no saved filter, no accessible sitemap, or only block access are not in the coverage denominator.",
-        "- Accuracy compares the site to the current public bio (or an archive snapshot). It cannot prove that a person is still at the firm when every source is blocked.",
+        "- Accuracy compares the site to the current public bio through the live evasion stack. It cannot prove that a person is still at the firm when every transport is blocked.",
         "- Missing graduation years and practice tags are incompleteness, not necessarily error.",
-        "- The archive fallback is evidence for review; an old snapshot is not proof of a current role.",
+        "- A managed unblocker response is live but may be geographically served; it is still dated with its fetch time.",
         "",
     ]
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -538,14 +552,14 @@ def main():
         quality["accuracy"], rows = accuracy_sample(args.sample_size, args.seed)
         with SAMPLE_CSV.open("w", newline="", encoding="utf-8") as handle:
             writer = csv.writer(handle)
-            writer.writerow(["name", "firm", "bio", "source", "status", "exact", "mismatched_fields", "details", "archive_age_days"])
+            writer.writerow(["name", "firm", "bio", "source", "status", "exact", "mismatched_fields", "details", "via"])
             for row in rows:
                 writer.writerow([
                     row["person"]["name"], row["person"]["firm"], row["person"]["bio"], row["source"], row["status"],
                     bool(row["checks"]) and all(row["checks"].values()),
                     ";".join(key for key, value in row["checks"].items() if not value),
                     json.dumps(row.get("details", {}), ensure_ascii=False),
-                    row["snapshot_age"],
+                    row.get("via", ""),
                 ])
     write_json(QUALITY, quality)
     write_report(quality)

@@ -31,6 +31,17 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip install playwright==1.66.0
           python -m playwright install --with-deps chromium
+      - name: Install optional evasion stack
+        if: vars.EVASION_ENABLED == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python -m pip install -r requirements-evasion.txt
+          python -m patchright install chromium || true
+          python -m camoufox fetch || true
+      - name: Start FlareSolverr
+        if: vars.EVASION_ENABLED == 'true'
+        run: docker run -d --name flaresolverr -p 8191:8191 flaresolverr/flaresolverr
       - name: Verify the pipeline
         run: python -m unittest discover -s tests
       - name: Measure coverage and accuracy
@@ -40,6 +51,14 @@ jobs:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           GOOGLE_CSE_API_KEY: ${{ secrets.GOOGLE_CSE_API_KEY }}
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
+          WM_PROXY_POOL: ${{ secrets.WM_PROXY_POOL }}
+          WM_RESIDENTIAL_PROXY: ${{ secrets.WM_RESIDENTIAL_PROXY }}
+          WM_MOBILE_PROXY: ${{ secrets.WM_MOBILE_PROXY }}
+          FLARESOLVERR_URL: ${{ vars.EVASION_ENABLED == 'true' && 'http://127.0.0.1:8191/v1' || '' }}
+          TWOCAPTCHA_API_KEY: ${{ secrets.TWOCAPTCHA_API_KEY }}
+          CAPSOLVER_API_KEY: ${{ secrets.CAPSOLVER_API_KEY }}
+          ZYTE_API_KEY: ${{ secrets.ZYTE_API_KEY }}
+          WM_HEADLESS: '1'
         run: python -m pipeline.quality --sample-size 100 --timeout 15
       - name: Save quality report
         env:

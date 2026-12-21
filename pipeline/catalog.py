@@ -43,6 +43,11 @@ def make_record(candidate, date, old=None):
     record = {field: candidate[field] for field in ACTIVE_FIELDS}
     record["verified"] = max(date, old.get("verified", ""))
     record["added"] = old.get("added", date)
+    for field in ("fetched_at", "source_url", "http_status", "final_url", "via", "proxy_asn"):
+        if candidate.get(field) not in (None, ""):
+            record[field] = candidate[field]
+        elif old.get(field) not in (None, ""):
+            record[field] = old[field]
     if "overrides" in old and old.get("bio") == candidate["bio"]:
         record["overrides"] = old["overrides"]
         record.update(old["overrides"])
@@ -272,7 +277,7 @@ def display_degree(label):
     return label.replace(".", "") if "." in label else label
 
 
-def publish(catalog, firms, repository, updated):
+def publish(catalog, firms, updated):
     people = []
     seen = set()
     places = set(CITY_NAMES) | {office for record in catalog["people"].values() for office in record["offices"]}
@@ -297,7 +302,7 @@ def publish(catalog, firms, repository, updated):
         "coverage": catalog["coverage"].get(firm["id"], {}).get("coverage", "Awaiting initial scan"),
     } for firm in sorted(firms.values(), key=lambda item: folded(item["name"])) if not firm.get("merged_into")]
     payload = {
-        "version": 1, "updated": updated, "repository": repository, "seniorities": SENIORITIES,
+        "version": 1, "updated": updated, "seniorities": SENIORITIES,
         "practices": list(PRACTICES), "metros": metro_map(), "firms": friendly_firms, "people": people,
     }
     write_json(DATA / "catalog.json", catalog)

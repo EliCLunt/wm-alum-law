@@ -6,5 +6,8 @@ __pycache__/
 .env
 
 data/latest-review.json
+data/linkedin-state.json
+config/linkedin-accounts.json
 
 .playwright-mcp/
+docs/BYPASS_REPORT.md

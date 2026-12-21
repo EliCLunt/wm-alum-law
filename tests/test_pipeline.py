@@ -5,7 +5,7 @@ import os
 from unittest.mock import patch
 
 from pipeline.crawl import fetch_bio
-from pipeline.catalog import apply_decisions, display_degree, new_id, reconcile, record_changes
+from pipeline.catalog import apply_decisions, display_degree, new_id, publish, reconcile, record_changes
 from pipeline.common import load_firms
 from pipeline.discover import FirmClient, Response, discover, profile_key, sitemap_entries, sitemap_urls, unique_profiles
 from pipeline.extract import extract, get_title, is_profile, school_degrees
@@ -697,6 +697,56 @@ class DiscoveryTests(unittest.TestCase):
             found, _, _ = discover(client)
         self.assertEqual(list(found.values()), ["https://example.com/aaronwest"])
 
+    def test_rate_limited_request_is_retried_once_after_a_pause(self):
+        firm = {"url": "https://example.com", "people_path": "/people"}
+        client = FirmClient(firm)
+        calls = []
+
+        def reply(session, url, headers, delay, limit, method):
+            calls.append(url)
+            if len(calls) == 1:
+                return Response(429, url, retry_after=2)
+            return Response(200, url, b"ok")
+
+        with patch.object(client, "request", side_effect=reply), \
+                patch("pipeline.discover.time.sleep") as sleep:
+            outcome = client.raw("https://example.com/people/avery-harper")
+        self.assertEqual(outcome.status, 200)
+        self.assertEqual(len(calls), 2)
+        self.assertTrue(sleep.called)
+
+    def test_request_cap_stops_new_requests(self):
+        firm = {"url": "https://example.com", "people_path": "/people", "max_requests": 1}
+        client = FirmClient(firm)
+        client.requests = 1
+        self.assertEqual(client.raw("https://example.com/people/avery-harper").issue, "request cap reached")
+
+    def test_contact_header_is_sent_when_configured(self):
+        with patch.dict(os.environ, {"CRAWLER_CONTACT": "you@example.com"}):
+            client = FirmClient({"url": "https://example.com"})
+        self.assertEqual(client.session.headers["X-Crawler-Contact"], "you@example.com")
+
+    def test_homepage_sitemap_link_is_the_last_live_fallback(self):
+        firm = {"id": "alpha", "url": "https://example.com", "people_path": "/people", "directories": []}
+        client = FirmClient(firm)
+        bio = "https://example.com/people/avery-harper"
+        home = '<html><head><link rel="sitemap" href="/site-map.xml"></head></html>'
+        sitemap = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                   f'<url><loc>{bio}</loc></url></urlset>')
+
+        def reply(url, *args, **kwargs):
+            if url.endswith("/robots.txt"):
+                return Response(200, url, b"User-agent: *")
+            if url.rstrip("/") == "https://example.com":
+                return Response(200, url, home.encode())
+            if url.endswith("/site-map.xml"):
+                return Response(200, url, sitemap.encode())
+            return Response(404, url)
+
+        with patch.object(client, "raw", side_effect=reply):
+            found, _, _ = discover(client)
+        self.assertEqual(list(found.values()), [bio])
+
     def test_browser_fallback_retries_blocked_origin_once(self):
         firm = {"url": "https://example.com", "people_path": "/people"}
         client = FirmClient(firm)
@@ -896,6 +946,53 @@ class CatalogTests(unittest.TestCase):
         for day in ("2026-11-25", "2026-11-26", "2026-11-27"):
             reconcile(self.catalog, observation(self.old, day, "gone", 404))
         self.assertIn(new_id(self.old), self.catalog["people"])
+
+    def test_live_provenance_is_kept_in_the_record(self):
+        proven = {
+            **self.old,
+            "fetched_at": "2026-11-25T14:02:03+00:00",
+            "source_url": self.old["bio"],
+            "http_status": 200,
+            "final_url": self.old["bio"],
+            "via": "browser",
+        }
+        reconcile(self.catalog, observation(proven, "2026-11-25"))
+        record = self.catalog["people"][new_id(self.old)]
+        self.assertEqual(record["fetched_at"], "2026-11-25T14:02:03+00:00")
+        self.assertEqual(record["http_status"], 200)
+        self.assertEqual(record["via"], "browser")
+
+    def test_provenance_survives_a_later_fetch_that_omits_it(self):
+        first = {**self.old, "fetched_at": "2026-11-24T10:00:00+00:00", "via": "browser"}
+        reconcile(self.catalog, observation(first, "2026-11-24"))
+        reconcile(self.catalog, observation(self.old, "2026-11-25"))
+        record = self.catalog["people"][new_id(self.old)]
+        self.assertEqual(record["fetched_at"], "2026-11-24T10:00:00+00:00")
+        self.assertEqual(record["via"], "browser")
+
+    def test_publish_omits_provenance_from_the_public_payload(self):
+        proven = {
+            **self.old,
+            "fetched_at": "2026-11-25T14:02:03+00:00",
+            "source_url": self.old["bio"],
+            "http_status": 200,
+            "final_url": self.old["bio"],
+            "via": "browser",
+            "proxy_asn": "AS12345",
+        }
+        reconcile(self.catalog, observation(proven, "2026-11-25"))
+        firms = {
+            "alpha": {"id": "alpha", "name": "Alpha", "url": "https://example.com", "rank": 1},
+            "beta": {"id": "beta", "name": "Beta", "url": "https://example.org", "rank": 2},
+        }
+        with patch("pipeline.catalog.write_json") as write:
+            payload = publish(self.catalog, firms, "2026-11-25")
+        profile = payload["people"][0]
+        self.assertEqual(set(profile), {
+            "name", "firm", "bio", "title", "seniority", "offices", "practices", "degrees", "id", "verified", "changed",
+        })
+        self.assertNotIn("repository", payload)
+        self.assertEqual(write.call_count, 2)
 
 
 class DisplayDegreeTests(unittest.TestCase):

@@ -1,0 +1,9 @@
+# Free evasion stack (docs/BYPASS_REPORT.md). Install with:
+#   .venv/bin/pip install -r requirements-evasion.txt
+# Contains only free/open-source transports: curl_cffi is already in
+# requirements.txt; Patchright and Camoufox are free. FlareSolverr is a free
+# Docker service, not a Python package. No paid proxy/CAPTCHA/unblocker is
+# required by this file.
+-r requirements.txt
+patchright>=1.64
+camoufox>=0.5

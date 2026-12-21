@@ -1,0 +1,4391 @@
+{
+  "generated": "2026-12-21",
+  "people": [
+    {
+      "id": "543c7643ab3d0454",
+      "firm": "afslaw.com",
+      "name": "Douglas A. Grimm",
+      "title": "Partner and Health Care Practice Co-Leader",
+      "bio": "https://www.afslaw.com/attorneys/douglas-grimm",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "cd9503bb9bf9cea1",
+      "firm": "afslaw.com",
+      "name": "Sarah H. Cohn",
+      "title": "Partner",
+      "bio": "https://www.afslaw.com/attorneys/sarah-cohn",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1db8380bf5dc7595",
+      "firm": "agg.com",
+      "name": "Brandon R. Parrish",
+      "title": "Associate",
+      "bio": "https://www.agg.com/professionals/brandon-parrish/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bb9eda6eadcd1e6b",
+      "firm": "agg.com",
+      "name": "Justin F. Ferraro",
+      "title": "Associate",
+      "bio": "https://www.agg.com/professionals/justin-ferraro/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d72ff622171fbe23",
+      "firm": "agg.com",
+      "name": "Stephen P. Pocalyko",
+      "title": "Of Counsel",
+      "bio": "https://www.agg.com/professionals/stephen-pocalyko/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7feacdc8c47607f3",
+      "firm": "akingump.com",
+      "name": "Anna Rhoads",
+      "title": "Associate",
+      "bio": "https://www.akingump.com/en/lawyers-advisors/anna-rhoads",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4db5b8c49cda8219",
+      "firm": "akingump.com",
+      "name": "Francine E. Friedman",
+      "title": "Senior Policy Counsel",
+      "bio": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e460c83bfc7e2971",
+      "firm": "akingump.com",
+      "name": "Hannah H. Sherman",
+      "title": "Associate",
+      "bio": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8b51dbf50a750706",
+      "firm": "akingump.com",
+      "name": "Maddalena DeSimone",
+      "title": "Counsel",
+      "bio": "https://www.akingump.com/en/lawyers-advisors/maddalena-desimone",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "db12559c703f60f2",
+      "firm": "akingump.com",
+      "name": "Spencer S. Daus-Haberle",
+      "title": "Associate",
+      "bio": "https://www.akingump.com/en/lawyers-advisors/spencer-s-daus-haberle",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7778b15bc5821459",
+      "firm": "akingump.com",
+      "name": "Talia Lee Helfrick",
+      "title": "Associate",
+      "bio": "https://www.akingump.com/en/lawyers-advisors/talia-l-helfrick",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e44942200c95a355",
+      "firm": "allenmatkins.com",
+      "name": "Lauren Fernandez",
+      "title": "Associate",
+      "bio": "https://www.allenmatkins.com/professionals/fernandez-lauren.html",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e1a9339d8464035e",
+      "firm": "allenmatkins.com",
+      "name": "Scott J. Leipzig",
+      "title": "Partner",
+      "bio": "https://www.allenmatkins.com/professionals/leipzig-scott.html",
+      "missing": [
+        "JD",
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ca09bc4891d8b139",
+      "firm": "alston.com",
+      "name": "Lian Yang",
+      "title": "Partner",
+      "bio": "https://www.alston.com/en/professionals/y/yang-lian",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e808fc39f4847551",
+      "firm": "arnoldporter.com",
+      "name": "Ambassador Thomas A. Shannon, Jr.",
+      "title": "Senior International Policy Advisor",
+      "bio": "https://www.arnoldporter.com/en/people/s/shannon-thomas",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b3efda69d8dc43bd",
+      "firm": "arnoldporter.com",
+      "name": "Natalie Beers",
+      "title": "Associate",
+      "bio": "https://www.arnoldporter.com/en/people/b/beers-natalie",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fb73c2b081d6acd0",
+      "firm": "arnoldporter.com",
+      "name": "Sandra E. Rizzo",
+      "title": "Senior Counsel",
+      "bio": "https://www.arnoldporter.com/en/people/r/rizzo-sandra-e",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "71908acaf55ada27",
+      "firm": "bakerbotts.com",
+      "name": "Iain McPhie",
+      "title": "Special Counsel",
+      "bio": "https://www.bakerbotts.com/people/m/mcphie-iain",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d11ad6f7264eff1b",
+      "firm": "bakerbotts.com",
+      "name": "Tommy Martin",
+      "title": "Partner | Practice Group Chair – ITC Litigation (Firmwide)",
+      "bio": "https://www.bakerbotts.com/people/m/martin-tommy",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ae9884883d9c02a4",
+      "firm": "bakerlaw.com",
+      "name": "Allison D. Tuck",
+      "title": "Counsel",
+      "bio": "https://www.bakerlaw.com/professionals/allison-d-tuck/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c3d775df0944f5b6",
+      "firm": "bakerlaw.com",
+      "name": "Ayumi T. Somers",
+      "title": "Senior Advisor",
+      "bio": "https://www.bakerlaw.com/professionals/ayumi-t-somers/",
+      "missing": [
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "16098a993b824314",
+      "firm": "bakerlaw.com",
+      "name": "Shelby N. Gendreau",
+      "title": "Associate",
+      "bio": "https://www.bakerlaw.com/professionals/shelby-n-gendreau/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "39447a3531683a7e",
+      "firm": "bakermckenzie.com",
+      "name": "Chandri Navarro",
+      "title": "Senior Counsel Baker & McKenzie LLP Washington, DC",
+      "bio": "https://www.bakermckenzie.com/en/people/n/navarro-chandri",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "24022546bfae1a1d",
+      "firm": "bakermckenzie.com",
+      "name": "Mariana Marchuk",
+      "title": "Counsel Baker McKenzie Ukraine B.V. Kyiv T + 380 44 590 0101 Email Vcard",
+      "bio": "https://www.bakermckenzie.com/en/people/m/marchuk-mariana",
+      "missing": [
+        "LLM"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a41f57f32749d275",
+      "firm": "ballardspahr.com",
+      "name": "Timothy W. Jenkins",
+      "title": "Partner",
+      "bio": "https://www.ballardspahr.com/people/attorneys/j/jenkins-timothy",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "266ecf9b61d669c8",
+      "firm": "beneschlaw.com",
+      "name": "Michael P. Chu",
+      "title": "Partner",
+      "bio": "https://www.beneschlaw.com/people/michael-chu/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "84429a93710662e3",
+      "firm": "bipc.com",
+      "name": "Gregory T. Lowen",
+      "title": "Shareholder",
+      "bio": "https://www.bipc.com/gregory-t-lowen",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ca3daa9489167e48",
+      "firm": "blankrome.com",
+      "name": "Anthony A. Mingione",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/anthony-a-mingione/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "16c3631bf115be85",
+      "firm": "blankrome.com",
+      "name": "Gregory P. Ranzini",
+      "title": "Associate",
+      "bio": "https://www.blankrome.com/people/gregory-p-ranzini/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a296c8c159664d1a",
+      "firm": "blankrome.com",
+      "name": "Jeremy A. Rist",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/jeremy-a-rist/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "73b553c78962b217",
+      "firm": "blankrome.com",
+      "name": "Keith B. Letourneau",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/keith-b-letourneau/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "41bd823702f7d66e",
+      "firm": "blankrome.com",
+      "name": "Megan A. Wotherspoon",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/megan-a-wotherspoon/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "05b0a8302f5b4b3b",
+      "firm": "blankrome.com",
+      "name": "Omid Safa",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/omid-safa/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2a5a71f179446f90",
+      "firm": "blankrome.com",
+      "name": "Shannon E. McClure",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/shannon-e-mcclure/",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c52713fa8c55b5e9",
+      "firm": "blankrome.com",
+      "name": "Steven A. Shoumer",
+      "title": "Partner",
+      "bio": "https://www.blankrome.com/people/steven-a-shoumer/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "905d531a47750b2a",
+      "firm": "brownrudnick.com",
+      "name": "Peter Farrell",
+      "title": "Partner",
+      "bio": "https://brownrudnick.com/people/peter-farrell/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "365383761d563abe",
+      "firm": "brownrudnick.com",
+      "name": "Susan Sieger-Grimm",
+      "title": "Partner",
+      "bio": "https://brownrudnick.com/people/susan-sieger-grimm/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9f468b8493f21cab",
+      "firm": "brownrudnick.com",
+      "name": "Tammy Hopkins",
+      "title": "Counsel",
+      "bio": "https://brownrudnick.com/people/tammy-hopkins/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b0bf924db349bcc5",
+      "firm": "bsfllp.com",
+      "name": "Michael M. Fay",
+      "title": "Partner",
+      "bio": "https://www.bsfllp.com/people/michael-fay.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "358b5525ace60882",
+      "firm": "bsfllp.com",
+      "name": "Robert (Bobby) Nevin",
+      "title": "Associate",
+      "bio": "https://www.bsfllp.com/people/robert-nevin.html",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "871e675a6cd8b85d",
+      "firm": "btlaw.com",
+      "name": "David M. Spooner",
+      "title": "Partner , International Trade Co-Chair",
+      "bio": "https://btlaw.com/en/people/david-spooner",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "91a8f819858e0c66",
+      "firm": "btlaw.com",
+      "name": "Jordan Smith",
+      "title": "[{\"name\":\"Associate\"}]",
+      "bio": "https://btlaw.com/en/people/jordan-smith",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b95e9ac04d637136",
+      "firm": "btlaw.com",
+      "name": "Michael C. Zogby",
+      "title": "Partner , New Jersey Managing Partner, Trial and Global Disputes Co-Chair",
+      "bio": "https://btlaw.com/en/people/michael-zogby",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2a0e90db65afc936",
+      "firm": "btlaw.com",
+      "name": "Stephanie Crandall",
+      "title": "[{\"name\":\"Counsel\"}]",
+      "bio": "https://btlaw.com/en/people/stephanie-crandall",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "397186b54c56e13f",
+      "firm": "buchalter.com",
+      "name": "Steven Prawitt",
+      "title": "Associate",
+      "bio": "https://www.buchalter.com/lawyer/steven-prawitt/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b9c18a5cde9c88df",
+      "firm": "buchalter.com",
+      "name": "Trevor Vincent",
+      "title": "Partner",
+      "bio": "https://www.buchalter.com/lawyer/trevor-vincent/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "be908f2e75818f53",
+      "firm": "burr.com",
+      "name": "Charles S. Kinley",
+      "title": "Associate",
+      "bio": "https://www.burr.com/people/charles-kinley",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f8a73984edb5eb03",
+      "firm": "caplindrysdale.com",
+      "name": "Jonathan A. Peterson",
+      "title": "Of Counsel",
+      "bio": "https://www.caplindrysdale.com/professionals-jonathan-peterson",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "083fa3a6e338365a",
+      "firm": "carltonfields.com",
+      "name": "Susan L. Spencer",
+      "title": "Shareholder",
+      "bio": "https://www.carltonfields.com/people/susan-l-spencer",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ec84ddb461d700ae",
+      "firm": "clearygottlieb.com",
+      "name": "Gwendolyn M. Washington",
+      "title": "Pro Bono Counsel",
+      "bio": "https://www.clearygottlieb.com/professionals/gwendolyn-sydney-mcdowell-washington",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1754b7993cfd732a",
+      "firm": "cooley.com",
+      "name": "David Fletcher",
+      "title": "Partner",
+      "bio": "https://www.cooley.com/people/david-fletcher/in-depth",
+      "missing": [
+        "BA",
+        "MEd"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "57f5dcd3d7ca122d",
+      "firm": "cooley.com",
+      "name": "Naomi May",
+      "title": "Partner",
+      "bio": "https://www.cooley.com/people/naomi-may/in-depth",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "341f0828b0b8a125",
+      "firm": "cov.com",
+      "name": "Deirdre Christin",
+      "title": "Chief Marketing Officer",
+      "bio": "https://www.cov.com/en/professionals/c/deirdre-christin",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1417a29832a938e7",
+      "firm": "cov.com",
+      "name": "James Damon",
+      "title": "Associate",
+      "bio": "https://www.cov.com/en/professionals/d/james-damon",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4a06e7d7107422e5",
+      "firm": "cov.com",
+      "name": "Joseph Grogan",
+      "title": "Senior Advisor",
+      "bio": "https://www.cov.com/en/professionals/g/joseph-grogan",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "83b7f47b88ea364d",
+      "firm": "cov.com",
+      "name": "Justin W. Burnam",
+      "title": "Associate",
+      "bio": "https://www.cov.com/en/professionals/b/justin-burnam",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "174d7fde5d5bd19d",
+      "firm": "cov.com",
+      "name": "Marlene Aquino",
+      "title": "Chief Diversity, Equity, and Inclusion Officer",
+      "bio": "https://www.cov.com/en/professionals/a/marlene-aquino",
+      "missing": [
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ca53d90c50c392d6",
+      "firm": "cov.com",
+      "name": "Molly Ramsden",
+      "title": "Partner",
+      "bio": "https://www.cov.com/en/professionals/r/molly-ramsden",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3569fbf073268c36",
+      "firm": "crowell.com",
+      "name": "Daniel T. Campbell",
+      "title": "Partner",
+      "bio": "https://www.crowell.com/en/professionals/daniel-t-campbell",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2b69608c4350f5fb",
+      "firm": "crowell.com",
+      "name": "James R. McGarrah",
+      "title": "Senior Counsel",
+      "bio": "https://www.crowell.com/en/professionals/james-r-mcgarrah",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "891d86e77e3524e5",
+      "firm": "crowell.com",
+      "name": "Lex Eley",
+      "title": "Partner",
+      "bio": "https://www.crowell.com/en/professionals/lex-eley",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a125a87f99d72673",
+      "firm": "crowell.com",
+      "name": "Monty Cooper",
+      "title": "Partner",
+      "bio": "https://www.crowell.com/en/professionals/monty-cooper",
+      "missing": [
+        "JD",
+        "MPP"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bc60c3861d90763a",
+      "firm": "crowell.com",
+      "name": "Robert L. LaFrankie",
+      "title": "Partner",
+      "bio": "https://www.crowell.com/en/professionals/robert-l-lafrankie",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e67563e5e58b84bd",
+      "firm": "davispolk.com",
+      "name": "D. Jarrett Arp",
+      "title": "Partner",
+      "bio": "https://www.davispolk.com/lawyers/d-jarrett-arp",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a8bfc345d2c11bca",
+      "firm": "davispolk.com",
+      "name": "Darian Kanouff",
+      "title": "Associate",
+      "bio": "https://www.davispolk.com/lawyers/darian-kanouff",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6431ae576e250f32",
+      "firm": "davispolk.com",
+      "name": "Demian von Poelnitz",
+      "title": "Counsel",
+      "bio": "https://www.davispolk.com/lawyers/demian-von-poelnitz",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d95f19aec6c29cda",
+      "firm": "davispolk.com",
+      "name": "Katherine Swan",
+      "title": "Counsel",
+      "bio": "https://www.davispolk.com/lawyers/katherine-swan",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "03efb6b916431629",
+      "firm": "davispolk.com",
+      "name": "Margaret Dupree",
+      "title": "Associate",
+      "bio": "https://www.davispolk.com/lawyers/margaret-dupree",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3cf887bf4d6d494a",
+      "firm": "davispolk.com",
+      "name": "Nada Aljassar",
+      "title": "Associate",
+      "bio": "https://www.davispolk.com/lawyers/nada-aljassar",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "116f3cab31e77363",
+      "firm": "davispolk.com",
+      "name": "Nino Stamatovic",
+      "title": "Counsel",
+      "bio": "https://www.davispolk.com/lawyers/nino-stamatovic",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8dda775d30847d21",
+      "firm": "davispolk.com",
+      "name": "Thomas Floyd",
+      "title": "Associate",
+      "bio": "https://www.davispolk.com/lawyers/thomas-floyd",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "47052a246b3c2bc5",
+      "firm": "davispolk.com",
+      "name": "Tucker Higgins",
+      "title": "Associate",
+      "bio": "https://www.davispolk.com/lawyers/tucker-higgins",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1bf1b1e792ef6120",
+      "firm": "debevoise.com",
+      "name": "Mary Jo White",
+      "title": "Partner",
+      "bio": "https://www.debevoise.com/maryjowhite",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5d89f8a194168705",
+      "firm": "dentons.com",
+      "name": "Heidi M. Brown",
+      "title": "Associate",
+      "bio": "https://www.dentons.com/en/heidi-brown",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d671a67865ddb802",
+      "firm": "dinsmore.com",
+      "name": "John T. Golden",
+      "title": "Associate",
+      "bio": "https://www.dinsmore.com/people/john-t-golden/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "89b4ebf4a2c4fab7",
+      "firm": "dlapiper.com",
+      "name": "Chi-Emeka Egwuagu",
+      "title": "Associate",
+      "bio": "https://www.dlapiper.com/en/people/e/egwuagu-chi-emeka",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "51cfb309f5e605a1",
+      "firm": "dlapiper.com",
+      "name": "Christine Daya",
+      "title": "Partner",
+      "bio": "https://www.dlapiper.com/en/people/d/daya-christine",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4c7c16c760b63e51",
+      "firm": "dlapiper.com",
+      "name": "Jennifer McGeorge",
+      "title": "Associate General Counsel",
+      "bio": "https://www.dlapiper.com/en/people/m/mcgeorge-jennifer",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "865dca0f8cbc8544",
+      "firm": "dlapiper.com",
+      "name": "Peter H. Kyle",
+      "title": "Partner",
+      "bio": "https://www.dlapiper.com/en/people/k/kyle-peter",
+      "missing": [
+        "JD",
+        "MPP"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dc4bcd06705f6556",
+      "firm": "dlapiper.com",
+      "name": "Suraj P. Singh",
+      "title": "Associate",
+      "bio": "https://www.dlapiper.com/en/people/s/singh-suraj",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e293345ad01e3cee",
+      "firm": "dlapiper.com",
+      "name": "Tim Kozlowski",
+      "title": "Staff Attorney",
+      "bio": "https://www.dlapiper.com/en/people/k/kozlowski-timothy",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2eaf007fa30f3ea5",
+      "firm": "dorsey.com",
+      "name": "John Sutton",
+      "title": "Of Counsel",
+      "bio": "https://www.dorsey.com/john-sutton",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "184916d56d091d37",
+      "firm": "duanemorris.com",
+      "name": "J. Scott Kramer",
+      "title": "Of Counsel",
+      "bio": "https://www.duanemorris.com/attorneys/jscottkramer.html",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "0d03d5ae7cdf6fed",
+      "firm": "dwt.com",
+      "name": "Robert G. Scott Jr.",
+      "title": "Partner",
+      "bio": "https://www.dwt.com/people/s/scott-jr-robert-g",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e02ce04804736812",
+      "firm": "ebmlaw.com",
+      "name": "Samantha Stafford",
+      "title": "Associate",
+      "bio": "https://www.elsberglaw.com/trial-lawyers/samantha-stafford",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e82ce50b9499667c",
+      "firm": "fennemorelaw.com",
+      "name": "Donald Peder Johnsen",
+      "title": "Director",
+      "bio": "https://www.fennemorelaw.com/people/attorneys/donald-peder-johnsen/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e0f7885cc563bed1",
+      "firm": "fenwick.com",
+      "name": "Carrie Schroll",
+      "title": "Counsel",
+      "bio": "https://www.fenwick.com/people/carrie-schroll",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "82c6b8ca34cedf8a",
+      "firm": "fmglaw.com",
+      "name": "Anna Kjems",
+      "title": "Associate",
+      "bio": "https://www.fmglaw.com/lawyers/anna-kjems/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "44dfcab5f1468bec",
+      "firm": "fmglaw.com",
+      "name": "Jennifer Brockel",
+      "title": "Partner",
+      "bio": "https://www.fmglaw.com/lawyers/jennifer-brockel/",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5905a5ceed645c1e",
+      "firm": "foley.com",
+      "name": "Clyde Tinnen",
+      "title": "Partner",
+      "bio": "https://www.foley.com/people/tinnen-clyde/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2ef9b4dbf42facf5",
+      "firm": "foley.com",
+      "name": "Joshua Ehrenfeld",
+      "title": "Partner",
+      "bio": "https://www.foley.com/people/ehrenfeld-joshua/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "137686de13e96f46",
+      "firm": "foleyhoag.com",
+      "name": "Janine S. Ladislaw, Ph.D.",
+      "title": "Partner",
+      "bio": "https://foleyhoag.com/people/ladislaw-janine/",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9b89785d5467d8ea",
+      "firm": "foxrothschild.com",
+      "name": "Reggie Jones",
+      "title": "Partner",
+      "bio": "https://www.foxrothschild.com/reggie-jones",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b25262b4f20a29e4",
+      "firm": "friedfrank.com",
+      "name": "Bella Guan",
+      "title": "Law Clerk",
+      "bio": "https://www.friedfrank.com/our-people/bella-guan",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5a74043b11d5d0aa",
+      "firm": "friedfrank.com",
+      "name": "Clara Farraye",
+      "title": "Associate",
+      "bio": "https://www.friedfrank.com/our-people/clara-farraye",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "71e5f481e6e152ad",
+      "firm": "friedfrank.com",
+      "name": "Conor Rooney",
+      "title": "Associate",
+      "bio": "https://www.friedfrank.com/our-people/conor-j-rooney",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1ee742e74d1ed700",
+      "firm": "friedfrank.com",
+      "name": "Isaac Cohen",
+      "title": "Associate",
+      "bio": "https://www.friedfrank.com/our-people/isaac-cohen",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9e7575e2450c2e52",
+      "firm": "friedfrank.com",
+      "name": "Josh La Grange",
+      "title": "Partner",
+      "bio": "https://www.friedfrank.com/our-people/josh-la-grange",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7240cdc25f69b89a",
+      "firm": "friedfrank.com",
+      "name": "Monica Thurmond",
+      "title": "Partner",
+      "bio": "https://www.friedfrank.com/our-people/monica-k-thurmond",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ee4bf1ee69e074d5",
+      "firm": "friedfrank.com",
+      "name": "Natalia Caruso",
+      "title": "Associate",
+      "bio": "https://www.friedfrank.com/our-people/natalia-caruso",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d75459d214c646cf",
+      "firm": "friedfrank.com",
+      "name": "Renuka Santhanagopalan",
+      "title": "Associate",
+      "bio": "https://www.friedfrank.com/our-people/renuka-santhanagopalan",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "42c558a998288171",
+      "firm": "friedfrank.com",
+      "name": "Tristan Schmidt",
+      "title": "Special Counsel",
+      "bio": "https://www.friedfrank.com/our-people/tristan-schmidt",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8d79906390ba81a5",
+      "firm": "goodwinlaw.com",
+      "name": "Candi Alfred",
+      "title": "Counsel",
+      "bio": "https://www.goodwinlaw.com/en/people/a/alfred-candi",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "33f747d7d1bbd1f0",
+      "firm": "goodwinlaw.com",
+      "name": "David Bales",
+      "title": "Associate",
+      "bio": "https://www.goodwinlaw.com/en/people/b/bales-david",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9728bb49d13da4c0",
+      "firm": "groom.com",
+      "name": "Arsalan Malik",
+      "title": "Senior Counsel",
+      "bio": "https://www.groom.com/attorneys-professionals/arsalan-malik/",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "05ca253f54f9615f",
+      "firm": "groom.com",
+      "name": "Gabrielle Graves",
+      "title": "Associate",
+      "bio": "https://www.groom.com/attorneys-professionals/gabrielle-graves/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a34072e09283cf20",
+      "firm": "groom.com",
+      "name": "Michael Junk",
+      "title": "Senior Counsel",
+      "bio": "https://www.groom.com/attorneys-professionals/michael-junk/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f65b334bb90ee089",
+      "firm": "groom.com",
+      "name": "Tom Scott-Sharoni",
+      "title": "Associate",
+      "bio": "https://www.groom.com/attorneys-professionals/tom-scott-sharoni/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5a1e9e16963e57b7",
+      "firm": "grsm.com",
+      "name": "Anthony C. Badami",
+      "title": "Associate",
+      "bio": "https://www.grsm.com/lawyer/anthony-c-badami/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c803cacbc519286b",
+      "firm": "grsm.com",
+      "name": "Diana P. Danzberger",
+      "title": "Senior Counsel",
+      "bio": "https://www.grsm.com/lawyer/diana-p-danzberger/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9eda55da948f6a1c",
+      "firm": "gtlaw.com",
+      "name": "Jeffrey A. D. Cohen",
+      "title": "Shareholder",
+      "bio": "https://www.gtlaw.com/en/professionals/c/cohen-jeffrey-a-d",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "02462677a959f54d",
+      "firm": "gtlaw.com",
+      "name": "John D. Owens, III",
+      "title": "Shareholder",
+      "bio": "https://www.gtlaw.com/en/professionals/o/owens-john-d",
+      "missing": [
+        "JD",
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1d4e39fd69e52f14",
+      "firm": "gtlaw.com",
+      "name": "Robert C. Ross",
+      "title": "Of Counsel",
+      "bio": "https://www.gtlaw.com/en/professionals/r/ross-robert-c",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7f59807032c0858d",
+      "firm": "gtlaw.com",
+      "name": "Robert L. Crewdson",
+      "title": "Shareholder",
+      "bio": "https://www.gtlaw.com/en/professionals/c/crewdson-robert-l",
+      "missing": [
+        "MA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6ce7ba5da2d99ef0",
+      "firm": "gunder.com",
+      "name": "Roger Soun",
+      "title": "Conflicts Attorney",
+      "bio": "https://www.gunder.com/en/people/roger-soun",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3aa91d070d887937",
+      "firm": "gunder.com",
+      "name": "Ryan R. Purcell",
+      "title": "Partner",
+      "bio": "https://www.gunder.com/en/people/ryan-r-purcell",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "45d14fc853e0cdea",
+      "firm": "herrick.com",
+      "name": "Christina M. Mason",
+      "title": "Partner",
+      "bio": "https://www.herrick.com/christina-m-mason/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d8982fe191bda746",
+      "firm": "herrick.com",
+      "name": "Timothy M. Whitteaker",
+      "title": "Associate",
+      "bio": "https://www.herrick.com/timothy-m-whitteaker/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ddd3e1634ca89f11",
+      "firm": "hinshawlaw.com",
+      "name": "James D. Harbert",
+      "title": "Partner",
+      "bio": "https://www.hinshawlaw.com/en/professionals/james-harbert",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fca0f7ef231fd53e",
+      "firm": "hklaw.com",
+      "name": "Aria Austin",
+      "title": "Public Affairs Advisor",
+      "bio": "https://www.hklaw.com/en/professionals/a/austin-aria",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "01c0e4aa7ba2d140",
+      "firm": "hklaw.com",
+      "name": "Arya Hariharan",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/h/hariharan-arya",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e5ee13ac145fa12b",
+      "firm": "hklaw.com",
+      "name": "Brent Singley",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/s/singley-james-brent",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3a4b15e3e73bceb6",
+      "firm": "hklaw.com",
+      "name": "Chris Nagel",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/n/nagel-christian-b",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "38b0258ba2224167",
+      "firm": "hklaw.com",
+      "name": "Christine M. Shiker",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/s/shiker-christine-m",
+      "missing": [
+        "BA",
+        "JD",
+        "MPP"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c8f5e85bb61a70b3",
+      "firm": "hklaw.com",
+      "name": "Christopher J. Vanek",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/v/vanek-christopher-j",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2a157465928cce9a",
+      "firm": "hklaw.com",
+      "name": "Emmalyn McCarthy",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/m/mccarthy-emmalyn-m",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b4fe9ee4bf691cf6",
+      "firm": "hklaw.com",
+      "name": "Eric A. Scalzo",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/s/scalzo-eric",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c0d6cdbb78d36118",
+      "firm": "hklaw.com",
+      "name": "Francie Posey Kelley",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/k/kelley-frances",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "199feaed7363380e",
+      "firm": "hklaw.com",
+      "name": "Jacob J. Lawler",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/l/lawler-jacob-j",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "eb102af7097219c7",
+      "firm": "hklaw.com",
+      "name": "Jeff Baek",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/b/baek-jeff",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dd7aaac5478e15c6",
+      "firm": "hklaw.com",
+      "name": "John L. Brownlee",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/b/brownlee-john-l",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ee9a430218a331b6",
+      "firm": "hklaw.com",
+      "name": "Kara M. Ariail",
+      "title": "Deputy General Counsel",
+      "bio": "https://www.hklaw.com/en/professionals/a/ariail-kara-m",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4f9b460010e70901",
+      "firm": "hklaw.com",
+      "name": "Karl J. Lott",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/l/lott-karl-j",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fae3a8d5c18e46df",
+      "firm": "hklaw.com",
+      "name": "Kate Minnich",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/m/minnich-kate",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3bb8619823cb33ab",
+      "firm": "hklaw.com",
+      "name": "Madeline Shay Williams",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/w/williams-madeline-shay",
+      "missing": [
+        "JD",
+        "MPP"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "071e9c89ed5ccde8",
+      "firm": "hklaw.com",
+      "name": "Marissa Sprick",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/s/sprick-marissa",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "06614077f609531d",
+      "firm": "hklaw.com",
+      "name": "Matthew Catron",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/c/catron-matthew",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "23f1cd4ccb1e40e9",
+      "firm": "hklaw.com",
+      "name": "Molly M. McCue",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/m/mccue-molly-m",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ca4c0d31f5f2b474",
+      "firm": "hklaw.com",
+      "name": "Noel Robert Boeke",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/b/boeke-noel-robert",
+      "missing": [
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b8dc3cbc78350c84",
+      "firm": "hklaw.com",
+      "name": "Parker M. Reynolds",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/r/reynolds-parker-m",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "83b209e7e816c965",
+      "firm": "hklaw.com",
+      "name": "Paul Gibson",
+      "title": "Attorney",
+      "bio": "https://www.hklaw.com/en/professionals/g/gibson-paul",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "cf49b5c28fb62657",
+      "firm": "hklaw.com",
+      "name": "Rachel T. Provencher",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/p/provencher-rachel",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a09ae132b4844c01",
+      "firm": "hklaw.com",
+      "name": "Shaun G. Goodfriend",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/g/goodfriend-shaun-g",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9aeb61e2c3caf9fd",
+      "firm": "hklaw.com",
+      "name": "Taylor Oglesby",
+      "title": "Associate",
+      "bio": "https://www.hklaw.com/en/professionals/o/oglesby-taylor",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "43e453afdaccd148",
+      "firm": "hklaw.com",
+      "name": "Thomas W. Brooke",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/b/brooke-thomas-w",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ba57083ea4c39424",
+      "firm": "hklaw.com",
+      "name": "Travis A. Sabalewski",
+      "title": "Partner",
+      "bio": "https://www.hklaw.com/en/professionals/s/sabalewski-travis-aaron",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fcb74e97a2c96da2",
+      "firm": "hodgsonruss.com",
+      "name": "Mario T. Caito",
+      "title": "Associate",
+      "bio": "https://www.hodgsonruss.com/people/Mario-Caito",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "be997eba4b4c215a",
+      "firm": "hodgsonruss.com",
+      "name": "Nicole E. Pope",
+      "title": "Associate",
+      "bio": "https://www.hodgsonruss.com/people/Nicole-Pope",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "496a076e170e1266",
+      "firm": "hodgsonruss.com",
+      "name": "Thomas S. D'Antonio",
+      "title": "Partner",
+      "bio": "https://www.hodgsonruss.com/people/Thomas-DAntonio",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f7de86f52a598ad2",
+      "firm": "hodgsonruss.com",
+      "name": "William Fassuliotis",
+      "title": "Associate",
+      "bio": "https://www.hodgsonruss.com/people/william-fassuliotis",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "01da7066896f6dd2",
+      "firm": "hoganlovells.com",
+      "name": "Carter Lockwood",
+      "title": "Senior Associate Corporate & Finance",
+      "bio": "https://www.hlc.com/en/professionals/lockwood-carter",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "96f3ddda7bc18ca9",
+      "firm": "hoganlovells.com",
+      "name": "Laura Perkins",
+      "title": "Partner Disputes",
+      "bio": "https://www.hlc.com/en/professionals/perkins-laura",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "81b116c153179a26",
+      "firm": "honigman.com",
+      "name": "Daniel Ackerman",
+      "title": "Associate",
+      "bio": "https://www.honigman.com/professionals-daniel-r-ackerman",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6d0aac57dadccbec",
+      "firm": "hugheshubbard.com",
+      "name": "Carter Rosekrans",
+      "title": "Associate",
+      "bio": "https://www.hugheshubbard.com/people/carter-rosekrans",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bcbeeb65977a1693",
+      "firm": "hunton",
+      "name": "Samuel C. Kennedy",
+      "title": "Senior Attorney",
+      "bio": "https://www.hunton.com/people/samuel-kennedy",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "093ed2cb5d2b4d61",
+      "firm": "huschblackwell.com",
+      "name": "Barbara A. Grandjean",
+      "title": "Office Managing Partner",
+      "bio": "https://www.huschblackwell.com/professionals/barbara-grandjean",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6306aa353e3237b0",
+      "firm": "huschblackwell.com",
+      "name": "Brandon T. Goldstein",
+      "title": "Associate",
+      "bio": "https://www.huschblackwell.com/professionals/brandon-goldstein",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c94f204610f4d21a",
+      "firm": "huschblackwell.com",
+      "name": "Ciara L. Harper",
+      "title": "Senior Associate",
+      "bio": "https://www.huschblackwell.com/professionals/ciara-harper",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "21818b78351c879c",
+      "firm": "huschblackwell.com",
+      "name": "Marnie A. Jensen",
+      "title": "Partner",
+      "bio": "https://www.huschblackwell.com/professionals/marnie-jensen",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a6797058c3092de2",
+      "firm": "huschblackwell.com",
+      "name": "Michaeli Hennessy",
+      "title": "Senior Associate",
+      "bio": "https://www.huschblackwell.com/professionals/michaeli-hennessy",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "165abf99a8d0c046",
+      "firm": "huschblackwell.com",
+      "name": "Peter J. Enko",
+      "title": "Partner",
+      "bio": "https://www.huschblackwell.com/professionals/peter-enko",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "207309eaa61b789e",
+      "firm": "huschblackwell.com",
+      "name": "Ragini A. Acharya",
+      "title": "Partner",
+      "bio": "https://www.huschblackwell.com/professionals/ragini-acharya",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f7599b429c0972be",
+      "firm": "huschblackwell.com",
+      "name": "Sandy Hellums-Gomez",
+      "title": "Partner",
+      "bio": "https://www.huschblackwell.com/professionals/sandy-hellums-gomez",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b5f51289e599029e",
+      "firm": "huschblackwell.com",
+      "name": "Scott Browning",
+      "title": "Partner",
+      "bio": "https://www.huschblackwell.com/professionals/scott-browning",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "92d26b32ce61078b",
+      "firm": "huschblackwell.com",
+      "name": "Steven A. Neeley",
+      "title": "Partner",
+      "bio": "https://www.huschblackwell.com/professionals/steve-neeley",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3a188c6a4f10d00b",
+      "firm": "jacksonlewis.com",
+      "name": "Lynell Gwaltney",
+      "title": "Of Counsel",
+      "bio": "https://www.jacksonlewis.com/people/lynell-gwaltney",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "76c4895b761e19cf",
+      "firm": "jenner.com",
+      "name": "Megan Bodenhamer",
+      "title": "Associate",
+      "bio": "https://www.jenner.com/en/people/megan-bodenhamer",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d497700102c6f020",
+      "firm": "jw.com",
+      "name": "Roderick O. Faulk",
+      "title": "Senior Counsel , San Antonio",
+      "bio": "https://www.jw.com/people/roderick-faulk/",
+      "missing": [
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "573bceaf40bac02d",
+      "firm": "katten.com",
+      "name": "Carter Lawson",
+      "title": "Associate",
+      "bio": "https://katten.com/professionals/carter-lawson",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a3485cc5bb06a7f1",
+      "firm": "katten.com",
+      "name": "John P. Keiserman",
+      "title": "Partner",
+      "bio": "https://katten.com/professionals/john-keiserman",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "16db7a7356deb504",
+      "firm": "katten.com",
+      "name": "Todd Hatcher",
+      "title": "Partner",
+      "bio": "https://katten.com/professionals/todd-hatcher",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b077e45aef0aa7bb",
+      "firm": "kelleydrye.com",
+      "name": "Catherine Cayce",
+      "title": "Special Counsel",
+      "bio": "https://www.kelleydrye.com/people/catherine-cayce",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "88efe9ab93d78770",
+      "firm": "kelleydrye.com",
+      "name": "Emilie A. Sickles",
+      "title": "Special Counsel",
+      "bio": "https://www.kelleydrye.com/people/emilie-a-sickles",
+      "missing": [
+        "BBA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c2a86255c9f3e073",
+      "firm": "kelleydrye.com",
+      "name": "Matthew T. Martin",
+      "title": "Associate",
+      "bio": "https://www.kelleydrye.com/people/matthew-t-martin",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d9bdbac92bbf5034",
+      "firm": "kelleydrye.com",
+      "name": "Perry F. Austin",
+      "title": "Senior Associate",
+      "bio": "https://www.kelleydrye.com/people/perry-f-austin",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "131b1e42fd0c589e",
+      "firm": "kelleydrye.com",
+      "name": "Whitney M. Smith",
+      "title": "Partner",
+      "bio": "https://www.kelleydrye.com/people/whitney-m-smith",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d006e915832fc491",
+      "firm": "kslaw.com",
+      "name": "Christina M. Markus (Chris)",
+      "title": "Partner",
+      "bio": "https://www.kslaw.com/people/chris-markus",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c16c3a7620e83087",
+      "firm": "kslaw.com",
+      "name": "Gabrielle Korb (Gabby)",
+      "title": "Associate",
+      "bio": "https://www.kslaw.com/People/Gabby-Korb",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7a36113fdbfbed04",
+      "firm": "kslaw.com",
+      "name": "Jackson Eskay",
+      "title": "Associate",
+      "bio": "https://www.kslaw.com/People/Jackson-Eskay",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e8144d4b4d1a58fb",
+      "firm": "kslaw.com",
+      "name": "Marc-Olivier Langlois",
+      "title": "Partner",
+      "bio": "https://www.kslaw.com/People/MarcOlivier-Langlois",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ec4c20e7ed8f7d52",
+      "firm": "kslaw.com",
+      "name": "Mary Nordlund (Mellie)",
+      "title": "Associate",
+      "bio": "https://www.kslaw.com/people/mellie-nordlund",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dee4bf9b6cc872e0",
+      "firm": "kslaw.com",
+      "name": "Paul Jonghyun Lee",
+      "title": "Associate",
+      "bio": "https://www.kslaw.com/People/Paul-Lee",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3f1d429544d63f5f",
+      "firm": "kslaw.com",
+      "name": "Rasheedah Muhammad",
+      "title": "Senior Associate",
+      "bio": "https://www.kslaw.com/People/Rasheedah-Muhammad",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "84e809efa1a73c5b",
+      "firm": "kslaw.com",
+      "name": "S. Connor Ciepluch",
+      "title": "Senior Associate",
+      "bio": "https://www.kslaw.com/People/Connor-Ciepluch",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2b55020cddce9b82",
+      "firm": "kslaw.com",
+      "name": "Tarra Olfat",
+      "title": "Associate",
+      "bio": "https://www.kslaw.com/People/Tarra-Olfat",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "51b1d760379d978e",
+      "firm": "ktslaw.com",
+      "name": "Benjamin A. Woessner",
+      "title": "Associate",
+      "bio": "https://ktslaw.com/people/w/woessnerbenjamina",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d18cfe54279c10a6",
+      "firm": "ktslaw.com",
+      "name": "Brian Glauser",
+      "title": "Chief Financial Officer",
+      "bio": "https://ktslaw.com/people/g/glauserbrian",
+      "missing": [
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "26cfa6fba66a81e6",
+      "firm": "ktslaw.com",
+      "name": "Brian M. Murphy",
+      "title": "Associate",
+      "bio": "https://ktslaw.com/people/m/murphybrianm",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5261630efbc6e8c9",
+      "firm": "ktslaw.com",
+      "name": "Eric M. Charity",
+      "title": "Partner",
+      "bio": "https://ktslaw.com/people/c/charityericm",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3564a2618c55e151",
+      "firm": "ktslaw.com",
+      "name": "Jacquelynne Regan",
+      "title": "Trademark Of Counsel",
+      "bio": "https://ktslaw.com/people/r/reganjacquelynne",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6142b85d5e7ef455",
+      "firm": "ktslaw.com",
+      "name": "Justin L. Krieger",
+      "title": "Partner",
+      "bio": "https://ktslaw.com/people/k/kriegerjustinl",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bf4fd58eca4190dd",
+      "firm": "ktslaw.com",
+      "name": "Lindsay R. Kaplan",
+      "title": "Partner",
+      "bio": "https://ktslaw.com/people/k/kaplanlindsayr",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f6ef3c59d987c751",
+      "firm": "kutakrock.com",
+      "name": "Brooke D. Simons",
+      "title": "Associate",
+      "bio": "https://www.kutakrock.com/people/s/simons-brooke-d",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2bf6eab9f4c9c0ec",
+      "firm": "kutakrock.com",
+      "name": "Peyton C. Watts",
+      "title": "Associate",
+      "bio": "https://www.kutakrock.com/people/w/watts-peyton-c",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "448af248cb59b482",
+      "firm": "latham",
+      "name": "Haibo (Jason) Zhao",
+      "title": "Counsel",
+      "bio": "https://www.lw.com/en/people/jason-zhao",
+      "missing": [
+        "LLM"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ebd88d78b3835262",
+      "firm": "latham",
+      "name": "Jiacheng (Jason) Xi",
+      "title": "Associate",
+      "bio": "https://www.lw.com/en/people/jason-xi",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e67458b77ede0837",
+      "firm": "latham",
+      "name": "Joseph M. Bargnesi",
+      "title": "Partner",
+      "bio": "https://www.lw.com/en/people/josephmbargnesi",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1949c88b07c08485",
+      "firm": "latham",
+      "name": "Laura C. Whitworth",
+      "title": "Counsel",
+      "bio": "https://www.lw.com/en/people/laura-whitworth",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "877f935c0af21888",
+      "firm": "lathropgpm.com",
+      "name": "Blair T. Page",
+      "title": "Associate",
+      "bio": "https://www.lathropgpm.com/team/blair-t-page/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "42f37278aa915b98",
+      "firm": "lathropgpm.com",
+      "name": "Michael L. Sturm",
+      "title": "Partner",
+      "bio": "https://www.lathropgpm.com/team/michael-sturm/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7d6c8693d71c4985",
+      "firm": "littler.com",
+      "name": "Peter A. Susser",
+      "title": "Senior Counsel,Global Practice Leader and Chair, International Employment Law Practice Group",
+      "bio": "https://www.littler.com/people/peter-susser",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dfdc11da74f033d7",
+      "firm": "loeb.com",
+      "name": "David C. Fischer",
+      "title": "Of Counsel",
+      "bio": "https://www.loeb.com/en/people/f/fischer-david-c",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b6df0ec5cd9a043b",
+      "firm": "loeb.com",
+      "name": "Nicole A. Travers",
+      "title": "Senior Counsel",
+      "bio": "https://www.loeb.com/en/people/t/travers-nicole-a",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d3e7f0efee7dc58c",
+      "firm": "manatt.com",
+      "name": "John Dalton",
+      "title": "Partner",
+      "bio": "https://www.manatt.com/john-dalton",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1851aa08507c4691",
+      "firm": "mayerbrown.com",
+      "name": "Bowen Zhang",
+      "title": "Associate",
+      "bio": "https://www.mayerbrown.com/en/people/z/bowen-zhang",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "aa4039387975f0a9",
+      "firm": "mayerbrown.com",
+      "name": "Catherine E. Medvene",
+      "title": "Associate",
+      "bio": "https://www.mayerbrown.com/en/people/m/catherine-medvene",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fb477fe20e008f03",
+      "firm": "mayerbrown.com",
+      "name": "Clarence D. Long IV",
+      "title": "Staff Attorney",
+      "bio": "https://www.mayerbrown.com/en/people/l/long-iv-clarence-d",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b6b67b12d6c01664",
+      "firm": "mayerbrown.com",
+      "name": "Daniel D. Queen",
+      "title": "Partner",
+      "bio": "https://www.mayerbrown.com/en/people/q/queen-daniel-d",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3fdbb146ae384f57",
+      "firm": "mayerbrown.com",
+      "name": "Douglas A. Smith",
+      "title": "Counsel",
+      "bio": "https://www.mayerbrown.com/en/people/s/douglas-smith",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "86cdb5f914176ae7",
+      "firm": "mayerbrown.com",
+      "name": "Emilee Houghton",
+      "title": "Associate",
+      "bio": "https://www.mayerbrown.com/en/people/h/emilee-houghton",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6bc4bcbc611a5d21",
+      "firm": "mayerbrown.com",
+      "name": "Evan M. Wooten",
+      "title": "Counsel",
+      "bio": "https://www.mayerbrown.com/en/people/w/wooten-evan-m",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "cd6e523c1d8ff0bb",
+      "firm": "mayerbrown.com",
+      "name": "James C. Williams",
+      "title": "Senior Counsel",
+      "bio": "https://www.mayerbrown.com/en/people/w/williams-james-c",
+      "missing": [
+        "LLM"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "60eec9429ed407b9",
+      "firm": "mayerbrown.com",
+      "name": "Joseph Jay",
+      "title": "Partner",
+      "bio": "https://www.mayerbrown.com/en/people/j/joseph-jay",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1b3d7dce7effda56",
+      "firm": "mayerbrown.com",
+      "name": "Katie Justison",
+      "title": "Associate",
+      "bio": "https://www.mayerbrown.com/en/people/j/katie-justison",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e1aa25fc53b2db8d",
+      "firm": "mayerbrown.com",
+      "name": "Kelly B. Kramer",
+      "title": "Partner",
+      "bio": "https://www.mayerbrown.com/en/people/k/kramer-kelly-b",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4349f000c6d0e8aa",
+      "firm": "mayerbrown.com",
+      "name": "Maureen J. Gorman",
+      "title": "Partner",
+      "bio": "https://www.mayerbrown.com/en/people/g/gorman-maureen-j",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c642b28323e15881",
+      "firm": "mayerbrown.com",
+      "name": "Meghaan C. Madriz",
+      "title": "Partner",
+      "bio": "https://www.mayerbrown.com/en/people/m/meghaan-madriz",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d9b7075c5c7bb0f2",
+      "firm": "mayerbrown.com",
+      "name": "Morgan Dickerson",
+      "title": "Associate",
+      "bio": "https://www.mayerbrown.com/en/people/d/morgan-dickerson",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c5fa01552066b1a1",
+      "firm": "mayerbrown.com",
+      "name": "Philip S. Runkel",
+      "title": "Counsel",
+      "bio": "https://www.mayerbrown.com/en/people/r/philip-runkel",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "cdc5acf9b3e42401",
+      "firm": "mayerbrown.com",
+      "name": "Rebecca R. Heller",
+      "title": "Associate",
+      "bio": "https://www.mayerbrown.com/en/people/h/rebecca-heller",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d1811228798951bc",
+      "firm": "maynardnexsen.com",
+      "name": "Robert R. Kaplan",
+      "title": "Of Counsel",
+      "bio": "https://www.maynardnexsen.com/professionals-robert-kaplan",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2ce27a59bbba8d0a",
+      "firm": "mcguirewoods",
+      "name": "Joy C. Fuhr",
+      "title": "Partner",
+      "bio": "https://www.mcguirewoods.com/people/f/joy-c-fuhr/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9beee2db54d98ea1",
+      "firm": "mcguirewoods",
+      "name": "Lucia Graziano O'Connell",
+      "title": "Counsel",
+      "bio": "https://www.mcguirewoods.com/people/o/lucia-graziano-oconnell/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "137fbb7bd0edac34",
+      "firm": "mcguirewoods",
+      "name": "M. Ann Neil Cosby",
+      "title": "Counsel",
+      "bio": "https://www.mcguirewoods.com/people/c/m-ann-neil-cosby/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9fd75594acbec13c",
+      "firm": "mcguirewoods",
+      "name": "Rosanna A. Koppelmann",
+      "title": "Senior Director of Talent Development and Diversity Initiatives",
+      "bio": "https://www.mcguirewoods.com/people/k/rosanna-a-koppelmann/",
+      "missing": [
+        "PhD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1b402d223895240f",
+      "firm": "mcguirewoods",
+      "name": "V. Kathleen Dougherty",
+      "title": "Partner",
+      "bio": "https://www.mcguirewoods.com/people/d/v-kathleen-dougherty/",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "46f40f3075412e01",
+      "firm": "michaelbest.com",
+      "name": "Daniel R. Borchert",
+      "title": "Partner",
+      "bio": "https://www.michaelbest.com/people/daniel-borchert/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "196bd612f046442f",
+      "firm": "michaelbest.com",
+      "name": "Evan Lonergan",
+      "title": "Associate",
+      "bio": "https://www.michaelbest.com/people/evan-lonergan/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e9190771d4d46c46",
+      "firm": "michaelbest.com",
+      "name": "Richard F. Ensor",
+      "title": "Partner",
+      "bio": "https://www.michaelbest.com/people/richard-ensor/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bbe1526886cf12fa",
+      "firm": "milbank.com",
+      "name": "Barrett Mills",
+      "title": "Associate",
+      "bio": "https://www.milbank.com/en/professionals/barrett-mills.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ad975ecf734dbddf",
+      "firm": "milbank.com",
+      "name": "Chloe Wang",
+      "title": "Associate",
+      "bio": "https://www.milbank.com/en/professionals/chloe-wang.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d06d745ada9f8bd0",
+      "firm": "milbank.com",
+      "name": "Gurbir S. Grewal",
+      "title": "Partner",
+      "bio": "https://www.milbank.com/en/professionals/gurbir-s-grewal.html",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ffb3ab0857cb46b2",
+      "firm": "milbank.com",
+      "name": "Zois Manaris",
+      "title": "Associate",
+      "bio": "https://www.milbank.com/en/professionals/zois-manaris.html",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4f6da927bbe6bd9e",
+      "firm": "mintz.com",
+      "name": "Daniel A. Cody",
+      "title": "Member",
+      "bio": "https://www.mintz.com/our-people/daniel-cody",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "683238a474e4fe97",
+      "firm": "mintz.com",
+      "name": "Dominic J. Picca",
+      "title": "Member",
+      "bio": "https://www.mintz.com/our-people/dominic-j-picca",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ae15ffc5cb1af7db",
+      "firm": "mintz.com",
+      "name": "Josephine Shawver",
+      "title": "Knowledge Management and Innovation Associate Attorney",
+      "bio": "https://www.mintz.com/our-people/josephine-shawver",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7f64e51b692c7746",
+      "firm": "mintz.com",
+      "name": "Sean Masterson",
+      "title": "Director of Practice Management",
+      "bio": "https://www.mintz.com/our-people/sean-masterson",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1af05f25de6683ac",
+      "firm": "mintz.com",
+      "name": "William C. Rose",
+      "title": "Special Counsel",
+      "bio": "https://www.mintz.com/our-people/william-c-rose",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "807523b6003bdc39",
+      "firm": "mofo.com",
+      "name": "Daniel Farraye",
+      "title": "Associate",
+      "bio": "https://www.mofo.com/people/daniel-farraye",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9b70834549093751",
+      "firm": "mofo.com",
+      "name": "Fitz B. Collings",
+      "title": "Partner",
+      "bio": "https://www.mofo.com/people/fitz-collings",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7277edf81bbde4a0",
+      "firm": "mofo.com",
+      "name": "Jeff Jaeckel",
+      "title": "Chair of Global Antitrust Law Practice Group",
+      "bio": "https://www.mofo.com/people/jeff-jaeckel",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ed77c9e6490220cd",
+      "firm": "mofo.com",
+      "name": "Sam M. Habein",
+      "title": "Associate",
+      "bio": "https://www.mofo.com/people/sam-habein",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1534bedc2a2f05b9",
+      "firm": "mofo.com",
+      "name": "Scott Lesmes",
+      "title": "Partner",
+      "bio": "https://www.mofo.com/people/scott-lesmes",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "61d472b19ebbb5d9",
+      "firm": "mololamken.com",
+      "name": "Christian Bale",
+      "title": "Associate",
+      "bio": "https://www.mololamken.com/professionals-christian-bale",
+      "missing": [
+        "BA",
+        "MPP"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e05ca9a6faddd049",
+      "firm": "mvalaw.com",
+      "name": "Erica L. Bakies",
+      "title": "Member, Government Contracts",
+      "bio": "https://www.mvalaw.com/people-EricaBakies",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "abe48657f28462e6",
+      "firm": "mvalaw.com",
+      "name": "Miles J. Reynolds",
+      "title": "Associate, Corporate",
+      "bio": "https://www.mvalaw.com/people-MilesReynolds",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "61ccc479d190da2a",
+      "firm": "mwe.com",
+      "name": "Daniel J. Bell",
+      "title": "Partner",
+      "bio": "https://www.mcdermottlaw.com/people/daniel-j-bell/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4639a51ee1514f7c",
+      "firm": "mwe.com",
+      "name": "Daniel P. Graham",
+      "title": "Partner",
+      "bio": "https://www.mcdermottlaw.com/people/daniel-p-graham/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2d7d57f4bf1405ea",
+      "firm": "mwe.com",
+      "name": "Ethan Downs-Decker",
+      "title": "Associate",
+      "bio": "https://www.mcdermottlaw.com/people/ethan-downs-decker/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "920bf4dcc1fc2817",
+      "firm": "mwe.com",
+      "name": "Frank P. Steinherr",
+      "title": "Partner",
+      "bio": "https://www.mcdermottlaw.com/people/frank-p-steinherr/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "61ebf9479087fc64",
+      "firm": "mwe.com",
+      "name": "Jenna F. Ray",
+      "title": "Associate",
+      "bio": "https://www.mcdermottlaw.com/people/jenna-f-ray/",
+      "missing": [
+        "MA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "60a9f29273780061",
+      "firm": "mwe.com",
+      "name": "Lydia G. Mrowiec",
+      "title": "Associate",
+      "bio": "https://www.mcdermottlaw.com/people/lydia-g-mrowiec/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3acfa68b0635ddbe",
+      "firm": "mwe.com",
+      "name": "Mark A. Baghdassarian",
+      "title": "Partner",
+      "bio": "https://www.mcdermottlaw.com/people/mark-a-baghdassarian/",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "78665c611e0e9049",
+      "firm": "mwe.com",
+      "name": "Paul M.G. Helms",
+      "title": "Partner",
+      "bio": "https://www.mcdermottlaw.com/people/paul-m-g-helms/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "552c9f6bce2c39d9",
+      "firm": "mwe.com",
+      "name": "Phoebe Flint",
+      "title": "Associate",
+      "bio": "https://www.mcdermottlaw.com/people/phoebe-flint/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "da9d04a73cd2a60e",
+      "firm": "mwe.com",
+      "name": "Sara E. Solfanelli",
+      "title": "Partner",
+      "bio": "https://www.mcdermottlaw.com/people/sara-e-solfanelli/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bcb0f2297fa347f2",
+      "firm": "mwe.com",
+      "name": "Will Plews-Ogan",
+      "title": "Associate",
+      "bio": "https://www.mcdermottlaw.com/people/will-plews-ogan/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3c28a859042b1d1b",
+      "firm": "nelsonmullins.com",
+      "name": "Dwayne Barrs",
+      "title": "Partner",
+      "bio": "https://www.nelsonmullins.com/professionals/dwayne-barrs",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "17419a690eb84e03",
+      "firm": "nelsonmullins.com",
+      "name": "Shaina Massie",
+      "title": "Partner",
+      "bio": "https://www.nelsonmullins.com/professionals/shaina-massie",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "44b7e4d2d6f27402",
+      "firm": "nixonpeabody.com",
+      "name": "Brianna Thompson",
+      "title": "Associate",
+      "bio": "https://www.nixonpeabody.com/people/thompson-brianna",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "67158941e78d6732",
+      "firm": "nixonpeabody.com",
+      "name": "Carmen Saab",
+      "title": "Associate",
+      "bio": "https://www.nixonpeabody.com/people/saab-carmen",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fcdd05d53d774d76",
+      "firm": "nixonpeabody.com",
+      "name": "Chloe Nichols",
+      "title": "Associate",
+      "bio": "https://www.nixonpeabody.com/people/nichols-chloe",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ef7623938b1a0fd2",
+      "firm": "nixonpeabody.com",
+      "name": "Kaitlyn B. Greene",
+      "title": "Counsel",
+      "bio": "https://www.nixonpeabody.com/people/greene-kaitlyn-b",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "72fb18dde0ffbc46",
+      "firm": "nixonpeabody.com",
+      "name": "Matthew L. Devendorf",
+      "title": "Associate",
+      "bio": "https://www.nixonpeabody.com/people/devendorf-matthew-l",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3d3ea36857c80b21",
+      "firm": "nixonpeabody.com",
+      "name": "Myra A. Benjamin",
+      "title": "Associate",
+      "bio": "https://www.nixonpeabody.com/people/benjamin-myra-a",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c197b28ea629941e",
+      "firm": "offitkurman.com",
+      "name": "Emma Shoemaker",
+      "title": "Attorney",
+      "bio": "https://offitkurman.com/emma-shoemaker",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8d945c6ff6ad7372",
+      "firm": "offitkurman.com",
+      "name": "Franklin C. Miller, Jr.",
+      "title": "Counsel",
+      "bio": "https://offitkurman.com/franklin-miller",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2b892d205e68ff09",
+      "firm": "offitkurman.com",
+      "name": "Jamie Eisner",
+      "title": "Attorney",
+      "bio": "https://offitkurman.com/jamie-eisner",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e8df1483db907a07",
+      "firm": "omm.com",
+      "name": "Billy Abbott",
+      "title": "Partner",
+      "bio": "https://www.omm.com/professionals/william-bryant-abbott/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fa343144b8e0dcc2",
+      "firm": "omm.com",
+      "name": "Colin Stanton",
+      "title": "Counsel",
+      "bio": "https://www.omm.com/professionals/colin-stanton/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bf64497a9e1c718e",
+      "firm": "omm.com",
+      "name": "Eleanor Gilbert Dunn",
+      "title": "Associate",
+      "bio": "https://www.omm.com/professionals/eleanor-gilbert-dunn/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5a0f625ce4b2ca59",
+      "firm": "omm.com",
+      "name": "Katie Falcone",
+      "title": "Associate",
+      "bio": "https://www.omm.com/professionals/kathryn-falcone/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "370b283b4e657293",
+      "firm": "omm.com",
+      "name": "Trevor T. Garmey",
+      "title": "Counsel",
+      "bio": "https://www.omm.com/professionals/trevor-garmey/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ee51e0bf387448ae",
+      "firm": "orrick.com",
+      "name": "Brenna Ferris Neustater",
+      "title": "Managing Associate",
+      "bio": "https://www.orrick.com/en/People/5/2/0/Brenna-Ferris-Neustater",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "497ca0761da315b3",
+      "firm": "orrick.com",
+      "name": "Eric Newman",
+      "title": "E & I Attorney",
+      "bio": "https://www.orrick.com/en/People/A/4/C/Eric-Newman",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b3e563d19fd61f3b",
+      "firm": "paulhastings.com",
+      "name": "Christopher A. Sickles",
+      "title": "Of Counsel",
+      "bio": "https://www.paulhastings.com/professionals/christophersickles",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "cc661dc24ce515ed",
+      "firm": "paulhastings.com",
+      "name": "David Brigleb",
+      "title": "Of Counsel",
+      "bio": "https://www.paulhastings.com/professionals/davidbrigleb",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9a6512761364db9f",
+      "firm": "paulweiss.com",
+      "name": "Caitlin Melchior",
+      "title": "Partner - Innovation and Intelligence Strategy",
+      "bio": "https://www.paulweiss.com/professionals/partners-and-counsel/caitlin-melchior",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "72c192ea988253aa",
+      "firm": "paulweiss.com",
+      "name": "Lesley Sun",
+      "title": "Law Clerk",
+      "bio": "https://www.paulweiss.com/professionals/associates/lesley-sun",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6641cf670f150547",
+      "firm": "paulweiss.com",
+      "name": "Matthew D. Stachel",
+      "title": "Partner",
+      "bio": "https://www.paulweiss.com/professionals/partners-and-counsel/matthew-d-stachel",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6090cd18dea6981f",
+      "firm": "paulweiss.com",
+      "name": "Miranda N. Gilbert",
+      "title": "Associate",
+      "bio": "https://www.paulweiss.com/professionals/associates/miranda-n-gilbert",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e96888798bd68ec5",
+      "firm": "paulweiss.com",
+      "name": "Robert F. Masella",
+      "title": "Partner",
+      "bio": "https://www.paulweiss.com/professionals/partners-and-counsel/robert-f-masella",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7ee7f94b71527232",
+      "firm": "paulweiss.com",
+      "name": "Scott Caravello",
+      "title": "Associate",
+      "bio": "https://www.paulweiss.com/professionals/associates/scott-caravello",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9d67e6a0d21f70a8",
+      "firm": "paulweiss.com",
+      "name": "Shannon Ryan",
+      "title": "Associate",
+      "bio": "https://www.paulweiss.com/professionals/associates/shannon-ryan",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "46770ac122447576",
+      "firm": "paulweiss.com",
+      "name": "Sraavya Poonuganti",
+      "title": "Associate",
+      "bio": "https://www.paulweiss.com/professionals/associates/sraavya-poonuganti",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9fbfa9fe2be40d75",
+      "firm": "pbwt.com",
+      "name": "Robert J. Cleary",
+      "title": "Of Counsel",
+      "bio": "https://www.pbwt.com/robert-j-cleary",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "893e83cdbb432114",
+      "firm": "perkinscoie.com",
+      "name": "Jonathan P. Goddard",
+      "title": "Partner, US Lead, Projects, Energy, Environment & Resources",
+      "bio": "https://www.ashurstperkinscoie.com/en/people/jonathan-goddard/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "71933f72ca2a07d3",
+      "firm": "pillsburylaw.com",
+      "name": "Christina F. Pearson",
+      "title": "Partner",
+      "bio": "https://www.pillsburylaw.com/en/lawyers/christina-pearson.html",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e03b7b4c46b46b18",
+      "firm": "pillsburylaw.com",
+      "name": "Robert C.F. Pérez",
+      "title": "Attorney",
+      "bio": "https://www.pillsburylaw.com/en/lawyers/robert-perez.html",
+      "missing": [
+        "BS",
+        "JD",
+        "MA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f9b940e25f2bec45",
+      "firm": "polsinelli.com",
+      "name": "Carlen C. Sellers",
+      "title": "Paralegal",
+      "bio": "https://www.polsinelli.com/carlen-c-sellers",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8d2c90efd2ab8bb7",
+      "firm": "polsinelli.com",
+      "name": "Kurt R. Erskine",
+      "title": "Shareholder",
+      "bio": "https://www.polsinelli.com/kurt-r-erskine",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d5a922e1b36a8231",
+      "firm": "polsinelli.com",
+      "name": "Sarah Morain",
+      "title": "Associate",
+      "bio": "https://www.polsinelli.com/sarah-morain",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "beb464a77db03590",
+      "firm": "polsinelli.com",
+      "name": "Tessa B. Tilton",
+      "title": "Associate",
+      "bio": "https://www.polsinelli.com/tessa-b-tilton",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "28e048d8e35af441",
+      "firm": "proskauer.com",
+      "name": "Julia N. Sullivan",
+      "title": "Associate",
+      "bio": "https://www.proskauer.com/professionals/julia-sullivan",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "300f5d96c8d6e0b5",
+      "firm": "proskauer.com",
+      "name": "Lara H. Feder",
+      "title": "Associate",
+      "bio": "https://www.proskauer.com/professionals/lara-feder",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "008c16624c1c8515",
+      "firm": "proskauer.com",
+      "name": "Paul V. Possinger",
+      "title": "Partner",
+      "bio": "https://www.proskauer.com/professionals/paul-possinger",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dc15430cb9373c4f",
+      "firm": "quarles.com",
+      "name": "Christopher McWhinney",
+      "title": "Of Counsel",
+      "bio": "https://www.quarles.com/people/christopher-mcwhinney",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b60b29d32d6d9069",
+      "firm": "rc.com",
+      "name": "Brian M. Flaherty",
+      "title": "Partner",
+      "bio": "https://www.rc.com/brian-m-flaherty",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f4ea594dfdb3b75c",
+      "firm": "rc.com",
+      "name": "J. Tyler Butts",
+      "title": "Partner",
+      "bio": "https://www.rc.com/j-tyler-butts",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2d6e76dbb99311c7",
+      "firm": "rc.com",
+      "name": "Thomas P. Cody",
+      "title": "Of Counsel",
+      "bio": "https://www.rc.com/thomas-p-cody",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7e26f200f1f0afbf",
+      "firm": "rc.com",
+      "name": "Victor Carlo Carreno",
+      "title": "Associate",
+      "bio": "https://www.rc.com/victor-carlo-carreno",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b9d3b1e8eb18981d",
+      "firm": "reedsmith.com",
+      "name": "Selina P. Coleman",
+      "title": "Partner",
+      "bio": "https://www.reedsmith.com/our-people/selina-p-coleman/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3242b8cbb512f52e",
+      "firm": "rjo.com",
+      "name": "Dennis J. Callahan",
+      "title": "Shareholder",
+      "bio": "https://www.rjo.com/attorneys/dennis-j-callahan/",
+      "missing": [
+        "JD",
+        "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "22701c935bcb077c",
+      "firm": "rjo.com",
+      "name": "Lisa N. Himes",
+      "title": "Of Counsel",
+      "bio": "https://www.rjo.com/attorneys/lisa-n-himes/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f2ff93b7a54e4cd9",
+      "firm": "ropesgray.com",
+      "name": "Justin Kliger",
+      "title": "Partner",
+      "bio": "https://www.ropesgray.com/en/people/k/justin-kliger",
+      "missing": [
+        "BA",
+        "MS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a0f5222a1da707ce",
+      "firm": "saul.com",
+      "name": "Mary Hutchings Davidson",
+      "title": "Attorney",
+      "bio": "https://www.saul.com/professionals/mary-hutchings-davidson",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1d5e6bde9b65ddd6",
+      "firm": "saul.com",
+      "name": "Peter Nanov",
+      "title": "Counsel",
+      "bio": "https://www.saul.com/professionals/peter-nanov",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d2acd62fd0c8781f",
+      "firm": "sewkis.com",
+      "name": "Anna C. Weigand",
+      "title": "Counsel",
+      "bio": "https://www.sewkis.com/people/anna-weigand/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "da3243890dbe8e82",
+      "firm": "seyfarth.com",
+      "name": "Bailey G. Green",
+      "title": "Associate",
+      "bio": "https://www.seyfarth.com/people/bailey-g-green.html",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "7ddcf3503cdc4ae6",
+      "firm": "seyfarth.com",
+      "name": "Bradford R. Lenox",
+      "title": "Partner",
+      "bio": "https://www.seyfarth.com/people/bradford-r-lenox.html",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "84a60a249bcd221e",
+      "firm": "seyfarth.com",
+      "name": "Charles E. Wall",
+      "title": "Partner",
+      "bio": "https://www.seyfarth.com/people/charles-e-wall.html",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f8d111b3b3be0c45",
+      "firm": "seyfarth.com",
+      "name": "Christy E. Kiely",
+      "title": "Partner",
+      "bio": "https://www.seyfarth.com/people/christy-e-kiely.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "797514a1c33b2183",
+      "firm": "seyfarth.com",
+      "name": "Meghan A. Douris",
+      "title": "Partner",
+      "bio": "https://www.seyfarth.com/people/meghan-a-douris.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f8b9c5922ef6fae3",
+      "firm": "seyfarth.com",
+      "name": "Sara Beiro Farabow",
+      "title": "Partner",
+      "bio": "https://www.seyfarth.com/people/sara-beiro-farabow.html",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6c85c39d52d5fa9d",
+      "firm": "seyfarth.com",
+      "name": "Wendy Thomas Wendrowski",
+      "title": "Senior Counsel",
+      "bio": "https://www.seyfarth.com/people/wendy-thomas-wendrowski.html",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "0afd1aa2f06df5b0",
+      "firm": "seyfarth.com",
+      "name": "William C. Gaskins Jr.",
+      "title": "Associate",
+      "bio": "https://www.seyfarth.com/people/william-c-gaskins-jr.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ed278d4c0e9f3172",
+      "firm": "sgrlaw.com",
+      "name": "Donald P. Boyle Jr.",
+      "title": "Counsel",
+      "bio": "https://www.sgrlaw.com/attorneys/donald-boyle",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5c846a533cb1c509",
+      "firm": "sgrlaw.com",
+      "name": "Wheaton P. Webb",
+      "title": "Senior Associate",
+      "bio": "https://www.sgrlaw.com/attorneys/webb-wheaton",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ae4659ccf3bcafc2",
+      "firm": "sheppard.com",
+      "name": "Ashley Wheelock",
+      "title": "Partner",
+      "bio": "https://www.sheppard.com/people/ashley-wheelock",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8234754fca1b7c5e",
+      "firm": "sidley.com",
+      "name": "Kathleen S. Collins",
+      "title": "Associate",
+      "bio": "https://www.sidley.com/en/people/c/collins-kathleen-s",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "1175dea8b1af6f7f",
+      "firm": "spencerfane.com",
+      "name": "John P. Cunningham",
+      "title": "Partner",
+      "bio": "https://www.spencerfane.com/professionals/john-cunningham/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "838b4b23182e4794",
+      "firm": "spencerfane.com",
+      "name": "Terry Cipoletti",
+      "title": "Of Counsel",
+      "bio": "https://www.spencerfane.com/professionals/terry-cipoletti/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bd5a808ce93ecc49",
+      "firm": "spencerfane.com",
+      "name": "Troy Rackham",
+      "title": "Partner",
+      "bio": "https://www.spencerfane.com/professionals/troy-rackham/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b29b5669e13196fe",
+      "firm": "squirepattonboggs.com",
+      "name": "S. Cass Weiland",
+      "title": "Senior Partner",
+      "bio": "https://www.squirepattonboggs.com/our-people/s-cass-weiland/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "41963af043290795",
+      "firm": "stblaw.com",
+      "name": "Clare DaBaldo",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/clare-dabaldo/",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "479859fc096f03b9",
+      "firm": "stblaw.com",
+      "name": "Damian P. Gallagher",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/damian-p-gallagher/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2ab4c5e9a2951ccc",
+      "firm": "stblaw.com",
+      "name": "Declan Lawson",
+      "title": "Law Clerk",
+      "bio": "https://www.stblaw.com/our-team/associates/declan-lawson/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8c46c90223415d4d",
+      "firm": "stblaw.com",
+      "name": "Guanxiong Xu",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/guanxiong-xu/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "04464ec656f66761",
+      "firm": "stblaw.com",
+      "name": "Jordon S. Pollard",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/jordon-s-pollard/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fbe4d88aa7f7b971",
+      "firm": "stblaw.com",
+      "name": "Kyle Ahlgren",
+      "title": "Counsel",
+      "bio": "https://www.stblaw.com/our-team/counsel/kyle-ahlgren/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "eeb1b209c88661af",
+      "firm": "stblaw.com",
+      "name": "Lawrence P. Natke",
+      "title": "Partner",
+      "bio": "https://www.stblaw.com/our-team/partners/lawrence-p-natke/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d47554f7e2555794",
+      "firm": "stblaw.com",
+      "name": "Mark R. Marzziotti",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/mark-r-marzziotti/",
+      "missing": [
+        "BBA",
+        "MAcc"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "63383b4824843e4d",
+      "firm": "stblaw.com",
+      "name": "Meredith H. O’Donnell",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/meredith-h-o-donnell/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "f9614dcf1835e156",
+      "firm": "stblaw.com",
+      "name": "Nicholas Tinker",
+      "title": "Associate",
+      "bio": "https://www.stblaw.com/our-team/associates/nicholas-tinker/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "78e6426d8ffd9f25",
+      "firm": "steptoe.com",
+      "name": "Carl Hahn",
+      "title": "Partner",
+      "bio": "https://www.steptoe.com/en/lawyers/carl-hahn.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d4b258c2fbd831aa",
+      "firm": "sternekessler.com",
+      "name": "Cristen A. Corry",
+      "title": "Associate",
+      "bio": "https://www.sternekessler.com/professionals/cristen-a-corry/",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "18a6ba5db35bd71e",
+      "firm": "sternekessler.com",
+      "name": "Julia Seeley-Hall",
+      "title": "Manager, Trademark Team",
+      "bio": "https://www.sternekessler.com/professionals/julia-seeley-hall/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "4ad544ec62d1c403",
+      "firm": "sternekessler.com",
+      "name": "Michael F. Guzzano",
+      "title": "Associate",
+      "bio": "https://www.sternekessler.com/professionals/michael-f-guzzano/",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e2177c7c71048627",
+      "firm": "sternekessler.com",
+      "name": "Nirav N. Desai",
+      "title": "Director",
+      "bio": "https://www.sternekessler.com/professionals/nirav-n-desai/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8fdfe0d4dc2cf676",
+      "firm": "sternekessler.com",
+      "name": "Paige E. Cloud",
+      "title": "Associate",
+      "bio": "https://www.sternekessler.com/professionals/paige-e-cloud/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9901aedad42467ca",
+      "firm": "sternekessler.com",
+      "name": "Paul A. Ainsworth",
+      "title": "Director",
+      "bio": "https://www.sternekessler.com/professionals/paul-ainsworth/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "99752550d73230be",
+      "firm": "sternekessler.com",
+      "name": "Shane D. Grzegorczyk",
+      "title": "Paralegal",
+      "bio": "https://www.sternekessler.com/professionals/shane-d-grzegorczyk/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2d2f362a5b66a4d6",
+      "firm": "stevenslee.com",
+      "name": "Edward C. Wipper",
+      "title": "Shareholder",
+      "bio": "https://www.stevenslee.com/professional/edward-c-wipper/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6211a2303809f8d0",
+      "firm": "stevenslee.com",
+      "name": "Ernie Choquette",
+      "title": "Chairman",
+      "bio": "https://www.stevenslee.com/professional/ernie-choquette/",
+      "missing": [
+        "LLM"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c18d2bc9efaf7298",
+      "firm": "stevenslee.com",
+      "name": "Francis J. Brennan, III",
+      "title": "Shareholder",
+      "bio": "https://www.stevenslee.com/professional/francis-j-brennan-iii/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bd044080abf9132c",
+      "firm": "stevenslee.com",
+      "name": "Trevor A. York",
+      "title": "Associate",
+      "bio": "https://www.stevenslee.com/professional/trevor-york/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "26b0d3bf0153c8f9",
+      "firm": "stevenslee.com",
+      "name": "Windley Hofler Walden",
+      "title": "Director - Professional Development and Associate Recruiting",
+      "bio": "https://www.stevenslee.com/professional/windley-hofler-walden/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "563fce59100393b7",
+      "firm": "stinson.com",
+      "name": "David M. Janet",
+      "title": "Of Counsel",
+      "bio": "https://www.stinson.com/people-DavidJanet",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fad3542338fd9ef0",
+      "firm": "stradley.com",
+      "name": "J. Stephen Feinour Jr.",
+      "title": "Partner",
+      "bio": "https://www.stradley.com/j-stephen-feinour-jr",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ef51da14efee77cf",
+      "firm": "stradley.com",
+      "name": "Michael E. Schapiro",
+      "title": "Partner",
+      "bio": "https://www.stradley.com/michael-e-schapiro",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5d4c6cc97b06dd52",
+      "firm": "stradley.com",
+      "name": "Thomas L. Hanley",
+      "title": "Partner",
+      "bio": "https://www.stradley.com/thomas-l-hanley",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "460aefd3fe0b38c4",
+      "firm": "sullivanlaw.com",
+      "name": "Cameron N. Cosby",
+      "title": "Partner",
+      "bio": "https://www.sullivanlaw.com/cameron-n-cosby",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ceac286b22e2003a",
+      "firm": "swlaw.com",
+      "name": "Mary D. Hallerman",
+      "title": "Partner",
+      "bio": "https://www.swlaw.com/people/mary_hallerman/",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "c829dc859d17bab1",
+      "firm": "swlaw.com",
+      "name": "Matthew P. Chiarello",
+      "title": "Partner",
+      "bio": "https://www.swlaw.com/people/matthew_chiarello/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fdc7e73d27726936",
+      "firm": "taftlaw.com",
+      "name": "Brian J. Levy",
+      "title": "Partner Atlanta",
+      "bio": "https://www.taftlaw.com/people/brian-levy/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "d9a5d03c5422baf6",
+      "firm": "thompsoncoburn.com",
+      "name": "Haley M. Kavanaugh",
+      "title": "Associate",
+      "bio": "https://www.thompsoncoburn.com/people/haley-m-kavanaugh/",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "8fc14a0c1d942cae",
+      "firm": "troutman.com",
+      "name": "Carlin A. McCrory",
+      "title": "Associate",
+      "bio": "https://www.troutman.com/professionals/carlin-a-mccrory/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2f25812f871bc3cd",
+      "firm": "troutman.com",
+      "name": "Robert E. Baute, Jr.",
+      "title": "Partner",
+      "bio": "https://www.troutman.com/professionals/robert-e-baute-jr/",
+      "missing": [
+        "JD",
+        "MPP"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "434423ed692bbd4a",
+      "firm": "vedder.com",
+      "name": "Matthew R. Keehn",
+      "title": "Associate",
+      "bio": "https://www.vedder.com/people/matthew-r-keehn/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "fcaed69f42d0d29d",
+      "firm": "whitecase.com",
+      "name": "Arianna Talaie",
+      "title": "Associate",
+      "bio": "https://www.whitecase.com/people/arianna-talaie",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "5e9039740eb54eb6",
+      "firm": "whitecase.com",
+      "name": "David Johansen",
+      "title": "Partner",
+      "bio": "https://www.whitecase.com/people/david-johansen",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "06ef2e65ba9d1914",
+      "firm": "whitecase.com",
+      "name": "Gregory Starner",
+      "title": "Partner",
+      "bio": "https://www.whitecase.com/people/gregory-starner",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "6011c7a6c9ca4826",
+      "firm": "whitecase.com",
+      "name": "Jacqueline L. Chung",
+      "title": "Partner",
+      "bio": "https://www.whitecase.com/people/jacqueline-chung",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "752e16832c2d73db",
+      "firm": "whitecase.com",
+      "name": "Kenneth R. Barr",
+      "title": "Counsel",
+      "bio": "https://www.whitecase.com/people/kenneth-barr",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a8dd94d9799abd8c",
+      "firm": "whitecase.com",
+      "name": "Lubna Alamri",
+      "title": "Associate",
+      "bio": "https://www.whitecase.com/people/lubna-alamri",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "10e5b1e9aa701bdd",
+      "firm": "whitecase.com",
+      "name": "Thomas MacWright",
+      "title": "Partner",
+      "bio": "https://www.whitecase.com/people/thomas-macwright",
+      "missing": [
+        "BS"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a6edcb15f8a09b0e",
+      "firm": "wiley.law",
+      "name": "Brandis L. Zehr",
+      "title": "Partner",
+      "bio": "https://www.wiley.law/people-BrandiZehr",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "cbac344e331ea76d",
+      "firm": "wiley.law",
+      "name": "Gabby Vance",
+      "title": "Associate",
+      "bio": "https://www.wiley.law/people-Gabby-Vance",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "afb722cb1ca45ae8",
+      "firm": "wiley.law",
+      "name": "Megan L. Brown",
+      "title": "Partner",
+      "bio": "https://www.wiley.law/people-MeganBrown",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "b706521087551a0c",
+      "firm": "wiley.law",
+      "name": "Peter Rechter",
+      "title": "Partner",
+      "bio": "https://www.wiley.law/people-PeterRechter",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "0640bc528c619afe",
+      "firm": "wiley.law",
+      "name": "Sarah E. Simonetti",
+      "title": "Associate",
+      "bio": "https://www.wiley.law/people-SarahSimonetti",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "e69c47d86389806c",
+      "firm": "wiley.law",
+      "name": "Scott Nuzum",
+      "title": "Special Counsel",
+      "bio": "https://www.wiley.law/people-ScottNuzum",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dfe26f151247713d",
+      "firm": "wiley.law",
+      "name": "Sophia Brodnax",
+      "title": "Associate",
+      "bio": "https://www.wiley.law/people-SophiaBrodnax",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "26d9523b718eb41a",
+      "firm": "williamsmullen.com",
+      "name": "Anna T. Birkenheier",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/anna-t-birkenheier",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a7f748d29bd09f69",
+      "firm": "williamsmullen.com",
+      "name": "Charles B. Alvis",
+      "title": "Of Counsel",
+      "bio": "https://www.williamsmullen.com/people/charles-b-alvis",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "9181c07524d8472f",
+      "firm": "williamsmullen.com",
+      "name": "Edward R. \"Ned\" Turnbull",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/edward-r-ned-turnbull",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a206e27da9598f6f",
+      "firm": "williamsmullen.com",
+      "name": "Eileen Setien Jackson",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/eileen-setien-jackson",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "0081b22c25fb2a2e",
+      "firm": "williamsmullen.com",
+      "name": "Kathy A. Lawrence",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/kathy-lawrence",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "274165a4f021fa7d",
+      "firm": "williamsmullen.com",
+      "name": "Philip J. Delano, CPA",
+      "title": "Senior Associate",
+      "bio": "https://www.williamsmullen.com/people/philip-j-delano",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2347c7bc0e1b44b2",
+      "firm": "williamsmullen.com",
+      "name": "R. Joseph Noble",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/r-joseph-noble",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "bc09c2742915725a",
+      "firm": "williamsmullen.com",
+      "name": "Ryan C. Kenrick",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/ryan-c-kenrick",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ae895715f914ef90",
+      "firm": "williamsmullen.com",
+      "name": "Scott H. Richter",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/scott-h-richter",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a0bc3ceba3f89d1d",
+      "firm": "williamsmullen.com",
+      "name": "Shianne R. Watson",
+      "title": "Associate",
+      "bio": "https://www.williamsmullen.com/people/shianne-r-watson",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "a226bab9aa1cb256",
+      "firm": "williamsmullen.com",
+      "name": "Stefanie A. Felitto",
+      "title": "Senior Associate",
+      "bio": "https://www.williamsmullen.com/people/stefanie-felitto",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "0d7c6fc2839ab6f3",
+      "firm": "williamsmullen.com",
+      "name": "Thomas R. Frantz",
+      "title": "Partner",
+      "bio": "https://www.williamsmullen.com/people/thomas-r-frantz",
+      "missing": [
+        "BBA",
+        "JD",
+        "LLM"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ff75b4fb462fc80b",
+      "firm": "williamsmullen.com",
+      "name": "Tyler S. Johnson",
+      "title": "Senior Associate",
+      "bio": "https://www.williamsmullen.com/people/tyler-s-johnson",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "597d3993fb71f4cd",
+      "firm": "williamsmullen.com",
+      "name": "Xiang \"Cathy\" Zhang",
+      "title": "Senior Associate",
+      "bio": "https://www.williamsmullen.com/people/xiang-cathy-zhang",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2693f572e54cc59a",
+      "firm": "womblebonddickinson.com",
+      "name": "Eudora F. S. Arthur",
+      "title": "Associate",
+      "bio": "https://www.womblebonddickinson.com/us/people/eudora-f-s-arthur",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "2110f1cbedbc8c15",
+      "firm": "womblebonddickinson.com",
+      "name": "Sara Miller",
+      "title": "Associate",
+      "bio": "https://www.womblebonddickinson.com/us/people/sara-miller",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "07a3dc51222d5885",
+      "firm": "womblebonddickinson.com",
+      "name": "William Heikkinen",
+      "title": "Senior Counsel",
+      "bio": "https://www.womblebonddickinson.com/us/people/william-heikkinen",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "dbd81843b338c5d0",
+      "firm": "womblebonddickinson.com",
+      "name": "Wilson Collins",
+      "title": "Associate",
+      "bio": "https://www.womblebonddickinson.com/us/people/wilson-collins",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "ab2eabc2242160d2",
+      "firm": "wsgr.com",
+      "name": "Betty C. Rowe",
+      "title": "Senior Counsel",
+      "bio": "https://www.wsgr.com/en/people/betty-c-rowe.html",
+      "missing": [
+        "BA",
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "723df672d96a090e",
+      "firm": "wsgr.com",
+      "name": "Kate McCarthy",
+      "title": "Senior Counsel",
+      "bio": "https://www.wsgr.com/en/people/kate-mccarthy.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "adf9f9e373f64828",
+      "firm": "wsgr.com",
+      "name": "Mark A. Hayden",
+      "title": "Associate",
+      "bio": "https://www.wsgr.com/en/people/mark-a-hayden.html",
+      "missing": [
+        "BBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "0f3cf4fc29a35f07",
+      "firm": "wsgr.com",
+      "name": "Mark Bass",
+      "title": "Partner",
+      "bio": "https://www.wsgr.com/en/people/mark-bass.html",
+      "missing": [
+        "BA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "3f121139044e9646",
+      "firm": "wsgr.com",
+      "name": "Tim Broas",
+      "title": "Senior Of Counsel",
+      "bio": "https://www.wsgr.com/en/people/tim-broas.html",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    }
+  ]
+}

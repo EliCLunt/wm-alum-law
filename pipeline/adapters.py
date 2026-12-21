@@ -49,14 +49,14 @@ def great_jakes_bio(client, url):
 
     response = client.raw(GREAT_JAKES + urlsplit(url).path, _great_jakes_headers(client.firm))
     if response.status != 200:
-        return Response(response.status, url, issue=response.issue)
+        return Response(response.status, url, issue=response.issue, via=response.via)
     try:
         records = json.loads(response.body)["content"]
         person = records[0]["_source"]
     except (ValueError, KeyError, IndexError, TypeError):
-        return Response(0, url, issue="API record unreadable")
+        return Response(0, url, issue="API record unreadable", via=response.via)
     if person.get("post_type") != "person" or not person.get("post_title"):
-        return Response(404, url)
+        return Response(404, url, via=response.via)
     name = escape(person["post_title"])
     titles = "".join(f'<p class="position">{escape(term)}</p>' for term in _terms(person.get("position"))[:1])
     offices = "".join(
@@ -84,4 +84,4 @@ def great_jakes_bio(client, url):
         f"<section><h2>Practices</h2><ul>{practices}</ul></section>"
         f"<section>{body}</section></main></body></html>"
     )
-    return Response(200, url, html.encode())
+    return Response(200, url, html.encode(), via=response.via)

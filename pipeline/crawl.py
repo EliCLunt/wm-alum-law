@@ -1,9 +1,11 @@
 import time
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 from .common import CACHE, CONFIG, read_json, write_json
 from .discover import FirmClient, discover, profile_key, unique_profiles
+from .evasion import budget_for
 from .extract import extract, is_profile
 
 DAY = 86_400
@@ -44,12 +46,25 @@ def fetch_bio(client, url, firm, conditional=None):
 def crawl_firm(firm, existing, seed_urls, options, model, search_key):
     now = int(time.time())
     day = datetime.now(timezone.utc).date().isoformat()
+    utc_day = day
     path = Path(options.cache) / (firm["id"] + ".json")
     state = read_json(path, {})
     if state.get("version") != CACHE_VERSION:
         state = {"version": CACHE_VERSION, "pages": {}}
     pages = state["pages"]
-    client = FirmClient(firm, getattr(options, "budget", 240))
+    client = FirmClient(firm, budget_for(firm, getattr(options, "budget", 240)))
+    # Recon every run: probe the live origin, classify the blocker, then warm up
+    # the sticky session before any /people request (report sections 2 and 10).
+    try:
+        state["recon"] = client.recon(force=getattr(options, "recon", False))
+        state["plan"] = client.plan
+        write_json(Path(options.cache) / (firm["id"] + ".recon.json"), state["recon"])
+        write_json(Path(options.cache) / (firm["id"] + ".plan.json"), state["plan"])
+        client.warmup()
+    except Exception as error:  # Recon must never stop a firm's crawl.
+        state["recon"] = {"checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                          "detector": "unknown", "error": f"{type(error).__name__}: {error}"}
+    via = Counter()
     originals = unique_profiles((record["bio"] for record in existing), firm)
     seeds = unique_profiles(seed_urls, firm)
     tracked = set(originals)
@@ -118,10 +133,19 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
             page.pop("etag", None)
             page.pop("modified", None)
         outcome = fetch_bio(client, page["url"], firm, None if options.force or recheck else page)
+        via[outcome.via or "identified"] += 1
+        fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
         transient = transient + 1 if outcome.status in {0, 500, 502, 503, 504} else 0
         if outcome.status == 304:
             page["checked"] = now
+            page["fetched_at"] = fetched_at
             if page.get("candidate"):
+                page["candidate"].update({
+                    "fetched_at": fetched_at, "http_status": 304,
+                    "source_url": page["url"], "final_url": outcome.url,
+                    "via": outcome.via or "identified",
+                    "proxy_asn": (client.evasion.proxy or {}).get("label", ""),
+                })
                 page["verified_on"] = day
                 if model.version and page.get("taxonomy_by") != model.version and model.enrich(page["candidate"]):
                     page["taxonomy_by"] = model.version
@@ -145,9 +169,16 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
                     page.pop("taxonomy_by", None)
                 if model.version and page.get("taxonomy_by") != model.version and model.enrich(result):
                     page["taxonomy_by"] = model.version
-                result.update({"firm": firm["id"], "bio": outcome.url})
+                result.update({
+                    "firm": firm["id"], "bio": outcome.url,
+                    "fetched_at": fetched_at, "http_status": outcome.status,
+                    "source_url": page["url"], "final_url": outcome.url,
+                    "via": outcome.via or "identified",
+                    "proxy_asn": (client.evasion.proxy or {}).get("label", ""),
+                })
                 page["candidate"] = result
                 page["verified_on"] = day
+                page["fetched_at"] = fetched_at
         page["checked"] = now
         page["status"] = status
         page["checked_on"] = day
@@ -202,6 +233,10 @@ def crawl_firm(firm, existing, seed_urls, options, model, search_key):
         "coverage": status, "discovered": len(pages), "parsed": parsed,
         "checked": sum(page.get("checked") == now for page in pages.values()),
         "issues": errors,
+        "detector": (state.get("recon") or {}).get("detector", ""),
+        "transports": dict(via),
+        "fresh": sum(page.get("fetched_at", "")[:10] == utc_day for page in pages.values()),
     }
     write_json(path, state, compact=True)
+    client.close()
     return observations, held, state["summary"]

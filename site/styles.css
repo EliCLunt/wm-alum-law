@@ -29,6 +29,7 @@ button, input, select { font:inherit; }
 button, summary, select { cursor:pointer; }
 button, a, input, select, summary { -webkit-tap-highlight-color:transparent; }
 [hidden] { display:none !important; }
+body.is-loading .directory, body.is-loading footer { display:none; }
 body { display:flex; flex-direction:column; min-height:100vh; }
 main { flex:1; }
 :focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
@@ -41,12 +42,12 @@ html { scroll-behavior:smooth; }
 .masthead { color:var(--white); background:linear-gradient(270deg, rgba(24,48,40,0) 0%, var(--green-dark) 100%), var(--green); border-bottom:1px solid rgba(255,255,255,.1); }
 .masthead-inner, .masthead nav, .brand { display:flex; align-items:center; }
 .masthead-inner { min-height:74px; justify-content:space-between; gap:1.5rem; }
-.brand { gap:.8rem; text-decoration:none; }
+.brand { gap:.8rem; min-height:44px; text-decoration:none; }
 .brand-mark { display:block; width:44px; height:44px; flex:none; }
 .brand-name { font-family:var(--serif); font-size:1.35rem; line-height:1.04; }
 .brand-name b { display:block; margin-top:.25rem; font:600 .61rem var(--sans); letter-spacing:.17em; text-transform:uppercase; color:var(--gold); }
 .masthead nav { gap:1.8rem; font-size:.86rem; }
-.masthead nav a { text-decoration:none; color:var(--white); }
+.masthead nav a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none; color:var(--white); }
 .masthead nav a:hover, .masthead nav a[aria-current] { text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:.35rem; }
 
 .hero { color:var(--white); background:linear-gradient(227deg, var(--green) 0%, var(--green-dark) 100%); }
@@ -62,9 +63,9 @@ h1 em { display:block; margin-top:.08em; color:var(--gold); }
 .ranking-title { margin-bottom:1.3rem; color:var(--green); font-size:clamp(1.7rem,2.6vw,2.2rem); line-height:1.15; text-align:center; }
 #ranking-message { color:var(--muted); font-size:.88rem; }
 .ranking-list { width:min(100%, 38rem); margin:0; padding:0; list-style:none; }
-.ranking-row { display:grid; grid-template-columns:2.4rem minmax(0, 1fr) 3rem; align-items:center; gap:.45rem; min-height:2.6rem; padding:.45rem .4rem; border-bottom:1px solid var(--silver); font-size:.92rem; line-height:1.35; }
+.ranking-row { display:grid; grid-template-columns:2.4rem minmax(0, 1fr) 3rem; align-items:center; gap:.45rem; min-height:44px; padding:0 .4rem; border-bottom:1px solid var(--silver); font-size:.92rem; line-height:1.35; }
 .ranking-position { color:var(--gold-text); font-variant-numeric:tabular-nums; }
-.ranking-name { font-weight:600; text-decoration:none; }
+.ranking-name { display:flex; align-items:center; align-self:stretch; min-height:44px; padding-block:.45rem; font-weight:600; text-decoration:none; }
 .ranking-name:hover { color:var(--green); text-decoration:underline; text-underline-offset:.18em; }
 .ranking-count { text-align:right; font-weight:700; color:var(--green); font-variant-numeric:tabular-nums; }
 .ranking-toggle { margin-top:1.3rem; padding:.55rem .9rem; background:var(--gold-button); color:var(--white); border:0; border-radius:2px; font-size:.84rem; font-weight:700; }
@@ -90,7 +91,7 @@ input[type=search]::placeholder { color:var(--muted); opacity:1; }
 .results-toolbar p { font-size:.88rem; font-weight:600; }
 .results-toolbar label { white-space:nowrap; font-size:.8rem; color:var(--muted); }
 .results-toolbar select { width:auto; height:34px; font-size:.81rem; }
-.link-button { padding:0; border:0; background:none; color:var(--gold-text); font-weight:600; text-decoration:underline; text-underline-offset:.18em; }
+.link-button { display:inline-flex; align-items:center; min-height:24px; padding:0; border:0; background:none; color:var(--gold-text); font-weight:600; text-decoration:underline; text-underline-offset:.18em; }
 .link-button:hover { color:var(--green); }
 #reset { font-size:.8rem; }
 .table-frame { overflow:hidden; border:1px solid var(--silver); border-radius:4px; background:var(--white); }
@@ -125,7 +126,7 @@ tr.linked:hover .person-link, .person-link:focus-visible { text-decoration:under
 .about-copy a:hover { color:var(--green); }
 
 footer { background:linear-gradient(var(--footer-top) 0%, var(--footer-bottom) 100%); color:var(--mint); font-size:.8rem; }
-.contact a { color:inherit; text-underline-offset:.18em; }
+.contact a { display:inline-flex; align-items:center; min-height:24px; color:inherit; text-underline-offset:.18em; }
 .contact { padding-block:1.4rem; color:#f4f1ea; font-size:.84rem; text-align:center; }
 
 @media(max-width:970px) {
@@ -153,6 +154,7 @@ footer { background:linear-gradient(var(--footer-top) 0%, var(--footer-bottom) 1
   .results-toolbar > div { flex:1 1 100%; justify-content:space-between; }
   .results-toolbar p { white-space:nowrap; }
   select, input[type=search] { font-size:1rem; }
+  .person-link { display:inline-flex; align-items:center; min-height:24px; }
   table, tbody { display:block; }
   thead { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
   tr { display:grid; grid-template-columns:1fr auto; padding:.85rem; gap:.32rem .55rem; border-top:1px solid var(--silver); }

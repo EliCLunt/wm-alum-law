@@ -6,7 +6,7 @@ document.addEventListener("click", (event) => {
   if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   const target = document.getElementById(link.dataset.scroll);
   if (!target) {
-    sessionStorage.setItem("scrollTo", link.dataset.scroll);
+    try { sessionStorage.setItem("scrollTo", link.dataset.scroll); } catch { /* storage unavailable */ }
     return;
   }
   event.preventDefault();

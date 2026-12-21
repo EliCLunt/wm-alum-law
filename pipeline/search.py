@@ -9,7 +9,7 @@ one of these in the repository secrets or locally:
     GOOGLE_CSE_ID              ... and its search-engine ID
 
 If none is configured, callers get an empty list and can fall back to the
-crawler, the saved school filters, or the Internet Archive.
+live crawler or the saved school filters.
 """
 
 import os

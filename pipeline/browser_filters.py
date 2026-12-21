@@ -22,7 +22,8 @@ from urllib.parse import urlsplit
 
 from .catalog import active_data
 from .common import CONFIG, load_firms
-from .discover import BOT, FirmClient, profile_key, unique_profiles
+from .discover import FirmClient, profile_key, unique_profiles
+from .evasion import CHROME_UA
 from .extract import extract, is_profile
 
 CANDIDATES = CONFIG / "filter-candidates.txt"
@@ -56,7 +57,7 @@ def collect_filters(firm, page, timeout=20):
         if time.monotonic() >= deadline:
             break
         rules = client.policy(url)
-        if rules is None or not rules.can_fetch(url, BOT):
+        if rules is None or not client.allowed(url):
             continue
         try:
             response = page.goto(url, wait_until="domcontentloaded", timeout=timeout * 1000)
@@ -93,11 +94,7 @@ def main():
             browser = playwright.chromium.launch(channel="chrome", headless=True)
         except Exception:
             browser = playwright.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                       "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 "
-                       + BOT + "/1.0"
-        )
+        context = browser.new_context(user_agent=CHROME_UA)
         page = context.new_page()
         for firm_id, firm in sorted(firms.items()):
             if firm.get("merged_into") or (args.firm and firm_id not in args.firm):
@@ -109,6 +106,10 @@ def main():
             fresh = {key: url for key, url in found.items()
                      if key not in existing and key not in retired}
             client = FirmClient(firm, budget=60)
+            try:
+                client.recon()
+            except Exception:
+                pass
             verified = {}
             for key, url in list(fresh.items())[:args.limit]:
                 response = client.get(url)
