@@ -1,32 +1,32 @@
 {
-  "refreshed": "2026-12-23",
-  "profiles": 1643,
+  "refreshed": "2026-12-24",
+  "profiles": 1645,
   "firms": 224,
   "firms_with_profiles": 193,
-  "review_items": 70,
+  "review_items": 69,
   "failures": [],
   "coverage": {
-    "Discovery active": 144,
-    "Partial access": 70,
+    "Discovery active": 143,
+    "Partial access": 71,
     "Source needs review": 10
   },
   "freshness": {
-    "fetched_today": 39,
+    "fetched_today": 35,
     "identified": 112,
-    "curl_cffi": 1305,
+    "curl_cffi": 1340,
     "browser": 0,
     "patchright": 0,
     "camoufox": 0,
     "flaresolverr": 0,
     "unblocker": 0,
     "transports": {
-      "curl_cffi": 1305,
+      "curl_cffi": 1340,
       "identified": 112,
-      "unknown": 226
+      "unknown": 193
     },
-    "without_timestamp": 226
+    "without_timestamp": 193
   },
   "repository": "EliCLunt/wm-alum-law",
-  "run": "51384932967",
+  "run": "51626097413",
   "search_discovery": true
 }

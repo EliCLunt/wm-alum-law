@@ -2888,8 +2888,13 @@
           "evidence": "William & Mary Law School, J.D., 2025, staff member, William & Mary Bill of Rights Journal"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-29",
+      "fetched_at": "2026-12-24T16:37:47+00:00",
+      "source_url": "https://www.troutman.com/professionals/anthony-pappas/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/anthony-pappas/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "642bc8f02332bc43": {
@@ -2909,8 +2914,13 @@
           "evidence": "William & Mary Law School, J.D., 2002"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-29",
+      "fetched_at": "2026-12-24T16:37:57+00:00",
+      "source_url": "https://www.troutman.com/professionals/henry-dw-burt/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/henry-dw-burt/",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "04cd0bb33b6468bb": {
@@ -39049,8 +39059,13 @@
           "evidence": "Juris Doctor, William & Mary Law School, Order of the Coif, 2022"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:36:10+00:00",
+      "source_url": "https://www.hlc.com/en/professionals/shuler-erica",
+      "http_status": 200,
+      "final_url": "https://www.hlc.com/en/professionals/shuler-erica",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "98a5bd7e96b3b3ea": {
@@ -39731,8 +39746,13 @@
           "evidence": "College of William & Mary, B.A., 1992"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:39:17+00:00",
+      "source_url": "https://www.troutman.com/professionals/kimberly-d-shepherd/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/kimberly-d-shepherd/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "b4943aa8b0a4f19b": {
@@ -39754,8 +39774,13 @@
           "evidence": "William & Mary Law School, J.D., 1987"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:39:11+00:00",
+      "source_url": "https://www.troutman.com/professionals/bernice-h-cilley/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/bernice-h-cilley/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "2f49aa0facdfb0f5": {
@@ -40082,8 +40107,13 @@
           "evidence": "William & Mary Law School, J.D., 2023, Law Review"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:36:45+00:00",
+      "source_url": "https://www.troutman.com/professionals/charlie-c-crain/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/charlie-c-crain/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "99683c34b8ae911b": {
@@ -40136,8 +40166,13 @@
           "evidence": "William & Mary Law School, J.D., 2023, articles editor, William & Mary Journal of Race, Gender, and Social Justice"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:36:52+00:00",
+      "source_url": "https://www.troutman.com/professionals/catherine-l-chapman/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/catherine-l-chapman/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "941c1b193be85e67": {
@@ -40259,8 +40294,13 @@
           "evidence": "College of William & Mary, B.A., summa cum laude , 2006, public policy and history, Phi Beta Kappa"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:36:57+00:00",
+      "source_url": "https://www.troutman.com/professionals/james-m-hipolit/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/james-m-hipolit/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "29a1d749accb0917": {
@@ -40313,8 +40353,13 @@
           "evidence": "William & Mary Law School, J.D., 2000"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:00+00:00",
+      "source_url": "https://www.troutman.com/professionals/leigh-hudgins-schreher/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/leigh-hudgins-schreher/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "0d53d1d1e710528a": {
@@ -40393,8 +40438,13 @@
           "evidence": "College of William & Mary, J.D., 2000"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:11+00:00",
+      "source_url": "https://www.troutman.com/professionals/brian-j-iwashyna/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/brian-j-iwashyna/",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "4bacd65d003cf319": {
@@ -40416,8 +40466,13 @@
           "evidence": "William & Mary Law School, J.D., cum laude , 2017"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:22+00:00",
+      "source_url": "https://www.troutman.com/professionals/maggie-j-burnside/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/maggie-j-burnside/",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "e0fdeb2df913494a": {
@@ -40475,8 +40530,13 @@
           "evidence": "The College of William & Mary, B.A., cum laude , 2004, history"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:07+00:00",
+      "source_url": "https://www.troutman.com/professionals/brendan-p-gaffney/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/brendan-p-gaffney/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "08ef96328847b9ab": {
@@ -40500,8 +40560,13 @@
           "evidence": "William & Mary Law School, J.D., Order of the Coif , 2005, staff member, William and Mary Law Review , 2004-2005"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:16+00:00",
+      "source_url": "https://www.troutman.com/professionals/kimberly-hargrove/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/kimberly-hargrove/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "31a9c5f698d8e402": {
@@ -40622,8 +40687,13 @@
           "evidence": "College of William & Mary, B.A., cum laude , 2018"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:30+00:00",
+      "source_url": "https://www.troutman.com/professionals/kayla-d-weldon-spearman/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/kayla-d-weldon-spearman/",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "12e01590bbba2bd8": {
@@ -40646,8 +40716,13 @@
           "evidence": "College of William & Mary, B.A., 2002"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:25+00:00",
+      "source_url": "https://www.troutman.com/professionals/evans-poston/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/evans-poston/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "07239a6924d24376": {
@@ -40704,8 +40779,13 @@
           "evidence": "College of William & Mary, B.B.A., summa cum laude , 2004"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:37+00:00",
+      "source_url": "https://www.troutman.com/professionals/lisa-r-reidy/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/lisa-r-reidy/",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "e02e00c7d79a223f": {
@@ -40729,8 +40809,13 @@
           "evidence": "William & Mary Law School, J.D., 2001, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:42+00:00",
+      "source_url": "https://www.troutman.com/professionals/james-beers/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/james-beers/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "059d8d2b8162b94f": {
@@ -40752,8 +40837,13 @@
           "evidence": "William & Mary Law School, J.D., magna cum laude , 2021, Order of the Coif; member, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:37:52+00:00",
+      "source_url": "https://www.troutman.com/professionals/jenna-autry/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/jenna-autry/",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "09a4e8320be508e6": {
@@ -40839,8 +40929,13 @@
           "evidence": "College of William & Mary, B.A., 1996, history"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:02+00:00",
+      "source_url": "https://www.troutman.com/professionals/anne-k-dailey/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/anne-k-dailey/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "a0b4d60cd0c2d9f7": {
@@ -40863,8 +40958,13 @@
           "evidence": "The College of William & Mary, B.S., 2017"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:05+00:00",
+      "source_url": "https://www.troutman.com/professionals/gabrielle-gelozin/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/gabrielle-gelozin/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "f3d04eb642985f9d": {
@@ -40952,8 +41052,13 @@
           "evidence": "College of William & Mary, B.A., 2011, public policy"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:17+00:00",
+      "source_url": "https://www.troutman.com/professionals/kathryn-bradt-dellafera/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/kathryn-bradt-dellafera/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "d9e54a8b3587e8de": {
@@ -40975,8 +41080,13 @@
           "evidence": "William & Mary Law School, J.D., magna cum laude , 2023, Order of the Coif"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:11+00:00",
+      "source_url": "https://www.troutman.com/professionals/ellis-schaefer/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/ellis-schaefer/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "71286a312cdf179f": {
@@ -40999,8 +41109,13 @@
           "evidence": "William & Mary Law School, J.D., 2011, notes editor, William & Mary Law Review; William & Mary Moot Court Team"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:22+00:00",
+      "source_url": "https://www.troutman.com/professionals/christopher-r-healy/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/christopher-r-healy/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "3afb23da26fb5c06": {
@@ -41023,8 +41138,13 @@
           "evidence": "William & Mary Law School, J.D., magna cum laude , 2022"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:27+00:00",
+      "source_url": "https://www.troutman.com/professionals/abigail-hylton/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/abigail-hylton/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "fa53815144f70b54": {
@@ -41076,8 +41196,13 @@
           "evidence": "College of William & Mary, B.A., 1977, geology , Geology"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:31+00:00",
+      "source_url": "https://www.troutman.com/professionals/jerrold-samford/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/jerrold-samford/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "b4b5a3ff8f125864": {
@@ -41100,8 +41225,13 @@
           "evidence": "College of William & Mary Marshall-Wythe School of Law, J.D., 2003, member, William and Mary Law Review"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:35+00:00",
+      "source_url": "https://www.troutman.com/professionals/john-thomas-miller-jr/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/john-thomas-miller-jr/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "4d70d99c3da08582": {
@@ -41123,8 +41253,13 @@
           "evidence": "College of William & Mary, B.A., 1999"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:40+00:00",
+      "source_url": "https://www.troutman.com/professionals/karin-t-addison/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/karin-t-addison/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "ccdbcf76ec4d2cf2": {
@@ -41151,8 +41286,13 @@
           "evidence": "College of William & Mary, B.A., 2018"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:45+00:00",
+      "source_url": "https://www.troutman.com/professionals/jam-jamison/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/jam-jamison/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "79f498fcc0f4a535": {
@@ -41177,8 +41317,13 @@
           "evidence": "William & Mary Law School, J.D., cum laude , 2014, articles editor, William and Mary Law Review"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:51+00:00",
+      "source_url": "https://www.troutman.com/professionals/christopher-a-olcott/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/christopher-a-olcott/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "f14aff9919819afd": {
@@ -41205,8 +41350,13 @@
           "evidence": "William & Mary Law School, J.D., 2010"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:38:55+00:00",
+      "source_url": "https://www.troutman.com/professionals/kristen-d-o-connor/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/kristen-d-o-connor/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "7d90b531a5fff266": {
@@ -41231,8 +41381,13 @@
           "evidence": "William & Mary Law School, J.D., 2007, associate articles editor, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:39:00+00:00",
+      "source_url": "https://www.troutman.com/professionals/daron-janis/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/daron-janis/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "8f990bf30c03cb11": {
@@ -41286,8 +41441,13 @@
           "evidence": "College of William & Mary, B.S., 2017, environmental science and policy, environmental geology"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:39:07+00:00",
+      "source_url": "https://www.troutman.com/professionals/kassie-smith/",
+      "http_status": 200,
+      "final_url": "https://www.troutman.com/professionals/kassie-smith/",
+      "via": "curl_cffi",
       "changed": "2026-12-06"
     },
     "ddd3e1634ca89f11": {
@@ -46234,8 +46394,13 @@
           "evidence": "B.A., College of William & Mary, 2012"
         }
       ],
-      "verified": "2026-12-19",
+      "verified": "2026-12-24",
       "added": "2026-11-30",
+      "fetched_at": "2026-12-24T16:36:22+00:00",
+      "source_url": "https://www.hlc.com/en/professionals/sterneck-trent",
+      "http_status": 200,
+      "final_url": "https://www.hlc.com/en/professionals/sterneck-trent",
+      "via": "curl_cffi",
       "changed": "2026-11-30"
     },
     "a0131fded32f2a91": {
@@ -49353,6 +49518,65 @@
       "final_url": "https://www.grsm.com/lawyer/timothy-j-lyle/",
       "via": "curl_cffi",
       "changed": "2026-12-23"
+    },
+    "06d3c69edd9ab843": {
+      "name": "Daniel P. Wicklund",
+      "firm": "bakerlaw.com",
+      "bio": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/",
+      "title": "Associate",
+      "seniority": "Associate",
+      "offices": [
+        "Washington, DC"
+      ],
+      "practices": [
+        "Intellectual Property"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School"
+        }
+      ],
+      "verified": "2026-12-24",
+      "added": "2026-12-24",
+      "fetched_at": "2026-12-24T16:39:59+00:00",
+      "source_url": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/",
+      "http_status": 200,
+      "final_url": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/",
+      "via": "curl_cffi",
+      "changed": "2026-12-24"
+    },
+    "52c1f028b7acad82": {
+      "name": "Nikki L. Sanford",
+      "firm": "bakerlaw.com",
+      "bio": "https://www.bakerlaw.com/professionals/nikki-l-sanford/",
+      "title": "Partner",
+      "seniority": "Partner",
+      "offices": [
+        "Seattle"
+      ],
+      "practices": [
+        "Healthcare & Life Sciences",
+        "Intellectual Property",
+        "Media, Entertainment & Sports",
+        "Technology Transactions"
+      ],
+      "degrees": [
+        {
+          "degree": "J.D.",
+          "year": null,
+          "evidence": "William & Mary Law School"
+        }
+      ],
+      "verified": "2026-12-24",
+      "added": "2026-12-24",
+      "fetched_at": "2026-12-24T16:41:49+00:00",
+      "source_url": "https://www.bakerlaw.com/professionals/nikki-l-sanford/",
+      "http_status": 200,
+      "final_url": "https://www.bakerlaw.com/professionals/nikki-l-sanford/",
+      "via": "curl_cffi",
+      "changed": "2026-12-24"
     }
   },
   "retired": [
@@ -49412,18 +49636,16 @@
       "coverage": "Discovery active",
       "discovered": 210,
       "parsed": 186,
-      "checked": 24,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 24
-      },
+      "transports": {},
       "fresh": 0
     },
     "squirepattonboggs.com": {
       "coverage": "Discovery active",
       "discovered": 1486,
-      "parsed": 1262,
+      "parsed": 1322,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49435,7 +49657,7 @@
     "kirkland": {
       "coverage": "Discovery active",
       "discovered": 4435,
-      "parsed": 926,
+      "parsed": 986,
       "checked": 60,
       "issues": [],
       "detector": "imperva",
@@ -49448,30 +49670,28 @@
       "coverage": "Discovery active",
       "discovered": 832,
       "parsed": 824,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "mcguirewoods": {
       "coverage": "Discovery active",
       "discovered": 1108,
-      "parsed": 771,
+      "parsed": 828,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "identified": 60
       },
-      "fresh": 20
+      "fresh": 0
     },
     "latham": {
       "coverage": "Discovery active",
       "discovered": 4190,
-      "parsed": 1113,
+      "parsed": 1172,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49483,19 +49703,19 @@
     "mwe.com": {
       "coverage": "Partial access",
       "discovered": 1678,
-      "parsed": 1135,
-      "checked": 4,
+      "parsed": 1140,
+      "checked": 5,
       "issues": [],
       "detector": "imperva",
       "transports": {
-        "curl_cffi": 4
+        "curl_cffi": 5
       },
       "fresh": 0
     },
     "whitecase.com": {
       "coverage": "Discovery active",
       "discovered": 2895,
-      "parsed": 818,
+      "parsed": 878,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49507,46 +49727,48 @@
     "sidley.com": {
       "coverage": "Partial access",
       "discovered": 2156,
-      "parsed": 401,
-      "checked": 22,
+      "parsed": 439,
+      "checked": 40,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 22
+        "curl_cffi": 40
       },
-      "fresh": 3
+      "fresh": 0
     },
     "dlapiper.com": {
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "ropesgray.com": {
       "coverage": "Partial access",
       "discovered": 1712,
-      "parsed": 298,
-      "checked": 3,
+      "parsed": 301,
+      "checked": 5,
       "issues": [],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {
-        "curl_cffi": 3
+        "curl_cffi": 5
       },
-      "fresh": 3
+      "fresh": 0
     },
     "paulweiss.com": {
       "coverage": "Discovery active",
       "discovered": 1530,
-      "parsed": 1275,
+      "parsed": 1335,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49558,14 +49780,14 @@
     "stblaw.com": {
       "coverage": "Partial access",
       "discovered": 2486,
-      "parsed": 289,
-      "checked": 7,
+      "parsed": 329,
+      "checked": 40,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 7
+        "curl_cffi": 40
       },
       "fresh": 0
     },
@@ -49573,44 +49795,46 @@
       "coverage": "Partial access",
       "discovered": 3338,
       "parsed": 516,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "paulhastings.com": {
       "coverage": "Source needs review",
       "discovered": 10,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "nortonrosefulbright.com": {
       "coverage": "Discovery active",
       "discovered": 27,
       "parsed": 27,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "skadden.com": {
       "coverage": "Discovery active",
       "discovered": 2157,
-      "parsed": 1146,
+      "parsed": 1203,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49623,11 +49847,11 @@
       "coverage": "Discovery active",
       "discovered": 1226,
       "parsed": 1219,
-      "checked": 8,
+      "checked": 6,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 8
+        "curl_cffi": 6
       },
       "fresh": 0
     },
@@ -49646,21 +49870,21 @@
     "goodwinlaw.com": {
       "coverage": "Partial access",
       "discovered": 1905,
-      "parsed": 350,
-      "checked": 15,
+      "parsed": 386,
+      "checked": 40,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 15
+        "curl_cffi": 40
       },
       "fresh": 0
     },
     "gtlaw.com": {
       "coverage": "Partial access",
       "discovered": 3224,
-      "parsed": 1199,
+      "parsed": 1257,
       "checked": 60,
       "issues": [
         "sitemap HTTP 500"
@@ -49675,20 +49899,18 @@
       "coverage": "Partial access",
       "discovered": 1079,
       "parsed": 1066,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "HTTP 403"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "jonesday.com": {
       "coverage": "Discovery active",
       "discovered": 2552,
-      "parsed": 1243,
+      "parsed": 1303,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49701,20 +49923,18 @@
       "coverage": "Partial access",
       "discovered": 1145,
       "parsed": 1063,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "cov.com": {
       "coverage": "Discovery active",
       "discovered": 1603,
-      "parsed": 1090,
+      "parsed": 1149,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49726,35 +49946,34 @@
     "willkie.com": {
       "coverage": "Discovery active",
       "discovered": 1596,
-      "parsed": 1337,
+      "parsed": 1397,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
-        "identified": 60
+        "curl_cffi": 60
       },
       "fresh": 0
     },
     "orrick.com": {
       "coverage": "Partial access",
       "discovered": 1639,
-      "parsed": 749,
-      "checked": 33,
+      "parsed": 787,
+      "checked": 38,
       "issues": [
         "disallowed by robots.txt",
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 17,
-        "identified": 16
+        "curl_cffi": 38
       },
       "fresh": 0
     },
     "mayerbrown.com": {
       "coverage": "Discovery active",
       "discovered": 1997,
-      "parsed": 1240,
+      "parsed": 1300,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49778,10 +49997,10 @@
     "akingump.com": {
       "coverage": "Discovery active",
       "discovered": 1213,
-      "parsed": 565,
+      "parsed": 597,
       "checked": 60,
       "issues": [],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {
         "curl_cffi": 60
       },
@@ -49790,7 +50009,7 @@
     "hklaw.com": {
       "coverage": "Discovery active",
       "discovered": 2297,
-      "parsed": 1153,
+      "parsed": 1213,
       "checked": 60,
       "issues": [],
       "detector": "imperva",
@@ -49803,23 +50022,21 @@
       "coverage": "Discovery active",
       "discovered": 1144,
       "parsed": 1046,
-      "checked": 15,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 15
-      },
+      "transports": {},
       "fresh": 0
     },
     "clearygottlieb.com": {
       "coverage": "Discovery active",
       "discovered": 1144,
       "parsed": 1039,
-      "checked": 2,
+      "checked": 37,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 2
+        "curl_cffi": 37
       },
       "fresh": 0
     },
@@ -49827,28 +50044,26 @@
       "coverage": "Partial access",
       "discovered": 1038,
       "parsed": 1029,
-      "checked": 15,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 15
-      },
+      "transports": {},
       "fresh": 0
     },
     "wsgr.com": {
       "coverage": "Partial access",
       "discovered": 1244,
-      "parsed": 478,
-      "checked": 38,
+      "parsed": 506,
+      "checked": 39,
       "issues": [
         "HTTP 404",
         "firm time budget reached"
       ],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {
-        "curl_cffi": 38
+        "curl_cffi": 39
       },
       "fresh": 0
     },
@@ -49856,56 +50071,41 @@
       "coverage": "Discovery active",
       "discovered": 995,
       "parsed": 990,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "sheppard.com": {
       "coverage": "Source needs review",
       "discovered": 11,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "mofo.com": {
       "coverage": "Discovery active",
       "discovered": 1102,
       "parsed": 1097,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "proskauer.com": {
       "coverage": "Discovery active",
       "discovered": 2491,
-      "parsed": 601,
-      "checked": 60,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 15,
-        "identified": 45
-      },
-      "fresh": 0
-    },
-    "foley.com": {
-      "coverage": "Discovery active",
-      "discovered": 1509,
-      "parsed": 1020,
+      "parsed": 629,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49914,34 +50114,47 @@
       },
       "fresh": 0
     },
+    "foley.com": {
+      "coverage": "Discovery active",
+      "discovered": 1509,
+      "parsed": 1072,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 40,
+        "identified": 20
+      },
+      "fresh": 0
+    },
     "wlrk.com": {
       "coverage": "Partial access",
       "discovered": 254,
       "parsed": 252,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "Timeout"
       ],
       "detector": "cloudflare",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "alston.com": {
       "coverage": "Discovery active",
       "discovered": 1191,
       "parsed": 1145,
-      "checked": 9,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 9
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "friedfrank.com": {
       "coverage": "Partial access",
       "discovered": 910,
-      "parsed": 633,
+      "parsed": 693,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -49950,12 +50163,12 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 11
+      "fresh": 0
     },
     "perkinscoie.com": {
       "coverage": "Discovery active",
       "discovered": 2536,
-      "parsed": 987,
+      "parsed": 1044,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -49965,14 +50178,17 @@
       "fresh": 0
     },
     "winston.com": {
-      "coverage": "Discovery active",
+      "coverage": "Partial access",
       "discovered": 1522,
-      "parsed": 1278,
-      "checked": 60,
-      "issues": [],
+      "parsed": 1311,
+      "checked": 35,
+      "issues": [
+        "firm time budget reached"
+      ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 16,
+        "identified": 19
       },
       "fresh": 0
     },
@@ -49980,20 +50196,21 @@
       "coverage": "Partial access",
       "discovered": 1238,
       "parsed": 52,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
     "klgates.com": {
       "coverage": "Discovery active",
       "discovered": 1642,
-      "parsed": 1176,
+      "parsed": 1235,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -50006,24 +50223,26 @@
       "coverage": "Source needs review",
       "discovered": 10,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "cloudflare",
-      "transports": {},
+      "transports": {
+        "curl_cffi": 1
+      },
       "fresh": 0
     },
     "faegredrinker.com": {
       "coverage": "Discovery active",
       "discovered": 1285,
-      "parsed": 1242,
-      "checked": 60,
+      "parsed": 1276,
+      "checked": 42,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 42
       },
       "fresh": 0
     },
@@ -50041,46 +50260,42 @@
       "coverage": "Partial access",
       "discovered": 231,
       "parsed": 179,
-      "checked": 4,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "arnoldporter.com": {
       "coverage": "Discovery active",
       "discovered": 1087,
       "parsed": 1077,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
+      "transports": {},
       "fresh": 0
     },
     "bakerlaw.com": {
       "coverage": "Partial access",
       "discovered": 1122,
-      "parsed": 181,
-      "checked": 4,
+      "parsed": 206,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 4
+        "curl_cffi": 25
       },
-      "fresh": 0
+      "fresh": 2
     },
     "taftlaw.com": {
       "coverage": "Discovery active",
       "discovered": 1599,
-      "parsed": 1252,
+      "parsed": 1311,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -50092,7 +50307,7 @@
     "littler.com": {
       "coverage": "Discovery active",
       "discovered": 1948,
-      "parsed": 1273,
+      "parsed": 1333,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -50105,61 +50320,58 @@
       "coverage": "Discovery active",
       "discovered": 1139,
       "parsed": 1134,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "seyfarth.com": {
       "coverage": "Discovery active",
       "discovered": 1094,
-      "parsed": 489,
+      "parsed": 549,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 30,
-        "identified": 30
+        "curl_cffi": 60
       },
-      "fresh": 1
+      "fresh": 0
     },
     "fenwick.com": {
       "coverage": "Source needs review",
       "discovered": 1,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "plain_waf",
-      "transports": {},
+      "transports": {
+        "curl_cffi": 1
+      },
       "fresh": 0
     },
     "katten.com": {
       "coverage": "Discovery active",
       "discovered": 644,
       "parsed": 643,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "lewisbrisbois.com": {
       "coverage": "Partial access",
       "discovered": 1617,
-      "parsed": 1135,
-      "checked": 2,
+      "parsed": 1138,
+      "checked": 3,
       "issues": [],
       "detector": "cloudflare",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -50167,25 +50379,24 @@
       "coverage": "Discovery active",
       "discovered": 876,
       "parsed": 855,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "foxrothschild.com": {
       "coverage": "Partial access",
       "discovered": 1015,
       "parsed": 51,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -50193,43 +50404,43 @@
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "grsm.com": {
       "coverage": "Discovery active",
       "discovered": 445,
       "parsed": 444,
-      "checked": 60,
+      "checked": 1,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 1
       },
-      "fresh": 1
+      "fresh": 0
     },
     "btlaw.com": {
       "coverage": "Discovery active",
       "discovered": 1286,
       "parsed": 1286,
-      "checked": 42,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 42
-      },
+      "transports": {},
       "fresh": 0
     },
     "jacksonlewis.com": {
       "coverage": "Discovery active",
       "discovered": 1468,
-      "parsed": 1260,
+      "parsed": 1320,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -50251,19 +50462,19 @@
     "jenner.com": {
       "coverage": "Discovery active",
       "discovered": 606,
-      "parsed": 589,
-      "checked": 60,
+      "parsed": 599,
+      "checked": 17,
       "issues": [],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 17
       },
       "fresh": 0
     },
     "huschblackwell.com": {
       "coverage": "Discovery active",
       "discovered": 1399,
-      "parsed": 1308,
+      "parsed": 1368,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -50276,14 +50487,12 @@
       "coverage": "Partial access",
       "discovered": 1261,
       "parsed": 1260,
-      "checked": 51,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 51
-      },
+      "transports": {},
       "fresh": 0
     },
     "duanemorris.com": {
@@ -50302,77 +50511,71 @@
       "coverage": "Discovery active",
       "discovered": 819,
       "parsed": 815,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "womblebonddickinson.com": {
       "coverage": "Discovery active",
       "discovered": 778,
       "parsed": 759,
-      "checked": 1,
+      "checked": 15,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 1
+        "curl_cffi": 15
       },
       "fresh": 0
     },
     "bakerbotts.com": {
-      "coverage": "Partial access",
+      "coverage": "Discovery active",
       "discovered": 687,
       "parsed": 682,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "cloudflare",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "fragomen.com": {
       "coverage": "Partial access",
       "discovered": 955,
       "parsed": 954,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "ballardspahr.com": {
       "coverage": "Partial access",
       "discovered": 774,
-      "parsed": 608,
-      "checked": 23,
+      "parsed": 649,
+      "checked": 41,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 23
+        "curl_cffi": 41
       },
       "fresh": 0
     },
     "crowell.com": {
       "coverage": "Partial access",
       "discovered": 787,
-      "parsed": 361,
-      "checked": 14,
+      "parsed": 385,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 14
+        "curl_cffi": 25
       },
       "fresh": 0
     },
@@ -50380,25 +50583,23 @@
       "coverage": "Discovery active",
       "discovered": 698,
       "parsed": 674,
-      "checked": 33,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 33
-      },
+      "transports": {},
       "fresh": 0
     },
     "afslaw.com": {
       "coverage": "Partial access",
       "discovered": 686,
-      "parsed": 319,
-      "checked": 12,
+      "parsed": 344,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 12
+        "curl_cffi": 25
       },
       "fresh": 0
     },
@@ -50406,37 +50607,34 @@
       "coverage": "Discovery active",
       "discovered": 842,
       "parsed": 835,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "susmangodfrey.com": {
       "coverage": "Discovery active",
       "discovered": 247,
       "parsed": 242,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "wilsonelser.com": {
       "coverage": "Partial access",
       "discovered": 1497,
       "parsed": 48,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -50463,32 +50661,28 @@
       "coverage": "Partial access",
       "discovered": 522,
       "parsed": 521,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "ktslaw.com": {
       "coverage": "Discovery active",
       "discovered": 800,
       "parsed": 728,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "bradley.com": {
       "coverage": "Discovery active",
       "discovered": 871,
-      "parsed": 689,
+      "parsed": 742,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -50501,25 +50695,24 @@
       "coverage": "Discovery active",
       "discovered": 818,
       "parsed": 792,
-      "checked": 23,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 23
-      },
+      "transports": {},
       "fresh": 0
     },
     "bakerdonelson.com": {
       "coverage": "Partial access",
       "discovered": 1609,
-      "parsed": 917,
+      "parsed": 929,
       "checked": 60,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 59,
+        "identified": 1
       },
       "fresh": 0
     },
@@ -50527,99 +50720,85 @@
       "coverage": "Discovery active",
       "discovered": 498,
       "parsed": 494,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "akerman.com": {
       "coverage": "Partial access",
       "discovered": 679,
       "parsed": 678,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "gunder.com": {
       "coverage": "Discovery active",
       "discovered": 403,
       "parsed": 397,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "hoganlovells.com": {
       "coverage": "Partial access",
       "discovered": 51,
       "parsed": 51,
-      "checked": 7,
+      "checked": 6,
       "issues": [],
       "detector": "cloudflare",
       "transports": {
-        "curl_cffi": 7
+        "curl_cffi": 3,
+        "identified": 3
       },
-      "fresh": 7
+      "fresh": 2
     },
     "lowenstein.com": {
       "coverage": "Discovery active",
       "discovered": 415,
       "parsed": 403,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4,
-        "identified": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "manatt.com": {
       "coverage": "Discovery active",
       "discovered": 536,
       "parsed": 521,
-      "checked": 12,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 12
-      },
+      "transports": {},
       "fresh": 0
     },
     "loeb.com": {
       "coverage": "Discovery active",
       "discovered": 545,
       "parsed": 540,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
+      "transports": {},
       "fresh": 0
     },
     "jw.com": {
       "coverage": "Discovery active",
       "discovered": 409,
       "parsed": 259,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "cloudflare",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "cahill.com": {
@@ -50635,14 +50814,14 @@
     "fisherphillips.com": {
       "coverage": "Partial access",
       "discovered": 996,
-      "parsed": 368,
-      "checked": 14,
+      "parsed": 393,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 14
+        "curl_cffi": 25
       },
       "fresh": 0
     },
@@ -50650,50 +50829,44 @@
       "coverage": "Discovery active",
       "discovered": 861,
       "parsed": 857,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "honigman.com": {
       "coverage": "Discovery active",
       "discovered": 528,
       "parsed": 523,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
+      "transports": {},
       "fresh": 0
     },
     "clarkhill.com": {
       "coverage": "Discovery active",
       "discovered": 1027,
       "parsed": 1026,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "hollandhart.com": {
       "coverage": "Partial access",
       "discovered": 1094,
       "parsed": 707,
-      "checked": 44,
+      "checked": 57,
       "issues": [
         "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 35,
-        "identified": 9
+        "curl_cffi": 50,
+        "identified": 7
       },
       "fresh": 0
     },
@@ -50711,61 +50884,55 @@
       "coverage": "Partial access",
       "discovered": 819,
       "parsed": 175,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "cloudflare",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "frostbrowntodd.com": {
       "coverage": "Discovery active",
       "discovered": 861,
       "parsed": 839,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
+      "transports": {},
       "fresh": 0
     },
     "quarles.com": {
       "coverage": "Discovery active",
       "discovered": 665,
       "parsed": 604,
-      "checked": 27,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 27
-      },
+      "transports": {},
       "fresh": 0
     },
     "buchalter.com": {
       "coverage": "Discovery active",
       "discovered": 652,
       "parsed": 644,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "maynardnexsen.com": {
       "coverage": "Discovery active",
       "discovered": 721,
       "parsed": 715,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "dickinson-wright.com": {
@@ -50782,89 +50949,79 @@
       "coverage": "Partial access",
       "discovered": 317,
       "parsed": 304,
-      "checked": 6,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "vedder.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "vorys.com": {
       "coverage": "Discovery active",
       "discovered": 443,
       "parsed": 440,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "finnegan.com": {
       "coverage": "Partial access",
       "discovered": 399,
       "parsed": 396,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "chapman.com": {
       "coverage": "Discovery active",
       "discovered": 356,
       "parsed": 356,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "mto.com": {
       "coverage": "Discovery active",
       "discovered": 220,
       "parsed": 220,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "stinson.com": {
       "coverage": "Discovery active",
       "discovered": 533,
       "parsed": 528,
-      "checked": 7,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
+      "transports": {},
       "fresh": 0
     },
     "kutakrock.com": {
@@ -50878,14 +51035,14 @@
       "fresh": 0
     },
     "bipc.com": {
-      "coverage": "Discovery active",
+      "coverage": "Partial access",
       "discovered": 80,
       "parsed": 4,
-      "checked": 59,
+      "checked": 12,
       "issues": [],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {
-        "curl_cffi": 59
+        "curl_cffi": 12
       },
       "fresh": 0
     },
@@ -50893,103 +51050,91 @@
       "coverage": "Discovery active",
       "discovered": 390,
       "parsed": 385,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "winstead.com": {
       "coverage": "Discovery active",
       "discovered": 325,
       "parsed": 325,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "mvalaw.com": {
       "coverage": "Discovery active",
       "discovered": 454,
       "parsed": 453,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "saul.com": {
       "coverage": "Discovery active",
       "discovered": 509,
       "parsed": 509,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
+      "transports": {},
       "fresh": 0
     },
     "foleyhoag.com": {
       "coverage": "Discovery active",
       "discovered": 362,
       "parsed": 362,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "thompsonhine.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "csklegal.com": {
       "coverage": "Discovery active",
       "discovered": 650,
       "parsed": 649,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "stoel.com": {
       "coverage": "Discovery active",
       "discovered": 410,
       "parsed": 393,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "brownrudnick.com": {
       "coverage": "Discovery active",
       "discovered": 296,
-      "parsed": 175,
+      "parsed": 235,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -51002,75 +51147,66 @@
       "coverage": "Discovery active",
       "discovered": 103,
       "parsed": 103,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
+      "transports": {},
       "fresh": 0
     },
     "marshalldennehey.com": {
       "coverage": "Partial access",
       "discovered": 498,
       "parsed": 487,
-      "checked": 12,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "identified": 12
-      },
+      "transports": {},
       "fresh": 0
     },
     "thompsoncoburn.com": {
       "coverage": "Discovery active",
       "discovered": 541,
       "parsed": 539,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "fredlaw.com": {
       "coverage": "Discovery active",
       "discovered": 542,
       "parsed": 542,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "kelleydrye.com": {
       "coverage": "Discovery active",
       "discovered": 359,
       "parsed": 350,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "icemiller.com": {
       "coverage": "Partial access",
       "discovered": 458,
       "parsed": 56,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51078,58 +51214,50 @@
       "coverage": "Discovery active",
       "discovered": 441,
       "parsed": 436,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "allenmatkins.com": {
       "coverage": "Partial access",
       "discovered": 309,
       "parsed": 309,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "hinshawlaw.com": {
       "coverage": "Discovery active",
       "discovered": 673,
       "parsed": 668,
-      "checked": 17,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 17
-      },
+      "transports": {},
       "fresh": 0
     },
     "dykema.com": {
       "coverage": "Partial access",
       "discovered": 432,
       "parsed": 429,
-      "checked": 2,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "morganlewis.com": {
       "coverage": "Discovery active",
       "discovered": 2117,
-      "parsed": 1191,
+      "parsed": 1251,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -51142,32 +51270,28 @@
       "coverage": "Discovery active",
       "discovered": 330,
       "parsed": 329,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "lathropgpm.com": {
       "coverage": "Partial access",
       "discovered": 433,
       "parsed": 427,
-      "checked": 6,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "kslaw.com": {
       "coverage": "Discovery active",
       "discovered": 1545,
-      "parsed": 1251,
+      "parsed": 1311,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -51180,49 +51304,44 @@
       "coverage": "Discovery active",
       "discovered": 832,
       "parsed": 830,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "carltonfields.com": {
       "coverage": "Discovery active",
       "discovered": 393,
       "parsed": 393,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "butlersnow.com": {
       "coverage": "Discovery active",
       "discovered": 432,
       "parsed": 432,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "pbwt.com": {
       "coverage": "Partial access",
       "discovered": 177,
       "parsed": 53,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51239,7 +51358,7 @@
     "gibsondunn.com": {
       "coverage": "Discovery active",
       "discovered": 2388,
-      "parsed": 1188,
+      "parsed": 1248,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -51252,50 +51371,45 @@
       "coverage": "Discovery active",
       "discovered": 274,
       "parsed": 268,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "identified": 2,
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "michaelbest.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "goulstonstorrs.com": {
       "coverage": "Discovery active",
       "discovered": 288,
       "parsed": 286,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "sgrlaw.com": {
       "coverage": "Discovery active",
       "discovered": 380,
       "parsed": 378,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "kobrekim.com": {
@@ -51312,62 +51426,59 @@
       "coverage": "Discovery active",
       "discovered": 402,
       "parsed": 222,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "goldbergsegalla.com": {
       "coverage": "Partial access",
       "discovered": 547,
       "parsed": 176,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "cloudflare",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "kasowitz.com": {
       "coverage": "Discovery active",
       "discovered": 124,
       "parsed": 123,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "shutts.com": {
       "coverage": "Discovery active",
       "discovered": 302,
       "parsed": 301,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "pryorcashman.com": {
       "coverage": "Partial access",
       "discovered": 255,
       "parsed": 57,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51375,25 +51486,24 @@
       "coverage": "Discovery active",
       "discovered": 499,
       "parsed": 498,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "stradley.com": {
       "coverage": "Partial access",
       "discovered": 243,
       "parsed": 57,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51401,39 +51511,39 @@
       "coverage": "Discovery active",
       "discovered": 676,
       "parsed": 674,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "rc.com": {
       "coverage": "Partial access",
       "discovered": 316,
       "parsed": 56,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
     "shumaker.com": {
       "coverage": "Partial access",
       "discovered": 431,
-      "parsed": 241,
-      "checked": 9,
+      "parsed": 255,
+      "checked": 16,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 9
+        "curl_cffi": 15,
+        "identified": 1
       },
       "fresh": 0
     },
@@ -51441,12 +51551,10 @@
       "coverage": "Discovery active",
       "discovered": 387,
       "parsed": 371,
-      "checked": 17,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "identified": 17
-      },
+      "transports": {},
       "fresh": 0
     },
     "sewkis.com": {
@@ -51462,14 +51570,14 @@
     "gmlaw.com": {
       "coverage": "Partial access",
       "discovered": 217,
-      "parsed": 96,
-      "checked": 4,
+      "parsed": 101,
+      "checked": 5,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 4
+        "curl_cffi": 5
       },
       "fresh": 0
     },
@@ -51477,13 +51585,14 @@
       "coverage": "Partial access",
       "discovered": 429,
       "parsed": 50,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51491,12 +51600,10 @@
       "coverage": "Discovery active",
       "discovered": 286,
       "parsed": 265,
-      "checked": 23,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 23
-      },
+      "transports": {},
       "fresh": 0
     },
     "aalrr.com": {
@@ -51515,49 +51622,44 @@
       "coverage": "Discovery active",
       "discovered": 314,
       "parsed": 313,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "agg.com": {
       "coverage": "Discovery active",
       "discovered": 244,
       "parsed": 241,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "hodgsonruss.com": {
       "coverage": "Discovery active",
       "discovered": 294,
       "parsed": 289,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "milesstockbridge.com": {
       "coverage": "Partial access",
       "discovered": 229,
       "parsed": 49,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51565,51 +51667,42 @@
       "coverage": "Discovery active",
       "discovered": 262,
       "parsed": 260,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1,
-        "identified": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "bsk.com": {
       "coverage": "Discovery active",
       "discovered": 383,
       "parsed": 383,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "hansonbridgett.com": {
       "coverage": "Partial access",
       "discovered": 254,
       "parsed": 252,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "disallowed by robots.txt"
       ],
       "detector": "cloudflare",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "coxcastle.com": {
       "coverage": "Discovery active",
       "discovered": 166,
       "parsed": 164,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "robinskaplan.com": {
@@ -51626,49 +51719,44 @@
       "coverage": "Discovery active",
       "discovered": 192,
       "parsed": 185,
-      "checked": 7,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
+      "transports": {},
       "fresh": 0
     },
     "eckertseamans.com": {
       "coverage": "Discovery active",
       "discovered": 313,
       "parsed": 311,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "tuckerellis.com": {
       "coverage": "Discovery active",
       "discovered": 252,
       "parsed": 252,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "detector": "server_error",
+      "transports": {},
       "fresh": 0
     },
     "sullivanlaw.com": {
       "coverage": "Partial access",
       "discovered": 213,
       "parsed": 59,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51686,13 +51774,14 @@
       "coverage": "Partial access",
       "discovered": 274,
       "parsed": 58,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51700,24 +51789,20 @@
       "coverage": "Discovery active",
       "discovered": 181,
       "parsed": 170,
-      "checked": 12,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 12
-      },
+      "transports": {},
       "fresh": 0
     },
     "procopio.com": {
       "coverage": "Discovery active",
       "discovered": 174,
       "parsed": 173,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "hinckleyallen.com": {
@@ -51735,7 +51820,7 @@
     "reedsmith.com": {
       "coverage": "Discovery active",
       "discovered": 1568,
-      "parsed": 1272,
+      "parsed": 1332,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -51770,14 +51855,12 @@
       "coverage": "Partial access",
       "discovered": 45,
       "parsed": 44,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "caplindrysdale.com": {
@@ -51794,14 +51877,12 @@
       "coverage": "Partial access",
       "discovered": 106,
       "parsed": 105,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "desmaraisllp.com": {
@@ -51860,12 +51941,10 @@
       "coverage": "Discovery active",
       "discovered": 98,
       "parsed": 82,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "kellogghansen.com": {
@@ -51884,12 +51963,10 @@
       "coverage": "Discovery active",
       "discovered": 206,
       "parsed": 206,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "heckerfink.com": {
@@ -51906,14 +51983,12 @@
       "coverage": "Partial access",
       "discovered": 51,
       "parsed": 44,
-      "checked": 6,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "mckoolsmith.com": {
@@ -51930,12 +52005,10 @@
       "coverage": "Discovery active",
       "discovered": 65,
       "parsed": 65,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "reidcollins.com": {
@@ -51968,7 +52041,7 @@
       "issues": [
         "HTTP 404"
       ],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {},
       "fresh": 0
     },
@@ -52000,50 +52073,42 @@
       "coverage": "Discovery active",
       "discovered": 141,
       "parsed": 140,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "zuckerman.com": {
       "coverage": "Discovery active",
       "discovered": 100,
       "parsed": 98,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "wc.com": {
       "coverage": "Partial access",
       "discovered": 477,
       "parsed": 475,
-      "checked": 4,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
+      "transports": {},
       "fresh": 0
     },
     "swlaw.com": {
       "coverage": "Discovery active",
       "discovered": 596,
       "parsed": 594,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "hugheshubbard.com": {
@@ -52072,18 +52137,16 @@
       "coverage": "Discovery active",
       "discovered": 39,
       "parsed": 39,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "davispolk.com": {
       "coverage": "Partial access",
       "discovered": 1385,
-      "parsed": 1215,
+      "parsed": 1275,
       "checked": 60,
       "issues": [
         "disallowed by robots.txt"
@@ -52092,31 +52155,27 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 1
+      "fresh": 0
     },
     "axinn.com": {
       "coverage": "Discovery active",
       "discovered": 116,
       "parsed": 114,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
+      "transports": {},
       "fresh": 0
     },
     "venable.com": {
       "coverage": "Discovery active",
       "discovered": 869,
       "parsed": 869,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "wiley.law": {
       "coverage": "Discovery active",
@@ -52132,20 +52191,18 @@
       "coverage": "Partial access",
       "discovered": 501,
       "parsed": 498,
-      "checked": 4,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "cooley.com": {
       "coverage": "Discovery active",
       "discovered": 1727,
-      "parsed": 1180,
+      "parsed": 1240,
       "checked": 60,
       "issues": [],
       "detector": "none",
@@ -52158,27 +52215,27 @@
       "coverage": "Partial access",
       "discovered": 289,
       "parsed": 288,
-      "checked": 2,
+      "checked": 0,
       "issues": [
         "disallowed by robots.txt"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "troutman.com": {
       "coverage": "Partial access",
       "discovered": 2194,
-      "parsed": 123,
-      "checked": 0,
+      "parsed": 138,
+      "checked": 47,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
-      "transports": {},
-      "fresh": 0
+      "transports": {
+        "curl_cffi": 47
+      },
+      "fresh": 31
     }
   },
   "applied": [
@@ -52781,41 +52838,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-12-02",
-      "id": "ef7623938b1a0fd2",
-      "bio": "https://www.nixonpeabody.com/people/greene-kaitlyn-b",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Private Client & Trusts"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "id": "72fb18dde0ffbc46",
-      "bio": "https://www.nixonpeabody.com/people/devendorf-matthew-l",
-      "fields": {
-        "practices": {
-          "before": [
-            "Appellate & Supreme Court",
-            "Commercial Litigation",
-            "Government Contracts",
-            "Real Estate"
-          ],
-          "after": [
-            "Appellate & Supreme Court",
-            "Commercial Litigation",
-            "Government Contracts",
-            "International Arbitration",
-            "Real Estate"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-02",
       "id": "fcdd05d53d774d76",
@@ -62483,6 +62505,26 @@
       "fields": {
         "listing": {
           "after": "https://www.grsm.com/lawyer/timothy-j-lyle/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "id": "06d3c69edd9ab843",
+      "bio": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/",
+      "fields": {
+        "listing": {
+          "after": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/"
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "id": "52c1f028b7acad82",
+      "bio": "https://www.bakerlaw.com/professionals/nikki-l-sanford/",
+      "fields": {
+        "listing": {
+          "after": "https://www.bakerlaw.com/professionals/nikki-l-sanford/"
         }
       }
     }

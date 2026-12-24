@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "people": [
     {
       "id": "543c7643ab3d0454",
@@ -231,6 +231,28 @@
       "bio": "https://www.bakerlaw.com/professionals/ayumi-t-somers/",
       "missing": [
         "MBA"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "06d3c69edd9ab843",
+      "firm": "bakerlaw.com",
+      "name": "Daniel P. Wicklund",
+      "title": "Associate",
+      "bio": "https://www.bakerlaw.com/professionals/daniel-p-wicklund/",
+      "missing": [
+        "JD"
+      ],
+      "state": "queued"
+    },
+    {
+      "id": "52c1f028b7acad82",
+      "firm": "bakerlaw.com",
+      "name": "Nikki L. Sanford",
+      "title": "Partner",
+      "bio": "https://www.bakerlaw.com/professionals/nikki-l-sanford/",
+      "missing": [
+        "JD"
       ],
       "state": "queued"
     },
