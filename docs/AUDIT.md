@@ -1,6 +1,6 @@
 # Audit: where the directory may be wrong or incomplete
 
-Rebuilt after every refresh; last rebuilt 2026-12-25. Not shown on the website.
+Rebuilt after every refresh; last rebuilt 2026-12-26. Not shown on the website.
 Use this page to decide what to double-check. Each section says what the risk is and
 lists the exact firms, people, or rules involved.
 
@@ -9,7 +9,7 @@ lists the exact firms, people, or rules involved.
 - **1,645 people** published across **193** of **224** firms in scope.
 - **1,425** found and re-checked automatically from firm bios; **220** listed through manual verification.
 - **246** people have at least one field set by hand (see *Manual overrides*).
-- **71** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
+- **66** items are waiting for review (possible alumni not yet published, or published people whose bios changed).
 
 ## Manual spot-check (2026-11-30)
 
@@ -24,7 +24,7 @@ Checked 22 listings from the 1,596-profile working copy against firm bios. The s
 
 ## Firms with gaps
 
-The crawl cache has **165,855** candidate URLs outside the hand-only firms. It records **115,993** assessed pages, **46,271** queued URLs, **530** fetch failures, **1,116** redirects or unconfirmed bios, and **1,945** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
+The crawl cache has **165,855** candidate URLs outside the hand-only firms. It records **118,020** assessed pages, **44,103** queued URLs, **566** fetch failures, **1,127** redirects or unconfirmed bios, and **2,039** URLs that returned 404 or 410. Candidate URLs can include duplicates, stale links, and pages outside the current roster. The size of the full eligible population is unknown.
 
 ### Not covered at all
 No alumni can be listed for these firms until a way to read their bios is found. Any W&M alumni there are missing.
@@ -46,7 +46,7 @@ These firms have manually verified listings and no assessed bios in the current 
 - **163. Michael Best** — 4 people, all checked by hand; site issue: sitemap HTTP 429, circuit open after repeated blocks
 
 ### Discovery warnings
-For 67 firms, the cache records an error during discovery or a limited crawl. A failed directory or sitemap can leave current bios outside the cache entirely.
+For 66 firms, the cache records an error during discovery or a limited crawl. A failed directory or sitemap can leave current bios outside the cache entirely.
 
 <details><summary>Show the firms</summary>
 
@@ -66,9 +66,9 @@ For 67 firms, the cache records an error during discovery or a limited crawl. A 
 - Wilson Sonsini (HTTP 404, firm time budget reached)
 - Cravath, Swaine & Moore (HTTP 404)
 - Fried Frank (HTTP 404)
-- Polsinelli (ConnectionError)
+- Polsinelli (ConnectionError, repeated request errors)
 - BakerHostetler (firm time budget reached)
-- Fox Rothschild (ConnectionError)
+- Fox Rothschild (ConnectionError, repeated request errors)
 - Fragomen (HTTP 404)
 - Ogletree Deakins (sitemap HTTP 403)
 - Duane Morris (off-site redirect)
@@ -76,37 +76,36 @@ For 67 firms, the cache records an error during discovery or a limited crawl. A 
 - Williams & Connolly (HTTP 404)
 - Ballard Spahr (firm time budget reached)
 - ArentFox Schiff (firm time budget reached)
-- Wilson Elser (ConnectionError)
+- Wilson Elser (ConnectionError, repeated request errors)
 - Akerman (HTTP 404)
 - Steptoe (HTTP 404)
 - Bradley (HTTP 429)
 - Baker Donelson (HTTP 404)
 - Fisher Phillips (firm time budget reached)
-- Holland & Hart (repeated request errors)
 - Spencer Fane (sitemap HTTP 403, circuit open after repeated blocks)
 - Choate, Hall & Stewart (HTTP 404)
 - Finnegan (HTTP 404)
 - Marshall Dennehey (HTTP 404)
-- Ice Miller (ConnectionError)
+- Ice Miller (ConnectionError, repeated request errors)
 - Allen Matkins (HTTP 404)
 - Dykema (HTTP 404)
 - Boies Schiller Flexner (HTTP 404)
 - Lathrop GPM (HTTP 404)
 - Phelps Dunbar (HTTP 404)
-- Patterson Belknap (ConnectionError)
+- Patterson Belknap (ConnectionError, repeated request errors)
 - Goldberg Segalla (sitemap HTTP 403, circuit open after repeated blocks)
-- Pryor Cashman (ConnectionError)
-- Stradley Ronon (ConnectionError)
+- Pryor Cashman (ConnectionError, repeated request errors)
+- Stradley Ronon (ConnectionError, repeated request errors)
 - Williams Mullen (disallowed by robots.txt)
-- Robinson+Cole (ConnectionError)
+- Robinson+Cole (ConnectionError, repeated request errors)
 - Shumaker (firm time budget reached)
 - Greenspoon Marder (firm time budget reached)
-- Offit Kurman (ConnectionError)
+- Offit Kurman (ConnectionError, repeated request errors)
 - Atkinson, Andelson, Loya, Ruud & Romo (HTTP 404)
-- Miles & Stockbridge (ConnectionError)
+- Miles & Stockbridge (ConnectionError, repeated request errors)
 - Hanson Bridgett (disallowed by robots.txt)
-- Sullivan & Worcester (ConnectionError)
-- UB Greensfelder (ConnectionError)
+- Sullivan & Worcester (ConnectionError, repeated request errors)
+- UB Greensfelder (ConnectionError, repeated request errors)
 - Hinckley Allen (HTTP 404)
 - Bartlit Beck (HTTP 404)
 - Bookoff McAndrews (HTTP 404)
@@ -125,71 +124,68 @@ More than 5% of the firm's candidate URLs are queued, failed to load, redirected
 
 | Firm | Candidate URLs | Queued | Fetch failures | Redirected or unconfirmed |
 | --- | ---: | ---: | ---: | ---: |
-| 1. Kirkland & Ellis | 4,435 | 3,403 | 0 | 0 |
-| 2. Latham & Watkins | 4,190 | 2,901 | 1 | 1 |
+| 1. Kirkland & Ellis | 4,435 | 3,343 | 0 | 0 |
+| 2. Latham & Watkins | 4,190 | 2,841 | 1 | 1 |
 | 8. Baker McKenzie | 3,338 | 2,815 | 5 | 0 |
-| 10. Simpson Thacher & Bartlett | 2,489 | 2,158 | 0 | 1 |
+| 10. Simpson Thacher & Bartlett | 2,489 | 2,140 | 0 | 1 |
 | 33. Troutman Pepper Locke | 2,194 | 2,055 | 0 | 1 |
-| 9. White & Case | 2,897 | 1,961 | 0 | 1 |
-| 17. Greenberg Traurig | 3,232 | 1,890 | 0 | 43 |
-| 6. Sidley Austin | 2,159 | 1,716 | 0 | 0 |
-| 21. Goodwin | 1,905 | 1,495 | 0 | 6 |
-| 51. Perkins Coie | 2,572 | 1,470 | 0 | 0 |
+| 9. White & Case | 2,897 | 1,905 | 0 | 1 |
+| 17. Greenberg Traurig | 3,232 | 1,830 | 0 | 44 |
+| 6. Sidley Austin | 2,159 | 1,683 | 0 | 0 |
+| 21. Goodwin | 1,905 | 1,465 | 0 | 6 |
 | 94. Wilson Elser | 1,497 | 1,431 | 18 | 0 |
-| 7. Ropes & Gray | 1,712 | 1,406 | 3 | 1 |
-| 15. Jones Day | 2,553 | 1,199 | 0 | 0 |
+| 7. Ropes & Gray | 1,712 | 1,406 | 4 | 1 |
+| 51. Perkins Coie | 2,572 | 1,411 | 0 | 0 |
 | 55. Polsinelli | 1,238 | 1,172 | 14 | 0 |
-| 41. Proskauer | 2,491 | 1,094 | 9 | 18 |
-| 4. Gibson Dunn | 2,390 | 1,098 | 0 | 2 |
-| 26. Holland & Knight | 2,297 | 1,050 | 0 | 0 |
+| 15. Jones Day | 2,553 | 1,139 | 0 | 0 |
+| 41. Proskauer | 2,491 | 1,035 | 9 | 20 |
+| 4. Gibson Dunn | 2,390 | 1,039 | 0 | 2 |
+| 26. Holland & Knight | 2,297 | 992 | 0 | 0 |
 | 71. Fox Rothschild | 1,015 | 949 | 14 | 0 |
-| 59. BakerHostetler | 1,122 | 916 | 0 | 0 |
-| 34. Orrick | 1,639 | 791 | 5 | 34 |
-| 11. Morgan, Lewis & Bockius | 2,118 | 827 | 0 | 1 |
-| 5. Skadden | 2,157 | 795 | 0 | 8 |
-| 37. Wilson Sonsini | 1,244 | 699 | 12 | 0 |
-| 27. Mayer Brown | 1,997 | 651 | 0 | 1 |
+| 59. BakerHostetler | 1,122 | 896 | 0 | 0 |
+| 34. Orrick | 1,639 | 757 | 5 | 40 |
+| 11. Morgan, Lewis & Bockius | 2,118 | 767 | 0 | 1 |
+| 5. Skadden | 2,157 | 737 | 0 | 8 |
+| 37. Wilson Sonsini | 1,244 | 659 | 20 | 0 |
 | 118. Spencer Fane | 819 | 639 | 5 | 0 |
-| 110. Fisher Phillips | 996 | 591 | 0 | 6 |
-| 36. Akin | 1,213 | 526 | 31 | 1 |
-| 62. Littler | 1,948 | 556 | 0 | 1 |
-| 16. McDermott Will & Schulte | 1,684 | 491 | 0 | 8 |
-| 63. Seyfarth Shaw | 1,095 | 472 | 18 | 0 |
-| 72. Lewis Brisbois | 1,617 | 477 | 0 | 0 |
-| 24. Cooley | 1,727 | 446 | 0 | 1 |
-| 30. Covington & Burling | 1,603 | 407 | 0 | 5 |
-| 144. Ice Miller | 458 | 376 | 26 | 0 |
-| 86. Crowell & Moring | 788 | 393 | 0 | 3 |
-| 180. Offit Kurman | 429 | 347 | 26 | 0 |
+| 27. Mayer Brown | 1,997 | 592 | 0 | 1 |
+| 110. Fisher Phillips | 996 | 566 | 0 | 6 |
+| 36. Akin | 1,213 | 513 | 38 | 1 |
+| 62. Littler | 1,948 | 496 | 0 | 1 |
+| 16. McDermott Will & Schulte | 1,684 | 489 | 0 | 8 |
+| 72. Lewis Brisbois | 1,617 | 476 | 0 | 0 |
+| 63. Seyfarth Shaw | 1,095 | 414 | 18 | 0 |
+| 144. Ice Miller | 458 | 375 | 27 | 0 |
+| 24. Cooley | 1,727 | 386 | 0 | 1 |
+| 86. Crowell & Moring | 788 | 371 | 0 | 3 |
+| 180. Offit Kurman | 429 | 346 | 27 | 0 |
 | 167. Goldberg Segalla | 547 | 366 | 5 | 0 |
-| 48. K&L Gates | 1,642 | 350 | 8 | 0 |
-| 91. ArentFox Schiff | 689 | 341 | 0 | 1 |
-| 102. Baker Donelson | 1,609 | 174 | 2 | 146 |
-| 54. McGuireWoods | 1,108 | 269 | 9 | 2 |
-| 175. Robinson+Cole | 316 | 234 | 26 | 0 |
-| 61. Taft | 1,599 | 227 | 0 | 0 |
-| 197. UB Greensfelder | 274 | 171 | 45 | 0 |
-| 169. Pryor Cashman | 255 | 164 | 34 | 0 |
-| 23. King & Spalding | 1,545 | 182 | 0 | 4 |
-| 173. Stradley Ronon | 243 | 152 | 34 | 0 |
-| 40. Reed Smith | 1,569 | 185 | 0 | 0 |
+| 30. Covington & Burling | 1,603 | 349 | 0 | 5 |
+| 91. ArentFox Schiff | 689 | 316 | 0 | 1 |
+| 48. K&L Gates | 1,642 | 290 | 8 | 0 |
+| 102. Baker Donelson | 1,609 | 114 | 2 | 146 |
+| 175. Robinson+Cole | 316 | 233 | 27 | 0 |
+| 54. McGuireWoods | 1,108 | 210 | 9 | 2 |
+| 197. UB Greensfelder | 274 | 168 | 48 | 0 |
+| 169. Pryor Cashman | 255 | 162 | 36 | 0 |
+| 173. Stradley Ronon | 243 | 150 | 36 | 0 |
 | 186. Miles & Stockbridge | 229 | 163 | 17 | 0 |
 | 166. Cole Schotz | 402 | 0 | 0 | 180 |
-| 176. Shumaker | 431 | 164 | 6 | 0 |
-| 52. Fried Frank | 910 | 151 | 0 | 17 |
-| 49. Winston & Strawn | 1,523 | 147 | 3 | 12 |
-| 43. Foley & Lardner | 1,509 | 154 | 1 | 7 |
-| 195. Sullivan & Worcester | 213 | 97 | 57 | 0 |
-| 13. Paul, Weiss | 1,531 | 147 | 0 | 0 |
-| 31. Willkie Farr & Gallagher | 1,596 | 140 | 0 | 3 |
+| 61. Taft | 1,599 | 167 | 0 | 0 |
+| 195. Sullivan & Worcester | 213 | 94 | 60 | 0 |
+| 176. Shumaker | 431 | 139 | 6 | 0 |
 | 105. Jackson Walker | 409 | 0 | 0 | 131 |
+| 23. King & Spalding | 1,545 | 126 | 0 | 4 |
+| 40. Reed Smith | 1,569 | 125 | 0 | 0 |
 | 111. Holland & Hart | 1,094 | 0 | 43 | 80 |
-| 158. Patterson Belknap | 177 | 74 | 45 | 0 |
-| 45. Squire Patton Boggs | 1,487 | 114 | 0 | 0 |
-| 179. Greenspoon Marder | 218 | 113 | 0 | 0 |
-| 89. Ballard Spahr | 774 | 109 | 0 | 1 |
-| 79. Jackson Lewis | 1,469 | 95 | 0 | 7 |
-| 100. Bradley | 871 | 63 | 0 | 1 |
+| 158. Patterson Belknap | 177 | 71 | 48 | 0 |
+| 43. Foley & Lardner | 1,509 | 102 | 1 | 7 |
+| 52. Fried Frank | 910 | 91 | 0 | 17 |
+| 179. Greenspoon Marder | 218 | 108 | 0 | 0 |
+| 49. Winston & Strawn | 1,523 | 87 | 3 | 12 |
+| 13. Paul, Weiss | 1,531 | 87 | 0 | 0 |
+| 31. Willkie Farr & Gallagher | 1,596 | 81 | 0 | 3 |
+| 89. Ballard Spahr | 774 | 69 | 0 | 1 |
 | 196. Herrick | 210 | 0 | 0 | 24 |
 | 181. Armstrong Teasdale | 286 | 0 | 0 | 21 |
 | 131. Buchanan Ingersoll & Rooney | 82 | 0 | 3 | 18 |
@@ -716,38 +712,6 @@ These bios are kept off the directory on purpose.
 
 The pipeline held these entries for review. Possible alumni without a verified listing remain unpublished. Reviewed corrections are recorded in `data/decisions.json`.
 
-### The bio no longer lists an office; the published office was kept pending a check. (29)
-
-- Duane Morris: <https://www.duanemorris.com/attorneys/amandakita.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/elissasanford.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/elizabethmincer.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/gabriellepelura.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/geoffreymgoodale.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/jmanlyparks.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/jscottkramer.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/ngordonknox.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/patrickcmuldoon.html>
-- Duane Morris: <https://www.duanemorris.com/attorneys/zekevankeuren.html>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/cristen-a-corry/>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/julia-seeley-hall/>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/michael-f-guzzano/>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/nirav-n-desai/>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/paige-e-cloud/>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/paul-ainsworth/>
-- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/shane-d-grzegorczyk/>
-- White & Case: <https://www.whitecase.com/people/arianna-talaie>
-- White & Case: <https://www.whitecase.com/people/david-johansen>
-- White & Case: <https://www.whitecase.com/people/gregory-starner>
-- White & Case: <https://www.whitecase.com/people/jacqueline-chung>
-- White & Case: <https://www.whitecase.com/people/kenneth-barr>
-- White & Case: <https://www.whitecase.com/people/lubna-alamri>
-- White & Case: <https://www.whitecase.com/people/thomas-macwright>
-- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/asmackler/>
-- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/gwdecker/>
-- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mamiroff/>
-- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mbabbar/>
-- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mjschobel/>
-
 ### A listed person's bio no longer shows a clear title. (26)
 
 - Butler Snow: <https://www.butlersnow.com/professionals/bryony-harris>
@@ -777,10 +741,37 @@ The pipeline held these entries for review. Possible alumni without a verified l
 - Stevens & Lee: <https://www.stevenslee.com/professional/ernie-choquette/>
 - Winstead: <https://www.winstead.com/People/Alex-Allemann>
 
-### A listed person's bio returned an error (they may have left). (8)
+### The bio no longer lists an office; the published office was kept pending a check. (25)
+
+- Duane Morris: <https://www.duanemorris.com/attorneys/amandakita.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/elissasanford.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/elizabethmincer.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/gabriellepelura.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/geoffreymgoodale.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/jmanlyparks.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/jscottkramer.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/ngordonknox.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/patrickcmuldoon.html>
+- Duane Morris: <https://www.duanemorris.com/attorneys/zekevankeuren.html>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/cristen-a-corry/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/julia-seeley-hall/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/paige-e-cloud/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/paul-ainsworth/>
+- Sterne, Kessler, Goldstein & Fox: <https://www.sternekessler.com/professionals/shane-d-grzegorczyk/>
+- White & Case: <https://www.whitecase.com/people/arianna-talaie>
+- White & Case: <https://www.whitecase.com/people/david-johansen>
+- White & Case: <https://www.whitecase.com/people/gregory-starner>
+- White & Case: <https://www.whitecase.com/people/jacqueline-chung>
+- White & Case: <https://www.whitecase.com/people/kenneth-barr>
+- White & Case: <https://www.whitecase.com/people/lubna-alamri>
+- White & Case: <https://www.whitecase.com/people/thomas-macwright>
+- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/gwdecker/>
+- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mamiroff/>
+- Wachtell, Lipton, Rosen & Katz: <https://www.wlrk.com/attorney/mjschobel/>
+
+### A listed person's bio returned an error (they may have left). (7)
 
 - Cravath, Swaine & Moore: <https://www.cravath.com/people/john-f-kendrick.html>
-- Debevoise & Plimpton: <https://www.debevoise.com/maryamkanna>
 - Gibson Dunn: <https://www.gibsondunn.com/lawyer/carey-nick/>
 - Haynes Boone: <https://www.haynesboone.com/people/garland-todd>
 - Kirkland & Ellis: <https://www.kirkland.com/lawyers/g/ganesh-sunita>

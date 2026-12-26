@@ -610,10 +610,10 @@
           "evidence": "William and Mary Law School, J.D., magna cum laude , 2024"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-25T16:41:20+00:00",
-      "source_url": "https://www.squirepattonboggs.com/our-people/alexandra-michalak/",
+      "fetched_at": "2026-12-26T15:46:23+00:00",
+      "source_url": "https://www.squirepattonboggs.com/en/professionals/m/michalak-alexandra",
       "http_status": 200,
       "final_url": "https://www.squirepattonboggs.com/our-people/alexandra-michalak/",
       "via": "curl_cffi",
@@ -668,13 +668,13 @@
           "evidence": "William and Mary Law School, J.D., summa cum laude , Order of the Coif, 2024"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-25T16:41:18+00:00",
-      "source_url": "https://www.squirepattonboggs.com/our-people/daniel-stephen/",
+      "fetched_at": "2026-12-26T15:46:25+00:00",
+      "source_url": "https://squirepattonboggs.com/en/professionals/s/stephen-daniel",
       "http_status": 200,
       "final_url": "https://www.squirepattonboggs.com/our-people/daniel-stephen/",
-      "via": "curl_cffi",
+      "via": "identified",
       "changed": "2026-11-29"
     },
     "9c0f648bb95f339e": {
@@ -1384,9 +1384,9 @@
           "evidence": "JD, William & Mary Law School, magna cum laude, 2022"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:52+00:00",
+      "fetched_at": "2026-12-26T15:47:18+00:00",
       "source_url": "https://www.hunton.com/people/alex-chumbley",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/alex-chumbley",
@@ -1416,9 +1416,9 @@
           "evidence": "JD, William & Mary Law School, William & Mary Law Review , 2007"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:48+00:00",
+      "fetched_at": "2026-12-26T15:47:14+00:00",
       "source_url": "https://www.hunton.com/people/allison-stelter",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/allison-stelter",
@@ -1449,9 +1449,9 @@
           "evidence": "BA, English and Economics, The College of William & Mary, 1988"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:52+00:00",
+      "fetched_at": "2026-12-26T15:47:19+00:00",
       "source_url": "https://www.hunton.com/people/arthur-schmalz",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/arthur-schmalz",
@@ -1480,9 +1480,9 @@
           "evidence": "JD, William & Mary Law School, Editor-in-Chief, Business Law Review ; Moot Court, 2011"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:49+00:00",
+      "fetched_at": "2026-12-26T15:47:16+00:00",
       "source_url": "https://www.hunton.com/people/brit-mohler-dufilho",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/brit-mohler-dufilho",
@@ -1511,9 +1511,9 @@
           "evidence": "JD, William & Mary Law School, Senior Articles Editor, William & Mary Environmental Law and Policy Review , 2004"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:50+00:00",
+      "fetched_at": "2026-12-26T15:47:17+00:00",
       "source_url": "https://www.hunton.com/people/carter-clements",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/carter-clements",
@@ -1541,9 +1541,9 @@
           "evidence": "JD, William & Mary Law School, summa cum laude, Order of the Coif, Lead Articles Editor, William & Mary Law Review , 2015"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:47+00:00",
+      "fetched_at": "2026-12-26T15:47:14+00:00",
       "source_url": "https://www.hunton.com/people/charles-brewer",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/charles-brewer",
@@ -1573,9 +1573,9 @@
           "evidence": "JD, William & Mary Law School, 2016"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:48+00:00",
+      "fetched_at": "2026-12-26T15:47:15+00:00",
       "source_url": "https://www.hunton.com/people/charles-matthews",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/charles-matthews",
@@ -1599,9 +1599,9 @@
           "evidence": "BA, The College of William & Mary, 1984"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:53+00:00",
+      "fetched_at": "2026-12-26T15:47:20+00:00",
       "source_url": "https://www.hunton.com/people/dan-jordanger",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/dan-jordanger",
@@ -1632,9 +1632,9 @@
           "evidence": "BBA, Business Management, The College of William & Mary, Beta Gamma Sigma, 1982"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:49+00:00",
+      "fetched_at": "2026-12-26T15:47:16+00:00",
       "source_url": "https://www.hunton.com/people/douglas-granger",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/douglas-granger",
@@ -2018,9 +2018,9 @@
           "evidence": "William & Mary Law School JD magna cum laude, Member, William & Mary Law Review 2021"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:10+00:00",
+      "fetched_at": "2026-12-26T15:46:44+00:00",
       "source_url": "https://www.mcguirewoods.com/people/c/abigail-e-cross/",
       "http_status": 200,
       "final_url": "https://www.mcguirewoods.com/people/c/abigail-e-cross/",
@@ -2947,9 +2947,9 @@
           "evidence": "William & Mary Law School, J.D., summa cum laude , 2023, lead articles editor, William & Mary Law Review ; Order of the Coif; CALI Excellence for the Future Award for Insurance"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:58:09+00:00",
+      "fetched_at": "2026-12-26T15:49:19+00:00",
       "source_url": "https://www.troutman.com/professionals/matthew-j-griffin/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/matthew-j-griffin/",
@@ -2976,9 +2976,9 @@
           "evidence": "College of William & Mary Marshall-Wythe School of Law, J.D., 2025"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:58:14+00:00",
+      "fetched_at": "2026-12-26T15:49:24+00:00",
       "source_url": "https://www.troutman.com/professionals/nam-kim/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/nam-kim/",
@@ -3006,9 +3006,9 @@
           "evidence": "William & Mary Law School, J.D., 2024, co-president, Asian Pacific American Law Student Association; First Generation Student Alliance"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:58:18+00:00",
+      "fetched_at": "2026-12-26T15:49:29+00:00",
       "source_url": "https://www.troutman.com/professionals/yuhan-summer-xia/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/yuhan-summer-xia/",
@@ -4230,9 +4230,9 @@
           "evidence": "JD, William & Mary Law School, Articles Editor, William & Mary Law Review , 2000"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:50+00:00",
+      "fetched_at": "2026-12-26T15:47:17+00:00",
       "source_url": "https://www.hunton.com/people/elizabeth-breen",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/elizabeth-breen",
@@ -4297,9 +4297,9 @@
           "evidence": "JD, William & Mary Law School, cum laude, William & Mary Law Review , 2017"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:51+00:00",
+      "fetched_at": "2026-12-26T15:47:17+00:00",
       "source_url": "https://www.hunton.com/people/clay-bennett",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/clay-bennett",
@@ -4356,9 +4356,9 @@
           "evidence": "BA, The College of William & Mary, 2013"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:57:51+00:00",
+      "fetched_at": "2026-12-26T15:47:18+00:00",
       "source_url": "https://www.hunton.com/people/eileen-henderson",
       "http_status": 200,
       "final_url": "https://www.hunton.com/people/eileen-henderson",
@@ -5458,9 +5458,9 @@
           "evidence": "B.A., History, College of William and Mary 2016"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-29",
-      "fetched_at": "2026-12-22T16:58:15+00:00",
+      "fetched_at": "2026-12-26T15:47:38+00:00",
       "source_url": "https://www.bakerbotts.com/people/f/fan-zimei",
       "http_status": 200,
       "final_url": "https://www.bakerbotts.com/people/f/fan-zimei",
@@ -9122,6 +9122,7 @@
       "practices": [
         "Antitrust & Competition",
         "Appellate & Supreme Court",
+        "Banking & Finance",
         "Bankruptcy & Restructuring",
         "Capital Markets & Securities",
         "Commercial Litigation",
@@ -9146,14 +9147,14 @@
           "evidence": "William & Mary Law School (J.D., magna cum laude, 2022)"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:33+00:00",
-      "source_url": "https://www.foley.com/people/fucci-grace-e/",
+      "fetched_at": "2026-12-26T15:46:25+00:00",
+      "source_url": "https://foley.com/en/people/f/fucci-grace-e",
       "http_status": 200,
       "final_url": "https://www.foley.com/people/fucci-grace-e/",
       "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "changed": "2026-12-26"
     },
     "b00b2b80bde7e3c8": {
       "name": "Joseph Q. Ridgeway",
@@ -9909,9 +9910,9 @@
           "evidence": "William & Mary Law School, J.D."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:34+00:00",
+      "fetched_at": "2026-12-26T15:48:45+00:00",
       "source_url": "https://www.beneschlaw.com/people/michael-chu/",
       "http_status": 200,
       "final_url": "https://www.beneschlaw.com/people/michael-chu/",
@@ -10228,9 +10229,9 @@
           "evidence": "William & Mary Law School, J.D. (confirmed by the project owner).; year per public search result: Areas of Focus: <strong>J.D., William &amp; Mary School of Law, 1990</strong> · M.A., University of Virginia, 1987 · A.B., Kenyon College, with honors, 1985"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:20+00:00",
+      "fetched_at": "2026-12-26T15:46:03+00:00",
       "source_url": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
       "http_status": 200,
       "final_url": "https://www.akingump.com/en/lawyers-advisors/eugene-e-elder",
@@ -10268,9 +10269,9 @@
           "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:19+00:00",
+      "fetched_at": "2026-12-26T15:46:02+00:00",
       "source_url": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
       "http_status": 200,
       "final_url": "https://www.akingump.com/en/lawyers-advisors/francine-e-friedman",
@@ -10381,9 +10382,9 @@
           "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:19+00:00",
+      "fetched_at": "2026-12-26T15:46:01+00:00",
       "source_url": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
       "http_status": 200,
       "final_url": "https://www.akingump.com/en/lawyers-advisors/hannah-h-sherman",
@@ -10652,9 +10653,9 @@
           "evidence": "BA (Government and Psychology), summa cum laude, William & Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:33+00:00",
+      "fetched_at": "2026-12-26T15:45:17+00:00",
       "source_url": "https://www.ropesgray.com/en/people/k/justin-kliger",
       "http_status": 200,
       "final_url": "https://www.ropesgray.com/en/people/k/justin-kliger",
@@ -10695,9 +10696,9 @@
           "evidence": "BA (Government), summa cum laude, William & Mary, 2013"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:32+00:00",
+      "fetched_at": "2026-12-26T15:45:18+00:00",
       "source_url": "https://www.ropesgray.com/en/people/l/ani-rae-lovell",
       "http_status": 200,
       "final_url": "https://www.ropesgray.com/en/people/l/ani-rae-lovell",
@@ -11199,9 +11200,9 @@
           "evidence": "BS, College of William & Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:34+00:00",
+      "fetched_at": "2026-12-26T15:45:18+00:00",
       "source_url": "https://www.whitecase.com/people/thomas-macwright",
       "http_status": 200,
       "final_url": "https://www.whitecase.com/people/thomas-macwright",
@@ -11279,9 +11280,9 @@
           "evidence": "BS, College of William & Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:33+00:00",
+      "fetched_at": "2026-12-26T15:45:18+00:00",
       "source_url": "https://www.whitecase.com/people/kenneth-barr",
       "http_status": 200,
       "final_url": "https://www.whitecase.com/people/kenneth-barr",
@@ -11317,9 +11318,9 @@
           "evidence": "BA, College of William & Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:32+00:00",
+      "fetched_at": "2026-12-26T15:45:17+00:00",
       "source_url": "https://www.whitecase.com/people/arianna-talaie",
       "http_status": 200,
       "final_url": "https://www.whitecase.com/people/arianna-talaie",
@@ -11356,9 +11357,9 @@
           "evidence": "William & Mary Law School, J.D. (confirmed by the project owner)."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:33+00:00",
+      "fetched_at": "2026-12-26T15:45:17+00:00",
       "source_url": "https://www.whitecase.com/people/david-johansen",
       "http_status": 200,
       "final_url": "https://www.whitecase.com/people/david-johansen",
@@ -12565,9 +12566,9 @@
           "evidence": "College of William and Mary, B.S. 2016, magna cum laude"
         }
       ],
-      "verified": "2026-12-21",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-21T19:11:35+00:00",
+      "fetched_at": "2026-12-26T15:46:27+00:00",
       "source_url": "https://www.wlrk.com/attorney/mamiroff/",
       "http_status": 200,
       "final_url": "https://www.wlrk.com/attorney/mamiroff/",
@@ -13707,9 +13708,9 @@
           "evidence": "College of William & Mary, B.A., Government and English, 2011, summa cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:16+00:00",
+      "fetched_at": "2026-12-26T15:46:05+00:00",
       "source_url": "https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie",
       "http_status": 200,
       "final_url": "https://www.orrick.com/en/People/0/F/2/Matthew-LaBrie",
@@ -16411,7 +16412,7 @@
     "d006e915832fc491": {
       "name": "Christina M. Markus (Chris)",
       "firm": "kslaw.com",
-      "bio": "https://www.kslaw.com/People/Chris-Markus",
+      "bio": "https://www.kslaw.com/people/chris-markus",
       "title": "Partner",
       "seniority": "Partner",
       "offices": [
@@ -16428,14 +16429,14 @@
           "evidence": "A.B., College of William and Mary"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:40:12+00:00",
-      "source_url": "https://www.kslaw.com/People/Chris-Markus",
+      "fetched_at": "2026-12-26T15:45:36+00:00",
+      "source_url": "https://kslaw.com/people/christina-markus",
       "http_status": 200,
-      "final_url": "https://www.kslaw.com/People/Chris-Markus",
-      "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "final_url": "https://www.kslaw.com/people/chris-markus",
+      "via": "identified",
+      "changed": "2026-12-26"
     },
     "84e809efa1a73c5b": {
       "name": "S. Connor Ciepluch",
@@ -16561,7 +16562,7 @@
     "ec4c20e7ed8f7d52": {
       "name": "Mary Nordlund (Mellie)",
       "firm": "kslaw.com",
-      "bio": "https://www.kslaw.com/People/Mellie-Nordlund",
+      "bio": "https://www.kslaw.com/people/mellie-nordlund",
       "title": "Associate",
       "seniority": "Associate",
       "offices": [
@@ -16575,14 +16576,14 @@
           "evidence": "B.A., College of William and Mary, cum laude"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:40:14+00:00",
-      "source_url": "https://www.kslaw.com/People/Mellie-Nordlund",
+      "fetched_at": "2026-12-26T15:45:38+00:00",
+      "source_url": "https://kslaw.com/people/mary-nordlund",
       "http_status": 200,
-      "final_url": "https://www.kslaw.com/People/Mellie-Nordlund",
-      "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "final_url": "https://www.kslaw.com/people/mellie-nordlund",
+      "via": "identified",
+      "changed": "2026-12-26"
     },
     "dee4bf9b6cc872e0": {
       "name": "Paul Jonghyun Lee",
@@ -19119,7 +19120,6 @@
       ],
       "practices": [
         "Investment Funds & Asset Management",
-        "Private Equity",
         "Tax"
       ],
       "degrees": [
@@ -19129,14 +19129,14 @@
           "evidence": "College of William and Mary, B.B.A. Magna Cum Laude"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:17+00:00",
-      "source_url": "https://www.proskauer.com/professionals/julia-sullivan",
+      "fetched_at": "2026-12-26T15:46:16+00:00",
+      "source_url": "https://www.proskauer.com/professionals/julia-varoutsos",
       "http_status": 200,
       "final_url": "https://www.proskauer.com/professionals/julia-sullivan",
       "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "changed": "2026-12-26"
     },
     "300f5d96c8d6e0b5": {
       "name": "Lara H. Feder",
@@ -21183,9 +21183,9 @@
           "evidence": "J.D., William and Mary Law School 2020 cum laude Staff Member, William & Mary Law Review Member, William & Mary National Trial Team Phi Delta Phi William & Mary Legal Practice Fellow"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:16+00:00",
+      "fetched_at": "2026-12-26T15:47:39+00:00",
       "source_url": "https://www.bakerbotts.com/people/c/cardenas-natalie",
       "http_status": 200,
       "final_url": "https://www.bakerbotts.com/people/c/cardenas-natalie",
@@ -21302,9 +21302,9 @@
           "evidence": "J.D., William and Mary Law School Member, William & Mary Law Review Board Editor, William & Mary Bill of Rights Journal"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:14+00:00",
+      "fetched_at": "2026-12-26T15:47:38+00:00",
       "source_url": "https://www.bakerbotts.com/people/m/mcphie-iain",
       "http_status": 200,
       "final_url": "https://www.bakerbotts.com/people/m/mcphie-iain",
@@ -21331,9 +21331,9 @@
           "evidence": "J.D., William and Mary Law School 2016 Editor-in-Chief, William & Mary Bill of Rights Journal"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:12+00:00",
+      "fetched_at": "2026-12-26T15:47:37+00:00",
       "source_url": "https://www.bakerbotts.com/people/m/murray-tyler",
       "http_status": 200,
       "final_url": "https://www.bakerbotts.com/people/m/murray-tyler",
@@ -21448,9 +21448,9 @@
           "evidence": "B.A., History, College of William and Mary 2019"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:16+00:00",
+      "fetched_at": "2026-12-26T15:47:39+00:00",
       "source_url": "https://www.bakerbotts.com/people/w/waples-graeme",
       "http_status": 200,
       "final_url": "https://www.bakerbotts.com/people/w/waples-graeme",
@@ -27101,13 +27101,13 @@
           "evidence": "College of William & Mary, BA, cum laude"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:39+00:00",
-      "source_url": "https://www.mcdermottlaw.com/people/paul-m-g-helms/",
+      "fetched_at": "2026-12-26T15:45:20+00:00",
+      "source_url": "https://mcdermottlaw.com/people/helms-paul",
       "http_status": 200,
       "final_url": "https://www.mcdermottlaw.com/people/paul-m-g-helms/",
-      "via": "curl_cffi",
+      "via": "identified",
       "changed": "2026-12-15"
     },
     "311a11d37fefc122": {
@@ -27269,7 +27269,6 @@
         "Washington, DC"
       ],
       "practices": [
-        "Government Relations & Public Policy",
         "Healthcare & Life Sciences",
         "Insurance"
       ],
@@ -27280,10 +27279,10 @@
           "evidence": "College of William & Mary, BA, summa cum laude; year per public search result: Education Duke University School of Law, JD, cum laude, 2012 <strong>College of William &amp; Mary</strong>, BA, summa cum laude, 2007"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:36+00:00",
-      "source_url": "https://www.mcdermottlaw.com/people/mimi-alexandre/",
+      "fetched_at": "2026-12-26T15:45:16+00:00",
+      "source_url": "https://www.mcdermottlaw.com/people/alexandre-mimi/",
       "http_status": 200,
       "final_url": "https://www.mcdermottlaw.com/people/mimi-alexandre/",
       "via": "curl_cffi",
@@ -27296,7 +27295,7 @@
           }
         ]
       },
-      "changed": "2026-12-25"
+      "changed": "2026-12-26"
     },
     "920bf4dcc1fc2817": {
       "name": "Frank P. Steinherr",
@@ -28699,6 +28698,7 @@
         "Capital Markets & Securities",
         "Commercial Litigation",
         "Construction",
+        "Corporate & Governance",
         "Energy & Natural Resources",
         "Environmental & Land Use",
         "Government Relations & Public Policy",
@@ -28717,14 +28717,14 @@
           "evidence": "William and Mary School of Law (J.D., 2005)"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:35+00:00",
-      "source_url": "https://www.foley.com/people/garlough-jonathan-w/",
+      "fetched_at": "2026-12-26T15:46:28+00:00",
+      "source_url": "https://foley.com/en/people/g/garlough-jonathan-w",
       "http_status": 200,
       "final_url": "https://www.foley.com/people/garlough-jonathan-w/",
       "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "changed": "2026-12-26"
     },
     "a335740b025b8383": {
       "name": "H. Wes Taylor",
@@ -28763,10 +28763,10 @@
           "evidence": "The College of William and Mary (B.S., with honors, 1989)"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:39+00:00",
-      "source_url": "https://www.foley.com/people/taylor-h-wes/",
+      "fetched_at": "2026-12-26T15:46:32+00:00",
+      "source_url": "https://foley.com/en/people/t/taylor-howard-w",
       "http_status": 200,
       "final_url": "https://www.foley.com/people/taylor-h-wes/",
       "via": "curl_cffi",
@@ -28855,10 +28855,10 @@
           "evidence": "College of William and Mary (B.A.)"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:40+00:00",
-      "source_url": "https://www.foley.com/people/tinnen-clyde/",
+      "fetched_at": "2026-12-26T15:46:37+00:00",
+      "source_url": "https://foley.com/en/people/t/tinnen-clyde",
       "http_status": 200,
       "final_url": "https://www.foley.com/people/tinnen-clyde/",
       "via": "curl_cffi",
@@ -30728,9 +30728,9 @@
           "evidence": "College of William & Mary , B.A., 1993"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:12+00:00",
+      "fetched_at": "2026-12-26T15:48:20+00:00",
       "source_url": "https://www.bradley.com/people/a/anulewicz-christopher-s",
       "http_status": 200,
       "final_url": "https://www.bradley.com/people/a/anulewicz-christopher-s",
@@ -30757,9 +30757,9 @@
           "evidence": "College of William & Mary , B.A., 1990"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:12+00:00",
+      "fetched_at": "2026-12-26T15:48:21+00:00",
       "source_url": "https://www.bradley.com/people/c/campbell-kevin-b",
       "http_status": 200,
       "final_url": "https://www.bradley.com/people/c/campbell-kevin-b",
@@ -30786,9 +30786,9 @@
           "evidence": "College of William & Mary , B.A., English, 2010"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:13+00:00",
+      "fetched_at": "2026-12-26T15:48:21+00:00",
       "source_url": "https://www.bradley.com/people/c/christian-benjamin-a",
       "http_status": 200,
       "final_url": "https://www.bradley.com/people/c/christian-benjamin-a",
@@ -30818,9 +30818,9 @@
           "evidence": "College of William & Mary, Marshall Wythe School of Law , J.D., 1990"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:13+00:00",
+      "fetched_at": "2026-12-26T15:48:22+00:00",
       "source_url": "https://www.bradley.com/people/g/grow-catherine-w",
       "http_status": 200,
       "final_url": "https://www.bradley.com/people/g/grow-catherine-w",
@@ -30847,9 +30847,9 @@
           "evidence": "College of William & Mary , B.A., French & Business Analytics, 2019, summa cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:14+00:00",
+      "fetched_at": "2026-12-26T15:48:22+00:00",
       "source_url": "https://www.bradley.com/people/h/hamel-anna",
       "http_status": 200,
       "final_url": "https://www.bradley.com/people/h/hamel-anna",
@@ -30878,9 +30878,9 @@
           "evidence": "College of William & Mary , B.A., 1999"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:14+00:00",
+      "fetched_at": "2026-12-26T15:48:23+00:00",
       "source_url": "https://www.bradley.com/people/r/richards-haydn-j",
       "http_status": 200,
       "final_url": "https://www.bradley.com/people/r/richards-haydn-j",
@@ -30986,9 +30986,9 @@
           "evidence": "The College of William and Mary, 2022, B.A."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:16+00:00",
+      "fetched_at": "2026-12-26T15:45:57+00:00",
       "source_url": "https://www.debevoise.com/caitlincobb",
       "http_status": 200,
       "final_url": "https://www.debevoise.com/caitlincobb",
@@ -33882,13 +33882,13 @@
           "evidence": "College of William and Mary Marshall-Wythe School of Law, J.D., cum laude , 2012"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:22+00:00",
-      "source_url": "https://www.squirepattonboggs.com/our-people/mary-walser/",
+      "fetched_at": "2026-12-26T15:46:26+00:00",
+      "source_url": "https://www.squirepattonboggs.com/en/professionals/w/walser-mary",
       "http_status": 200,
       "final_url": "https://www.squirepattonboggs.com/our-people/mary-walser/",
-      "via": "curl_cffi",
+      "via": "identified",
       "changed": "2026-11-30"
     },
     "b29b5669e13196fe": {
@@ -35282,9 +35282,9 @@
           "evidence": "B.A., 1978, College of William and Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:16+00:00",
+      "fetched_at": "2026-12-26T15:47:39+00:00",
       "source_url": "https://www.womblebonddickinson.com/us/people/gordon-r-penman",
       "http_status": 200,
       "final_url": "https://www.womblebonddickinson.com/us/people/gordon-r-penman",
@@ -35310,9 +35310,9 @@
           "evidence": "J.D., William & Mary Law School, 2022 cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:15+00:00",
+      "fetched_at": "2026-12-26T15:47:39+00:00",
       "source_url": "https://www.womblebonddickinson.com/us/people/yuechu-li",
       "http_status": 200,
       "final_url": "https://www.womblebonddickinson.com/us/people/yuechu-li",
@@ -35362,9 +35362,9 @@
           "evidence": "B.A., The College of William & Mary, International Relations, Economics Minor"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:13+00:00",
+      "fetched_at": "2026-12-26T15:47:37+00:00",
       "source_url": "https://www.womblebonddickinson.com/us/people/wilson-collins",
       "http_status": 200,
       "final_url": "https://www.womblebonddickinson.com/us/people/wilson-collins",
@@ -35395,9 +35395,9 @@
           "evidence": "B.S., College of William & Mary, 1973"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:14+00:00",
+      "fetched_at": "2026-12-26T15:47:38+00:00",
       "source_url": "https://www.womblebonddickinson.com/us/people/thomas-dundon",
       "http_status": 200,
       "final_url": "https://www.womblebonddickinson.com/us/people/thomas-dundon",
@@ -35421,9 +35421,9 @@
           "evidence": "J.D., William & Mary Law School magna cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:12+00:00",
+      "fetched_at": "2026-12-26T15:47:36+00:00",
       "source_url": "https://www.womblebonddickinson.com/us/people/sara-miller",
       "http_status": 200,
       "final_url": "https://www.womblebonddickinson.com/us/people/sara-miller",
@@ -37517,9 +37517,9 @@
           "evidence": "J.D., William & Mary Law School"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T17:01:22+00:00",
+      "fetched_at": "2026-12-26T15:50:36+00:00",
       "source_url": "https://www.sternekessler.com/professionals/paul-ainsworth/",
       "http_status": 200,
       "final_url": "https://www.sternekessler.com/professionals/paul-ainsworth/",
@@ -37597,9 +37597,9 @@
           "evidence": "J.D., William & Mary Law School, cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T17:01:22+00:00",
+      "fetched_at": "2026-12-26T15:50:36+00:00",
       "source_url": "https://www.sternekessler.com/professionals/paige-e-cloud/",
       "http_status": 200,
       "final_url": "https://www.sternekessler.com/professionals/paige-e-cloud/",
@@ -38098,9 +38098,9 @@
           "evidence": "B.A., College of William and Mary, 1998"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:12+00:00",
+      "fetched_at": "2026-12-26T15:47:34+00:00",
       "source_url": "https://www.bakerlaw.com/professionals/daniel-kirkpatrick/",
       "http_status": 200,
       "final_url": "https://www.bakerlaw.com/professionals/daniel-kirkpatrick/",
@@ -38175,9 +38175,9 @@
           "evidence": "B.A., College of William and Mary, 2007, cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:01+00:00",
+      "fetched_at": "2026-12-26T15:47:25+00:00",
       "source_url": "https://www.bakerlaw.com/professionals/justin-t-yedor/",
       "http_status": 200,
       "final_url": "https://www.bakerlaw.com/professionals/justin-t-yedor/",
@@ -38260,9 +38260,9 @@
           "evidence": "A.B., Economics and Government, College of William and Mary, 2000, summa cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:51+00:00",
+      "fetched_at": "2026-12-26T15:47:14+00:00",
       "source_url": "https://www.bakerlaw.com/professionals/patrick-t-lewis/",
       "http_status": 200,
       "final_url": "https://www.bakerlaw.com/professionals/patrick-t-lewis/",
@@ -38564,9 +38564,9 @@
           "evidence": "B.A., International Relations & Hispanic Studies, College of William & Mary, 2016"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:56+00:00",
+      "fetched_at": "2026-12-26T15:45:42+00:00",
       "source_url": "https://www.hlc.com/en/professionals/packer-gregory",
       "http_status": 200,
       "final_url": "https://www.hlc.com/en/professionals/packer-gregory",
@@ -38713,9 +38713,9 @@
           "evidence": "Bachelor of Arts, College of William & Mary, magna cum laude, 2019"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:38+00:00",
+      "fetched_at": "2026-12-26T15:45:24+00:00",
       "source_url": "https://www.hlc.com/en/professionals/morgan-maxine",
       "http_status": 200,
       "final_url": "https://www.hlc.com/en/professionals/morgan-maxine",
@@ -38801,9 +38801,9 @@
           "evidence": "B.A., College of William & Mary, 2004"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:33+00:00",
+      "fetched_at": "2026-12-26T15:45:18+00:00",
       "source_url": "https://www.hlc.com/en/professionals/michael-j-scheimer",
       "http_status": 200,
       "final_url": "https://www.hlc.com/en/professionals/michael-j-scheimer",
@@ -38857,9 +38857,9 @@
           "evidence": "B.A., Political Science, College of William & Mary, Cum laude, 2017"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:44+00:00",
+      "fetched_at": "2026-12-26T15:45:30+00:00",
       "source_url": "https://www.hlc.com/en/professionals/nam-dh",
       "http_status": 200,
       "final_url": "https://www.hlc.com/en/professionals/nam-dh",
@@ -38885,9 +38885,9 @@
           "evidence": "J.D., College of William & Mary, 2012"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:50+00:00",
+      "fetched_at": "2026-12-26T15:45:36+00:00",
       "source_url": "https://www.hlc.com/en/professionals/nixon-andrea",
       "http_status": 200,
       "final_url": "https://www.hlc.com/en/professionals/nixon-andrea",
@@ -39409,9 +39409,9 @@
           "evidence": "William & Mary Law School, J.D., 2017"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:39+00:00",
+      "fetched_at": "2026-12-26T15:49:49+00:00",
       "source_url": "https://www.troutman.com/professionals/sami-leigh-alsawaf-bleakley/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/sami-leigh-alsawaf-bleakley/",
@@ -39438,9 +39438,9 @@
           "evidence": "William & Mary Law School, J.D., 2017"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:28+00:00",
+      "fetched_at": "2026-12-26T15:46:59+00:00",
       "source_url": "https://www.troutman.com/professionals/patrick-d-houston/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/patrick-d-houston/",
@@ -39467,9 +39467,9 @@
           "evidence": "William & Mary Law School, J.D."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:40+00:00",
+      "fetched_at": "2026-12-26T15:45:54+00:00",
       "source_url": "https://www.troutman.com/professionals/carlin-a-mccrory/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/carlin-a-mccrory/",
@@ -39497,9 +39497,9 @@
           "evidence": "William & Mary Law School, J.D., 2019, Business Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:44+00:00",
+      "fetched_at": "2026-12-26T15:47:54+00:00",
       "source_url": "https://www.troutman.com/professionals/eli-kaplan/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/eli-kaplan/",
@@ -39530,9 +39530,9 @@
           "evidence": "College of William & Mary, B.A., magna cum laude , 2000"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:48+00:00",
+      "fetched_at": "2026-12-26T15:46:14+00:00",
       "source_url": "https://www.troutman.com/professionals/elizabeth-holt-andrews/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/elizabeth-holt-andrews/",
@@ -39560,9 +39560,9 @@
           "evidence": "William & Mary Law School, J.D., cum laude , 2020, editor-in-chief, William & Mary Bill of Rights Journal"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:24+00:00",
+      "fetched_at": "2026-12-26T15:46:49+00:00",
       "source_url": "https://www.troutman.com/professionals/michael-b-jordan/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/michael-b-jordan/",
@@ -39590,9 +39590,9 @@
           "evidence": "College of William & Mary, B.A., 2004"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:54+00:00",
+      "fetched_at": "2026-12-26T15:47:59+00:00",
       "source_url": "https://www.troutman.com/professionals/david-m-gettings/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/david-m-gettings/",
@@ -39620,9 +39620,9 @@
           "evidence": "William & Mary Law School, J.D., cum laude , 2023, with environmental law concentration; notes editor, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:59+00:00",
+      "fetched_at": "2026-12-26T15:48:04+00:00",
       "source_url": "https://www.troutman.com/professionals/chelsey-noble/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/chelsey-noble/",
@@ -39652,9 +39652,9 @@
           "evidence": "College of William & Mary, B.A., 1988, economics"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:50+00:00",
+      "fetched_at": "2026-12-26T15:46:39+00:00",
       "source_url": "https://www.troutman.com/professionals/christopher-s-miller/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/christopher-s-miller/",
@@ -39683,9 +39683,9 @@
           "evidence": "William & Mary Law School, J.D., Dean’s Award for Excellence in Leadership , 2002, editor-in-chief, William & Mary Bill of Rights Journal"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:55+00:00",
+      "fetched_at": "2026-12-26T15:47:39+00:00",
       "source_url": "https://www.troutman.com/professionals/michael-e-lacy/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/michael-e-lacy/",
@@ -39709,9 +39709,9 @@
           "evidence": "College of William & Mary, B.S., 2008, chemistry"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:00+00:00",
+      "fetched_at": "2026-12-26T15:47:49+00:00",
       "source_url": "https://www.troutman.com/professionals/sarah-b-bures/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/sarah-b-bures/",
@@ -39738,9 +39738,9 @@
           "evidence": "College of William & Mary, A.B., 2020, history"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:03+00:00",
+      "fetched_at": "2026-12-26T15:48:09+00:00",
       "source_url": "https://www.troutman.com/professionals/william-preston-laws/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/william-preston-laws/",
@@ -39768,9 +39768,9 @@
           "evidence": "William & Mary Law School, J.D., 2005"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:29+00:00",
+      "fetched_at": "2026-12-26T15:47:24+00:00",
       "source_url": "https://www.troutman.com/professionals/erin-m-harrigan/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/erin-m-harrigan/",
@@ -39856,9 +39856,9 @@
           "evidence": "William & Mary Law School, J.D., 2009, Top 10%; vice-president, International Law Society"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:09+00:00",
+      "fetched_at": "2026-12-26T15:48:14+00:00",
       "source_url": "https://www.troutman.com/professionals/maryia-y-jones/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/maryia-y-jones/",
@@ -39885,9 +39885,9 @@
           "evidence": "College of William & Mary, B.S., 2011"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T17:00:03+00:00",
+      "fetched_at": "2026-12-26T15:46:04+00:00",
       "source_url": "https://www.troutman.com/professionals/chris-e-bergin/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/chris-e-bergin/",
@@ -39915,9 +39915,9 @@
           "evidence": "The College of William & Mary, B.A., 1998"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:18+00:00",
+      "fetched_at": "2026-12-26T15:46:34+00:00",
       "source_url": "https://www.troutman.com/professionals/william-d-foley-jr/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/william-d-foley-jr/",
@@ -39950,9 +39950,9 @@
           "evidence": "College of William & Mary, B.A., summa cum laude , 2013, English; minor in history"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:15+00:00",
+      "fetched_at": "2026-12-26T15:47:04+00:00",
       "source_url": "https://www.troutman.com/professionals/graham-k-bryant/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/graham-k-bryant/",
@@ -39978,9 +39978,9 @@
           "evidence": "William & Mary Law School, J.D., 1991, Order of the Coif"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:14+00:00",
+      "fetched_at": "2026-12-26T15:48:19+00:00",
       "source_url": "https://www.troutman.com/professionals/mark-payne/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/mark-payne/",
@@ -40010,9 +40010,9 @@
           "evidence": "William & Mary Law School, J.D., 1998, member, William & Mary Law Review ; articles editor, William & Mary Bill of Rights Journal ; teaching assistant, Legal Writing and Skills Course"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:18+00:00",
+      "fetched_at": "2026-12-26T15:48:24+00:00",
       "source_url": "https://www.troutman.com/professionals/thomas-jeff-jefferson-iv/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/thomas-jeff-jefferson-iv/",
@@ -40040,9 +40040,9 @@
           "evidence": "College of William & Mary, B.A., cum laude , 2013"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:58+00:00",
+      "fetched_at": "2026-12-26T15:46:54+00:00",
       "source_url": "https://www.troutman.com/professionals/dascher-pasco/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/dascher-pasco/",
@@ -40070,9 +40070,9 @@
           "evidence": "College of William & Mary, B.A., 2006"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T17:00:08+00:00",
+      "fetched_at": "2026-12-26T15:48:29+00:00",
       "source_url": "https://www.troutman.com/professionals/andy-j-flavin/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/andy-j-flavin/",
@@ -40101,9 +40101,9 @@
           "evidence": "William & Mary Law School, J.D., 2000"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:34+00:00",
+      "fetched_at": "2026-12-26T15:47:44+00:00",
       "source_url": "https://www.troutman.com/professionals/christopher-j-forstner/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/christopher-j-forstner/",
@@ -40130,9 +40130,9 @@
           "evidence": "College of William & Mary, B.A., 1991"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:20+00:00",
+      "fetched_at": "2026-12-26T15:47:14+00:00",
       "source_url": "https://www.troutman.com/professionals/andrea-w-wortzel/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/andrea-w-wortzel/",
@@ -40187,9 +40187,9 @@
           "evidence": "College of William & Mary, B.A., magna cum laude , 2020"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:38+00:00",
+      "fetched_at": "2026-12-26T15:46:19+00:00",
       "source_url": "https://www.troutman.com/professionals/zie-alere/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/zie-alere/",
@@ -40249,9 +40249,9 @@
           "evidence": "College of William & Mary, B.A., 1983"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:44+00:00",
+      "fetched_at": "2026-12-26T15:46:24+00:00",
       "source_url": "https://www.troutman.com/professionals/dabney-j-carr-iv/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/dabney-j-carr-iv/",
@@ -40278,9 +40278,9 @@
           "evidence": "William & Mary Law School, J.D., Order of the Coif , 2007, editorial board, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:35+00:00",
+      "fetched_at": "2026-12-26T15:47:09+00:00",
       "source_url": "https://www.troutman.com/professionals/robert-p-beaman-iii/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/robert-p-beaman-iii/",
@@ -40313,9 +40313,9 @@
           "evidence": "College of William & Mary, B.A., 1993"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:54+00:00",
+      "fetched_at": "2026-12-26T15:46:44+00:00",
       "source_url": "https://www.troutman.com/professionals/coburn-r-beck/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/coburn-r-beck/",
@@ -40376,9 +40376,9 @@
           "evidence": "College of William & Mary, B.A., 1992"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:33+00:00",
+      "fetched_at": "2026-12-26T15:48:44+00:00",
       "source_url": "https://www.troutman.com/professionals/thomas-e-reilly/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/thomas-e-reilly/",
@@ -40432,9 +40432,9 @@
           "evidence": "William & Mary Law School, J.D., 2016"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:28+00:00",
+      "fetched_at": "2026-12-26T15:48:39+00:00",
       "source_url": "https://www.troutman.com/professionals/ravi-p-patel/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/ravi-p-patel/",
@@ -40461,9 +40461,9 @@
           "evidence": "College of William & Mary, J.D., 2007"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:24+00:00",
+      "fetched_at": "2026-12-26T15:48:34+00:00",
       "source_url": "https://www.troutman.com/professionals/nora-garcia-nickel/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/nora-garcia-nickel/",
@@ -40547,9 +40547,9 @@
           "evidence": "William & Mary Law School, J.D., Order of the Coif , 1993, editor, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:39+00:00",
+      "fetched_at": "2026-12-26T15:48:49+00:00",
       "source_url": "https://www.troutman.com/professionals/megan-burns/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/megan-burns/",
@@ -40646,9 +40646,9 @@
           "evidence": "College of William & Mary, B.A., 1983"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:13+00:00",
+      "fetched_at": "2026-12-26T15:46:29+00:00",
       "source_url": "https://www.troutman.com/professionals/thomas-e-dub-ted-fauls/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/thomas-e-dub-ted-fauls/",
@@ -40675,9 +40675,9 @@
           "evidence": "College of William & Mary, B.A., 1992"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:44+00:00",
+      "fetched_at": "2026-12-26T15:48:54+00:00",
       "source_url": "https://www.troutman.com/professionals/michael-c-mccann/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/michael-c-mccann/",
@@ -40710,9 +40710,9 @@
           "evidence": "The College of William & Mary, Master of Public Policy"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:50+00:00",
+      "fetched_at": "2026-12-26T15:48:59+00:00",
       "source_url": "https://www.troutman.com/professionals/robert-e-baute-jr/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/robert-e-baute-jr/",
@@ -40795,9 +40795,9 @@
           "evidence": "William & Mary Law School, J.D., 2015"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:53+00:00",
+      "fetched_at": "2026-12-26T15:49:04+00:00",
       "source_url": "https://www.troutman.com/professionals/rebecca-parry/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/rebecca-parry/",
@@ -40920,9 +40920,9 @@
           "evidence": "William & Mary Law School, J.D., 2008, William & Mary Bill of Rights Journal"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:00+00:00",
+      "fetched_at": "2026-12-26T15:49:09+00:00",
       "source_url": "https://www.troutman.com/professionals/matthew-k-hansen/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/matthew-k-hansen/",
@@ -40951,9 +40951,9 @@
           "evidence": "William & Mary Law School, J.D., 2001"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:03+00:00",
+      "fetched_at": "2026-12-26T15:49:14+00:00",
       "source_url": "https://www.troutman.com/professionals/toyja-e-kelley/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/toyja-e-kelley/",
@@ -41047,9 +41047,9 @@
           "evidence": "College of William & Mary, B.A., Phi Beta Kappa , 1989, assistant editor, The Colonial Echo"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:25+00:00",
+      "fetched_at": "2026-12-26T15:49:34+00:00",
       "source_url": "https://www.troutman.com/professionals/paige-s-fitzgerald/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/paige-s-fitzgerald/",
@@ -41075,9 +41075,9 @@
           "evidence": "William & Mary Law School, J.D., 2017, executive articles editor, William & Mary Business Law Review; involved in the Domestic Violence Clinic and Family Law Clinic"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:04+00:00",
+      "fetched_at": "2026-12-26T15:45:59+00:00",
       "source_url": "https://www.troutman.com/professionals/chelsea-brewer/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/chelsea-brewer/",
@@ -41218,9 +41218,9 @@
           "evidence": "William & Mary Law School, J.D., 2022, member, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:33+00:00",
+      "fetched_at": "2026-12-26T15:49:44+00:00",
       "source_url": "https://www.troutman.com/professionals/xijia-yuan/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/xijia-yuan/",
@@ -41463,9 +41463,9 @@
           "evidence": "William & Mary Law School, J.D., 2007"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:24+00:00",
+      "fetched_at": "2026-12-26T15:47:19+00:00",
       "source_url": "https://www.troutman.com/professionals/julie-c-webb/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/julie-c-webb/",
@@ -41552,9 +41552,9 @@
           "evidence": "William & Mary, Bachelor of Business Administration, 2012 – 2016 (LinkedIn); confirmed by the project owner"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:32+00:00",
+      "fetched_at": "2026-12-26T15:45:16+00:00",
       "source_url": "https://www.stblaw.com/our-team/counsel/amanda-lutick/",
       "http_status": 200,
       "final_url": "https://www.stblaw.com/our-team/counsel/amanda-lutick/",
@@ -41590,9 +41590,9 @@
           "evidence": "College of William and Mary, B.A., B.B.A."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:37+00:00",
+      "fetched_at": "2026-12-26T15:45:22+00:00",
       "source_url": "https://www.stblaw.com/our-team/associates/nicholas-tinker/",
       "http_status": 200,
       "final_url": "https://www.stblaw.com/our-team/associates/nicholas-tinker/",
@@ -41624,9 +41624,9 @@
           "evidence": "College of William and Mary, B.A."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:43+00:00",
+      "fetched_at": "2026-12-26T15:45:29+00:00",
       "source_url": "https://www.stblaw.com/our-team/counsel/kyle-ahlgren/",
       "http_status": 200,
       "final_url": "https://www.stblaw.com/our-team/counsel/kyle-ahlgren/",
@@ -41685,9 +41685,9 @@
           "evidence": "College of William and Mary, B.A."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:55+00:00",
+      "fetched_at": "2026-12-26T15:45:40+00:00",
       "source_url": "https://www.stblaw.com/our-team/partners/lawrence-p-natke/",
       "http_status": 200,
       "final_url": "https://www.stblaw.com/our-team/partners/lawrence-p-natke/",
@@ -41748,9 +41748,9 @@
           "evidence": "William and Mary School of Law, J.D.; year per LinkedIn: William & Mary Law School, Doctor of Law (J.D.), 2012 – 2015"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:49+00:00",
+      "fetched_at": "2026-12-26T15:45:34+00:00",
       "source_url": "https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/",
       "http_status": 200,
       "final_url": "https://www.stblaw.com/our-team/partners/debra-elyse-wong-sutter/",
@@ -42230,11 +42230,11 @@
           "evidence": "College of William and Mary, A.B., 1984"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:31+00:00",
+      "fetched_at": "2026-12-26T15:45:33+00:00",
       "source_url": "https://www.sidley.com/en/people/r/rogers-mark-m",
-      "http_status": 304,
+      "http_status": 200,
       "final_url": "https://www.sidley.com/en/people/r/rogers-mark-m",
       "via": "curl_cffi",
       "changed": "2026-12-22"
@@ -42406,9 +42406,9 @@
           "evidence": "College of William and Mary, J.D., 1997"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:43+00:00",
+      "fetched_at": "2026-12-26T15:45:21+00:00",
       "source_url": "https://www.sidley.com/en/people/w/willmore-leah-kahl",
       "http_status": 304,
       "final_url": "https://www.sidley.com/en/people/w/willmore-leah-kahl",
@@ -42494,9 +42494,9 @@
           "evidence": "William & Mary Law School, J.D., 2017, magna cum laude , Order of the Coif"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:49+00:00",
+      "fetched_at": "2026-12-26T15:45:27+00:00",
       "source_url": "https://www.sidley.com/en/people/w/wallice-anne-g",
       "http_status": 200,
       "final_url": "https://www.sidley.com/en/people/w/wallice-anne-g",
@@ -43870,9 +43870,9 @@
           "evidence": "College of William & Mary Marshall-Wythe School of Law, J.D., 1987"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:51+00:00",
+      "fetched_at": "2026-12-26T15:48:07+00:00",
       "source_url": "https://www.crowell.com/en/professionals/peter-c-condron",
       "http_status": 200,
       "final_url": "https://www.crowell.com/en/professionals/peter-c-condron",
@@ -44028,9 +44028,9 @@
           "evidence": "College of William & Mary, B.A."
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:01+00:00",
+      "fetched_at": "2026-12-26T15:48:17+00:00",
       "source_url": "https://www.crowell.com/en/professionals/robert-l-lafrankie",
       "http_status": 200,
       "final_url": "https://www.crowell.com/en/professionals/robert-l-lafrankie",
@@ -44789,9 +44789,9 @@
           "evidence": "College of William & Mary, J.D., notes editor, William and Mary Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:41+00:00",
+      "fetched_at": "2026-12-26T15:47:57+00:00",
       "source_url": "https://www.crowell.com/en/professionals/monty-cooper",
       "http_status": 200,
       "final_url": "https://www.crowell.com/en/professionals/monty-cooper",
@@ -45545,6 +45545,7 @@
       "practices": [
         "Antitrust & Competition",
         "Commercial Litigation",
+        "Financial Regulation & Enforcement",
         "Government Relations & Public Policy",
         "Healthcare & Life Sciences"
       ],
@@ -45555,14 +45556,14 @@
           "evidence": "College of William & Mary, B.A."
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:11+00:00",
-      "source_url": "https://www.mofo.com/people/jeff-jaeckel",
+      "fetched_at": "2026-12-26T15:46:18+00:00",
+      "source_url": "https://mofo.com/people/jeff-jaeckel.html",
       "http_status": 200,
       "final_url": "https://www.mofo.com/people/jeff-jaeckel",
-      "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "via": "identified",
+      "changed": "2026-12-26"
     },
     "807523b6003bdc39": {
       "name": "Daniel Farraye",
@@ -45605,6 +45606,8 @@
         "Commercial Litigation",
         "Healthcare & Life Sciences",
         "Intellectual Property",
+        "International Trade & Sanctions",
+        "Mergers & Acquisitions",
         "Technology Transactions"
       ],
       "degrees": [
@@ -45614,14 +45617,14 @@
           "evidence": "College of William & Mary, J.D."
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-25T16:41:13+00:00",
-      "source_url": "https://www.mofo.com/people/fitz-collings",
+      "fetched_at": "2026-12-26T15:46:12+00:00",
+      "source_url": "https://mofo.com/people/fitz-collings.html",
       "http_status": 200,
       "final_url": "https://www.mofo.com/people/fitz-collings",
-      "via": "curl_cffi",
-      "changed": "2026-12-25"
+      "via": "identified",
+      "changed": "2026-12-26"
     },
     "9176ee1b648a5c75": {
       "name": "Milton Padilla",
@@ -45899,9 +45902,9 @@
           "evidence": "BA, 2019, The College of William and Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:57+00:00",
+      "fetched_at": "2026-12-26T15:45:41+00:00",
       "source_url": "https://www.goodwinlaw.com/en/people/y/yi-youngjun",
       "http_status": 200,
       "final_url": "https://www.goodwinlaw.com/en/people/y/yi-youngjun",
@@ -46042,9 +46045,9 @@
           "evidence": "JD, 2010, William & Mary School of Law"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:55:45+00:00",
+      "fetched_at": "2026-12-26T15:45:29+00:00",
       "source_url": "https://www.goodwinlaw.com/en/people/v/versfelt-chris",
       "http_status": 200,
       "final_url": "https://www.goodwinlaw.com/en/people/v/versfelt-chris",
@@ -46201,9 +46204,9 @@
           "evidence": "JD, 2000, William & Mary Law School, (Editor-in-Chief, William & Mary Law Review)"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:56:58+00:00",
+      "fetched_at": "2026-12-26T15:46:23+00:00",
       "source_url": "https://goodwinlaw.com/professionals/w/welle-jud",
       "http_status": 200,
       "final_url": "https://www.goodwinlaw.com/en/people/w/welle-jud",
@@ -46514,9 +46517,9 @@
           "evidence": "College of William & Mary, Raymond A. Mason School of Business, M.B.A., 2016"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:59:09+00:00",
+      "fetched_at": "2026-12-26T15:46:09+00:00",
       "source_url": "https://www.troutman.com/professionals/christopher-j-capurso/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/christopher-j-capurso/",
@@ -46550,9 +46553,9 @@
           "evidence": "College of William & Mary, Raymond A. Mason School of Business, M.B.A., 2020"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:29+00:00",
+      "fetched_at": "2026-12-26T15:49:39+00:00",
       "source_url": "https://www.troutman.com/professionals/reid-w-oetting/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/reid-w-oetting/",
@@ -47518,9 +47521,9 @@
           "evidence": "William and Mary Law School"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:57:39+00:00",
+      "fetched_at": "2026-12-26T15:47:12+00:00",
       "source_url": "https://www.seyfarth.com/people/wendy-thomas-wendrowski.html",
       "http_status": 200,
       "final_url": "https://www.seyfarth.com/people/wendy-thomas-wendrowski.html",
@@ -47736,9 +47739,9 @@
           "evidence": "College of William & Mary, Bachelor of Arts in Government and History, 2019"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:08+00:00",
+      "fetched_at": "2026-12-26T15:47:33+00:00",
       "source_url": "https://lewisbrisbois.com/attorneys/oldshein-evan",
       "http_status": 200,
       "final_url": "https://lewisbrisbois.com/attorneys/oldshein-evan",
@@ -47796,9 +47799,9 @@
           "evidence": "College of William and Mary, Bachelor of Arts in Government, cum laude, 2000"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-11-30",
-      "fetched_at": "2026-12-22T16:58:07+00:00",
+      "fetched_at": "2026-12-26T15:47:32+00:00",
       "source_url": "https://lewisbrisbois.com/attorneys/kretschmann-jennifer",
       "http_status": 200,
       "final_url": "https://lewisbrisbois.com/attorneys/kretschmann-jennifer",
@@ -48305,9 +48308,9 @@
           "evidence": "BA, College of William and Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-01",
-      "fetched_at": "2026-12-22T16:57:39+00:00",
+      "fetched_at": "2026-12-26T15:47:13+00:00",
       "source_url": "https://www.seyfarth.com/people/william-c-gaskins-jr.html",
       "http_status": 200,
       "final_url": "https://www.seyfarth.com/people/william-c-gaskins-jr.html",
@@ -48771,7 +48774,8 @@
         "New York"
       ],
       "practices": [
-        "Commercial Litigation"
+        "Commercial Litigation",
+        "Intellectual Property"
       ],
       "degrees": [
         {
@@ -48780,14 +48784,14 @@
           "evidence": "College of William & Mary, BS, summa cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-03",
-      "fetched_at": "2026-12-22T16:56:07+00:00",
+      "fetched_at": "2026-12-26T15:45:50+00:00",
       "source_url": "https://www.mayerbrown.com/en/people/z/bowen-zhang",
       "http_status": 200,
       "final_url": "https://www.mayerbrown.com/en/people/z/bowen-zhang",
       "via": "curl_cffi",
-      "changed": "2026-12-03"
+      "changed": "2026-12-26"
     },
     "59d23ff32fda50dd": {
       "name": "Anukriti Goel",
@@ -48808,9 +48812,9 @@
           "evidence": "College of William & Mary (B.S.), 2020 magna cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-03",
-      "fetched_at": "2026-12-22T17:00:37+00:00",
+      "fetched_at": "2026-12-26T15:49:57+00:00",
       "source_url": "https://www.williamsmullen.com/people/anukriti-goel",
       "http_status": 200,
       "final_url": "https://www.williamsmullen.com/people/anukriti-goel",
@@ -48924,9 +48928,9 @@
           "evidence": "William & Mary Law School"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-05",
-      "fetched_at": "2026-12-22T16:57:31+00:00",
+      "fetched_at": "2026-12-26T15:46:54+00:00",
       "source_url": "https://www.bakerlaw.com/professionals/shelby-n-gendreau/",
       "http_status": 200,
       "final_url": "https://www.bakerlaw.com/professionals/shelby-n-gendreau/",
@@ -49037,9 +49041,9 @@
           "evidence": "William & Mary Law School, J.D., 2026, lead articles editor, William & Mary Law Review"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-08",
-      "fetched_at": "2026-12-22T16:56:44+00:00",
+      "fetched_at": "2026-12-26T15:47:29+00:00",
       "source_url": "https://www.troutman.com/professionals/chris-porter/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/chris-porter/",
@@ -49068,9 +49072,9 @@
           "evidence": "The College of William & Mary, B.A., 2021, public policy"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-08",
-      "fetched_at": "2026-12-22T16:56:50+00:00",
+      "fetched_at": "2026-12-26T15:47:34+00:00",
       "source_url": "https://www.troutman.com/professionals/paulette-hall/",
       "http_status": 200,
       "final_url": "https://www.troutman.com/professionals/paulette-hall/",
@@ -49098,9 +49102,9 @@
           "evidence": "William & Mary Law School, J.D., 2025 cum laude William & Mary Law Review , Managing Editor"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-10",
-      "fetched_at": "2026-12-22T16:56:10+00:00",
+      "fetched_at": "2026-12-26T15:45:54+00:00",
       "source_url": "https://www.cov.com/en/professionals/t/zulekha-tasneem",
       "http_status": 200,
       "final_url": "https://www.cov.com/en/professionals/t/zulekha-tasneem",
@@ -49187,9 +49191,9 @@
           "evidence": "William & Mary Law School"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-12",
-      "fetched_at": "2026-12-22T16:57:42+00:00",
+      "fetched_at": "2026-12-26T15:47:04+00:00",
       "source_url": "https://www.bakerlaw.com/professionals/allison-d-tuck/",
       "http_status": 200,
       "final_url": "https://www.bakerlaw.com/professionals/allison-d-tuck/",
@@ -49217,9 +49221,9 @@
           "evidence": "College of William and Mary, B.A., 2020 summa cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-12",
-      "fetched_at": "2026-12-22T16:56:11+00:00",
+      "fetched_at": "2026-12-26T15:45:54+00:00",
       "source_url": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas",
       "http_status": 200,
       "final_url": "https://www.cov.com/en/professionals/y/madeleine-yi-thomas",
@@ -49269,9 +49273,9 @@
           "evidence": "JD, College of William and Mary, 1995"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-13",
-      "fetched_at": "2026-12-22T16:56:25+00:00",
+      "fetched_at": "2026-12-26T15:46:00+00:00",
       "source_url": "https://www.wilmerhale.com/en/people/scott-layman",
       "http_status": 200,
       "final_url": "https://www.wilmerhale.com/en/people/scott-layman",
@@ -49293,9 +49297,9 @@
           "evidence": "BA, Psychology with English minor, College of William and Mary, 2017 magna cum laude Dean’s List"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-13",
-      "fetched_at": "2026-12-22T16:56:26+00:00",
+      "fetched_at": "2026-12-26T15:46:01+00:00",
       "source_url": "https://www.wilmerhale.com/en/people/maggie-sawin",
       "http_status": 200,
       "final_url": "https://www.wilmerhale.com/en/people/maggie-sawin",
@@ -49348,9 +49352,9 @@
           "evidence": "William & Mary Law School, J.D., Lawrence W. I’Anson Award, Order of the Coif, summa cum laude"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-13",
-      "fetched_at": "2026-12-22T16:55:37+00:00",
+      "fetched_at": "2026-12-26T15:45:15+00:00",
       "source_url": "https://www.sidley.com/en/people/c/collins-kathleen-s",
       "http_status": 304,
       "final_url": "https://www.sidley.com/en/people/c/collins-kathleen-s",
@@ -49374,9 +49378,9 @@
           "evidence": "B.A., 2010, College of William and Mary"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-13",
-      "fetched_at": "2026-12-22T17:00:05+00:00",
+      "fetched_at": "2026-12-26T15:49:23+00:00",
       "source_url": "https://www.bhfs.com/people/jessica-moyeda/",
       "http_status": 200,
       "final_url": "https://www.bhfs.com/people/jessica-moyeda/",
@@ -49403,9 +49407,9 @@
           "evidence": "College of William & Mary ( B.A. )"
         }
       ],
-      "verified": "2026-12-22",
+      "verified": "2026-12-26",
       "added": "2026-12-13",
-      "fetched_at": "2026-12-22T17:00:59+00:00",
+      "fetched_at": "2026-12-26T15:50:18+00:00",
       "source_url": "https://www.herrick.com/timothy-m-whitteaker/",
       "http_status": 200,
       "final_url": "https://www.herrick.com/timothy-m-whitteaker/",
@@ -49451,10 +49455,10 @@
           "evidence": "BA, Psychology, minor in Dance, College of William and Mary, 2016 magna cum laude"
         }
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "added": "2026-12-19",
-      "fetched_at": "2026-12-25T16:40:59+00:00",
-      "source_url": "https://wilmerhale.com/en/people/nickole-medel",
+      "fetched_at": "2026-12-26T15:46:00+00:00",
+      "source_url": "https://www.wilmerhale.com/en/people/nickole-spraker",
       "http_status": 200,
       "final_url": "https://www.wilmerhale.com/en/people/nickole-spraker",
       "via": "curl_cffi",
@@ -49695,129 +49699,133 @@
       "coverage": "Discovery active",
       "discovered": 210,
       "parsed": 186,
-      "checked": 28,
+      "checked": 1,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 28
+        "curl_cffi": 1
       },
-      "fresh": 4
+      "fresh": 1
     },
     "squirepattonboggs.com": {
       "coverage": "Discovery active",
       "discovered": 1487,
-      "parsed": 1366,
+      "parsed": 1422,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 1,
+        "identified": 59
       },
-      "fresh": 13
+      "fresh": 3
     },
     "kirkland": {
       "coverage": "Discovery active",
       "discovered": 4435,
-      "parsed": 1019,
+      "parsed": 1078,
       "checked": 60,
       "issues": [],
       "detector": "imperva",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 22
+      "fresh": 0
     },
     "hunton": {
       "coverage": "Discovery active",
       "discovered": 833,
       "parsed": 825,
-      "checked": 50,
+      "checked": 12,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 50
+        "curl_cffi": 12
       },
-      "fresh": 46
+      "fresh": 12
     },
     "mcguirewoods": {
       "coverage": "Discovery active",
       "discovered": 1108,
-      "parsed": 828,
+      "parsed": 887,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "identified": 60
       },
-      "fresh": 59
+      "fresh": 1
     },
     "latham": {
       "coverage": "Discovery active",
       "discovered": 4190,
-      "parsed": 1208,
+      "parsed": 1264,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 23
+      "fresh": 0
     },
     "mwe.com": {
-      "coverage": "Discovery active",
+      "coverage": "Partial access",
       "discovered": 1684,
-      "parsed": 1185,
-      "checked": 60,
+      "parsed": 1187,
+      "checked": 5,
       "issues": [],
       "detector": "imperva",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 2,
+        "identified": 3
       },
-      "fresh": 14
+      "fresh": 2
     },
     "whitecase.com": {
       "coverage": "Discovery active",
       "discovered": 2897,
-      "parsed": 935,
+      "parsed": 991,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 3
+      "fresh": 4
     },
     "sidley.com": {
       "coverage": "Partial access",
       "discovered": 2159,
-      "parsed": 439,
-      "checked": 22,
+      "parsed": 472,
+      "checked": 40,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 22
+        "curl_cffi": 40
       },
-      "fresh": 22
+      "fresh": 4
     },
     "dlapiper.com": {
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "ropesgray.com": {
       "coverage": "Partial access",
       "discovered": 1712,
-      "parsed": 301,
+      "parsed": 300,
       "checked": 3,
       "issues": [
         "ReadTimeout"
@@ -49826,95 +49834,95 @@
       "transports": {
         "curl_cffi": 3
       },
-      "fresh": 3
+      "fresh": 2
     },
     "paulweiss.com": {
       "coverage": "Discovery active",
       "discovered": 1531,
-      "parsed": 1380,
+      "parsed": 1440,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 10
+      "fresh": 0
     },
     "stblaw.com": {
       "coverage": "Partial access",
       "discovered": 2489,
-      "parsed": 329,
-      "checked": 7,
+      "parsed": 347,
+      "checked": 40,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 7
+        "curl_cffi": 40
       },
-      "fresh": 7
+      "fresh": 5
     },
     "bakermckenzie.com": {
       "coverage": "Partial access",
       "discovered": 3338,
       "parsed": 516,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "paulhastings.com": {
       "coverage": "Source needs review",
       "discovered": 10,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "nortonrosefulbright.com": {
       "coverage": "Discovery active",
       "discovered": 27,
       "parsed": 27,
-      "checked": 27,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 27
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "skadden.com": {
       "coverage": "Discovery active",
       "discovered": 2157,
-      "parsed": 1237,
+      "parsed": 1292,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 11
+      "fresh": 0
     },
     "quinnemanuel.com": {
       "coverage": "Discovery active",
       "discovered": 1226,
       "parsed": 1219,
-      "checked": 12,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 12
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "dentons.com": {
       "coverage": "Source needs review",
@@ -49931,21 +49939,22 @@
     "goodwinlaw.com": {
       "coverage": "Partial access",
       "discovered": 1905,
-      "parsed": 386,
-      "checked": 16,
+      "parsed": 415,
+      "checked": 36,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 16
+        "curl_cffi": 5,
+        "identified": 31
       },
-      "fresh": 16
+      "fresh": 4
     },
     "gtlaw.com": {
       "coverage": "Partial access",
       "discovered": 3232,
-      "parsed": 1299,
+      "parsed": 1358,
       "checked": 60,
       "issues": [
         "sitemap HTTP 500"
@@ -49954,98 +49963,96 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 17
+      "fresh": 0
     },
     "sullcrom.com": {
       "coverage": "Partial access",
       "discovered": 1079,
       "parsed": 1066,
-      "checked": 15,
+      "checked": 0,
       "issues": [
         "HTTP 403"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 15
-      },
-      "fresh": 12
+      "transports": {},
+      "fresh": 0
     },
     "jonesday.com": {
       "coverage": "Discovery active",
       "discovered": 2553,
-      "parsed": 1350,
+      "parsed": 1410,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 13
+      "fresh": 0
     },
     "debevoise.com": {
       "coverage": "Partial access",
       "discovered": 1145,
       "parsed": 1063,
-      "checked": 5,
+      "checked": 1,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 5
+        "curl_cffi": 1
       },
-      "fresh": 4
+      "fresh": 1
     },
     "cov.com": {
       "coverage": "Discovery active",
       "discovered": 1603,
-      "parsed": 1172,
+      "parsed": 1229,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 34
+      "fresh": 2
     },
     "willkie.com": {
       "coverage": "Discovery active",
       "discovered": 1596,
-      "parsed": 1453,
+      "parsed": 1512,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "identified": 60
       },
-      "fresh": 4
+      "fresh": 0
     },
     "orrick.com": {
       "coverage": "Partial access",
       "discovered": 1639,
-      "parsed": 809,
-      "checked": 39,
+      "parsed": 837,
+      "checked": 35,
       "issues": [
         "disallowed by robots.txt",
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 39
+        "curl_cffi": 35
       },
-      "fresh": 12
+      "fresh": 1
     },
     "mayerbrown.com": {
       "coverage": "Discovery active",
       "discovered": 1997,
-      "parsed": 1343,
+      "parsed": 1402,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 17
+      "fresh": 1
     },
     "weil.com": {
       "coverage": "Discovery active",
@@ -50057,396 +50064,381 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 4
+      "fresh": 0
     },
     "akingump.com": {
-      "coverage": "Discovery active",
+      "coverage": "Partial access",
       "discovered": 1213,
-      "parsed": 644,
-      "checked": 60,
+      "parsed": 650,
+      "checked": 17,
       "issues": [],
-      "detector": "none",
+      "detector": "cloudflare",
       "transports": {
-        "curl_cffi": 9,
-        "identified": 51
+        "curl_cffi": 17
       },
-      "fresh": 5
+      "fresh": 3
     },
     "hklaw.com": {
       "coverage": "Discovery active",
       "discovered": 2297,
-      "parsed": 1242,
+      "parsed": 1300,
       "checked": 60,
       "issues": [],
       "detector": "imperva",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 29
+      "fresh": 0
     },
     "wilmerhale.com": {
       "coverage": "Discovery active",
       "discovered": 1144,
       "parsed": 1046,
-      "checked": 11,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 11
-      },
-      "fresh": 8
-    },
-    "clearygottlieb.com": {
-      "coverage": "Discovery active",
-      "discovered": 1145,
-      "parsed": 1040,
-      "checked": 48,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 48
-      },
-      "fresh": 8
-    },
-    "milbank.com": {
-      "coverage": "Partial access",
-      "discovered": 1039,
-      "parsed": 1030,
-      "checked": 14,
-      "issues": [
-        "HTTP 404"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 14
-      },
-      "fresh": 4
-    },
-    "wsgr.com": {
-      "coverage": "Partial access",
-      "discovered": 1244,
-      "parsed": 508,
-      "checked": 36,
-      "issues": [
-        "HTTP 404",
-        "firm time budget reached"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 4,
-        "identified": 32
-      },
-      "fresh": 17
-    },
-    "dechert.com": {
-      "coverage": "Discovery active",
-      "discovered": 995,
-      "parsed": 990,
-      "checked": 16,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 16
-      },
-      "fresh": 14
-    },
-    "sheppard.com": {
-      "coverage": "Source needs review",
-      "discovered": 11,
-      "parsed": 0,
-      "checked": 0,
-      "issues": [
-        "sitemap HTTP 429",
-        "circuit open after repeated blocks"
-      ],
-      "detector": "rate_limit",
-      "transports": {},
-      "fresh": 0
-    },
-    "mofo.com": {
-      "coverage": "Discovery active",
-      "discovered": 1103,
-      "parsed": 1098,
-      "checked": 10,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 10
-      },
-      "fresh": 5
-    },
-    "proskauer.com": {
-      "coverage": "Discovery active",
-      "discovered": 2491,
-      "parsed": 655,
-      "checked": 60,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 57,
-        "identified": 3
-      },
-      "fresh": 5
-    },
-    "foley.com": {
-      "coverage": "Discovery active",
-      "discovered": 1509,
-      "parsed": 1111,
-      "checked": 60,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 60
-      },
-      "fresh": 14
-    },
-    "wlrk.com": {
-      "coverage": "Partial access",
-      "discovered": 254,
-      "parsed": 252,
-      "checked": 2,
-      "issues": [],
-      "detector": "cloudflare",
-      "transports": {
-        "identified": 2
-      },
-      "fresh": 2
-    },
-    "alston.com": {
-      "coverage": "Discovery active",
-      "discovered": 1191,
-      "parsed": 1145,
-      "checked": 8,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
-      "fresh": 7
-    },
-    "friedfrank.com": {
-      "coverage": "Partial access",
-      "discovered": 910,
-      "parsed": 742,
-      "checked": 60,
-      "issues": [
-        "HTTP 404"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 60
-      },
-      "fresh": 11
-    },
-    "perkinscoie.com": {
-      "coverage": "Discovery active",
-      "discovered": 2572,
-      "parsed": 1095,
-      "checked": 60,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 60
-      },
-      "fresh": 6
-    },
-    "winston.com": {
-      "coverage": "Discovery active",
-      "discovered": 1523,
-      "parsed": 1361,
-      "checked": 60,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 60
-      },
-      "fresh": 10
-    },
-    "polsinelli.com": {
-      "coverage": "Partial access",
-      "discovered": 1238,
-      "parsed": 52,
-      "checked": 2,
-      "issues": [
-        "ConnectionError"
-      ],
-      "detector": "none",
-      "transports": {
-        "identified": 2
-      },
-      "fresh": 0
-    },
-    "klgates.com": {
-      "coverage": "Discovery active",
-      "discovered": 1642,
-      "parsed": 1283,
-      "checked": 60,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 60
-      },
-      "fresh": 11
-    },
-    "omm.com": {
-      "coverage": "Source needs review",
-      "discovered": 10,
-      "parsed": 0,
-      "checked": 0,
-      "issues": [
-        "sitemap HTTP 403",
-        "circuit open after repeated blocks"
-      ],
-      "detector": "cloudflare",
-      "transports": {},
-      "fresh": 0
-    },
-    "faegredrinker.com": {
-      "coverage": "Discovery active",
-      "discovered": 1285,
-      "parsed": 1276,
-      "checked": 28,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 28
-      },
-      "fresh": 19
-    },
-    "velaw.com": {
-      "coverage": "Discovery active",
-      "discovered": 711,
-      "parsed": 687,
-      "checked": 9,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 9
-      },
-      "fresh": 9
-    },
-    "cravath.com": {
-      "coverage": "Partial access",
-      "discovered": 231,
-      "parsed": 179,
-      "checked": 7,
-      "issues": [
-        "HTTP 404"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 3
-    },
-    "arnoldporter.com": {
-      "coverage": "Discovery active",
-      "discovered": 1089,
-      "parsed": 1079,
-      "checked": 30,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 30
-      },
-      "fresh": 22
-    },
-    "bakerlaw.com": {
-      "coverage": "Partial access",
-      "discovered": 1122,
-      "parsed": 206,
       "checked": 4,
-      "issues": [
-        "firm time budget reached"
-      ],
+      "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 4
       },
       "fresh": 3
     },
-    "taftlaw.com": {
+    "clearygottlieb.com": {
       "coverage": "Discovery active",
-      "discovered": 1599,
-      "parsed": 1355,
+      "discovered": 1145,
+      "parsed": 1040,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "milbank.com": {
+      "coverage": "Partial access",
+      "discovered": 1039,
+      "parsed": 1030,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "wsgr.com": {
+      "coverage": "Partial access",
+      "discovered": 1244,
+      "parsed": 538,
+      "checked": 40,
+      "issues": [
+        "HTTP 404",
+        "firm time budget reached"
+      ],
+      "detector": "cloudflare",
+      "transports": {
+        "curl_cffi": 40
+      },
+      "fresh": 0
+    },
+    "dechert.com": {
+      "coverage": "Discovery active",
+      "discovered": 995,
+      "parsed": 990,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "sheppard.com": {
+      "coverage": "Source needs review",
+      "discovered": 11,
+      "parsed": 0,
+      "checked": 1,
+      "issues": [
+        "sitemap HTTP 429",
+        "circuit open after repeated blocks"
+      ],
+      "detector": "rate_limit",
+      "transports": {
+        "identified": 1
+      },
+      "fresh": 0
+    },
+    "mofo.com": {
+      "coverage": "Discovery active",
+      "discovered": 1103,
+      "parsed": 1098,
+      "checked": 2,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "identified": 2
+      },
+      "fresh": 2
+    },
+    "proskauer.com": {
+      "coverage": "Discovery active",
+      "discovered": 2491,
+      "parsed": 678,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 47,
+        "identified": 13
+      },
+      "fresh": 1
+    },
+    "foley.com": {
+      "coverage": "Discovery active",
+      "discovered": 1509,
+      "parsed": 1150,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 15
+      "fresh": 4
+    },
+    "wlrk.com": {
+      "coverage": "Discovery active",
+      "discovered": 254,
+      "parsed": 250,
+      "checked": 4,
+      "issues": [],
+      "detector": "cloudflare",
+      "transports": {
+        "curl_cffi": 4
+      },
+      "fresh": 1
+    },
+    "alston.com": {
+      "coverage": "Discovery active",
+      "discovered": 1191,
+      "parsed": 1145,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "friedfrank.com": {
+      "coverage": "Partial access",
+      "discovered": 910,
+      "parsed": 802,
+      "checked": 60,
+      "issues": [
+        "HTTP 404"
+      ],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 60
+      },
+      "fresh": 0
+    },
+    "perkinscoie.com": {
+      "coverage": "Discovery active",
+      "discovered": 2572,
+      "parsed": 1154,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 60
+      },
+      "fresh": 0
+    },
+    "winston.com": {
+      "coverage": "Discovery active",
+      "discovered": 1523,
+      "parsed": 1421,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 60
+      },
+      "fresh": 0
+    },
+    "polsinelli.com": {
+      "coverage": "Partial access",
+      "discovered": 1238,
+      "parsed": 52,
+      "checked": 3,
+      "issues": [
+        "ConnectionError",
+        "repeated request errors"
+      ],
+      "detector": "none",
+      "transports": {
+        "identified": 3
+      },
+      "fresh": 0
+    },
+    "klgates.com": {
+      "coverage": "Discovery active",
+      "discovered": 1642,
+      "parsed": 1343,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 60
+      },
+      "fresh": 0
+    },
+    "omm.com": {
+      "coverage": "Source needs review",
+      "discovered": 10,
+      "parsed": 0,
+      "checked": 1,
+      "issues": [
+        "sitemap HTTP 403",
+        "circuit open after repeated blocks"
+      ],
+      "detector": "cloudflare",
+      "transports": {
+        "curl_cffi": 1
+      },
+      "fresh": 0
+    },
+    "faegredrinker.com": {
+      "coverage": "Discovery active",
+      "discovered": 1285,
+      "parsed": 1276,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "velaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 711,
+      "parsed": 687,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "cravath.com": {
+      "coverage": "Partial access",
+      "discovered": 231,
+      "parsed": 179,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "arnoldporter.com": {
+      "coverage": "Discovery active",
+      "discovered": 1089,
+      "parsed": 1079,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "bakerlaw.com": {
+      "coverage": "Partial access",
+      "discovered": 1122,
+      "parsed": 226,
+      "checked": 25,
+      "issues": [
+        "firm time budget reached"
+      ],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 25
+      },
+      "fresh": 5
+    },
+    "taftlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 1599,
+      "parsed": 1414,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 60
+      },
+      "fresh": 0
     },
     "littler.com": {
       "coverage": "Discovery active",
       "discovered": 1948,
-      "parsed": 1383,
+      "parsed": 1442,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 10
+      "fresh": 0
     },
     "bclplaw.com": {
       "coverage": "Discovery active",
       "discovered": 1140,
       "parsed": 1135,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "seyfarth.com": {
       "coverage": "Discovery active",
       "discovered": 1095,
-      "parsed": 603,
+      "parsed": 661,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 6
+      "fresh": 2
     },
     "fenwick.com": {
       "coverage": "Source needs review",
       "discovered": 1,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "plain_waf",
-      "transports": {},
+      "transports": {
+        "curl_cffi": 1
+      },
       "fresh": 0
     },
     "katten.com": {
       "coverage": "Discovery active",
       "discovered": 644,
       "parsed": 643,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "lewisbrisbois.com": {
       "coverage": "Partial access",
       "discovered": 1617,
-      "parsed": 1138,
-      "checked": 2,
+      "parsed": 1139,
+      "checked": 3,
       "issues": [],
       "detector": "cloudflare",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 2
     },
@@ -50454,25 +50446,24 @@
       "coverage": "Discovery active",
       "discovered": 876,
       "parsed": 855,
-      "checked": 7,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 6
+      "transports": {},
+      "fresh": 0
     },
     "foxrothschild.com": {
       "coverage": "Partial access",
       "discovered": 1015,
       "parsed": 51,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -50480,139 +50471,124 @@
       "coverage": "Source needs review",
       "discovered": 9,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "grsm.com": {
       "coverage": "Discovery active",
       "discovered": 449,
       "parsed": 448,
-      "checked": 41,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 41
-      },
-      "fresh": 10
+      "transports": {},
+      "fresh": 0
     },
     "btlaw.com": {
       "coverage": "Discovery active",
       "discovered": 1286,
       "parsed": 1286,
-      "checked": 9,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 9
-      },
-      "fresh": 9
+      "transports": {},
+      "fresh": 0
     },
     "jacksonlewis.com": {
       "coverage": "Discovery active",
       "discovered": 1469,
-      "parsed": 1367,
+      "parsed": 1426,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 10
+      "fresh": 0
     },
     "cozen.com": {
       "coverage": "Discovery active",
       "discovered": 7,
       "parsed": 7,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 6
+      "transports": {},
+      "fresh": 0
     },
     "jenner.com": {
       "coverage": "Discovery active",
       "discovered": 606,
       "parsed": 605,
-      "checked": 12,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1,
-        "identified": 11
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "huschblackwell.com": {
       "coverage": "Discovery active",
       "discovered": 1399,
       "parsed": 1396,
-      "checked": 42,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 42
-      },
-      "fresh": 10
+      "transports": {},
+      "fresh": 0
     },
     "ogletree.com": {
       "coverage": "Partial access",
       "discovered": 1261,
       "parsed": 1260,
-      "checked": 15,
+      "checked": 0,
       "issues": [
         "sitemap HTTP 403"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 15
-      },
-      "fresh": 14
+      "transports": {},
+      "fresh": 0
     },
     "duanemorris.com": {
       "coverage": "Partial access",
       "discovered": 10,
       "parsed": 10,
-      "checked": 10,
+      "checked": 0,
       "issues": [
         "off-site redirect"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 10
-      },
-      "fresh": 10
+      "transports": {},
+      "fresh": 0
     },
     "haynesboone.com": {
       "coverage": "Discovery active",
       "discovered": 819,
       "parsed": 815,
-      "checked": 13,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 13
-      },
-      "fresh": 9
+      "transports": {},
+      "fresh": 0
     },
     "womblebonddickinson.com": {
-      "coverage": "Partial access",
+      "coverage": "Discovery active",
       "discovered": 778,
       "parsed": 759,
-      "checked": 2,
+      "checked": 20,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 2
+        "curl_cffi": 20
       },
-      "fresh": 2
+      "fresh": 20
     },
     "bakerbotts.com": {
       "coverage": "Partial access",
@@ -50630,105 +50606,98 @@
       "coverage": "Partial access",
       "discovered": 955,
       "parsed": 954,
-      "checked": 5,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "ballardspahr.com": {
       "coverage": "Partial access",
       "discovered": 774,
-      "parsed": 662,
-      "checked": 23,
+      "parsed": 701,
+      "checked": 40,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 23
+        "curl_cffi": 40
       },
-      "fresh": 10
+      "fresh": 0
     },
     "crowell.com": {
       "coverage": "Partial access",
       "discovered": 788,
-      "parsed": 386,
-      "checked": 14,
+      "parsed": 408,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 14
+        "curl_cffi": 25
       },
-      "fresh": 13
+      "fresh": 3
     },
     "mintz.com": {
       "coverage": "Discovery active",
       "discovered": 698,
       "parsed": 674,
-      "checked": 27,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 27
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "afslaw.com": {
       "coverage": "Partial access",
       "discovered": 689,
-      "parsed": 347,
-      "checked": 12,
+      "parsed": 372,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 12
+        "curl_cffi": 25
       },
-      "fresh": 9
+      "fresh": 0
     },
     "nixonpeabody.com": {
       "coverage": "Discovery active",
       "discovered": 842,
       "parsed": 835,
-      "checked": 9,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 9
-      },
-      "fresh": 6
+      "transports": {},
+      "fresh": 0
     },
     "susmangodfrey.com": {
       "coverage": "Discovery active",
       "discovered": 247,
       "parsed": 242,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "wilsonelser.com": {
       "coverage": "Partial access",
       "discovered": 1497,
       "parsed": 48,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -50736,13 +50705,11 @@
       "coverage": "Discovery active",
       "discovered": 601,
       "parsed": 600,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "cadwalader.com": {
       "coverage": "Source needs review",
@@ -50757,56 +50724,52 @@
       "coverage": "Partial access",
       "discovered": 522,
       "parsed": 521,
-      "checked": 7,
-      "issues": [
-        "HTTP 404"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 6
-    },
-    "ktslaw.com": {
-      "coverage": "Discovery active",
-      "discovered": 800,
-      "parsed": 728,
-      "checked": 11,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 11
-      },
-      "fresh": 10
-    },
-    "bradley.com": {
-      "coverage": "Partial access",
-      "discovered": 871,
-      "parsed": 742,
       "checked": 0,
       "issues": [
-        "HTTP 429"
+        "HTTP 404"
       ],
       "detector": "none",
       "transports": {},
       "fresh": 0
     },
+    "ktslaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 800,
+      "parsed": 728,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "bradley.com": {
+      "coverage": "Partial access",
+      "discovered": 871,
+      "parsed": 790,
+      "checked": 60,
+      "issues": [
+        "HTTP 429"
+      ],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 60
+      },
+      "fresh": 6
+    },
     "dorsey.com": {
       "coverage": "Discovery active",
       "discovered": 818,
       "parsed": 792,
-      "checked": 25,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 25
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "bakerdonelson.com": {
       "coverage": "Partial access",
       "discovered": 1609,
-      "parsed": 932,
+      "parsed": 938,
       "checked": 60,
       "issues": [
         "HTTP 404"
@@ -50815,254 +50778,225 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 8
+      "fresh": 0
     },
     "fr.com": {
       "coverage": "Discovery active",
       "discovered": 498,
       "parsed": 494,
-      "checked": 6,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 3
-    },
-    "akerman.com": {
-      "coverage": "Partial access",
-      "discovered": 679,
-      "parsed": 678,
-      "checked": 7,
-      "issues": [
-        "HTTP 404"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 6
-    },
-    "gunder.com": {
-      "coverage": "Discovery active",
-      "discovered": 404,
-      "parsed": 398,
-      "checked": 4,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 3
-    },
-    "hoganlovells.com": {
-      "coverage": "Partial access",
-      "discovered": 51,
-      "parsed": 51,
-      "checked": 20,
-      "issues": [],
-      "detector": "cloudflare",
-      "transports": {
-        "curl_cffi": 20
-      },
-      "fresh": 20
-    },
-    "lowenstein.com": {
-      "coverage": "Discovery active",
-      "discovered": 415,
-      "parsed": 403,
-      "checked": 7,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 6,
-        "identified": 1
-      },
-      "fresh": 2
-    },
-    "manatt.com": {
-      "coverage": "Discovery active",
-      "discovered": 536,
-      "parsed": 521,
-      "checked": 16,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 16
-      },
-      "fresh": 3
-    },
-    "loeb.com": {
-      "coverage": "Discovery active",
-      "discovered": 545,
-      "parsed": 540,
-      "checked": 7,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 2
-    },
-    "jw.com": {
-      "coverage": "Discovery active",
-      "discovered": 409,
-      "parsed": 259,
-      "checked": 7,
-      "issues": [],
-      "detector": "cloudflare",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 1
-    },
-    "cahill.com": {
-      "coverage": "Discovery active",
-      "discovered": 346,
-      "parsed": 345,
-      "checked": 2,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
-    },
-    "fisherphillips.com": {
-      "coverage": "Partial access",
-      "discovered": 996,
-      "parsed": 398,
-      "checked": 14,
-      "issues": [
-        "firm time budget reached"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 14
-      },
-      "fresh": 9
-    },
-    "dinsmore.com": {
-      "coverage": "Discovery active",
-      "discovered": 861,
-      "parsed": 857,
-      "checked": 9,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 9
-      },
-      "fresh": 5
-    },
-    "honigman.com": {
-      "coverage": "Discovery active",
-      "discovered": 528,
-      "parsed": 523,
-      "checked": 6,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 1
-    },
-    "clarkhill.com": {
-      "coverage": "Discovery active",
-      "discovered": 1027,
-      "parsed": 1026,
-      "checked": 7,
-      "issues": [],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 6
-    },
-    "hollandhart.com": {
-      "coverage": "Partial access",
-      "discovered": 1094,
-      "parsed": 707,
-      "checked": 49,
-      "issues": [
-        "repeated request errors"
-      ],
-      "detector": "none",
-      "transports": {
-        "curl_cffi": 43,
-        "identified": 6
-      },
-      "fresh": 3
-    },
-    "beneschlaw.com": {
-      "coverage": "Discovery active",
-      "discovered": 457,
-      "parsed": 454,
       "checked": 0,
       "issues": [],
       "detector": "none",
       "transports": {},
       "fresh": 0
     },
+    "akerman.com": {
+      "coverage": "Partial access",
+      "discovered": 679,
+      "parsed": 678,
+      "checked": 0,
+      "issues": [
+        "HTTP 404"
+      ],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "gunder.com": {
+      "coverage": "Discovery active",
+      "discovered": 404,
+      "parsed": 398,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "hoganlovells.com": {
+      "coverage": "Partial access",
+      "discovered": 51,
+      "parsed": 51,
+      "checked": 5,
+      "issues": [],
+      "detector": "cloudflare",
+      "transports": {
+        "curl_cffi": 5
+      },
+      "fresh": 5
+    },
+    "lowenstein.com": {
+      "coverage": "Discovery active",
+      "discovered": 415,
+      "parsed": 403,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "manatt.com": {
+      "coverage": "Discovery active",
+      "discovered": 536,
+      "parsed": 521,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "loeb.com": {
+      "coverage": "Discovery active",
+      "discovered": 545,
+      "parsed": 540,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "jw.com": {
+      "coverage": "Discovery active",
+      "discovered": 409,
+      "parsed": 259,
+      "checked": 0,
+      "issues": [],
+      "detector": "cloudflare",
+      "transports": {},
+      "fresh": 0
+    },
+    "cahill.com": {
+      "coverage": "Discovery active",
+      "discovered": 346,
+      "parsed": 345,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "fisherphillips.com": {
+      "coverage": "Partial access",
+      "discovered": 996,
+      "parsed": 422,
+      "checked": 25,
+      "issues": [
+        "firm time budget reached"
+      ],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 25
+      },
+      "fresh": 0
+    },
+    "dinsmore.com": {
+      "coverage": "Discovery active",
+      "discovered": 861,
+      "parsed": 857,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "honigman.com": {
+      "coverage": "Discovery active",
+      "discovered": 528,
+      "parsed": 523,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "clarkhill.com": {
+      "coverage": "Discovery active",
+      "discovered": 1027,
+      "parsed": 1026,
+      "checked": 0,
+      "issues": [],
+      "detector": "none",
+      "transports": {},
+      "fresh": 0
+    },
+    "hollandhart.com": {
+      "coverage": "Discovery active",
+      "discovered": 1094,
+      "parsed": 707,
+      "checked": 60,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "identified": 3,
+        "curl_cffi": 57
+      },
+      "fresh": 0
+    },
+    "beneschlaw.com": {
+      "coverage": "Discovery active",
+      "discovered": 457,
+      "parsed": 454,
+      "checked": 1,
+      "issues": [],
+      "detector": "none",
+      "transports": {
+        "curl_cffi": 1
+      },
+      "fresh": 1
+    },
     "spencerfane.com": {
       "coverage": "Partial access",
       "discovered": 819,
       "parsed": 175,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "cloudflare",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "frostbrowntodd.com": {
       "coverage": "Discovery active",
       "discovered": 861,
       "parsed": 839,
-      "checked": 12,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 12
-      },
-      "fresh": 7
+      "transports": {},
+      "fresh": 0
     },
     "quarles.com": {
       "coverage": "Discovery active",
       "discovered": 665,
       "parsed": 604,
-      "checked": 32,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 32
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "buchalter.com": {
       "coverage": "Discovery active",
       "discovered": 652,
       "parsed": 644,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "maynardnexsen.com": {
       "coverage": "Discovery active",
       "discovered": 721,
       "parsed": 715,
-      "checked": 15,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 15
-      },
-      "fresh": 9
+      "transports": {},
+      "fresh": 0
     },
     "dickinson-wright.com": {
       "coverage": "Discovery active",
@@ -51078,113 +51012,100 @@
       "coverage": "Partial access",
       "discovered": 317,
       "parsed": 304,
-      "checked": 5,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
+      "transports": {},
       "fresh": 0
     },
     "vedder.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "vorys.com": {
       "coverage": "Discovery active",
       "discovered": 443,
       "parsed": 440,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "finnegan.com": {
       "coverage": "Partial access",
       "discovered": 399,
       "parsed": 396,
-      "checked": 12,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 12
-      },
-      "fresh": 9
+      "transports": {},
+      "fresh": 0
     },
     "chapman.com": {
       "coverage": "Discovery active",
       "discovered": 356,
       "parsed": 356,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "mto.com": {
       "coverage": "Discovery active",
       "discovered": 237,
       "parsed": 237,
-      "checked": 18,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 18
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "stinson.com": {
       "coverage": "Discovery active",
       "discovered": 533,
       "parsed": 528,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "kutakrock.com": {
       "coverage": "Discovery active",
       "discovered": 626,
       "parsed": 626,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "bipc.com": {
-      "coverage": "Discovery active",
+      "coverage": "Partial access",
       "discovered": 82,
       "parsed": 4,
-      "checked": 60,
+      "checked": 1,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 39,
-        "identified": 21
+        "curl_cffi": 1
       },
       "fresh": 0
     },
@@ -51192,98 +51113,86 @@
       "coverage": "Discovery active",
       "discovered": 390,
       "parsed": 385,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "winstead.com": {
       "coverage": "Discovery active",
       "discovered": 325,
       "parsed": 325,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "mvalaw.com": {
       "coverage": "Discovery active",
       "discovered": 454,
       "parsed": 453,
-      "checked": 15,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 15
-      },
-      "fresh": 12
+      "transports": {},
+      "fresh": 0
     },
     "saul.com": {
       "coverage": "Discovery active",
       "discovered": 509,
       "parsed": 509,
-      "checked": 7,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "foleyhoag.com": {
       "coverage": "Discovery active",
       "discovered": 362,
       "parsed": 362,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "thompsonhine.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "csklegal.com": {
       "coverage": "Discovery active",
       "discovered": 650,
       "parsed": 649,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "stoel.com": {
       "coverage": "Discovery active",
       "discovered": 410,
       "parsed": 393,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "brownrudnick.com": {
       "coverage": "Discovery active",
@@ -51295,17 +51204,17 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 3
+      "fresh": 0
     },
     "bhfs.com": {
       "coverage": "Discovery active",
       "discovered": 105,
       "parsed": 105,
-      "checked": 3,
+      "checked": 1,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 3
+        "curl_cffi": 1
       },
       "fresh": 1
     },
@@ -51313,63 +51222,56 @@
       "coverage": "Partial access",
       "discovered": 499,
       "parsed": 488,
-      "checked": 16,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "identified": 16
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "thompsoncoburn.com": {
       "coverage": "Discovery active",
       "discovered": 541,
       "parsed": 539,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "fredlaw.com": {
       "coverage": "Discovery active",
       "discovered": 542,
       "parsed": 542,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "kelleydrye.com": {
       "coverage": "Discovery active",
       "discovered": 359,
       "parsed": 350,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 6
+      "transports": {},
+      "fresh": 0
     },
     "icemiller.com": {
       "coverage": "Partial access",
       "discovered": 458,
       "parsed": 56,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51377,58 +51279,50 @@
       "coverage": "Discovery active",
       "discovered": 441,
       "parsed": 436,
-      "checked": 7,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "allenmatkins.com": {
       "coverage": "Partial access",
       "discovered": 309,
       "parsed": 309,
-      "checked": 2,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "hinshawlaw.com": {
       "coverage": "Discovery active",
       "discovered": 673,
       "parsed": 668,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "dykema.com": {
       "coverage": "Partial access",
       "discovered": 432,
       "parsed": 429,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "morganlewis.com": {
       "coverage": "Partial access",
       "discovered": 2118,
-      "parsed": 1288,
+      "parsed": 1348,
       "checked": 60,
       "issues": [
         "sitemap HTTP 500"
@@ -51437,93 +51331,85 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 22
+      "fresh": 0
     },
     "ebglaw.com": {
       "coverage": "Discovery active",
       "discovered": 330,
       "parsed": 329,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "lathropgpm.com": {
       "coverage": "Partial access",
       "discovered": 433,
       "parsed": 427,
-      "checked": 8,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "kslaw.com": {
       "coverage": "Discovery active",
       "discovered": 1545,
-      "parsed": 1359,
+      "parsed": 1415,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "curl_cffi": 1,
+        "identified": 59
       },
-      "fresh": 10
+      "fresh": 2
     },
     "dwt.com": {
       "coverage": "Discovery active",
       "discovered": 833,
       "parsed": 831,
-      "checked": 12,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 12
-      },
-      "fresh": 9
+      "transports": {},
+      "fresh": 0
     },
     "carltonfields.com": {
       "coverage": "Discovery active",
       "discovered": 393,
       "parsed": 393,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "butlersnow.com": {
       "coverage": "Discovery active",
       "discovered": 432,
       "parsed": 432,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
+      "transports": {},
       "fresh": 0
     },
     "pbwt.com": {
       "coverage": "Partial access",
       "discovered": 177,
       "parsed": 53,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51531,75 +51417,68 @@
       "coverage": "Discovery active",
       "discovered": 231,
       "parsed": 230,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "gibsondunn.com": {
       "coverage": "Discovery active",
       "discovered": 2390,
-      "parsed": 1288,
+      "parsed": 1347,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 14
+      "fresh": 1
     },
     "daypitney.com": {
       "coverage": "Discovery active",
       "discovered": 274,
       "parsed": 268,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6,
-        "identified": 2
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "michaelbest.com": {
       "coverage": "Source needs review",
       "discovered": 4,
       "parsed": 0,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 429",
         "circuit open after repeated blocks"
       ],
       "detector": "rate_limit",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "goulstonstorrs.com": {
       "coverage": "Discovery active",
       "discovered": 288,
       "parsed": 286,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "sgrlaw.com": {
       "coverage": "Discovery active",
       "discovered": 380,
       "parsed": 378,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "kobrekim.com": {
       "coverage": "Discovery active",
@@ -51615,62 +51494,59 @@
       "coverage": "Discovery active",
       "discovered": 402,
       "parsed": 222,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "goldbergsegalla.com": {
       "coverage": "Partial access",
       "discovered": 547,
       "parsed": 176,
-      "checked": 0,
+      "checked": 1,
       "issues": [
         "sitemap HTTP 403",
         "circuit open after repeated blocks"
       ],
       "detector": "cloudflare",
-      "transports": {},
+      "transports": {
+        "identified": 1
+      },
       "fresh": 0
     },
     "kasowitz.com": {
       "coverage": "Discovery active",
       "discovered": 124,
       "parsed": 123,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "shutts.com": {
       "coverage": "Discovery active",
       "discovered": 302,
       "parsed": 301,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "pryorcashman.com": {
       "coverage": "Partial access",
       "discovered": 255,
       "parsed": 57,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51678,25 +51554,24 @@
       "coverage": "Discovery active",
       "discovered": 499,
       "parsed": 498,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "stradley.com": {
       "coverage": "Partial access",
       "discovered": 243,
       "parsed": 57,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51704,77 +51579,72 @@
       "coverage": "Discovery active",
       "discovered": 676,
       "parsed": 674,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "rc.com": {
       "coverage": "Partial access",
       "discovered": 316,
       "parsed": 56,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
     "shumaker.com": {
       "coverage": "Partial access",
       "discovered": 431,
-      "parsed": 257,
-      "checked": 8,
+      "parsed": 282,
+      "checked": 25,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 8
+        "curl_cffi": 25
       },
-      "fresh": 6
+      "fresh": 0
     },
     "adamsandreese.com": {
       "coverage": "Discovery active",
       "discovered": 387,
       "parsed": 371,
-      "checked": 18,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "identified": 18
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "sewkis.com": {
       "coverage": "Discovery active",
       "discovered": 189,
       "parsed": 189,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "gmlaw.com": {
       "coverage": "Partial access",
       "discovered": 218,
-      "parsed": 105,
-      "checked": 4,
+      "parsed": 110,
+      "checked": 5,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 4
+        "curl_cffi": 5
       },
       "fresh": 0
     },
@@ -51782,13 +51652,14 @@
       "coverage": "Partial access",
       "discovered": 429,
       "parsed": 50,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51796,75 +51667,66 @@
       "coverage": "Discovery active",
       "discovered": 286,
       "parsed": 265,
-      "checked": 21,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 21
-      },
+      "transports": {},
       "fresh": 0
     },
     "aalrr.com": {
       "coverage": "Partial access",
       "discovered": 326,
       "parsed": 326,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "gray-robinson.com": {
       "coverage": "Discovery active",
       "discovered": 314,
       "parsed": 313,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "agg.com": {
       "coverage": "Discovery active",
       "discovered": 244,
       "parsed": 241,
-      "checked": 3,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "hodgsonruss.com": {
       "coverage": "Discovery active",
       "discovered": 294,
       "parsed": 289,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "milesstockbridge.com": {
       "coverage": "Partial access",
       "discovered": 229,
       "parsed": 49,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51872,51 +51734,42 @@
       "coverage": "Discovery active",
       "discovered": 262,
       "parsed": 260,
-      "checked": 6,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5,
-        "identified": 1
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "bsk.com": {
       "coverage": "Discovery active",
       "discovered": 383,
       "parsed": 383,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "hansonbridgett.com": {
       "coverage": "Partial access",
       "discovered": 254,
       "parsed": 252,
-      "checked": 2,
+      "checked": 0,
       "issues": [
         "disallowed by robots.txt"
       ],
       "detector": "cloudflare",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "coxcastle.com": {
       "coverage": "Discovery active",
       "discovered": 166,
       "parsed": 164,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "robinskaplan.com": {
@@ -51933,25 +51786,21 @@
       "coverage": "Discovery active",
       "discovered": 192,
       "parsed": 185,
-      "checked": 7,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 7
-      },
+      "transports": {},
       "fresh": 0
     },
     "eckertseamans.com": {
       "coverage": "Discovery active",
       "discovered": 313,
       "parsed": 311,
-      "checked": 4,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 4
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "tuckerellis.com": {
       "coverage": "Discovery active",
@@ -51967,13 +51816,14 @@
       "coverage": "Partial access",
       "discovered": 213,
       "parsed": 59,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -51981,25 +51831,24 @@
       "coverage": "Discovery active",
       "discovered": 465,
       "parsed": 465,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "ubglaw.com": {
       "coverage": "Partial access",
       "discovered": 274,
       "parsed": 58,
-      "checked": 2,
+      "checked": 3,
       "issues": [
-        "ConnectionError"
+        "ConnectionError",
+        "repeated request errors"
       ],
       "detector": "none",
       "transports": {
-        "identified": 2
+        "identified": 3
       },
       "fresh": 0
     },
@@ -52007,24 +51856,20 @@
       "coverage": "Discovery active",
       "discovered": 181,
       "parsed": 170,
-      "checked": 11,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 11
-      },
+      "transports": {},
       "fresh": 0
     },
     "procopio.com": {
       "coverage": "Discovery active",
       "discovered": 174,
       "parsed": 173,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "hinckleyallen.com": {
@@ -52042,28 +51887,26 @@
     "reedsmith.com": {
       "coverage": "Discovery active",
       "discovered": 1569,
-      "parsed": 1380,
+      "parsed": 1440,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 11
+      "fresh": 0
     },
     "bartlit-beck.com": {
       "coverage": "Partial access",
       "discovered": 96,
       "parsed": 93,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "birdmarella.com": {
       "coverage": "Discovery active",
@@ -52079,41 +51922,35 @@
       "coverage": "Partial access",
       "discovered": 45,
       "parsed": 44,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "caplindrysdale.com": {
       "coverage": "Discovery active",
       "discovered": 79,
       "parsed": 79,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "groom.com": {
       "coverage": "Partial access",
       "discovered": 106,
       "parsed": 105,
-      "checked": 5,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "desmaraisllp.com": {
       "coverage": "Discovery active",
@@ -52141,13 +51978,11 @@
       "coverage": "Discovery active",
       "discovered": 34,
       "parsed": 34,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "gibbsbruns.com": {
       "coverage": "Discovery active",
@@ -52173,27 +52008,23 @@
       "coverage": "Discovery active",
       "discovered": 98,
       "parsed": 82,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "kellogghansen.com": {
       "coverage": "Partial access",
       "discovered": 155,
       "parsed": 155,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "identified": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "keker.com": {
       "coverage": "Discovery active",
@@ -52209,26 +52040,22 @@
       "coverage": "Discovery active",
       "discovered": 96,
       "parsed": 96,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "lewisandllewellyn.com": {
       "coverage": "Partial access",
       "discovered": 51,
       "parsed": 44,
-      "checked": 6,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
+      "transports": {},
       "fresh": 0
     },
     "mckoolsmith.com": {
@@ -52245,12 +52072,10 @@
       "coverage": "Discovery active",
       "discovered": 65,
       "parsed": 65,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "reidcollins.com": {
@@ -52278,106 +52103,92 @@
     "sternekessler.com": {
       "coverage": "Partial access",
       "discovered": 247,
-      "parsed": 246,
-      "checked": 3,
+      "parsed": 244,
+      "checked": 4,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 3
+        "curl_cffi": 4
       },
-      "fresh": 3
+      "fresh": 2
     },
     "bsfllp.com": {
       "coverage": "Partial access",
       "discovered": 284,
       "parsed": 284,
-      "checked": 3,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 3
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "wilkinsonstekloff.com": {
       "coverage": "Partial access",
       "discovered": 49,
       "parsed": 49,
-      "checked": 1,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
-      "fresh": 1
+      "transports": {},
+      "fresh": 0
     },
     "wtotrial.com": {
       "coverage": "Discovery active",
       "discovered": 141,
       "parsed": 140,
-      "checked": 1,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 1
-      },
+      "transports": {},
       "fresh": 0
     },
     "zuckerman.com": {
       "coverage": "Discovery active",
       "discovered": 100,
       "parsed": 98,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
+      "transports": {},
       "fresh": 0
     },
     "wc.com": {
       "coverage": "Partial access",
       "discovered": 477,
       "parsed": 475,
-      "checked": 6,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 6
-      },
-      "fresh": 4
+      "transports": {},
+      "fresh": 0
     },
     "swlaw.com": {
       "coverage": "Discovery active",
       "discovered": 596,
       "parsed": 594,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 3
+      "transports": {},
+      "fresh": 0
     },
     "hugheshubbard.com": {
       "coverage": "Discovery active",
       "discovered": 170,
       "parsed": 170,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "nelsonmullins.com": {
       "coverage": "Discovery active",
@@ -52389,121 +52200,113 @@
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 11
+      "fresh": 0
     },
     "rjo.com": {
       "coverage": "Discovery active",
       "discovered": 39,
       "parsed": 39,
-      "checked": 2,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 2
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "davispolk.com": {
       "coverage": "Partial access",
       "discovered": 1385,
-      "parsed": 1320,
+      "parsed": 1378,
       "checked": 60,
       "issues": [
         "disallowed by robots.txt"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 60
+        "identified": 60
       },
-      "fresh": 13
+      "fresh": 0
     },
     "axinn.com": {
       "coverage": "Discovery active",
       "discovered": 117,
       "parsed": 115,
-      "checked": 5,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 5
-      },
-      "fresh": 2
+      "transports": {},
+      "fresh": 0
     },
     "venable.com": {
       "coverage": "Discovery active",
       "discovered": 872,
       "parsed": 872,
-      "checked": 40,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 40
-      },
-      "fresh": 37
+      "transports": {},
+      "fresh": 0
     },
     "wiley.law": {
       "coverage": "Discovery active",
       "discovered": 230,
       "parsed": 230,
-      "checked": 8,
+      "checked": 0,
       "issues": [],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
-      "fresh": 8
+      "transports": {},
+      "fresh": 0
     },
     "phelps.com": {
       "coverage": "Partial access",
       "discovered": 501,
       "parsed": 498,
-      "checked": 8,
+      "checked": 0,
       "issues": [
         "HTTP 404"
       ],
       "detector": "none",
-      "transports": {
-        "curl_cffi": 8
-      },
-      "fresh": 5
+      "transports": {},
+      "fresh": 0
     },
     "cooley.com": {
       "coverage": "Discovery active",
       "discovered": 1727,
-      "parsed": 1277,
+      "parsed": 1337,
       "checked": 60,
       "issues": [],
       "detector": "none",
       "transports": {
         "curl_cffi": 60
       },
-      "fresh": 23
+      "fresh": 0
     },
     "williamsmullen.com": {
       "coverage": "Partial access",
       "discovered": 289,
       "parsed": 288,
-      "checked": 46,
+      "checked": 1,
       "issues": [
         "disallowed by robots.txt"
       ],
       "detector": "none",
       "transports": {
-        "curl_cffi": 46
+        "curl_cffi": 1
       },
-      "fresh": 45
+      "fresh": 1
     },
     "troutman.com": {
       "coverage": "Partial access",
       "discovered": 2194,
       "parsed": 138,
-      "checked": 0,
+      "checked": 48,
       "issues": [
         "firm time budget reached"
       ],
       "detector": "none",
-      "transports": {},
-      "fresh": 0
+      "transports": {
+        "curl_cffi": 48
+      },
+      "fresh": 48
     }
   },
   "applied": [
@@ -53106,181 +52909,6 @@
     "seyfarth-william-c-gaskins-jr-school-filter"
   ],
   "changes": [
-    {
-      "date": "2026-12-04",
-      "id": "ad975ecf734dbddf",
-      "bio": "https://www.milbank.com/en/professionals/chloe-wang.html",
-      "fields": {
-        "practices": {
-          "before": [
-            "Banking & Finance",
-            "Financial Regulation & Enforcement"
-          ],
-          "after": [
-            "Banking & Finance",
-            "Capital Markets & Securities",
-            "Financial Regulation & Enforcement"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "c7bfc54eff494185",
-      "bio": "https://www.gtlaw.com/en/professionals/a/abernethy-darren",
-      "fields": {
-        "practices": {
-          "before": [
-            "Intellectual Property",
-            "Technology Transactions"
-          ],
-          "after": [
-            "Intellectual Property",
-            "Media, Entertainment & Sports",
-            "Privacy & Cybersecurity",
-            "Technology Transactions",
-            "White Collar & Investigations"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "7f59807032c0858d",
-      "bio": "https://www.gtlaw.com/en/professionals/c/crewdson-robert-l",
-      "fields": {
-        "practices": {
-          "before": [],
-          "after": [
-            "Construction",
-            "Investment Funds & Asset Management"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "fca0f7ef231fd53e",
-      "bio": "https://www.hklaw.com/en/professionals/a/austin-aria",
-      "fields": {
-        "practices": {
-          "before": [
-            "Government Relations & Public Policy",
-            "International Trade & Sanctions"
-          ],
-          "after": [
-            "Appellate & Supreme Court",
-            "Government Relations & Public Policy",
-            "International Trade & Sanctions",
-            "Technology Transactions"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "ca4c0d31f5f2b474",
-      "bio": "https://www.hklaw.com/en/professionals/b/boeke-noel-robert",
-      "fields": {
-        "practices": {
-          "before": [
-            "Banking & Finance",
-            "Bankruptcy & Restructuring",
-            "Intellectual Property",
-            "Mergers & Acquisitions",
-            "Real Estate"
-          ],
-          "after": [
-            "Banking & Finance",
-            "Bankruptcy & Restructuring",
-            "Commercial Litigation",
-            "Intellectual Property",
-            "Mergers & Acquisitions",
-            "Real Estate"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "43e453afdaccd148",
-      "bio": "https://www.hklaw.com/en/professionals/b/brooke-thomas-w",
-      "fields": {
-        "practices": {
-          "before": [
-            "Banking & Finance",
-            "Intellectual Property"
-          ],
-          "after": [
-            "Banking & Finance",
-            "Commercial Litigation",
-            "Intellectual Property",
-            "Media, Entertainment & Sports",
-            "Technology Transactions"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "7d4c0776edbc334e",
-      "bio": "https://www.bakermckenzie.com/en/people/b/barlow-john-d",
-      "fields": {
-        "practices": {
-          "before": [
-            "Tax"
-          ],
-          "after": [
-            "Bankruptcy & Restructuring",
-            "Tax"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "24022546bfae1a1d",
-      "bio": "https://www.bakermckenzie.com/en/people/m/marchuk-mariana",
-      "fields": {
-        "practices": {
-          "before": [
-            "Corporate & Governance",
-            "Healthcare & Life Sciences",
-            "Mergers & Acquisitions"
-          ],
-          "after": [
-            "Bankruptcy & Restructuring",
-            "Corporate & Governance",
-            "Healthcare & Life Sciences",
-            "Immigration",
-            "Labor & Employment",
-            "Mergers & Acquisitions"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "id": "22701c935bcb077c",
-      "bio": "https://www.rjo.com/attorneys/lisa-n-himes/",
-      "fields": {
-        "practices": {
-          "before": [
-            "Commercial Litigation",
-            "Construction",
-            "Government Contracts",
-            "Labor & Employment"
-          ],
-          "after": [
-            "Commercial Litigation",
-            "Construction",
-            "Government Contracts",
-            "International Trade & Sanctions",
-            "Labor & Employment"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-04",
       "id": "ae36938d2d5ee1ad",
@@ -62923,6 +62551,223 @@
             "Antitrust & Competition",
             "Commercial Litigation",
             "Privacy & Cybersecurity"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "8e1478c1ed00ff98",
+      "bio": "https://www.foley.com/people/fucci-grace-e/",
+      "fields": {
+        "practices": {
+          "before": [
+            "Antitrust & Competition",
+            "Appellate & Supreme Court",
+            "Bankruptcy & Restructuring",
+            "Capital Markets & Securities",
+            "Commercial Litigation",
+            "Construction",
+            "Corporate & Governance",
+            "Energy & Natural Resources",
+            "Environmental & Land Use",
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences",
+            "Insurance",
+            "Intellectual Property",
+            "International Arbitration",
+            "Investment Funds & Asset Management",
+            "Labor & Employment",
+            "Private Client & Trusts",
+            "Private Equity"
+          ],
+          "after": [
+            "Antitrust & Competition",
+            "Appellate & Supreme Court",
+            "Banking & Finance",
+            "Bankruptcy & Restructuring",
+            "Capital Markets & Securities",
+            "Commercial Litigation",
+            "Construction",
+            "Corporate & Governance",
+            "Energy & Natural Resources",
+            "Environmental & Land Use",
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences",
+            "Insurance",
+            "Intellectual Property",
+            "International Arbitration",
+            "Investment Funds & Asset Management",
+            "Labor & Employment",
+            "Private Client & Trusts",
+            "Private Equity"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "d006e915832fc491",
+      "bio": "https://www.kslaw.com/people/chris-markus",
+      "fields": {
+        "bio": {
+          "before": "https://www.kslaw.com/People/Chris-Markus",
+          "after": "https://www.kslaw.com/people/chris-markus"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "ec4c20e7ed8f7d52",
+      "bio": "https://www.kslaw.com/people/mellie-nordlund",
+      "fields": {
+        "bio": {
+          "before": "https://www.kslaw.com/People/Mellie-Nordlund",
+          "after": "https://www.kslaw.com/people/mellie-nordlund"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "28e048d8e35af441",
+      "bio": "https://www.proskauer.com/professionals/julia-sullivan",
+      "fields": {
+        "practices": {
+          "before": [
+            "Investment Funds & Asset Management",
+            "Private Equity",
+            "Tax"
+          ],
+          "after": [
+            "Investment Funds & Asset Management",
+            "Tax"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "8f61ed253503ed59",
+      "bio": "https://www.mcdermottlaw.com/people/mimi-alexandre/",
+      "fields": {
+        "practices": {
+          "before": [
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences",
+            "Insurance"
+          ],
+          "after": [
+            "Healthcare & Life Sciences",
+            "Insurance"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "06bb8c6924971daa",
+      "bio": "https://www.foley.com/people/garlough-jonathan-w/",
+      "fields": {
+        "practices": {
+          "before": [
+            "Antitrust & Competition",
+            "Appellate & Supreme Court",
+            "Banking & Finance",
+            "Bankruptcy & Restructuring",
+            "Capital Markets & Securities",
+            "Commercial Litigation",
+            "Construction",
+            "Energy & Natural Resources",
+            "Environmental & Land Use",
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences",
+            "Insurance",
+            "Intellectual Property",
+            "International Arbitration",
+            "Investment Funds & Asset Management",
+            "Labor & Employment",
+            "Private Client & Trusts"
+          ],
+          "after": [
+            "Antitrust & Competition",
+            "Appellate & Supreme Court",
+            "Banking & Finance",
+            "Bankruptcy & Restructuring",
+            "Capital Markets & Securities",
+            "Commercial Litigation",
+            "Construction",
+            "Corporate & Governance",
+            "Energy & Natural Resources",
+            "Environmental & Land Use",
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences",
+            "Insurance",
+            "Intellectual Property",
+            "International Arbitration",
+            "Investment Funds & Asset Management",
+            "Labor & Employment",
+            "Private Client & Trusts"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "7277edf81bbde4a0",
+      "bio": "https://www.mofo.com/people/jeff-jaeckel",
+      "fields": {
+        "practices": {
+          "before": [
+            "Antitrust & Competition",
+            "Commercial Litigation",
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences"
+          ],
+          "after": [
+            "Antitrust & Competition",
+            "Commercial Litigation",
+            "Financial Regulation & Enforcement",
+            "Government Relations & Public Policy",
+            "Healthcare & Life Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "9b70834549093751",
+      "bio": "https://www.mofo.com/people/fitz-collings",
+      "fields": {
+        "practices": {
+          "before": [
+            "Commercial Litigation",
+            "Healthcare & Life Sciences",
+            "Intellectual Property",
+            "Technology Transactions"
+          ],
+          "after": [
+            "Commercial Litigation",
+            "Healthcare & Life Sciences",
+            "Intellectual Property",
+            "International Trade & Sanctions",
+            "Mergers & Acquisitions",
+            "Technology Transactions"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "1851aa08507c4691",
+      "bio": "https://www.mayerbrown.com/en/people/z/bowen-zhang",
+      "fields": {
+        "practices": {
+          "before": [
+            "Commercial Litigation"
+          ],
+          "after": [
+            "Commercial Litigation",
+            "Intellectual Property"
           ]
         }
       }
